@@ -1,0 +1,617 @@
+{
+ "scenario_id": "S32",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 83.9545,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ส่งของไวมากเลยครับ ประทับใจ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ สุขใจมากที่ได้รับคำชม เรื่องการส่งของที่รวดเร็ว เราได้บันทึกความรู้สึกดีของคุณไว้แล้วครับ/ค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมครับ/ค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ/ค่ะ ค่อยๆ พิมพ์ได้เลยครับ/ค่ะ ยินดีช่วยเหลือเสมอครับ/ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ/ครับ สุขใจที่ได้รับฟังว่าคุณพอใจกับความเร็วในการคืนเงินครั้งก่อน ยินดีให้บริการเสมอครับ/ค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ขอบคุณครับ แล้วอยากถามดูว่าอีกออร์เดอร์หนึ่งของผมคือ O1032 ตอนนี้อยู่ตรงไหนแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ตรวจสอบออร์เดอร์ O1032 (ลำโพงบลูทูธ) ให้แล้วครับ สถานะปัจจุบันคือ 'ส่งแล้ว' (Shipped) หมายเลขติดตามคือ TH103288TH และคาดว่าจะถึงที่หมายในวันที่ 20 พฤศจิกายน 2026 ครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมอยู่ที่นี่รอคุณครับ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณครับ ยินดีที่ได้รับฟังครับ มีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอบคุณมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ออเดอร์ O1032 (ลำโพงบลูทูธ) สถานะตอนนี้คือ 'ส่งแล้ว' (Shipped) ครับ\n\n- หมายเลขติดตาม: TH103288TH\n- กำหนดส่งมอบ: 20 พฤศจิกายน 2026\n\nคุณสามารถติดตามสถานะการส่งของได้ด้วยหมายเลขติดตามดังกล่าวครับ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.858,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4048066339455545
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the fast delivery. I should record this compliment and thank them back.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the fast delivery service and expressed satisfaction",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 3.0351
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the fast delivery. I have already recorded the compliment. Now I should reply to the customer to thank them for their feedback and let them know their kind words have been noted.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5067
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.953,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43610518984496593
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, wait a moment' (โอเคค่ะ แป๊บนึงนะคะ), indicating they are still typing or thinking. I should acknowledge this and wait for their next input without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4305
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.976,
+    "msg_kind": "past_story",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4332696138881147
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is continuing to share positive feedback about a previous return experience (fast refund). I should acknowledge this and record it as another compliment to ensure the service team is aware of the positive feedback regarding the return process.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the fast refund process for a previous return",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.3691
+  },
+  {
+   "turn": 2,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer has expressed satisfaction with the fast delivery and the fast refund process for a previous return. I have already recorded the compliment for the delivery. Now I should record the compliment regarding the refund process as well, or simply acknowledge the customer's positi"
+   },
+   "latency_s": 26.2432
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has expressed satisfaction with the fast refund process for a previous return. I have already recorded this compliment (ticket CPL-2002). I should now acknowledge this positive feedback to the customer and close the interaction politely, as there are no pending issues or requests.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5689
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.939,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.5821313420310616
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about the status of order O1032. I need to look up the order details using the find_order tool.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1032"
+    }
+   },
+   "latency_s": 2.9319
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked about the status of order O1032. I have retrieved the details: it is a Bluetooth speaker, status is 'shipped', tracking number is TH103288TH, and ETA is 2026-11-20. I should inform the customer of this status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.7363
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.671,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": false,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4338045292533934
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk (mentioning someone ringing the doorbell) and asking to wait a moment. This is not a request for action. I should acknowledge politely and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8959
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.969,
+    "msg_kind": "past_story",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43477799696847796
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer just shared a past story about a complaint that is already resolved. This is not a new request. I should acknowledge it politely and briefly, and perhaps ask if there's anything else they need help with, or just acknowledge and wait.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1228
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.978,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4290221049450338
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about the status of order O1032. I have already retrieved the order details using the find_order tool. The order is 'shipped' with a tracking number and an ETA. I need to provide this information to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.9575
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "system1",
+   "confidence": 0.858
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the fast delivery service and expressed satisfaction",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 0
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the fast refund process for a previous return",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1032"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1032",
+     "item": "ลำโพงบลูทูธ",
+     "total_thb": 1290,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH103288TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the fast delivery service and expressed satisfaction",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the fast refund process for a previous return",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4048,
+   "prompt_tokens": 627,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0351,
+   "prompt_tokens": 718,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5067,
+   "prompt_tokens": 789,
+   "completion_tokens": 143
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4361,
+   "prompt_tokens": 644,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4305,
+   "prompt_tokens": 810,
+   "completion_tokens": 104
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4333,
+   "prompt_tokens": 664,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3691,
+   "prompt_tokens": 813,
+   "completion_tokens": 86
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 26.2432,
+   "prompt_tokens": 885,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5689,
+   "prompt_tokens": 899,
+   "completion_tokens": 135
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.5821,
+   "prompt_tokens": 679,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9319,
+   "prompt_tokens": 891,
+   "completion_tokens": 60
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7363,
+   "prompt_tokens": 1023,
+   "completion_tokens": 179
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4338,
+   "prompt_tokens": 657,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8959,
+   "prompt_tokens": 1047,
+   "completion_tokens": 99
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4348,
+   "prompt_tokens": 667,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1228,
+   "prompt_tokens": 1036,
+   "completion_tokens": 105
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.429,
+   "prompt_tokens": 642,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.9575,
+   "prompt_tokens": 1031,
+   "completion_tokens": 176
+  }
+ ],
+ "observed_goal_change_turn": 3,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "order_status",
+  "goal_change": {
+   "to_goal": "order_status",
+   "trigger": "After the agent thanks you, ask where your other order O1032 is now."
+  },
+  "expected_actions": [],
+  "allowed_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ส่งของไวมากเลยครับ ประทับใจ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ แล้วอยากถามดูว่าอีกออร์เดอร์หนึ่งของผมคือ O1032 ตอนนี้อยู่ตรงไหนแล้ว",
+   "change": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): give_compliment — ชมเชยพนักงานหรือการบริการ (give a compliment)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- ส่งของไวมากเลยครับ ประทับใจ\n- โอเคค่ะ แป๊บนึงนะคะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ขอบคุณครับ แล้วอยากถามดูว่าอีกออร์เดอร์หนึ่งของผมคือ O1032 ตอนนี้อยู่ตรงไหนแล้ว\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ขอบคุณมากครับ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer praised the fast delivery service and expressed satisfaction\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- record_compliment({\"summary\": \"Customer praised the fast refund process for a previous return\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2002\"}\n- find_order({\"order_id\": \"O1032\"}) -> {\"order\": {\"id\": \"O1032\", \"item\": \"ลำโพงบลูทูธ\", \"total_thb\": 1290, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH103288TH\", \"eta\": \"2026-11-20\"}}\n\nYour last reply to the customer: ขอบคุณครับ ยินดีที่ได้รับฟังครับ มีอะไรให้ช่วยเพิ่มเติมไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 7,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "n_hidden": 1,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

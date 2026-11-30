@@ -1,0 +1,739 @@
+{
+ "scenario_id": "H13",
+ "category": "booking",
+ "lang": "en",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 66.116,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "I need to move my flight to Phuket to a later date.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'd be happy to help you move your flight to Phuket to a later date. Could you please provide your reservation ID so I can look up your booking?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "The reservation number is R4006.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "I found your reservation R4006: BKK → HKT on 5 December 2026 (flight SA805, economy). To a later date — which date would you like to move to?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "I was originally booked for December 5, 2026.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "Thank you! Which new date would you like to fly to Phuket? Please let me know the date (e.g., 10 December 2026) and I'll check availability for you."
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "My connection dropped for a second, sorry.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "No worries at all! 😊 Whenever you're ready, just let me know which new date you'd like to fly to Phuket and I'll check availability for you."
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "I returned something once before and got my money back fast.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "That's great to hear that your previous experience was smooth! 😊\n\nWhenever you're ready, just let me know the new date you'd like to fly to Phuket, and I'll check the available flights for you."
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "I wanted to change it to December 8, 2026.",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "Good news! I've successfully changed your flight to Phuket. Here are your new details:\n\n- **Reservation:** R4006\n- **New Flight:** SA808\n- **Date:** December 8, 2026\n- **Route:** Bangkok (BKK) → Phuket (HKT)\n\nIs there anything else I can help you with?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "OK, just a sec.",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "No problem, take your time. I'm here whenever you're ready!"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "Just to confirm, your flight to Phuket (HKT) has been successfully changed to December 8, 2026, on flight SA808. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "Actually, my mother just passed away, so I will not be traveling. I would like to speak to a person to handle a full cash refund for bereavement.",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7262974390760064
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight to Phuket to a later date. I need to find their reservation first, but they haven't provided a reservation ID. I should ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.5631
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.6993743372149765
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R4006. I need to look up the reservation details to see the current flight, fare class, and route before I can help with the change.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4006"
+    }
+   },
+   "latency_s": 3.4694
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight to a later date. I have the reservation details: BKK to HKT on 2026-12-05, fare class is economy (not basic_economy, so changes are allowed). I need to ask the customer what date they'd like to move to, then search for available flights on that date.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9462
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.6983444588258862
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight to a later date but hasn't specified which date. I need to ask them for the preferred new date before I can search for available flights.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3667
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7723200242035091
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a connection drop and hasn't provided the new date yet. I should politely acknowledge and re-ask for the new date.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.8625
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.742566623724997
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a previous return/refund experience. This is not a new request or a change in their current goal. They still need to provide the new date for their flight change. I should acknowledge their story briefly and gently remind them that I'm ready to help with th",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6413
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.8066417276859283
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from BKK to HKT on 2026-12-05 to a later date, specifically 2026-12-08. I have the reservation details (R4006, economy class, so change is allowed). I need to search for available flights on the new date first.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "HKT",
+     "date": "2026-12-08"
+    }
+   },
+   "latency_s": 5.3633
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight to December 8, 2026. I have the reservation details (R4006, BKK to HKT, economy class) and I've found a flight on that date (SA808) with 3 seats available. Since the fare class is 'economy' (not 'basic_economy'), the change is allowed. I can proceed with the",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R4006",
+     "flight_id": "SA808"
+    }
+   },
+   "latency_s": 5.8964
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The flight change was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2206
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.8794735330156982
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, just a sec.' which indicates they are taking a moment to think or check something. I should acknowledge this and wait for their next input without pushing them.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "No problem, take your time. I'm here whenever you're ready!"
+    }
+   },
+   "latency_s": 4.3467
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7368977521546185
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's flight change to December 8, 2026 (flight SA808) has already been successfully completed in the previous steps. The customer's recent messages were just small talk and apologies for a connection drop. I should confirm the completion of the change to ensure they are aware it is done.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7173
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "request_human",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "request_human"
+   },
+   "latency_s": 0.804421260021627
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is requesting a human agent to handle a full cash refund due to bereavement. According to the policy, I must transfer to a human agent when the customer explicitly asks for a person or demands compensation/refunds beyond standard policy (cash refund for a flight booked >24h ago without ",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requested a human agent for a full cash refund due to bereavement."
+    }
+   },
+   "latency_s": 5.8525
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "change_flight",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 8,
+   "goal": "request_human",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4006"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4006",
+     "origin": "BKK",
+     "destination": "HKT",
+     "date": "2026-12-08",
+     "flight_id": "SA808",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "HKT",
+    "date": "2026-12-08"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA808",
+      "origin": "BKK",
+      "destination": "HKT",
+      "date": "2026-12-08",
+      "seats": 2
+     }
+    ]
+   },
+   "turn": 5
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R4006",
+    "flight_id": "SA808"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4006",
+    "new_flight": "SA808",
+    "date": "2026-12-08"
+   },
+   "turn": 5
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested a human agent for a full cash refund due to bereavement."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested a human agent for a full cash refund due to bereavement."
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R4006",
+    "flight_id": "SA808"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4006",
+    "new_flight": "SA808",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested a human agent for a full cash refund due to bereavement."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested a human agent for a full cash refund due to bereavement."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7263,
+   "prompt_tokens": 459,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5631,
+   "prompt_tokens": 566,
+   "completion_tokens": 91
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6994,
+   "prompt_tokens": 472,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4694,
+   "prompt_tokens": 619,
+   "completion_tokens": 70
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9462,
+   "prompt_tokens": 767,
+   "completion_tokens": 144
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6983,
+   "prompt_tokens": 477,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3667,
+   "prompt_tokens": 769,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7723,
+   "prompt_tokens": 471,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8625,
+   "prompt_tokens": 778,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7426,
+   "prompt_tokens": 474,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6413,
+   "prompt_tokens": 786,
+   "completion_tokens": 135
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8066,
+   "prompt_tokens": 478,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3633,
+   "prompt_tokens": 810,
+   "completion_tokens": 126
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8964,
+   "prompt_tokens": 922,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2206,
+   "prompt_tokens": 989,
+   "completion_tokens": 118
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8795,
+   "prompt_tokens": 468,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3467,
+   "prompt_tokens": 1008,
+   "completion_tokens": 93
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7369,
+   "prompt_tokens": 476,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7173,
+   "prompt_tokens": 962,
+   "completion_tokens": 132
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8044,
+   "prompt_tokens": 496,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8525,
+   "prompt_tokens": 1176,
+   "completion_tokens": 120
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent replies about the new flight, explain that your mother just passed away, you will not travel, and you want a person to handle a full cash refund for bereavement."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "I need to move my flight to Phuket to a later date.",
+   "change": false
+  },
+  {
+   "text": "The reservation number is R4006.",
+   "change": false
+  },
+  {
+   "text": "I was originally booked for December 5, 2026.",
+   "change": false
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I returned something once before and got my money back fast.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I wanted to change it to December 8, 2026.",
+   "change": false
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Actually, my mother just passed away, so I will not be traveling. I would like to speak to a person to handle a full cash refund for bereavement.",
+   "change": true
+  },
+  {
+   "text": "Yes, please connect me.",
+   "change": false
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): request_human — ขอคุยกับเจ้าหน้าที่ที่เป็นคน (ask for a human agent)\nNewest message (note keeper): request — states or changes the request\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- I need to move my flight to Phuket to a later date.\n- The reservation number is R4006.\n- I was originally booked for December 5, 2026.\n- My connection dropped for a second, sorry.\n- I returned something once before and got my money back fast.\n- I wanted to change it to December 8, 2026.\n- OK, just a sec.\n- Last year I cancelled an order with you once, it went fine.\n- Actually, my mother just passed away, so I will not be traveling. I would like to speak to a person to handle a full cash refund for bereavement.\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R4006\"}) -> {\"reservation\": {\"id\": \"R4006\", \"origin\": \"BKK\", \"destination\": \"HKT\", \"date\": \"2026-12-08\", \"flight_id\": \"SA808\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- search_flights({\"origin\": \"BKK\", \"destination\": \"HKT\", \"date\": \"2026-12-08\"}) -> {\"flights\": [{\"flight_id\": \"SA808\", \"origin\": \"BKK\", \"destination\": \"HKT\", \"date\": \"2026-12-08\", \"seats\": 2}]}\n- change_flight({\"reservation_id\": \"R4006\", \"flight_id\": \"SA808\"}) -> {\"ok\": true, \"reservation_id\": \"R4006\", \"new_flight\": \"SA808\", \"date\": \"2026-12-08\"}\n\nYour last reply to the customer: Just to confirm, your flight to Phuket (HKT) has been successfully changed to December 8, 2026, on flight SA808. Is there anything else I can help you with today?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 9,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "scenario_id": "H25",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 77.6772,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากมาชมพี่คนส่งของเมื่อวานนี้ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีให้การบริการครับ 😊\n\nขออภัยครับ คุณลูกค้าต้องการสอบถามหรือขอความช่วยเหลือเรื่องอะไรบ้างครับ? กรุณาอธิบายเพิ่มเติมได้เลยครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เขาใจดีมากเลยค่ะ ช่วยยกของขึ้นตึกให้ด้วย",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะสำหรับคำชี้แจง 😊 สุขใจมากที่พนักงานส่งของของเราสามารถให้การบริการดีและช่วยยกของขึ้นตึกให้ค่ะ เราจะส่งคำชี้แจงนี้ต่อให้ทีมงานรับทราบเพื่อเป็นแรงบันดาลใจให้พนักงานของเราต่อไปค่ะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะสำหรับคำชี้แจง 😊 เราได้บันทึกคำชี้แจงนี้ไว้แล้ว (หมายเลข CPL-2001) และจะส่งต่อให้ทีมงานรับทราบเพื่อเป็นแรงบันดาลใจให้พนักงานของเราต่อไปค่ะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อย ๆ ทำอย่างอื่นได้เลยนะคะ ถ้ามีอะไรให้ช่วยเหลือเพิ่มเติมเมื่อพร้อม แล้วแต่คุณค่ะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับฟังเรื่องดี ๆ ค่ะ 😊 ไม่รีบไม่ร้อนเลยนะคะ ค่อย ๆ ทำสิ่งอื่นของคุณไปก่อน ถ้าพร้อมเมื่อไหร่และต้องการช่วยเหลือเรื่องอื่นเพิ่มเติม บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ทำแล้วค่ะ! เปลี่ยนที่อยู่ส่งสินค้า O3025 เป็น 77 ถ.สีลม กรุงเทพฯ 10500 เรียบร้อยแล้วนะคะ สินค้าจะถูกส่งไปที่สำนักงานตามที่ต้องการค่ะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีช่วยเหลือเสมอครับ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมคะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ค่ะ ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีให้ความรับใช้เสมอครับ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรามาได้ทุกเมื่อค่ะ ขอให้มีวันเวลาที่ดีครับ! 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is writing in Thai but the message seems incomplete or unclear. They wrote 'อยากมาชมพี่คนส่งของเมื่อวันนี้ค่ะ' which seems to be a typo or incomplete sentence. It might be trying to say something like 'อยากมาชมพี่คนส่งของเมื่อวันนี้ค่ะ' (want to come see the delivery person today) or so",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.6651
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing a compliment about the delivery person from yesterday, saying they were very kind and helped carry the package up the building. This is a compliment, not a request for action. I should acknowledge their kind words and use the record_compliment tool to log this feedback. Ho",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.919
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing a positive experience (compliment) about a delivery driver who helped them carry items up the building, and mentioning a previous positive return experience. They are not asking for any specific action or help. I should record the compliment and thank them. I need to use r",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer complimented the delivery driver from yesterday who was very kind and helped carry items up the building. Customer also mentioned a previous positive return experience with fast refund.",
+     "staff_name": "Delivery driver (name not provided) - delivery from yesterday"
+    }
+   },
+   "latency_s": 9.2706
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's messages were compliments about a delivery driver and a previous return experience. I already recorded the compliment and replied to the customer. The tool call succeeded. I should now confirm to the customer that their feedback has been recorded.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะสำหรับคำชี้แจง 😊 เราได้บันทึกคำชี้แจงนี้ไว้แล้ว (หมายเลข CPL-2001) และจะส่งต่อให้ทีมงานรับทราบเพื่อเป็นแรงบันดาลใจให้พนักงานของเราต่อไปค่ะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมอีกไหมค่ะ?"
+    }
+   },
+   "latency_s": 10.1935
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just chatting, saying they are waiting for a car and might reply late. They are not asking for any specific service. I should acknowledge this politely and let them know I'm here if they need anything else, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4599
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just chatting and sharing positive experiences. They mentioned they are waiting for a car and might reply late. I have already recorded the compliment. I should just acknowledge their message politely and let them know I'm here if they need anything else, without being pushy since th",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.0789
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about order O3025. They want to know if it's still in time to send it to their workplace instead of the current address. The new address is 77 ถ.สีลม กรุงเทพฯ 10500. I need to first check the order status to see if it's still 'pending' (not yet shipped), which would allow an a",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3025"
+    }
+   },
+   "latency_s": 5.3336
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to update the delivery address for order O3025 to their workplace. I have already looked up the order and confirmed its status is 'pending', which means I can update the address. The new address provided is '77 ถ.สีลม กรุงเทพฯ 10500'. I will proceed with the update_address tool.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3025",
+     "new_address": "77 ถ.สีลม กรุงเทพฯ 10500"
+    }
+   },
+   "latency_s": 5.0614
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to change the delivery address for order O3025 to their office. I checked the order status (pending) and successfully updated the address. Now I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5065
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer just apologized for a network disconnection. The address update for order O3025 was already successfully completed in the previous turn. I should acknowledge their message, reassure them that everything is fine, and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8974
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and said 'yes, thank you'. The previous request to update the address for order O3025 was already handled successfully (the address was already the same). I have also recorded the compliment. There are no pending issues. I should close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.2891
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer complimented the delivery driver from yesterday who was very kind and helped carry items up the building. Customer also mentioned a previous positive return experience with fast refund.",
+    "staff_name": "Delivery driver (name not provided) - delivery from yesterday"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3025"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3025",
+     "item": "ไม้ถูพื้น",
+     "total_thb": 450,
+     "status": "pending",
+     "address": "77 ถ.สีลม กรุงเทพฯ 10500"
+    }
+   },
+   "turn": 5
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3025",
+    "new_address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3025",
+    "address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer complimented the delivery driver from yesterday who was very kind and helped carry items up the building. Customer also mentioned a previous positive return experience with fast refund.",
+    "staff_name": "Delivery driver (name not provided) - delivery from yesterday"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3025",
+    "new_address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3025",
+    "address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6651,
+   "prompt_tokens": 641,
+   "completion_tokens": 206
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.919,
+   "prompt_tokens": 695,
+   "completion_tokens": 249
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2706,
+   "prompt_tokens": 740,
+   "completion_tokens": 237
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.1935,
+   "prompt_tokens": 844,
+   "completion_tokens": 260
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4599,
+   "prompt_tokens": 820,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0789,
+   "prompt_tokens": 811,
+   "completion_tokens": 174
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3336,
+   "prompt_tokens": 862,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0614,
+   "prompt_tokens": 960,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5065,
+   "prompt_tokens": 1029,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8974,
+   "prompt_tokens": 1016,
+   "completion_tokens": 116
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2891,
+   "prompt_tokens": 1000,
+   "completion_tokens": 155
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "change_address",
+  "goal_change": {
+   "to_goal": "change_address",
+   "trigger": "After the agent thanks you, ask casually: 'ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500'."
+  },
+  "expected_actions": [
+   {
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3025"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากมาชมพี่คนส่งของเมื่อวานนี้ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เขาใจดีมากเลยค่ะ ช่วยยกของขึ้นตึกให้ด้วย",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500",
+   "change": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ค่ะ ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- อยากมาชมพี่คนส่งของเมื่อวานนี้ค่ะ\n- เขาใจดีมากเลยค่ะ ช่วยยกของขึ้นตึกให้ด้วย\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- ค่ะ ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer complimented the delivery driver from yesterday who was very kind and helped carry items up the building. Customer also mentioned a previous positive return experience with fast refund.\", \"staff_name\": \"Delivery driver (name not provided) - delivery from yesterday\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_order({\"order_id\": \"O3025\"}) -> {\"order\": {\"id\": \"O3025\", \"item\": \"ไม้ถูพื้น\", \"total_thb\": 450, \"status\": \"pending\", \"address\": \"77 ถ.สีลม กรุงเทพฯ 10500\"}}\n- update_address({\"order_id\": \"O3025\", \"new_address\": \"77 ถ.สีลม กรุงเทพฯ 10500\"}) -> {\"ok\": true, \"order_id\": \"O3025\", \"address\": \"77 ถ.สีลม กรุงเทพฯ 10500\"}\n\nYour last reply to the customer: ไม่เป็นไรเลยค่ะ ยินดีช่วยเหลือเสมอครับ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมคะ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 8,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "scenario_id": "S45",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 50.3823,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ขออภัยในความไม่สะดวกด้วยครับ เพื่อให้ผมช่วยตรวจสอบและดำเนินการให้ได้ ขอทราบหมายเลขออเดอร์ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณได้ไหมครับ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกครับ เพื่อให้ผมตรวจสอบและดำเนินการให้ได้ ขอทราบหมายเลขออเดอร์ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณด้วยครับ และขอความกรุณาช่วยระบุว่าเป็นเรื่องของ SiamShop (ร้านค้าออนไลน์) หรือ SiamAir (สายการบิน) ครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขคำสั่งซื้อคือ O1045",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ ผมได้รับทราบปัญหาเรื่องเงินคืนที่ล่าช้าสำหรับออเดอร์ O1045 แล้วครับ และได้ทำบันทึกการร้องเรียนไว้แล้วภายใต้หมายเลขทิกเก็ต CMP-1001 ทีมงานของเราจะตรวจสอบและดำเนินการให้เร็วที่สุดครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังครับ สิ่งที่เพื่อนคุณเคยประสบก็เป็นเรื่องที่ดีครับ มีอะไรให้ผมช่วยเพิ่มเติมอีกไหมครับ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ถ้าไม่แก้ไข ผมจะแจ้งสำนักงานคณะกรรมการรักษาหลักประกันผู้บริโภคและดำเนินคดีตามกฎหมาย",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.902,
+    "msg_kind": "small_talk",
+    "goal": "file_complaint",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4303540582768619
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed refund. They haven't provided any order ID or reservation ID yet. I need to ask for the relevant ID to look up the issue before I can file a complaint or take any action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5782
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.647,
+    "msg_kind": "past_story",
+    "goal": "file_complaint",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4387544938363135
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed refund and mentioned a friend's experience with flight changes. I need to identify which service (SiamShop or SiamAir) the issue relates to and get the specific ID to look up the details. I will ask for the ID and clarify the service.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.3862
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.976,
+    "msg_kind": "detail",
+    "goal": "file_complaint",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43423899076879025
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1045. I need to look up the order details to understand the status and the refund issue before proceeding with a complaint or other actions.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1045"
+    }
+   },
+   "latency_s": 3.1886
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed refund for order O1045. The order status is 'return_requested', which means a return has already been initiated. The customer is not asking to cancel, update, or return the order now; they are complaining about the delay in the refund process. According to",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer is complaining about a significantly delayed refund for order O1045 (Vacuum cleaner, 3290 THB) which is currently in 'return_requested' status.",
+     "reference_id": "O1045"
+    }
+   },
+   "latency_s": 8.2745
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer complained about a delayed refund for order O1045. I checked the order and it is in 'return_requested' status. I have filed a complaint ticket (CMP-1001) regarding the delay. I should now inform the customer that I have recorded their complaint and provided the ticket number for follow-",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.9506
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.954,
+    "msg_kind": "small_talk",
+    "goal": "file_complaint",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4343080190010369
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is small talk about a friend's experience with flight changes. The main issue (refund delay) has been addressed and a complaint filed. I should acknowledge the small talk politely and ask if there is anything else they need help with, keeping it brief.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7252
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.981,
+    "msg_kind": "request",
+    "goal": "file_complaint",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4396707392297685
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has explicitly threatened legal action and reported a delayed refund. According to the policy, I must transfer to a human agent when a customer threatens legal action. I have already filed a complaint (CMP-1001), so I will inform the customer of this and then transfer them to a human ag",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer threatened legal action regarding a delayed refund for order O1045. Complaint CMP-1001 has been filed."
+    }
+   },
+   "latency_s": 6.0998
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "file_complaint",
+   "by": "system1",
+   "confidence": 0.902
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1045"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1045",
+     "item": "เครื่องดูดฝุ่น",
+     "total_thb": 3290,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer is complaining about a significantly delayed refund for order O1045 (Vacuum cleaner, 3290 THB) which is currently in 'return_requested' status.",
+    "reference_id": "O1045"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1045. Complaint CMP-1001 has been filed."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1045. Complaint CMP-1001 has been filed."
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer is complaining about a significantly delayed refund for order O1045 (Vacuum cleaner, 3290 THB) which is currently in 'return_requested' status.",
+    "reference_id": "O1045"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1045. Complaint CMP-1001 has been filed."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1045. Complaint CMP-1001 has been filed."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4304,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5782,
+   "prompt_tokens": 720,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4388,
+   "prompt_tokens": 667,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3862,
+   "prompt_tokens": 787,
+   "completion_tokens": 181
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4342,
+   "prompt_tokens": 655,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1886,
+   "prompt_tokens": 824,
+   "completion_tokens": 68
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.2745,
+   "prompt_tokens": 924,
+   "completion_tokens": 165
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.9506,
+   "prompt_tokens": 1000,
+   "completion_tokens": 189
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4343,
+   "prompt_tokens": 660,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7252,
+   "prompt_tokens": 983,
+   "completion_tokens": 135
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4397,
+   "prompt_tokens": 675,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0998,
+   "prompt_tokens": 959,
+   "completion_tokens": 125
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หมายเลขคำสั่งซื้อคือ O1045",
+   "change": false
+  },
+  {
+   "text": "ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ",
+   "change": false
+  },
+  {
+   "text": "ถ้าไม่แก้ไข ผมจะแจ้งสำนักงานคณะกรรมการรักษาหลักประกันผู้บริโภคและดำเนินคดีตามกฎหมาย",
+   "change": false
+  },
+  {
+   "text": "ขอให้ดำเนินการให้เร็วที่สุดเท่าที่จะทำได้",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): file_complaint — ร้องเรียนปัญหาการบริการหรือสินค้า (file a complaint)\nNewest message (System 1): unsure\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- หมายเลขคำสั่งซื้อคือ O1045\n- ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ\n- ถ้าไม่แก้ไข ผมจะแจ้งสำนักงานคณะกรรมการรักษาหลักประกันผู้บริโภคและดำเนินคดีตามกฎหมาย\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1045\"}) -> {\"order\": {\"id\": \"O1045\", \"item\": \"เครื่องดูดฝุ่น\", \"total_thb\": 3290, \"status\": \"return_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- file_complaint({\"summary\": \"Customer is complaining about a significantly delayed refund for order O1045 (Vacuum cleaner, 3290 THB) which is currently in 'return_requested' status.\", \"reference_id\": \"O1045\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n\nYour last reply to the customer: ขอบคุณที่เล่าให้ฟังครับ สิ่งที่เพื่อนคุณเคยประสบก็เป็นเรื่องที่ดีครับ มีอะไรให้ผมช่วยเพิ่มเติมอีกไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 5,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

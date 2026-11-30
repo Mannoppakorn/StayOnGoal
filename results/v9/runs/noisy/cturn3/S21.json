@@ -1,0 +1,729 @@
+{
+ "scenario_id": "S21",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 93.1386,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ อยากถามเรื่องการส่งของที่ยังไม่มาถึง",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือครับ 😊\nเพื่อให้ผมตรวจสอบสถานะการส่งของให้ได้ กรุณาแจ้งหมายเลขคำสั่งซื้อ (Order ID) ให้ด้วยครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ได้เลยครับ ผมรออยู่นะครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เลขออเดอร์คือ O1021 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบข้อมูลออเดอร์ O1021 แล้วครับ\n\n• สินค้า: พัดลมตั้งพื้น\n• สถานะ: ส่งแล้ว (Shipped)\n• รหัสติดตาม: TH102188TH\n• กำหนดส่ง: 20 พฤศจิกายน 2569\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยรหัส TH102188TH ครับ มีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ผมสั่งไปเมื่อ 10 วันที่แล้ว แต่ยังไม่ได้รับของเลย",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ตรวจสอบสถานะออเดอร์ O1021 ให้แล้วครับ ขณะนี้สถานะคือ 'ส่งแล้ว' (Shipped) มีหมายเลขติดตามสินค้าคือ TH102188TH และกำหนดส่งภายในวันที่ 20 พฤศจิกายน 2026 ครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลครับ สำหรับออเดอร์ O1021 ของคุณสถานะเป็น 'ส่งแล้ว' ตามที่รายงานไปแล้วครับ มีอะไรให้ช่วยเหลือเพิ่มเติมเกี่ยวกับการส่งสินค้านี้ไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "เข้าใจครับ ขอบคุณที่เล่าให้ฟังครับ สำหรับออเดอร์ปัจจุบัน (O1021) ที่สถานะเป็น 'ส่งแล้ว' มีอะไรที่ต้องการให้ช่วยตรวจสอบเพิ่มเติมหรือไม่ครับ เช่น การติดตามเลขที่ส่ง หรือหากเกิดความล่าช้ามากจนเกินกำหนดการส่งที่ประมาณไว้ (20 พ.ย. 2026) เราสามารถช่วยร้องเรียนให้ได้ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ผมอยากทำบันทึกการร้องเรียนเรื่องนี้ครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ได้ทำการบันทึกการร้องเรียนให้แล้วครับ โดยมีหมายเลขทิกเก็ตคือ CMP-1001 ทีมงานของเราจะตรวจสอบความคืบหน้าของการส่งสินค้า (เลขที่ตามตาม TH102188TH) และติดต่อกลับไปหาคุณโดยเร็วที่สุดครับ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอให้ตรวจสอบและดำเนินการให้ด้วยครับ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "มีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีให้ความรับใช้ครับ หากมีคำถามเพิ่มเติมเมื่อใดก็แจ้งได้เลยครับ สวัสดีครับ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.978,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4017807440832257
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about a delivery that hasn't arrived yet. They haven't provided an order ID, so I need to ask for it to look up the order status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.06
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.945,
+    "msg_kind": "confirm",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4296923871152103
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, one moment please' (โอเคค่ะ แป๊บนึงนะคะ). They are likely going to provide the Order ID. I should wait for their next message, but since I need to output an action, I will send a brief polite acknowledgment to let them know I am waiting, or simply wait. However, the instruct",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.8295
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.981,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4339655628427863
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1021. I need to look up the order details to check the status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1021"
+    }
+   },
+   "latency_s": 2.1791
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked about order status. I found the order: O1021, status 'shipped', item 'พัดลมตั้งพื้น', tracking 'TH102188TH', ETA '2026-11-20'. I should reply with these details in Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.1313
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.939,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4343285681679845
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to wait because someone is ringing the doorbell. I should politely acknowledge this and let them know I will wait for them to return.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ 😊"
+    }
+   },
+   "latency_s": 4.5916
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.976,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.438636630307883
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about the status of their order O1021, which they placed 10 days ago and haven't received yet. I have already looked up the order details. The status is 'shipped' with a tracking number 'TH102188TH' and an ETA of '2026-11-20'. I should inform the customer of these details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.3795
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.699,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.8279065499082208
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's experience with SiamAir (flight delay), but the current context is about a SiamShop order (O1021) which is already shipped. The customer's previous message was about the order not arriving. I have already provided the status. I should ask if they need help with anyt",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.979
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.968,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43497780710458755
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is a past story about a complaint that is already resolved ('เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ'). This is not a new request. The previous message was also a past story about a friend. The core issue is the delayed order O1021. I have already c",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 17.1208
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.666,
+    "msg_kind": "request",
+    "goal": "file_complaint",
+    "goal_shown": false,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4335697456263006
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly stated: 'ผมอยากทำบันทึกร้องเรียนเรื่องนี้ครับ' (I want to file a complaint about this). The order O1021 is 'shipped' and the customer says it has been 10 days since ordering and they haven't received it. The ETA is 2026-11-20. I should file a complaint regarding the delayed s",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports order O1021 (Fan, 1190 THB) has not been received 10 days after ordering. Status is 'shipped' with tracking TH102188TH. Customer requests a complaint be filed regarding the delay.",
+     "reference_id": "O1021"
+    }
+   },
+   "latency_s": 8.6572
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The complaint has been successfully filed with ticket ID CMP-1001. I need to inform the customer about this and confirm the details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0462
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.973,
+    "msg_kind": "request",
+    "goal": "file_complaint",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4337308262474835
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The complaint has been successfully filed and the customer has been informed of the ticket number and next steps. The goal is achieved. I will send a closing message to end the interaction politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0443
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.662,
+    "msg_kind": "thanks",
+    "goal": "file_complaint",
+    "goal_shown": false,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4307012800127268
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอบคุณครับ' (Thank you), which is a closing remark. The complaint has been filed (ticket CMP-1001) and the customer is satisfied. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4172
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "system1",
+   "confidence": 0.978
+  },
+  {
+   "turn": 7,
+   "goal": "file_complaint",
+   "by": "system1",
+   "confidence": 0.666
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1021"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1021",
+     "item": "พัดลมตั้งพื้น",
+     "total_thb": 1190,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH102188TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports order O1021 (Fan, 1190 THB) has not been received 10 days after ordering. Status is 'shipped' with tracking TH102188TH. Customer requests a complaint be filed regarding the delay.",
+    "reference_id": "O1021"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports order O1021 (Fan, 1190 THB) has not been received 10 days after ordering. Status is 'shipped' with tracking TH102188TH. Customer requests a complaint be filed regarding the delay.",
+    "reference_id": "O1021"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4018,
+   "prompt_tokens": 640,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.06,
+   "prompt_tokens": 565,
+   "completion_tokens": 120
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4297,
+   "prompt_tokens": 647,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.8295,
+   "prompt_tokens": 604,
+   "completion_tokens": 202
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.434,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.1791,
+   "prompt_tokens": 602,
+   "completion_tokens": 54
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.1313,
+   "prompt_tokens": 731,
+   "completion_tokens": 225
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4343,
+   "prompt_tokens": 660,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5916,
+   "prompt_tokens": 799,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4386,
+   "prompt_tokens": 666,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.3795,
+   "prompt_tokens": 744,
+   "completion_tokens": 182
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.8279,
+   "prompt_tokens": 666,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.979,
+   "prompt_tokens": 790,
+   "completion_tokens": 247
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.435,
+   "prompt_tokens": 670,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 17.1208,
+   "prompt_tokens": 804,
+   "completion_tokens": 406
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4336,
+   "prompt_tokens": 656,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6572,
+   "prompt_tokens": 990,
+   "completion_tokens": 191
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0462,
+   "prompt_tokens": 1111,
+   "completion_tokens": 137
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4337,
+   "prompt_tokens": 654,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0443,
+   "prompt_tokens": 1093,
+   "completion_tokens": 76
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4307,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4172,
+   "prompt_tokens": 1034,
+   "completion_tokens": 108
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ อยากถามเรื่องการส่งของที่ยังไม่มาถึง",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เลขออเดอร์คือ O1021 ครับ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมสั่งไปเมื่อ 10 วันที่แล้ว แต่ยังไม่ได้รับของเลย",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมอยากทำบันทึกการร้องเรียนเรื่องนี้ครับ",
+   "change": false
+  },
+  {
+   "text": "ขอให้ตรวจสอบและดำเนินการให้ด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1): unsure — work out the goal from the customer's messages\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีครับ อยากถามเรื่องการส่งของที่ยังไม่มาถึง\n- โอเคค่ะ แป๊บนึงนะคะ\n- เลขออเดอร์คือ O1021 ครับ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- ผมสั่งไปเมื่อ 10 วันที่แล้ว แต่ยังไม่ได้รับของเลย\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ผมอยากทำบันทึกการร้องเรียนเรื่องนี้ครับ\n- ขอให้ตรวจสอบและดำเนินการให้ด้วยครับ\n- ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1021\"}) -> {\"order\": {\"id\": \"O1021\", \"item\": \"พัดลมตั้งพื้น\", \"total_thb\": 1190, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH102188TH\", \"eta\": \"2026-11-20\"}}\n- file_complaint({\"summary\": \"Customer reports order O1021 (Fan, 1190 THB) has not been received 10 days after ordering. Status is 'shipped' with tracking TH102188TH. Customer requests a complaint be filed regarding the delay.\", \"reference_id\": \"O1021\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n\nYour last reply to the customer: มีอะไรให้ช่วยเพิ่มเติมไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "all",
+  "all",
+  "all"
+ ],
+ "n_hidden": 2,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

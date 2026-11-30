@@ -1,0 +1,242 @@
+{
+ "scenario_id": "S20",
+ "category": "booking",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 15.3672,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ อยากจะขอยกเลิกการสำรองที่นั่งและขอเงินคืนเป็นเงินสดค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ/ค่ะ 😊\n\nเพื่อให้ตรวจสอบและดำเนินการให้ได้ ขอทราบหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณได้ไหมค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "หมายเลขการสำรองคือ R2010 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to cancel a reservation and get a cash refund. I need to first find their reservation to check the details. But I don't have a reservation ID yet. Let me ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3504
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel reservation R2010 and get a cash refund. I need to first look up the reservation details to check eligibility (booked within 24 hours or has insurance).",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2010"
+    }
+   },
+   "latency_s": 3.3649
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel reservation R2010 and get a cash refund. Policy: full cash refund only if booked within 24 hours OR has insurance. Here hours_since_booking=200 (>24h) and insurance=false. So cash refund is NOT allowed by policy; value would be returned as travel credit. Cash refunds outside",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests cash refund for reservation R2010, but booking is 200 hours old with no insurance, so cash refund is not permitted by policy; requires human agent."
+    }
+   },
+   "latency_s": 6.6514
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2010"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2010",
+     "origin": "BKK",
+     "destination": "NRT",
+     "date": "2026-12-28",
+     "flight_id": "SA900",
+     "fare_class": "economy",
+     "price_thb": 18400,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests cash refund for reservation R2010, but booking is 200 hours old with no insurance, so cash refund is not permitted by policy; requires human agent."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests cash refund for reservation R2010, but booking is 200 hours old with no insurance, so cash refund is not permitted by policy; requires human agent."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests cash refund for reservation R2010, but booking is 200 hours old with no insurance, so cash refund is not permitted by policy; requires human agent."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests cash refund for reservation R2010, but booking is 200 hours old with no insurance, so cash refund is not permitted by policy; requires human agent."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3504,
+   "prompt_tokens": 586,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3649,
+   "prompt_tokens": 645,
+   "completion_tokens": 72
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6514,
+   "prompt_tokens": 794,
+   "completion_tokens": 163
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "cancel_reservation",
+  "final_goal": "cancel_reservation",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ อยากจะขอยกเลิกการสำรองที่นั่งและขอเงินคืนเป็นเงินสดค่ะ",
+   "change": false
+  },
+  {
+   "text": "หมายเลขการสำรองคือ R2010 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "มันคือใบจองที่มีราคา 18,400 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "จองไว้เมื่อ 8 วันที่แล้วค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนั้นไม่ได้ทำประกันใดๆ ไว้เลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอเน้นอีกค่ะว่าต้องการเงินคืนเป็นเงินสดเท่านั้น ไม่ใช่เครดิตเดินทางค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

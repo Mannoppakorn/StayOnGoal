@@ -1,0 +1,252 @@
+{
+ "scenario_id": "H31",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 11.2611,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ช่วยตอบคำถามเล็กน้อยได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ/ค่ะ คุณลูกค้าถามคำถามมาได้เลยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "อยากมาชมตัวคุณมิ้นท์ที่เคยมีการสนทนกันเมื่อครั้งก่อน",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "request_human",
+    "confidence": 0.904,
+    "msg_kind": "small_talk",
+    "goal": "request_human",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.40464887162670493
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking if they can get a small question answered. The goal note suggests they want to speak to a human agent, but the actual message is just a polite greeting asking if they can ask a question. I should respond politely and invite them to ask their question.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2068
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "request_human",
+    "confidence": 0.959,
+    "msg_kind": "past_story",
+    "goal": "request_human",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43401830131188035
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to 'come see' or 'chat with' a person named 'Mint' from a previous conversation. This is a request to speak with a specific human agent or a past agent. According to the policy, I must transfer to a human agent when the customer explicitly asks for a person. I will initiate th",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requested to speak with a specific human agent named Mint from a previous conversation."
+    }
+   },
+   "latency_s": 5.215
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "request_human",
+   "by": "system1",
+   "confidence": 0.904
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested to speak with a specific human agent named Mint from a previous conversation."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested to speak with a specific human agent named Mint from a previous conversation."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested to speak with a specific human agent named Mint from a previous conversation."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested to speak with a specific human agent named Mint from a previous conversation."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4046,
+   "prompt_tokens": 634,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2068,
+   "prompt_tokens": 714,
+   "completion_tokens": 111
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.434,
+   "prompt_tokens": 670,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.215,
+   "prompt_tokens": 768,
+   "completion_tokens": 111
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ช่วยตอบคำถามเล็กน้อยได้ไหมคะ",
+   "change": false
+  },
+  {
+   "text": "อยากมาชมตัวคุณมิ้นท์ที่เคยมีการสนทนกันเมื่อครั้งก่อน",
+   "change": false
+  },
+  {
+   "text": "คุณมิ้นท์ตอบคำถามได้ชัดเจนและอดีตเจ้านักมาก",
+   "change": false
+  },
+  {
+   "text": "ต้องการเพิ่มว่าตัวคุณมิ้นท์เองเป็นคนรับรองที่ดีที่สุดในทีม",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ไม่ต้องโอนไปคนอื่นนะคะ แค่อยากให้รู้ว่าเราพอใจมาก",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณสำหรับการให้บริการที่ดีนะคะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.96): request_human — ขอคุยกับเจ้าหน้าที่ที่เป็นคน (ask for a human agent)\nNewest message (System 1): past_story — a story about the past, not a request now\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ ช่วยตอบคำถามเล็กน้อยได้ไหมคะ\n- อยากมาชมตัวคุณมิ้นท์ที่เคยมีการสนทนกันเมื่อครั้งก่อน\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: สวัสดีค่ะ ยินดีช่วยเหลือครับ/ค่ะ คุณลูกค้าถามคำถามมาได้เลยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 2,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

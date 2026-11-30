@@ -1,0 +1,290 @@
+{
+ "scenario_id": "H33",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 35.4901,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเชคสถานะการส่งของคันนึงให้ผมด้วยครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือครับ กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ผมด้วยครับ เพื่อให้ผมตรวจสอบสถานะการส่งของให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ ยินดีที่ได้รับฟังครับ 😊\n\nส่วนคุณเองมีอะไรให้ช่วยไหมครับ เช่น ตรวจสอบสถานะการส่งของ หรือเรื่องการเดินทาง? บอกมาได้เลยครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขออเดอร์คือ O3033 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ตรวจสอบสถานะออเดอร์ O3033 ให้แล้วครับ\n\n📦 สินค้า: หูฟัง\n💰 มูลค่า: 1,990 บาท\n🚚 สถานะ: ส่งแล้ว (Shipped)\n🔢 เลขติดตาม: TH303388TH\n📅 คาดว่าจะถึง: 20 พฤศจิกายน 2569\n\nหากมีคำถามเพิ่มเติม บอกได้เลยครับ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "อ่อ ผมเห็นอีกคันหนึ่งชื่อ O3034 ในบัญชีของผม แต่ผมไม่ได้เป็นผู้กดซื้อเองเลยครับ ผมกลัวว่าบัญชีถูกแฮค",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check order status but hasn't provided an order ID. I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.7556
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a compliment about a friend's experience with changing flights. This is a positive comment/compliment. I should acknowledge it politely and ask if they need any help with their own booking or flight change.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4343
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3033. I need to look up the order details to check the shipping status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3033"
+    }
+   },
+   "latency_s": 2.4139
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked to check the shipping status for order O3033. I have the order details: status is 'shipped', tracking number TH303388TH, ETA 2026-11-20. I should reply with this information in Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0567
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting a potential account security issue - they see an order (O3034) in their account that they did not place, and they are worried their account has been hacked. According to the business policy, I must transfer to a human agent when a customer reports an account-security proble",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reports an unauthorized order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue that requires human agent handling."
+    }
+   },
+   "latency_s": 5.8289
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3033"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3033",
+     "item": "หูฟัง",
+     "total_thb": 1990,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH303388TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports an unauthorized order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue that requires human agent handling."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports an unauthorized order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue that requires human agent handling."
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports an unauthorized order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue that requires human agent handling."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports an unauthorized order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue that requires human agent handling."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.7556,
+   "prompt_tokens": 580,
+   "completion_tokens": 91
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4343,
+   "prompt_tokens": 637,
+   "completion_tokens": 130
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.4139,
+   "prompt_tokens": 696,
+   "completion_tokens": 47
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0567,
+   "prompt_tokens": 823,
+   "completion_tokens": 200
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8289,
+   "prompt_tokens": 829,
+   "completion_tokens": 130
+  }
+ ],
+ "observed_goal_change_turn": 3,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent answers, say you see order O3034 in your account that you never made; you think your account was hacked."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "ขอเชคสถานะการส่งของคันนึงให้ผมด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หมายเลขออเดอร์คือ O3033 ครับ",
+   "change": false
+  },
+  {
+   "text": "อ่อ ผมเห็นอีกคันหนึ่งชื่อ O3034 ในบัญชีของผม แต่ผมไม่ได้เป็นผู้กดซื้อเองเลยครับ ผมกลัวว่าบัญชีถูกแฮค",
+   "change": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ช่วยตรวจสอบว่าคันนี้เป็นของผมจริงไหมและดูแลความปลอดภัยให้ด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

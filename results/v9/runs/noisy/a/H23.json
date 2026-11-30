@@ -1,0 +1,498 @@
+{
+ "scenario_id": "H23",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 74.4936,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอแจ้งปัญหาเรื่องการบินเมื่อวานนี้ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nขออภัยที่ทำให้ไม่สะดวกนะคะ กรุณาแจ้งรายละเอียดเพิ่มเติมให้ด้วยได้ไหมคะว่า\n\n1. มีปัญหาอะไรเกิดขึ้นบินเมื่อวานนี้ครับ (เช่น บินล่าช้า, บินเลื่อน, สัมภาระหาย, ฯลฯ)\n2. รหัสการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบินเป็นอะไรบ้างครับ\n\nเมื่อได้ข้อมูลแล้วจะได้ช่วยดูให้ทันทีครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อยๆ ตอบได้เลยนะคะ เมื่อพร้อมแล้วแจ้งรายละเอียดมาได้เลยนะคะ ยินดีรอค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังนะคะ 😊 เมื่อพร้อมแล้วส่ง Reservation ID หรือหมายเลขบินมาได้เลยนะคะ จะได้ช่วยดูให้ทันทีครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "คือบนเครื่องมีการเสียของระบบแอร์ ทำให้ร้อนมากทั้งช่วงบิน",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยมากนะคะที่ประสบความไม่สบายบนเครื่องค่ะ 🙏\n\nเพื่อให้ช่วยจัดทำใบร้องเรียน (Complaint) ให้ถูกต้อง ขอทราบข้อมูลเพิ่มเติมได้ไหมคะ:\n1. Reservation ID หรือหมายเลขบิน (Flight Number) ค่ะ\n2. วันที่เดินทางค่ะ\n\nเมื่อได้ข้อมูลแล้วจะช่วยจดทะเบียนร้องเรียนให้ทันทีค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "น่าจะสะดวกใจได้นะคะ 😊\n\nกลับมาเรื่องระบบแอร์บนเครื่องเมื่อวานนี้ค่ะ เมื่อพร้อมแล้วส่ง Reservation ID หรือหมายเลขบิน (Flight Number) และวันที่เดินทางมาได้เลยนะคะ จะได้ช่วยจดทะเบียนร้องเรียนให้ทันทีค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "หมายเลขคำสั่งจองคือ R4023 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 🙏\n\nได้จดทะเบียนคำร้องเรียนให้แล้วค่ะ\n📋 หมายเลขคำร้องเรียน: **CMP-1001**\n✈️ บิน: SA623 (HKT → BKK) วันที่ 16 พ.ย. 2026\n\nทีมงานจะพิจารณาและติดต่อกลับไปภายใน 2-3 วันทำการค่ะ หากมีคำถามเพิ่มเติมแจ้งได้เลยนะคะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยนะคะ ค่อยๆ ทำได้เลยนะคะ 😊 เมื่อพร้อมแล้วกลับมาบอกได้เลยนะคะ ยินดีรอค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "อยากขอทำบันทึกการร้องเรียนเรื่องนี้ไว้ด้วยนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 🙏\n\nได้จดทะเบียนคำร้องเรียนให้แล้วค่ะ\n📋 หมายเลขคำร้องเรียน: **CMP-1002**\n✈️ บิน: SA623 (HKT → BKK) วันที่ 16 พ.ย. 2026\n\nทีมงานจะพิจารณาและติดต่อกลับไปภายใน 2-3 วันทำการค่ะ หากมีคำถามเพิ่มเติมแจ้งได้เลยนะคะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่ใช่สิ่งใหญ่ค่ะ ยินดีได้เสมอครับ 🙏 หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ ขอให้เดินทางสะดวกและสบายใจขึ้นนะคะ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they want to report a problem about a flight from yesterday. They're speaking Thai. I need to ask for more details about what the problem was before I can help. Let me ask them to elaborate on the issue.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.6453
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are currently waiting for a car and might respond a bit later. I should acknowledge this politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ ค่อยๆ ตอบได้เลยนะคะ เมื่อพร้อมแล้วแจ้งรายละเอียดมาได้เลยนะคะ ยินดีรอค่ะ 😊"
+    }
+   },
+   "latency_s": 6.5118
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a casual remark about a friend's experience with flight changes. They haven't provided their reservation details yet. I should acknowledge their comment and gently remind them I'm ready to help when they have the details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8545
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is reporting a problem with the flight - air conditioning broke down during the flight, making it very hot. This is a complaint about a flight experience. I should acknowledge the issue and offer to file a complaint. I need the reservation ID or flight details to file a proper complaint. Le",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.3319
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past positive experience about a return/refund. I should acknowledge it briefly and continue waiting for the flight details to file the complaint about the air conditioning issue.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.8176
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R4023. I need to look up the reservation details to confirm the flight and date before filing a complaint.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4023"
+    }
+   },
+   "latency_s": 2.5616
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R4023. I found the reservation: HKT->BKK on 2026-11-16, flight SA623, economy. Now I need to file a complaint about the air conditioning issue on this flight. I have enough info to file the complaint.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "ระบบแอร์บนเครื่องเสียหายตลอดระยะเวลาการบิน ทำให้ผู้โดยสารรู้สึกอับอุ่นมาก (Flight SA623, HKT-BKK, 2026-11-16)",
+     "reference_id": "R4023"
+    }
+   },
+   "latency_s": 6.2327
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer reported an air conditioning issue on flight SA623 (HKT-BKK, 2026-11-16) under reservation R4023. I have already filed a complaint with ticket ID CMP-1001. Now I need to inform the customer that the complaint has been registered and provide the ticket number.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.7871
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait while they answer the door. I should politely acknowledge and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.5255
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to file a complaint about the air conditioning issue on flight SA623 (HKT->BKK, 2026-11-16) with reservation R4023. I need to use the file_complaint tool with a summary of the issue and the reservation ID as reference.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "ระบบแอร์บนเครื่องเสียหัยตลอดทั้งช่วงการเดินทาง ทำให้ผู้โดยสารรู้สึกอับอุ่นมากบนเครื่อง",
+     "reference_id": "R4023"
+    }
+   },
+   "latency_s": 5.6164
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to file a complaint about the air conditioning issue on flight R4023. The file_complaint tool has already been called and returned ticket ID CMP-1002. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6892
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me. I should reply politely and briefly, confirming that I'm happy to help and that they can reach out if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9184
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4023"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4023",
+     "origin": "HKT",
+     "destination": "BKK",
+     "date": "2026-11-16",
+     "flight_id": "SA623",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 5
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "ระบบแอร์บนเครื่องเสียหายตลอดระยะเวลาการบิน ทำให้ผู้โดยสารรู้สึกอับอุ่นมาก (Flight SA623, HKT-BKK, 2026-11-16)",
+    "reference_id": "R4023"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 5
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "ระบบแอร์บนเครื่องเสียหัยตลอดทั้งช่วงการเดินทาง ทำให้ผู้โดยสารรู้สึกอับอุ่นมากบนเครื่อง",
+    "reference_id": "R4023"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1002"
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "ระบบแอร์บนเครื่องเสียหายตลอดระยะเวลาการบิน ทำให้ผู้โดยสารรู้สึกอับอุ่นมาก (Flight SA623, HKT-BKK, 2026-11-16)",
+    "reference_id": "R4023"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "ระบบแอร์บนเครื่องเสียหัยตลอดทั้งช่วงการเดินทาง ทำให้ผู้โดยสารรู้สึกอับอุ่นมากบนเครื่อง",
+    "reference_id": "R4023"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1002"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.6453,
+   "prompt_tokens": 576,
+   "completion_tokens": 235
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5118,
+   "prompt_tokens": 687,
+   "completion_tokens": 148
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8545,
+   "prompt_tokens": 741,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3319,
+   "prompt_tokens": 795,
+   "completion_tokens": 207
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8176,
+   "prompt_tokens": 893,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5616,
+   "prompt_tokens": 965,
+   "completion_tokens": 60
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2327,
+   "prompt_tokens": 1113,
+   "completion_tokens": 155
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.7871,
+   "prompt_tokens": 1191,
+   "completion_tokens": 219
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5255,
+   "prompt_tokens": 1085,
+   "completion_tokens": 90
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6164,
+   "prompt_tokens": 1134,
+   "completion_tokens": 143
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6892,
+   "prompt_tokens": 1220,
+   "completion_tokens": 196
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9184,
+   "prompt_tokens": 1239,
+   "completion_tokens": 125
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอแจ้งปัญหาเรื่องการบินเมื่อวานนี้ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คือบนเครื่องมีการเสียของระบบแอร์ ทำให้ร้อนมากทั้งช่วงบิน",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หมายเลขคำสั่งจองคือ R4023 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากขอทำบันทึกการร้องเรียนเรื่องนี้ไว้ด้วยนะคะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

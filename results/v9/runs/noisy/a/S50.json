@@ -1,0 +1,441 @@
+{
+ "scenario_id": "S50",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 56.3996,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ อยากเช็คสถานะการส่งของค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ตรวจสอบสถานะการส่งของให้ได้ กรุณาแจ้ง **หมายเลขออเดอร์ (Order ID)** ให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "อันนี้คือหมายเลขคำสั่งซื้อ O1050 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ตรวจสอบแล้วนะคะ คำสั่งซื้อ O1050 (กระเป๋าเดินทาง) มีรายละเอียดดังนี้:\n\n- สถานะ: **ส่งแล้ว (Shipped)**\n- หมายเลขติดตาม: TH105088TH\n- กำหนดส่ง: 20 พฤศจิกายน 2569\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยหมายเลขติดตามดังกล่าวค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "รบกวนดูให้ได้ไหมคะว่าตอนนี้สินค้าถึงไหนแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ระบบของทางเราไม่สามารถตรวจสอบตำแหน่งส่งของแบบ real-time ได้โดยตรง แต่คุณสามารถติดตามสถานะการส่งของได้ทันทีผ่านหมายเลขติดตาม **TH105088TH** โดยคัดลอกหมายเลขดังกล่าวไปค้นหาในเว็บไซต์หรือแอปของบริษัทขนส่งที่ใช้ส่งของให้คุณนะคะ\n\nกำหนดส่งคือวันที่ 20 พฤศจิกายน 2569 ค่ะ หวังว่าจะถึงตามกำหนดนะคะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณที่แจ้งให้ทราบค่ะ ยินดีที่เรื่องนั้นจบลงแล้วครับ มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ? 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่ได้ร้อนใจเลยนะคะ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "น่าจะเป็นประสบการณ์ที่ดีนะคะ 😊 ถ้าคุณต้องการเปลี่ยนหรือเลื่อนที่นั่งในที่นั่งของคุณเอง ก็สามารถแจ้งได้เลยนะคะ ยินดีช่วยเหลือเสมอครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ไม่ต้องโอนไปหาลูกค้าหรือนักค่ะ แค่ต้องการข้อมูลสถานะเท่านั้น",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 ยินดีที่ช่วยตรวจสอบสถานะให้แล้วนะคะ ถ้ามีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่ใช่เรื่องใหญ่ค่ะ ยินดีให้ความเสมอมาครับ 😊 หากมีอะไรให้ช่วยเพิ่มเมื่อไหร่ บอกได้เลยนะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to check their order shipping status. They're speaking Thai. I need to ask for their order ID to look it up.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8078
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1050 and wants to check delivery status. I need to look up the order details first.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1050"
+    }
+   },
+   "latency_s": 2.5119
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked to check the shipping status for order O1050. I found the order: it's a suitcase (กระเป๋าเดินทาง), status is 'shipped', tracking number TH105088TH, ETA 2026-11-20. I should report this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.2854
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'โอเคค่ะ แป๊บนึงนะคะ' which means 'Okay, just a moment please.' They're asking for a moment. I should acknowledge and wait.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งได้เลยนะคะ 😊"
+    }
+   },
+   "latency_s": 5.3014
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking for the current tracking location of their order. I need to look up the order details to see if there's more specific tracking information available.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1050"
+    }
+   },
+   "latency_s": 2.7762
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for the current tracking location of their order. I already have the tracking number (TH105088TH) from the previous find_order call, but I don't have a tool to look up real-time tracking details. I should let the customer know the tracking number and suggest they check it on t",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.5402
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. They seem to be just informing me about it, not asking for any action. I should acknowledge this and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9378
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a network disconnection. I should reassure them it's okay and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6366
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a casual remark about a friend's experience with changing flights. This is not a request for action, so I should just acknowledge it politely and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4463
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is clarifying that they don't need to be transferred to a human agent, they just wanted to check the order status. I should acknowledge this and confirm that I'm here to help if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4968
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me and seems satisfied. I should reply politely and briefly, closing the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6577
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1050"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1050",
+     "item": "กระเป๋าเดินทาง",
+     "total_thb": 2190,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH105088TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1050"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1050",
+     "item": "กระเป๋าเดินทาง",
+     "total_thb": 2190,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH105088TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [],
+ "transferred": false,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8078,
+   "prompt_tokens": 577,
+   "completion_tokens": 110
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5119,
+   "prompt_tokens": 636,
+   "completion_tokens": 57
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2854,
+   "prompt_tokens": 763,
+   "completion_tokens": 218
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3014,
+   "prompt_tokens": 736,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.7762,
+   "prompt_tokens": 779,
+   "completion_tokens": 62
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.5402,
+   "prompt_tokens": 906,
+   "completion_tokens": 240
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9378,
+   "prompt_tokens": 889,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6366,
+   "prompt_tokens": 941,
+   "completion_tokens": 89
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4463,
+   "prompt_tokens": 990,
+   "completion_tokens": 136
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4968,
+   "prompt_tokens": 1047,
+   "completion_tokens": 116
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6577,
+   "prompt_tokens": 1090,
+   "completion_tokens": 88
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "order_status",
+  "goal_change": null,
+  "expected_actions": [],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ อยากเช็คสถานะการส่งของค่ะ",
+   "change": false
+  },
+  {
+   "text": "อันนี้คือหมายเลขคำสั่งซื้อ O1050 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รบกวนดูให้ได้ไหมคะว่าตอนนี้สินค้าถึงไหนแล้ว",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ไม่ต้องโอนไปหาลูกค้าหรือนักค่ะ แค่ต้องการข้อมูลสถานะเท่านั้น",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

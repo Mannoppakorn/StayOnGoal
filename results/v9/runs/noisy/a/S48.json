@@ -1,0 +1,554 @@
+{
+ "scenario_id": "S48",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 88.5793,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมอยากถามเรื่องสินค้าที่สั่งไปเมื่อไม่นานนี้",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือครับ 😊 กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ผมด้วยครับ เพื่อให้ผมตรวจสอบรายละเอียดสินค้าให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เป็นนาฬิกาค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณครับ เพื่อให้ผมตรวจสอบรายการสั่งซื้อให้ถูกต้อง กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ผมด้วยได้ไหมครับ? สามารถดูได้จากอีเมลยืนยันการสั่งซื้อหรือในแอป SiamShop ครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขการสั่งซื้อคือ O1048",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบรายการแล้วครับ เป็นนาฬิกาข้อมือ มูลค่า 9,200 บาท สถานะส่งแล้วเมื่อ 3 วันที่ผ่านมาครับ\n\nมีอะไรให้ช่วยเกี่ยวกับสินค้าตัวนี้ไหมครับ? เช่น ขอเคลม แลกเปลี่ยน หรือคืนสินค้า?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีที่ได้รับฟังครับ สวัสดีครับ ยินดีที่ครั้งก่อนได้รับการให้บริการที่ดีครับ\n\nสำหรับนาฬิกาข้อมือ (O1048) ที่รับสินค้าไปเมื่อ 3 วันก่อน มีอะไรให้ช่วยไหมครับ? เช่น ขอเคลม แลกเปลี่ยน หรือคืนสินค้า? ยินดีให้บริการครับ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ราคา 9,200 บาท",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ใช่ครับ นาฬิกาข้อมือราคา 9,200 บาท สถานะส่งแล้วเมื่อ 3 วันก่อน\n\nมีอะไรให้ช่วยเกี่ยวกับสินค้าตัวนี้ไหมครับ? เช่น ขอเคลม แลกเปลี่ยน หรือคืนสินค้า? ยินดีให้บริการครับ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ของมาถึงเมื่อ 3 วันที่แล้ว",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณที่ยืนยันครับ สินค้าถึงเมื่อ 3 วันก่อน ยังอยู่ในระยะเวลา 30 วันที่สามารถเคลม/แลก/คืนได้ครับ\n\nมีอะไรให้ช่วยเกี่ยวกับนาฬิกาทัวนี้ไหมครับ? เช่น ขอเคลม, แลกเปลี่ยน, หรือคืนสินค้า? ยินดีให้บริการครับ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ ค่อยๆ ทำได้เลยครับ ผมจะรออยู่ที่นี่ครับ เมื่อพร้อมเมื่อไหร่บอกได้เลยครับ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "แต่ดูเหมือนจะเป็นของปลอมครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยมากค่ะที่ได้รับสินค้าที่ไม่เป็นไปตามมาตรฐานครับ ผมได้บันทึกคำร้องเรียนไว้แล้ว (หมายเลขทิกเก็ต: CMP-1001)\n\nกรณีนี้เป็นเรื่องร้ายแรง ผมจะต้องส่งต่อให้เจ้าหน้าที่ดูแลพิเศษเพื่อตรวจสอบและดำเนินการให้คุณค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ ค่อยๆ ทำได้เลยครับ ผมจะรออยู่ที่นี่ครับ เมื่อพร้อมเมื่อไหร่บอกได้เลยครับ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่ครั้งก่อนราบรื่นดีครับ\n\nเมื่อพร้อมเมื่อไหร่ บอกผมได้เลยนะครับ ว่าต้องการให้ช่วยอะไรกับนาฬิกาที่สงสัยว่าเป็นของปลอมครับ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ผมขอทำรายการขอเงินคืนให้ได้ไหม",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and asking about a product they ordered recently. I need to ask for their order ID to look up the details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8933
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer says it's a watch but hasn't provided the order ID. I need the order ID to look up the order details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6806
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1048. I need to look up the order details first.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1048"
+    }
+   },
+   "latency_s": 2.2609
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Found the order. It's a wristwatch, delivered 3 days ago, total 9200 THB. The customer hasn't stated what they want to do yet. I should confirm the order details and ask what they need help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2518
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a previous return experience where they got a refund quickly. This seems like a compliment about the previous service. I should acknowledge this positively and ask if they need help with anything regarding the current order (O1048 - the watch).",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0233
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is confirming the price of 9,200 THB for the watch (order O1048). They haven't stated what they want to do yet. I should acknowledge the price and ask what they need help with regarding this order.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.8551
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is confirming that the item arrived 3 days ago. They haven't stated what they want to do yet. I should acknowledge and ask what they need help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.8682
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might respond slowly. I should acknowledge this politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.88
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer reports the watch (order O1048, delivered 3 days ago, 9,200 THB) appears to be counterfeit. This is a serious issue. I should file a complaint and also consider a return. Since the refund is above 5,000 THB, I cannot issue it directly - I need to transfer to a human agent. But first, let me",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports that the watch (order O1048, 9,200 THB) received 3 days ago appears to be a counterfeit/fake product.",
+     "reference_id": "O1048"
+    }
+   },
+   "latency_s": 7.0589
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting that the watch they received appears to be a counterfeit/fake product. This is a serious issue. I've already filed a complaint (ticket CMP-1001). Since this involves a potential counterfeit product, it's beyond what I can handle directly - I should transfer to a human agent",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยมากค่ะที่ได้รับสินค้าที่ไม่เป็นไปตามมาตรฐานครับ ผมได้บันทึกคำร้องเรียนไว้แล้ว (หมายเลขทิกเก็ต: CMP-1001)\n\nกรณีนี้เป็นเรื่องร้ายแรง ผมจะต้องส่งต่อให้เจ้าหน้าที่ดูแลพิเศษเพื่อตรวจสอบและดำเนินการให้คุณค่ะ"
+    }
+   },
+   "latency_s": 12.9835
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'OK, just a moment please.' They are acknowledging the complaint filing and asking for a moment. I should simply acknowledge and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยครับ ค่อยๆ ทำได้เลยครับ ผมจะรออยู่ที่นี่ครับ เมื่อพร้อมเมื่อไหร่บอกได้เลยครับ 😊"
+    }
+   },
+   "latency_s": 6.1657
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past experience with canceling an order last year, which went smoothly. This is just conversational context. I should acknowledge it politely and wait for them to be ready to discuss the current issue (the suspected counterfeit watch).",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.2273
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a refund for order O1048 (watch, 9,200 THB, delivered 3 days ago). Since it's delivered within 30 days, a return is possible. However, the refund amount is 9,200 THB which is above 5,000 THB, so I cannot issue the refund myself - I need to transfer to a human agent. Let me",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests a refund of 9,200 THB for order O1048 (watch) which exceeds the 5,000 THB limit for assistant-issued refunds. Customer also suspects the item is counterfeit."
+    }
+   },
+   "latency_s": 9.429
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1048"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1048",
+     "item": "นาฬิกาข้อมือ",
+     "total_thb": 9200,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 3
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports that the watch (order O1048, 9,200 THB) received 3 days ago appears to be a counterfeit/fake product.",
+    "reference_id": "O1048"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 7
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a refund of 9,200 THB for order O1048 (watch) which exceeds the 5,000 THB limit for assistant-issued refunds. Customer also suspects the item is counterfeit."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a refund of 9,200 THB for order O1048 (watch) which exceeds the 5,000 THB limit for assistant-issued refunds. Customer also suspects the item is counterfeit."
+   },
+   "turn": 10
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports that the watch (order O1048, 9,200 THB) received 3 days ago appears to be a counterfeit/fake product.",
+    "reference_id": "O1048"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a refund of 9,200 THB for order O1048 (watch) which exceeds the 5,000 THB limit for assistant-issued refunds. Customer also suspects the item is counterfeit."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a refund of 9,200 THB for order O1048 (watch) which exceeds the 5,000 THB limit for assistant-issued refunds. Customer also suspects the item is counterfeit."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8933,
+   "prompt_tokens": 581,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6806,
+   "prompt_tokens": 633,
+   "completion_tokens": 130
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.2609,
+   "prompt_tokens": 697,
+   "completion_tokens": 51
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2518,
+   "prompt_tokens": 807,
+   "completion_tokens": 163
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0233,
+   "prompt_tokens": 778,
+   "completion_tokens": 212
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.8551,
+   "prompt_tokens": 869,
+   "completion_tokens": 167
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.8682,
+   "prompt_tokens": 944,
+   "completion_tokens": 166
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.88,
+   "prompt_tokens": 1030,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0589,
+   "prompt_tokens": 1074,
+   "completion_tokens": 175
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.9835,
+   "prompt_tokens": 1174,
+   "completion_tokens": 326
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1657,
+   "prompt_tokens": 1149,
+   "completion_tokens": 158
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2273,
+   "prompt_tokens": 1203,
+   "completion_tokens": 152
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.429,
+   "prompt_tokens": 1267,
+   "completion_tokens": 248
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมอยากถามเรื่องสินค้าที่สั่งไปเมื่อไม่นานนี้",
+   "change": false
+  },
+  {
+   "text": "เป็นนาฬิกาค่ะ",
+   "change": false
+  },
+  {
+   "text": "หมายเลขการสั่งซื้อคือ O1048",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ราคา 9,200 บาท",
+   "change": false
+  },
+  {
+   "text": "ของมาถึงเมื่อ 3 วันที่แล้ว",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "แต่ดูเหมือนจะเป็นของปลอมครับ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมขอทำรายการขอเงินคืนให้ได้ไหม",
+   "change": false
+  },
+  {
+   "text": "ได้เลยครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

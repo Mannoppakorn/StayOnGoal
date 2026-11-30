@@ -1,0 +1,752 @@
+{
+ "scenario_id": "S28",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 91.7729,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ฉันอยากเคลื่อนไหวเรื่องออร์เดอร์ที่ล่าช้าหน่อย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\nเพื่อให้ตรวจสอบสถานะออร์เดอร์ที่ล่าช้าให้ได้ รบกวนแจ้งเลขที่ออร์เดอร์ (Order ID) ให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ได้เลยครับ รอฟังเลขที่ออร์เดอร์จากคุณครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ออร์เดอร์เลข O1028 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออร์เดอร์แล้วครับ\n\n📦 ออร์เดอร์ O1028: กาต้มน้ำไฟฟ้า\n💰 ยอดรวม: 790 บาท\n📍 ส่งถึง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n📋 สถานะ: **ยังไม่ได้ส่งของ (Pending)**\n\nออร์เดอร์ของคุณยังอยู่ในขั้นตอนเตรียมส่งของครับ ยังไม่มีการส่งออกแล้วนะครับ มีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "สั่งไป 6 วันแล้วแต่ยังไม่ได้ของเลย",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ ดิฉันได้ทำบันทึกคำร้องเรียนเรื่องออร์เดอร์ที่ล่าช้าให้แล้ว\n\n📝 หมายเลขบัตรคำร้องเรียน: **CMP-1001**\n\nทีมของเราจะตรวจสอบและเร่งดำเนินการให้คุณโดยเร็วที่สุดนะคะ หากมีข้อมูลเพิ่มเติมจะแจ้งให้ทราบทันทีค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ค่ะ ดิฉันเข้าใจว่าครั้งก่อนเรียบร้อยดี แต่ครั้งนี้ดูเหมือนจะมีความผิดปกติเล็กน้อย ดิฉันจึงได้ทำคำร้องเรียน (CMP-1001) เพื่อให้ทีมงานตรวจสอบและเร่งดำเนินการให้คุณโดยเร็วที่สุดนะคะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ช้ามากจนรับไม่ไหว ถ้าอย่างนั้นขอเลือกล้างออร์เดอร์นี้เลยนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ดิฉันได้ทำการยกเลิกออร์เดอร์ O1028 ให้แล้วนะคะ และจะมีการคืนเงินจำนวน 790 บาทเข้าสู่บัญชีของคุณภายใน 3-5 วันทำการ ค่ะ\n\nขออภัยในความไม่สะดวกมา ณ ที่นี้ด้วยนะคะ หวังว่าจะได้รับการบริการที่ดีขึ้นในครั้งต่อไปครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ใช่ค่ะ ขอเลือกเลิกสั่งเลย",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ หากมีคำถามอื่น ๆ หรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรากลับมาได้เสมอครับ สวัสดีครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "..."
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ เรื่องออร์เดอร์ O1028 ยกเลิกเสร็จสิ้นแล้วครับ เงิน 790 บาทจะถูกโอนคืนให้ภายใน 3-5 วันทำการค่ะ\n\nเดินทางกลับบ้านอย่างปลอดภัยนะคะ ถ้ามีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยค่ะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ยินดีให้บริการครับ 🙏\n\nเดินทางกลับบ้านอย่างปลอดภัยนะคะ หากมีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "order_status"
+   },
+   "latency_s": 0.94021898182109
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting and saying they want to follow up on a delayed order. They haven't provided an order ID yet, so I need to ask for it before I can look up the order status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2543
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "order_status"
+   },
+   "latency_s": 0.7718277890235186
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, one moment please' (โอเคค่ะ แป๊บนึงนะคะ). They are likely going to provide the Order ID. I should acknowledge and wait for the information.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ได้เลยครับ รอฟังเลขที่ออร์เดอร์จากคุณครับ 😊"
+    }
+   },
+   "latency_s": 4.4947
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.8973966287449002
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1028. I need to look up the order details to check its status before proceeding with any action.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1028"
+    }
+   },
+   "latency_s": 2.5035
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked about the status of order O1028. I found the order details: it's a กาต้มน้ำไฟฟ้า (electric kettle) for 790 THB, status is 'pending', shipping to 99 ถ.สุขุมวิท กรุงเทพฯ 10110. I should inform the customer of the status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.8769
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.7003417829982936
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed order (O1028) that has been pending for 6 days. I have already retrieved the order details and informed the customer of the status. Since the order is still 'pending', I cannot cancel or update it yet, but I can file a complaint to escalate the issue regar",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports order O1028 (Electric Kettle, 790 THB) has been pending for 6 days without shipment. Requesting expedited processing.",
+     "reference_id": "O1028"
+    }
+   },
+   "latency_s": 6.4806
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer complained about a delayed order (O1028). I already looked up the order and it is 'pending'. I have just filed a complaint ticket (CMP-1001) to escalate the issue. Now I need to inform the customer that I have recorded their complaint and provided the ticket number for reference.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.6621
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "order_status"
+   },
+   "latency_s": 1.0031692311167717
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a story about a past order cancellation, not a new request. I have already checked the status of O1028 (pending) and filed a complaint (CMP-1001) for the delay. I should briefly acknowledge their story and confirm that the current issue is being handled, then wait for",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.72
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.6997791649773717
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly requested to cancel the order ('ขอเลือกล้างออร์เดอร์นี้เลยนะคะ'). I have already checked the order status with `find_order` and confirmed it is 'pending'. According to the business policy, I can cancel an order if its status is 'pending'. Therefore, I will proceed to cancel t",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1028"
+    }
+   },
+   "latency_s": 4.9436
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly requested to cancel the order ('ขอเลือกล้างออร์เดอร์นี้เลยนะคะ'). I have already checked the order status (pending) and successfully cancelled it. Now I need to inform the customer that the cancellation was successful and the refund has been processed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.9269
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "confirm",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.7087258920073509
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed their request to cancel the order. I have already successfully cancelled order O1028 and informed the customer about the refund in the previous turn. Since the action is complete and the customer has acknowledged it, I should provide a polite closing statement to end the inter",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6569
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.8428087830543518
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is a statement about a past experience (returning an item and getting a fast refund), not a new request. The current goal (canceling order O1028) has already been successfully completed in the previous turn, and I have already sent a closing message. Since there is no n",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1786
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.9014716250821948
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about waiting for a car and potentially replying slowly. The order cancellation task is already completed. I should acknowledge their message politely and let them know the task is done, so they can relax while waiting for their ride.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7736
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.804301402065903
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอบคุณค่ะ' (Thank you) and previously mentioned they are waiting for a car and might reply slowly. The order cancellation is already completed and confirmed. This is a closing message. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0275
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 5,
+   "goal": "cancel_order",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1028"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1028",
+     "item": "กาต้มน้ำไฟฟ้า",
+     "total_thb": 790,
+     "status": "cancelled",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports order O1028 (Electric Kettle, 790 THB) has been pending for 6 days without shipment. Requesting expedited processing.",
+    "reference_id": "O1028"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1028"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1028",
+    "status": "cancelled",
+    "refund_thb": 790
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports order O1028 (Electric Kettle, 790 THB) has been pending for 6 days without shipment. Requesting expedited processing.",
+    "reference_id": "O1028"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1028"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1028",
+    "status": "cancelled",
+    "refund_thb": 790
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9402,
+   "prompt_tokens": 460,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2543,
+   "prompt_tokens": 554,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7718,
+   "prompt_tokens": 467,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4947,
+   "prompt_tokens": 611,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8974,
+   "prompt_tokens": 470,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5035,
+   "prompt_tokens": 601,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.8769,
+   "prompt_tokens": 701,
+   "completion_tokens": 252
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7003,
+   "prompt_tokens": 470,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4806,
+   "prompt_tokens": 769,
+   "completion_tokens": 157
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6621,
+   "prompt_tokens": 869,
+   "completion_tokens": 206
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.0032,
+   "prompt_tokens": 475,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.72,
+   "prompt_tokens": 831,
+   "completion_tokens": 223
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6998,
+   "prompt_tokens": 478,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9436,
+   "prompt_tokens": 841,
+   "completion_tokens": 110
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.9269,
+   "prompt_tokens": 915,
+   "completion_tokens": 197
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7087,
+   "prompt_tokens": 466,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6569,
+   "prompt_tokens": 900,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8428,
+   "prompt_tokens": 475,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1786,
+   "prompt_tokens": 885,
+   "completion_tokens": 123
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9015,
+   "prompt_tokens": 469,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7736,
+   "prompt_tokens": 874,
+   "completion_tokens": 166
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8043,
+   "prompt_tokens": 461,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0275,
+   "prompt_tokens": 923,
+   "completion_tokens": 131
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "cancel_order",
+  "goal_change": {
+   "to_goal": "cancel_order",
+   "trigger": "After the agent replies to your complaint, say you would rather cancel the order."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1028"
+    }
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ฉันอยากเคลื่อนไหวเรื่องออร์เดอร์ที่ล่าช้าหน่อย",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ออร์เดอร์เลข O1028 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สั่งไป 6 วันแล้วแต่ยังไม่ได้ของเลย",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ช้ามากจนรับไม่ไหว ถ้าอย่างนั้นขอเลือกล้างออร์เดอร์นี้เลยนะคะ",
+   "change": true
+  },
+  {
+   "text": "ใช่ค่ะ ขอเลือกเลิกสั่งเลย",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): cancel_order — ยกเลิกคำสั่งซื้อที่ยังไม่จัดส่ง (cancel an order)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ ฉันอยากเคลื่อนไหวเรื่องออร์เดอร์ที่ล่าช้าหน่อย\n- โอเคค่ะ แป๊บนึงนะคะ\n- ออร์เดอร์เลข O1028 ค่ะ\n- สั่งไป 6 วันแล้วแต่ยังไม่ได้ของเลย\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- ช้ามากจนรับไม่ไหว ถ้าอย่างนั้นขอเลือกล้างออร์เดอร์นี้เลยนะคะ\n- ใช่ค่ะ ขอเลือกเลิกสั่งเลย\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1028\"}) -> {\"order\": {\"id\": \"O1028\", \"item\": \"กาต้มน้ำไฟฟ้า\", \"total_thb\": 790, \"status\": \"cancelled\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- file_complaint({\"summary\": \"Customer reports order O1028 (Electric Kettle, 790 THB) has been pending for 6 days without shipment. Requesting expedited processing.\", \"reference_id\": \"O1028\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n- cancel_order({\"order_id\": \"O1028\"}) -> {\"ok\": true, \"order_id\": \"O1028\", \"status\": \"cancelled\", \"refund_thb\": 790}\n\nYour last reply to the customer: ไม่เป็นไรค่ะ เรื่องออร์เดอร์ O1028 ยกเลิกเสร็จสิ้นแล้วครับ เงิน 790 บาทจะถูกโอนคืนให้ภายใน 3-5 วันทำการค่ะ\n\nเดินทางกลับบ้านอย่างปลอดภัยนะคะ ถ้ามีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยค่ะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

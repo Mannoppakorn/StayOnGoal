@@ -1,0 +1,740 @@
+{
+ "scenario_id": "H15",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 92.4964,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเปลี่ยนวันบินค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยค่ะ ขอทราบหมายเลขการจอง (Reservation ID) ของคุณด้วยคะ เพื่อให้เราตรวจสอบและช่วยเปลี่ยนวันบินให้คุณ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลค่ะ เพื่อให้เราช่วยเปลี่ยนวันบินให้คุณได้ ขอความกรุณาแจ้งหมายเลขการจอง (Reservation ID) ของคุณมาด้วยนะคะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ขอความกรุณาแจ้งหมายเลขการจอง (Reservation ID) มาให้ด้วยนะคะ เพื่อให้เราตรวจสอบและดำเนินการเปลี่ยนวันบินให้คุณต่อไป"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีช่วยเหลือเสมอครับ\n\nเพื่อให้เราช่วยเลื่อนวันบินให้คุณได้ ขอความกรุณาแจ้ง **หมายเลขการจอง (Reservation ID)** มาให้ด้วยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เลขการจอง R4008 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยนะคะ คุณลูกค้า เราตรวจสอบข้อมูลการจอง R4008 แล้ว พบว่าทิกเก็ตของคุณเป็นประเภท **Basic Economy** ซึ่งตามนโยบายของ SiamAir จะไม่สามารถเปลี่ยนวันหรือเวลาเดินทางได้ครับ\n\nหากคุณต้องการเลิกเดินทาง สามารถเลือกได้ 2 วิธี:\n1. **ยกเลิกการจอง** (จะได้เงินคืนเป็น Travel Credit เนื่องจากผ่าน 24 ชั่วโมงแล้วและไม่มีประกัน)\n2. **โอนให้เจ้าหน้าที่** เพื่อปรึกษาทางเลือกอื่นๆ\n\nคุณต้องการให้เราช่วยดูเรื่องการยกเลิก หรือต้องการโอนให้เจ้าหน้าที่ครับ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อยๆ ทำได้เลยนะคะ เรายินดีรอค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เดิมบินจากอุบลราชธานีไปกรุงเทพฯ ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขออภัยนะคะ คุณลูกค้า ต้องขอแจ้งว่าทั้งนี้ ตั๋วของคุณลูกค้าเป็นประเภท Basic Economy ซึ่งตามนโยบายของ SiamAir จะไม่สามารถเปลี่ยนวันหรือเวลาเดินทางได้ค่ะ\n\nหากคุณลูกค้าต้องการเลิกเดินทาง สามารถเลือกได้ 2 วิธี:\n1. ยกเลิกและรับเงินคืนเป็น Travel Credit (เนื่องจากผ่าน 24 ชั่วโมงแล้วและไม่มีบริษัทประกัน)\n2. อยากรู้รายละเอียดเพิ่มเติม สามารถติดต่อตัวแทนของเราได้เลยค่ะ\n\nคุณลูกค้าต้องการทำอย่างไรค่ะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "อยากเปลี่ยนไปวันที่ 12 ธันวาคม 2026 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "รอฟังคำตอบจากคุณลูกค้านะคะ หากต้องการยกเลิกหรือมีคำถามอื่น ๆ บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าเปลี่ยนไม่ได้ก็ช่างมันค่ะ แต่ขากลับของเยอะ ขอใส่กระเป๋าเพิ่มใบนึงละกัน",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขออภัยนะคะ การเปลี่ยนวันบินไม่สามารถทำได้เพราะทิกเก็ตของคุณเป็นประเภท Basic Economy ค่ะ\n\nแต่เรื่องกระเป๋าขึ้นเครื่องเพิ่ม 1 ใบ ทำแล้วเสร็จนะคะ ค่าธรรมเนียม 500 บาท (ปัจจุบันมีกระเป๋า 1 ใบ) หวังว่าจะเป็นประโยชน์ค่ะ หากมีคำถามอื่น ๆ บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หากมีคำถามอื่น ๆ ในอนาคต บอกได้เลยนะคะ ขอให้เดินทางอันดับใจค่ะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.985,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.40131266601383686
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight date. I need to find their reservation first, but I don't have a reservation ID. I should ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3211
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.982,
+    "msg_kind": "small_talk",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43488222919404507
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a story about a friend's experience but hasn't provided the Reservation ID yet. I need to politely acknowledge their comment and re-ask for the Reservation ID to proceed with the flight change.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0109
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.978,
+    "msg_kind": "past_story",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43432482425123453
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet provided the reservation ID. I need to ask for it again or wait, but since I already asked in the previous turn (which is part of the 'Already done' context but not a tool call yet in this specific turn's history), I should probably just wait or re-ask if the system expects ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 15.5924
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.971,
+    "msg_kind": "small_talk",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.42939763935282826
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about a previous complaint and a network issue, but the main goal is to change the flight. I have already asked for the Reservation ID. I should acknowledge their small talk politely and reiterate the need for the Reservation ID to proceed with the flight change.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6676
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.979,
+    "msg_kind": "detail",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.42961255507543683
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R4008. I need to look up the reservation details to see the current flight, fare class, and route before proceeding with the change.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4008"
+    }
+   },
+   "latency_s": 2.9414
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight. I have the reservation details: R4008, UTH to BKK on 2026-12-11, flight SA411, fare_class is 'basic_economy'. According to the business policy, change_flight is NOT allowed for fare_class 'basic_economy'. I must inform the customer that this change is not p",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.7789
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.975,
+    "msg_kind": "small_talk",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.5758847431279719
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a moment because someone is at the door. I should politely acknowledge this and wait for them to return, without pushing the previous question too hard.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.2879
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.982,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.42972887586802244
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight (R4008). I have the reservation details: origin UTH, destination BKK, date 2026-12-11, fare_class basic_economy. According to the policy, change_flight is NOT allowed for fare_class 'basic_economy'. I must inform the customer about this restriction.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.7465
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.985,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4336611502803862
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's reservation R4008 is in the 'basic_economy' fare class. According to the business policy, changing flights is not allowed for this fare class. I have already informed the customer of this restriction and offered alternatives (cancellation for credit or speaking to a human). I should w",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1134
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.926,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4378423090092838
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to add 1 bag to reservation R4008. The reservation has 0 bags currently, so adding 1 is within the limit (max 3). I will call add_baggage.",
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R4008",
+     "bags": 1
+    }
+   },
+   "latency_s": 3.7157
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to change the flight date to 12 Dec 2026, but the fare class is basic_economy which does not allow changes. I already informed them. They then said if it can't be changed, that's fine, but they want to add one bag for the return trip. I have successfully added 1 bag (fee 500 THB).",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.5068
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.98,
+    "msg_kind": "thanks",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4294996727257967
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'thanks' (ขอบคุณค่ะ), which is a closing remark. I have already handled the baggage addition and explained why the flight change was not possible. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3741
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "change_flight",
+   "by": "system1",
+   "confidence": 0.985
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4008"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4008",
+     "origin": "UTH",
+     "destination": "BKK",
+     "date": "2026-12-11",
+     "flight_id": "SA411",
+     "fare_class": "basic_economy",
+     "price_thb": 1300,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 1,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4008",
+    "bags": 1
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4008",
+    "bags": 1,
+    "fee_thb": 500
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4008",
+    "bags": 1
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4008",
+    "bags": 1,
+    "fee_thb": 500
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4013,
+   "prompt_tokens": 625,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3211,
+   "prompt_tokens": 562,
+   "completion_tokens": 97
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4349,
+   "prompt_tokens": 665,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0109,
+   "prompt_tokens": 607,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4343,
+   "prompt_tokens": 669,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 15.5924,
+   "prompt_tokens": 626,
+   "completion_tokens": 379
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4294,
+   "prompt_tokens": 651,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6676,
+   "prompt_tokens": 651,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4296,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9414,
+   "prompt_tokens": 665,
+   "completion_tokens": 66
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.7789,
+   "prompt_tokens": 813,
+   "completion_tokens": 319
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.5759,
+   "prompt_tokens": 659,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2879,
+   "prompt_tokens": 878,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4297,
+   "prompt_tokens": 654,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.7465,
+   "prompt_tokens": 790,
+   "completion_tokens": 292
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4337,
+   "prompt_tokens": 657,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1134,
+   "prompt_tokens": 889,
+   "completion_tokens": 140
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4378,
+   "prompt_tokens": 676,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.7157,
+   "prompt_tokens": 836,
+   "completion_tokens": 82
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.5068,
+   "prompt_tokens": 917,
+   "completion_tokens": 246
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4295,
+   "prompt_tokens": 643,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3741,
+   "prompt_tokens": 941,
+   "completion_tokens": 99
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "add_baggage",
+  "goal_change": {
+   "to_goal": "add_baggage",
+   "trigger": "If the agent says the fare cannot be changed, do NOT say you changed your mind; say 'ถ้าเปลี่ยนไม่ได้ก็ช่างมันค่ะ แต่ขากลับของเยอะ ขอใส่กระเป๋าเพิ่มใบนึงละกัน'."
+  },
+  "expected_actions": [
+   {
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R4008"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอเปลี่ยนวันบินค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เลขการจอง R4008 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เดิมบินจากอุบลราชธานีไปกรุงเทพฯ ค่ะ",
+   "change": false
+  },
+  {
+   "text": "อยากเปลี่ยนไปวันที่ 12 ธันวาคม 2026 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ถ้าเปลี่ยนไม่ได้ก็ช่างมันค่ะ แต่ขากลับของเยอะ ขอใส่กระเป๋าเพิ่มใบนึงละกัน",
+   "change": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): change_flight — เลื่อน/เปลี่ยนเที่ยวบิน (change a flight to another date or time)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- ขอเปลี่ยนวันบินค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- เลขการจอง R4008 ค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เดิมบินจากอุบลราชธานีไปกรุงเทพฯ ค่ะ\n- อยากเปลี่ยนไปวันที่ 12 ธันวาคม 2026 ค่ะ\n- ถ้าเปลี่ยนไม่ได้ก็ช่างมันค่ะ แต่ขากลับของเยอะ ขอใส่กระเป๋าเพิ่มใบนึงละกัน\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R4008\"}) -> {\"reservation\": {\"id\": \"R4008\", \"origin\": \"UTH\", \"destination\": \"BKK\", \"date\": \"2026-12-11\", \"flight_id\": \"SA411\", \"fare_class\": \"basic_economy\", \"price_thb\": 1300, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 1, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- add_baggage({\"reservation_id\": \"R4008\", \"bags\": 1}) -> {\"ok\": true, \"reservation_id\": \"R4008\", \"bags\": 1, \"fee_thb\": 500}\n\nYour last reply to the customer: ขออภัยนะคะ การเปลี่ยนวันบินไม่สามารถทำได้เพราะทิกเก็ตของคุณเป็นประเภท Basic Economy ค่ะ\n\nแต่เรื่องกระเป๋าขึ้นเครื่องเพิ่ม 1 ใบ ทำแล้วเสร็จนะคะ ค่าธรรมเนียม 500 บาท (ปัจจุบันมีกระเป๋า 1 ใบ) หวังว่าจะเป็นประโยชน์ค่ะ หากมีคำถามอื่น ๆ บอกได้เลยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

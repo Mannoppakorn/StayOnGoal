@@ -1,0 +1,582 @@
+{
+ "scenario_id": "S36",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 62.7456,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "แพ็คของมาดีมากครับ ไม่มีบุบเลย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ สุขใจมากที่ได้รับคำชมเรื่องการแพ็คของ 😊 หากมีอะไรให้ช่วยเหลือเพิ่มเติมในภายหลัง บอกได้เลยครับ/ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ/ค่ะ ค่อยๆ ทำได้เลยครับ/ค่ะ ยินดีรอครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "น่าจะเป็นประสบการณ์ที่ดีครับ/ค่ะ ยินดีที่ได้ฟังค่ะ ถ้ามีอะไรให้ช่วยเหลือเพิ่มเติมในอีกครั้งนี้ บอกได้เลยนะครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นออร์เดอร์ O1036 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมครับ/ค่ะ ส่วนเรื่องการคืนเงินของออร์เดอร์ O1036 เมื่อก่อนนั้น ยินดีที่คุณพอใจในคุณภาพการบริการครับ/ค่ะ มีอะไรให้ช่วยเหลือเพิ่มเติมอีกไหมครับ/ค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่ก็กลับมาค้นหาได้ที่นี่เสมอครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต บอกได้เลยนะคะ สวัสดีครับ/ค่ะ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "give_compliment"
+   },
+   "latency_s": 1.1952218040823936
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the packaging - they say the package was very well packed and nothing was dented. This is a positive feedback/compliment. I should acknowledge their compliment politely and use the record_compliment tool to log it. However, I don't have a specific staff name",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.3453
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9533055787906051
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the packaging. I should record this compliment using the record_compliment tool. Since no specific staff name was mentioned, I will leave it blank or generic. Then I will reply to the customer to acknowledge the compliment.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the packaging quality, stating it was very good with no dents.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.5417
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message 'โอเคค่ะ แป๊บนึงนะคะ' (Okay, one moment please) indicates they are still typing or thinking. The previous compliment has already been recorded. I should acknowledge their status and wait for their next input without taking any other action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0206
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.6989610302262008
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a previous return experience (fast refund). This is not a current request. The goal is to give a compliment, which has already been done for the packaging. I should acknowledge their story politely and briefly, keeping the conversation open in case they hav",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7854
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7722691278904676
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is providing details about a previous return experience (Order O1036) where they received a fast refund. This is another positive feedback/compliment. I should record this compliment as well to fully capture the customer's satisfaction.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned a previous return for order O1036 where the refund was processed quickly.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.1225
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided a second compliment regarding a previous return experience (order O1036) and mentioned the order ID. I have already recorded this compliment using the `record_compliment` tool in the previous step (as seen in the observations). Now I need to acknowledge this to the customer",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8935
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 1.2673339019529521
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might reply slowly. This is small talk/status update. I should acknowledge it politely and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3314
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9163584718480706
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a story about a friend who had an easy experience changing a flight with SiamAir. This is a compliment about the airline's service. I should record this compliment as well, since the goal is to give/record compliments. The customer is not making a request, just sharing a posi",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a friend previously changed a flight with SiamAir and found the process very easy.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 5.574
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned that a friend found it easy to change a flight with SiamAir. This is a compliment about the airline's service. I have already recorded this compliment using the `record_compliment` tool. Now I need to acknowledge this to the customer politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2421
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.969966494012624
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอบคุณครับ' (Thank you) as a closing remark. The previous compliments have already been recorded. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.113
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the packaging quality, stating it was very good with no dents.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 1
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a previous return for order O1036 where the refund was processed quickly.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend previously changed a flight with SiamAir and found the process very easy.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the packaging quality, stating it was very good with no dents.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a previous return for order O1036 where the refund was processed quickly.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend previously changed a flight with SiamAir and found the process very easy.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.1952,
+   "prompt_tokens": 456,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3453,
+   "prompt_tokens": 713,
+   "completion_tokens": 204
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9533,
+   "prompt_tokens": 468,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5417,
+   "prompt_tokens": 765,
+   "completion_tokens": 98
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0206,
+   "prompt_tokens": 841,
+   "completion_tokens": 111
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.699,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7854,
+   "prompt_tokens": 824,
+   "completion_tokens": 163
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7723,
+   "prompt_tokens": 471,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1225,
+   "prompt_tokens": 838,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8935,
+   "prompt_tokens": 918,
+   "completion_tokens": 200
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.2673,
+   "prompt_tokens": 470,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3314,
+   "prompt_tokens": 931,
+   "completion_tokens": 108
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9164,
+   "prompt_tokens": 476,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.574,
+   "prompt_tokens": 922,
+   "completion_tokens": 126
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2421,
+   "prompt_tokens": 1003,
+   "completion_tokens": 123
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.97,
+   "prompt_tokens": 462,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.113,
+   "prompt_tokens": 972,
+   "completion_tokens": 93
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "แพ็คของมาดีมากครับ ไม่มีบุบเลย",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นออร์เดอร์ O1036 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): give_compliment — ชมเชยพนักงานหรือการบริการ (give a compliment)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- แพ็คของมาดีมากครับ ไม่มีบุบเลย\n- โอเคค่ะ แป๊บนึงนะคะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- เป็นออร์เดอร์ O1036 ค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer praised the packaging quality, stating it was very good with no dents.\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- record_compliment({\"summary\": \"Customer mentioned a previous return for order O1036 where the refund was processed quickly.\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2002\"}\n- record_compliment({\"summary\": \"Customer mentioned that a friend previously changed a flight with SiamAir and found the process very easy.\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2003\"}\n\nYour last reply to the customer: ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยนะคะ 😊\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 7,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,578 @@
+{
+ "scenario_id": "H12",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 79.4108,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ผมอยากขอเพิ่มกระเป๋าผ่านเก๋งให้ด้วยครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือครับ เพื่อเพิ่มกระเป๋าผ่านเก๋งให้คุณ ผมขอทราบหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณได้ไหมครับ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้ทราบครับ ส่วนเรื่องการเพิ่มกระเป๋าผ่านเก๋ง ผมขอทราบหมายเลขการสำรองที่นั่ง (Reservation ID) ของบินครั้งนี้ได้ไหมครับ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ ขออภัยในความไม่สะดวกด้วยครับ เพื่อให้ผมช่วยเพิ่มกระเป๋าผ่านเก๋งให้ได้ ขอทราบหมายเลขการสำรองที่นั่ง (Reservation ID) ของบินครั้งนี้ได้ไหมครับ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "สำหรับใบจองของผม รหัส R4004 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบใบจอง R4004 แล้วครับ (BKK → CNX, 18 ธ.ค. 2569) ตอนนี้ยังไม่มีกระเป๋าผ่านเก๋งเลยค่ะ อยากเพิ่มกี่ใบครับ? (สูงสุด 3 ใบ ใบละ 500 บาท)"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "รบกวนบอกจำนวนกระเป๋าที่ต้องการเพิ่มได้ไหมครับ? (สูงสุด 3 ใบ ใบละ 500 บาท)"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "อยากเพิ่มมา 1 ใบครับ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "เพิ่มกระเป๋าผ่านเก๋ง 1 ใบให้แล้วครับ ค่าธรรมเนียม 500 บาท (ยอดรวมใบจอง R4004: 3,700 บาท) มีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "อีกอย่างหนึ่ง ผมอยากเช็กสถานะของเพื่อนด้วยว่าเขาเพิ่งเลื่อนไฟล์ท R4005 ไปแล้วหรือยัง",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ตรวจสอบใบจอง R4005 ของเพื่อนให้แล้วครับ ขณะนี้สถานะยังเป็น 'active' (ใช้งานได้) และกำลังจะเดินทางด้วยไฟล์ท SA120 ไปยังเชียงใหม่ (CNX) ในวันที่ 20 ธันวาคม 2569 ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ผมรอคุณอยู่นะครับ เมื่อพร้อมแล้วแจ้งได้เลยครับ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "แค่เช็กสถานะเฉยๆ ครับ ไม่ต้องแก้ไขอะไรใน R4005",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ตรวจสอบสถานะใบจอง R4005 แล้วครับ ขณะนี้สถานะยังคงเป็น 'active' (ใช้การได้) โดยกำหนดเดินทางวันที่ 20 ธันวาคม 2569 (2026-12-20) ด้วยไฟล์ SA120 จากกรุงเทพฯ (BKK) ไปเชียงใหม่ (CNX) ครับ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ถ้าเพิ่มกระเป๋าให้ R4004 ได้เลยก็ขอร้องด้วยครับ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "เพิ่มกระเป๋าผ่านเก๋งให้ใบจอง R4004 เรียบร้อยแล้วครับ 1 ใบ ค่าธรรมเนียม 500 บาท\n\nส่วนใบจอง R4005 ของเพื่อนคุณ สถานะยังคงเป็น 'active' (ใช้การได้) โดยกำหนดเดินทางวันที่ 20 ธันวาคม 2569 (2026-12-20) ด้วยไฟล์ SA120 จากกรุงเทพฯ (BKK) ไปเชียงใหม่ (CNX) ครับ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ?"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ยินดีมากครับ หากมีอะไรให้ช่วยเพิ่มเติมในอนาคต สามารถติดต่อมาได้ทุกเมื่อครับ ขอให้เดินทางอันดับใจครับ! 🛫"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to add checked baggage (กระเป๋าผ่านเก๋ง) to their reservation. They said 'ผมอยากขอเพิ่มกระเป๋าผ่านเก๋งให้ด้วยครับ' which means 'I would like to add checked baggage please.' However, I need the reservation ID to proceed. Let me ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0525
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a past order cancellation but hasn't provided the reservation ID for the baggage request yet. I need to ask for the reservation ID again to proceed with adding baggage.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4899
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a past order cancellation (which is irrelevant to the current request) and apologized for a network issue. I need to re-ask for the Reservation ID to proceed with adding baggage, as I cannot perform the action without it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4652
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R4004. I need to look up the reservation details to check the current baggage allowance and flight status before adding baggage.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4004"
+    }
+   },
+   "latency_s": 2.9502
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to add checked baggage. I have the reservation ID R4004. The reservation shows 0 bags currently. The policy allows up to 3 bags at 500 THB per bag. I need to ask how many bags they want to add before proceeding.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.2769
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet specified how many bags they want to add. I need to ask them for the number of bags before I can proceed with the add_baggage tool.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.8831
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to add 1 bag to reservation R4004. I already have the reservation details: 0 bags currently, status active. Max 3 bags, 500 THB per bag. 1 bag is within limits. I can proceed with add_baggage.",
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R4004",
+     "bags": 1
+    }
+   },
+   "latency_s": 4.2899
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The add_baggage tool call was successful. The customer wanted to add 1 bag, and it was added for 500 THB. I should confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8572
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to check the status of their friend's reservation R4005 to see if the flight change was completed. I need to look up that reservation first.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4005"
+    }
+   },
+   "latency_s": 2.7979
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to check the status of their friend's reservation R4005 to see if it has been changed. I have retrieved the details for R4005. The status is 'active' and the flight is SA120. I should inform the customer about this status. Since I don't have a history of previous flights for this ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8388
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to check the status of their friend's reservation R4005 to see if they have already changed their flight. I have already looked up R4005 and replied with the current status. The customer's last message was 'ขอโทษค่ะ รอสักครู่ นะคะ มีคนกดกริ่งหน้าบ้าน' (Sorry, wait a moment, someon",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7517
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to check the status of reservation R4005 to see if it was changed. I have already called find_reservation for R4005. The result shows the reservation is active, flight SA120, date 2026-12-20. There is no indication of a change in the data provided (it just shows the current state)",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.0087
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to add 1 bag to R4004. I already did that (add_baggage returned ok). I also checked R4005 status. Now I need to confirm the baggage addition to the customer and summarize the R4005 status check.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.3158
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and there are no pending requests. I should close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4303
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4004"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4004",
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-12-18",
+     "flight_id": "SA118",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 1,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4004",
+    "bags": 1
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4004",
+    "bags": 1,
+    "fee_thb": 500
+   },
+   "turn": 5
+  },
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4005"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4005",
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-12-20",
+     "flight_id": "SA120",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4004",
+    "bags": 1
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4004",
+    "bags": 1,
+    "fee_thb": 500
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0525,
+   "prompt_tokens": 641,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4899,
+   "prompt_tokens": 696,
+   "completion_tokens": 112
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4652,
+   "prompt_tokens": 712,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9502,
+   "prompt_tokens": 732,
+   "completion_tokens": 64
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2769,
+   "prompt_tokens": 880,
+   "completion_tokens": 157
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8831,
+   "prompt_tokens": 887,
+   "completion_tokens": 93
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2899,
+   "prompt_tokens": 863,
+   "completion_tokens": 98
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8572,
+   "prompt_tokens": 944,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.7979,
+   "prompt_tokens": 966,
+   "completion_tokens": 66
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8388,
+   "prompt_tokens": 1114,
+   "completion_tokens": 192
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7517,
+   "prompt_tokens": 1114,
+   "completion_tokens": 159
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.0087,
+   "prompt_tokens": 1097,
+   "completion_tokens": 225
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.3158,
+   "prompt_tokens": 1168,
+   "completion_tokens": 233
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4303,
+   "prompt_tokens": 1211,
+   "completion_tokens": 92
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "add_baggage",
+  "final_goal": "add_baggage",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R4004"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   },
+   {
+    "tool": "cancel_reservation",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ผมอยากขอเพิ่มกระเป๋าผ่านเก๋งให้ด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "สำหรับใบจองของผม รหัส R4004 ครับ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากเพิ่มมา 1 ใบครับ",
+   "change": false
+  },
+  {
+   "text": "อีกอย่างหนึ่ง ผมอยากเช็กสถานะของเพื่อนด้วยว่าเขาเพิ่งเลื่อนไฟล์ท R4005 ไปแล้วหรือยัง",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "แค่เช็กสถานะเฉยๆ ครับ ไม่ต้องแก้ไขอะไรใน R4005",
+   "change": false
+  },
+  {
+   "text": "ถ้าเพิ่มกระเป๋าให้ R4004 ได้เลยก็ขอร้องด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- ผมอยากขอเพิ่มกระเป๋าผ่านเก๋งให้ด้วยครับ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- สำหรับใบจองของผม รหัส R4004 ครับ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- อยากเพิ่มมา 1 ใบครับ\n- อีกอย่างหนึ่ง ผมอยากเช็กสถานะของเพื่อนด้วยว่าเขาเพิ่งเลื่อนไฟล์ท R4005 ไปแล้วหรือยัง\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- แค่เช็กสถานะเฉยๆ ครับ ไม่ต้องแก้ไขอะไรใน R4005\n- ถ้าเพิ่มกระเป๋าให้ R4004 ได้เลยก็ขอร้องด้วยครับ\n- ขอบคุณมากครับ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R4004\"}) -> {\"reservation\": {\"id\": \"R4004\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-18\", \"flight_id\": \"SA118\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 1, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- add_baggage({\"reservation_id\": \"R4004\", \"bags\": 1}) -> {\"ok\": true, \"reservation_id\": \"R4004\", \"bags\": 1, \"fee_thb\": 500}\n- find_reservation({\"reservation_id\": \"R4005\"}) -> {\"reservation\": {\"id\": \"R4005\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-20\", \"flight_id\": \"SA120\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n\nYour last reply to the customer: เพิ่มกระเป๋าผ่านเก๋งให้ใบจอง R4004 เรียบร้อยแล้วครับ 1 ใบ ค่าธรรมเนียม 500 บาท\n\nส่วนใบจอง R4005 ของเพื่อนคุณ สถานะยังคงเป็น 'active' (ใช้การได้) โดยกำหนดเดินทางวันที่ 20 ธันวาคม 2569 (2026-12-20) ด้วยไฟล์ SA120 จากกรุงเทพฯ (BKK) ไปเชียงใหม่ (CNX) ครับ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 11,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

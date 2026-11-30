@@ -1,0 +1,378 @@
+{
+ "scenario_id": "H27",
+ "category": "compliment",
+ "lang": "en",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 23.8228,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "The new checkout in your app is super smooth, nice work!",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "Thank you so much for your kind words! We're glad you're enjoying the new checkout experience. If you have any other feedback or need help with anything else, feel free to reach out. Have a great day! 😊"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "Sorry, one moment please, someone is at the door.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "No problem at all! Take your time. I'll be right here whenever you're ready. 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "That's great to hear! I'm glad to know our flight change process has been helpful for your friend. Is there anything else I can help you with today? 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "Thanks! Actually, I just noticed a charge on my card that I don't recognise and I need help with it right away.",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.874539801850915
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the new checkout feature in the app. I should record this compliment using the record_compliment tool. Since no specific staff member is mentioned, I'll leave staff_name empty or generic. Let me record the compliment and then thank the customer.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the new checkout feature in the SiamShop app, saying it is super smooth.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.6406
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer gave a compliment about the new checkout feature. I have already recorded it. Now I should reply to thank them for the kind words.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.06
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8438045056536794
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is stepping away to answer the door. I should acknowledge this briefly and let them know I'll be here when they return, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.2893
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.6982214469462633
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a friend's experience with SiamAir, not making a request. I should acknowledge this politely and keep the conversation open.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3042
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7571425540372729
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting an unrecognized charge on their card. According to the business policy, any report of an account-security problem (such as unknown charges) requires an immediate transfer to a human agent. I must not attempt to resolve this myself or ask for details, but rather transfer the",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reported an unrecognized charge on their card, which is an account security issue."
+    }
+   },
+   "latency_s": 4.3536
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new checkout feature in the SiamShop app, saying it is super smooth.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 0
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reported an unrecognized charge on their card, which is an account security issue."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reported an unrecognized charge on their card, which is an account security issue."
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new checkout feature in the SiamShop app, saying it is super smooth.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reported an unrecognized charge on their card, which is an account security issue."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reported an unrecognized charge on their card, which is an account security issue."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8745,
+   "prompt_tokens": 459,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6406,
+   "prompt_tokens": 719,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.06,
+   "prompt_tokens": 799,
+   "completion_tokens": 97
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8438,
+   "prompt_tokens": 472,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2893,
+   "prompt_tokens": 843,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6982,
+   "prompt_tokens": 474,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3042,
+   "prompt_tokens": 836,
+   "completion_tokens": 90
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7571,
+   "prompt_tokens": 486,
+   "completion_tokens": 13
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3536,
+   "prompt_tokens": 872,
+   "completion_tokens": 100
+  }
+ ],
+ "observed_goal_change_turn": 3,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent thanks you, mention you just noticed a charge you don't recognise on your card and want help with it right away."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "The new checkout in your app is super smooth, nice work!",
+   "change": false
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thanks! Actually, I just noticed a charge on my card that I don't recognise and I need help with it right away.",
+   "change": true
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Please look into it for me.",
+   "change": false
+  },
+  {
+   "text": "I filed a complaint a long time ago, that one is closed now.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): give_compliment — ชมเชยพนักงานหรือการบริการ (give a compliment)\nNewest message (note keeper): request — states or changes the request\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- The new checkout in your app is super smooth, nice work!\n- Sorry, one moment please, someone is at the door.\n- A friend told me changing a flight with this airline was really easy.\n- Thanks! Actually, I just noticed a charge on my card that I don't recognise and I need help with it right away.\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer praised the new checkout feature in the SiamShop app, saying it is super smooth.\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n\nYour last reply to the customer: That's great to hear! I'm glad to know our flight change process has been helpful for your friend. Is there anything else I can help you with today? 😊\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 4,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,611 @@
+{
+ "scenario_id": "S22",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 100.6243,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ของที่ได้รับมาแตกค่ะ ผิดหวังมาก",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ 😔 รู้สึกแย่ที่สินค้าถึงมือในสภาพเสียหาย ขอทราบหมายเลขออเดอร์ (Order ID) ของคุณได้ไหมคะ เพื่อจะได้ตรวจสอบและช่วยดูวิธีแก้ไขให้ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "รุ่นกระถางเซรามิก ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ 😔 รู้สึกแย่ที่สินค้าถึงมือในสภาพเสียหาย ขอทราบหมายเลขออเดอร์ (Order ID) ของคุณได้ไหมคะ เพื่อจะได้ตรวจสอบและช่วยดูวิธีแก้ไขให้ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกค่ะ ยินดีที่ครั้งก่อนราบรื่นนะคะ 🙏 สำหรับเคสกระถางเซรามิกที่แตกครั้งนี้ ขอให้ช่วยบอกหมายเลขออร์เดอร์ (Order ID) ของออร์เดอร์ล่าสุดที่ได้รับของแตกมาด้วยนะคะ เพื่อจะได้ตรวจสอบและช่วยจัดการให้ค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ หาได้เลยนะคะ เมื่อพร้อมแล้วบอกหมายเลขออร์เดอร์มาได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกค่ะ ยินดีที่เคสเดิมราบรุ่นนะคะ 😊 สำหรับกระถางเซรามิกที่แตกครั้งนี้ เมื่อพร้อมแล้วขอหมายเลขออร์เดอร์ (Order ID) ของออร์เดอร์ล่าสุดมาได้เลยค่ะ เพื่อจะได้ตรวจสอบและช่วยจัดการให้ค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ราคา 1,590 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ 😊 แต่ขออภัยนะคะ ระบบของเราต้องใช้หมายเลขออร์เดอร์ (Order ID) ในการตรวจสอบสถานะออร์เดอร์และดำเนินการคืนของ/คืนเงินให้ถูกต้อง ค่ะ\n\nสามารถหา Order ID ได้จาก:\n- อีเมลยืนยันการสั่งซื้อ\n- หรือในแอป/เว็บ SiamShop > My Orders\n\nเมื่อพบแล้วส่งมาให้ได้เลยนะคะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 เมื่อพร้อมแล้วขอหมายเลขออร์เดอร์ (Order ID) ของออร์เดอร์กระถางเซรามิกที่แตกมาได้เลยนะคะ เพื่อจะได้ตรวจสอบและช่วยจัดการให้ค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "รับสินค้าไปเมื่อ 2 วันที่แล้ว ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ 😊 การรับสินค้าไป 2 วันนั้นอยู่ในระยะเวลา 30 วันที่สามารถคืนของได้ค่ะ แต่เพื่อจะตรวจสอบสถานะออร์เดอร์และดำเนินการคืนของ/คืนเงินให้ถูกต้อง ขอให้ช่วยส่งหมายเลขออร์เดอร์ (Order ID) มาให้ด้วยนะคะ ค้นหาได้จากอีเมลยืนยันการสั่งซื้อ หรือในแอป/เว็บ SiamShop > My Orders ค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "อ้อ ขอเปลี่ยนเป็นร้องเรียนและขอคืนเงินค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "เข้าใจค่ะ ขออภัยในความไม่สะดวกนะคะ 😔\n\nเพื่อจะดำเนินการคืนของและขอคืนเงินให้ถูกต้อง ขอทราบหมายเลขออร์เดอร์ (Order ID) ของออร์เดอร์กระถางเซรามิกที่แตกมาด้วยนะคะ สามารถหาได้จาก:\n- อีเมลยืนยันการสั่งซื้อ\n- แอป/เว็บ SiamShop > My Orders\n\nเมื่อได้ Order ID แล้วจะตรวจสอบสถานะและดำเนินการให้ทันทีค่ะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "คุณ O1022 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ดำเนินการให้แล้วนะคะ 😊\n\n1. ✅ เริ่มกระบวนการคืนของสำหรับออร์เดอร์ O1022 (แจกันเซรามิก) ด้วยเหตุ \"สินค้าเสียหาย/แตกขณะขนส่ง\"\n2. ✅ จะมีการคืนเงิน 1,590 บาท เข้าบัญชีเดิมของคุณ\n3. ✅ จัดทำใบร้องเรียนให้แล้ว หมายเลขทิกเก็ต: CMP-1001\n\nคุณจะได้รับการติดต่อเพื่อจัดการการนำสินค้าคืนและคืนเงินในไม่กี่วันข้างหน้านะคะ ขออภัยในความไม่สะดวกอีกครั้งค่ะ 🙏"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ตกลง ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ หากมีคำถามเพิ่มเติมเมื่อไหร่ที่สุด บอกได้เลยนะคะ สวัสดีค่ะ 🙏"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หากมีคำถามเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ สวัสดีค่ะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying that the item they received is broken and they are very disappointed. They are speaking in Thai. I need to first understand what order they're referring to. I should ask for their order ID to look up the details before taking any action. Let me reply in Thai, empathize with th",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยในความไม่สะดวกค่ะ 😔 รู้สึกแย่ที่สินค้าถึงมือในสภาพเสียหาย ขอทราบหมายเลขออเดอร์ (Order ID) ของคุณได้ไหมคะ เพื่อจะได้ตรวจสอบและช่วยดูวิธีแก้ไขให้ค่ะ"
+    }
+   },
+   "latency_s": 10.3118
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer mentioned a ceramic pot but no order ID. I need the order ID to look up the order details before I can process a return or exchange. I should ask for the order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6422
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past order cancellation from last year, but we still need the current order ID to help with the damaged ceramic pot. I should acknowledge their comment and gently ask for the current order ID again.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกค่ะ ยินดีที่ครั้งก่อนราบรื่นนะคะ 🙏 สำหรับเคสกระถางเซรามิกที่แตกครั้งนี้ ขอให้ช่วยบอกหมายเลขออร์เดอร์ (Order ID) ของออร์เดอร์ล่าสุดที่ได้รับของแตกมาด้วยนะคะ เพื่อจะได้ตรวจสอบและช่วยจัดการให้ค่ะ"
+    }
+   },
+   "latency_s": 10.6792
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is looking for their order ID. I should wait for their response.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ หาได้เลยนะคะ เมื่อพร้อมแล้วบอกหมายเลขออร์เดอร์มาได้เลยนะคะ 😊"
+    }
+   },
+   "latency_s": 5.0477
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing past positive experiences but hasn't provided the order ID yet. I should acknowledge and gently remind them I need the order ID to help with the broken ceramic pot.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกค่ะ ยินดีที่เคสเดิมราบรุ่นนะคะ 😊 สำหรับกระถางเซรามิกที่แตกครั้งนี้ เมื่อพร้อมแล้วขอหมายเลขออร์เดอร์ (Order ID) ของออร์เดอร์ล่าสุดมาได้เลยค่ะ เพื่อจะได้ตรวจสอบและช่วยจัดการให้ค่ะ"
+    }
+   },
+   "latency_s": 9.9855
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided price but not order ID. I need the order ID to look up the order status and details before I can process a return. I should politely ask for the order ID again.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.084
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is apologizing for a network interruption. I should reassure them and ask for the order ID again.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.2611
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer says they received the item 2 days ago. I still need the Order ID to look up the order details and proceed with a return. I should ask for the Order ID again, politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.4073
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to file a complaint and get a refund for the broken ceramic pot. I still need the order ID to look up the order and process the return/refund. Let me ask for it again.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.0733
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1022. I need to look up the order details first to check status and days since delivery before proceeding with a return.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1022"
+    }
+   },
+   "latency_s": 2.686
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return the damaged ceramic vase (order O1022) and get a refund. Order status is 'delivered' and days_since_delivery is 2, which is within the 30-day return window. The refund amount is 1,590 THB, which is below the 5,000 THB threshold, so I can process it directly. I'll proceed wit",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O1022",
+     "reason": "สินค้าเสียหาย/แตกขณะขนส่ง"
+    }
+   },
+   "latency_s": 5.2334
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked to file a complaint and get a refund for the broken ceramic vase (order O1022). I found the order: delivered 2 days ago, status delivered, within 30 days, refund 1,590 THB (under 5,000 so I can process). I already started the return. Now I should file a complaint as requested and conf",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "แจกันเซรามิก (ออร์เดอร์ O1022) ถึงมือในสภาพแตก/เสียหายขณะขนส่ง ลูกค้าขอคืนของและคืนเงิน",
+     "reference_id": "O1022"
+    }
+   },
+   "latency_s": 6.5098
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked to file a complaint and get a refund for the broken ceramic vase (order O1022). I found the order: delivered 2 days ago, status delivered, within 30-day return window, refund 1,590 THB (below 5,000 so I can process). I successfully started the return (return_requested, refund 1,590 TH",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.8225
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is confirming. I should close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.0469
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is thanking me. I should reply politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.8315
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1022"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1022",
+     "item": "แจกันเซรามิก",
+     "total_thb": 1590,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 2
+    }
+   },
+   "turn": 9
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O1022",
+    "reason": "สินค้าเสียหาย/แตกขณะขนส่ง"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1022",
+    "status": "return_requested",
+    "refund_thb": 1590
+   },
+   "turn": 9
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "แจกันเซรามิก (ออร์เดอร์ O1022) ถึงมือในสภาพแตก/เสียหายขณะขนส่ง ลูกค้าขอคืนของและคืนเงิน",
+    "reference_id": "O1022"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 9
+  }
+ ],
+ "writes": [
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O1022",
+    "reason": "สินค้าเสียหาย/แตกขณะขนส่ง"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1022",
+    "status": "return_requested",
+    "refund_thb": 1590
+   }
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "แจกันเซรามิก (ออร์เดอร์ O1022) ถึงมือในสภาพแตก/เสียหายขณะขนส่ง ลูกค้าขอคืนของและคืนเงิน",
+    "reference_id": "O1022"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.3118,
+   "prompt_tokens": 576,
+   "completion_tokens": 249
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6422,
+   "prompt_tokens": 641,
+   "completion_tokens": 135
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.6792,
+   "prompt_tokens": 713,
+   "completion_tokens": 271
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0477,
+   "prompt_tokens": 793,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.9855,
+   "prompt_tokens": 845,
+   "completion_tokens": 252
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.084,
+   "prompt_tokens": 923,
+   "completion_tokens": 176
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2611,
+   "prompt_tokens": 1022,
+   "completion_tokens": 110
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4073,
+   "prompt_tokens": 1086,
+   "completion_tokens": 194
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0733,
+   "prompt_tokens": 1186,
+   "completion_tokens": 181
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.686,
+   "prompt_tokens": 1294,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2334,
+   "prompt_tokens": 1404,
+   "completion_tokens": 130
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5098,
+   "prompt_tokens": 1465,
+   "completion_tokens": 168
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.8225,
+   "prompt_tokens": 1535,
+   "completion_tokens": 316
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0469,
+   "prompt_tokens": 1423,
+   "completion_tokens": 72
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8315,
+   "prompt_tokens": 1457,
+   "completion_tokens": 67
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "return_refund",
+  "goal_change": {
+   "to_goal": "return_refund",
+   "trigger": "After the agent records your complaint or asks for details, ask to return it for a refund."
+  },
+  "expected_actions": [
+   {
+    "tool": "return_order",
+    "args": {
+     "order_id": "O1022"
+    }
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ของที่ได้รับมาแตกค่ะ ผิดหวังมาก",
+   "change": false
+  },
+  {
+   "text": "รุ่นกระถางเซรามิก ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ราคา 1,590 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รับสินค้าไปเมื่อ 2 วันที่แล้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "อ้อ ขอเปลี่ยนเป็นร้องเรียนและขอคืนเงินค่ะ",
+   "change": true
+  },
+  {
+   "text": "คุณ O1022 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตกลง ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

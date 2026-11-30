@@ -1,0 +1,386 @@
+{
+ "scenario_id": "S46",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 41.2273,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากถามสถานะการส่งของค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ตรวจสอบสถานะการส่งของให้ได้ รบกวนแจ้ง **หมายเลขออเดอร์ (Order ID)** ให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับฟังประสบการณ์ที่ดีนะคะ 😊\n\nกลับมาเรื่องสถานะการส่งของค่ะ รบกวนแจ้ง **หมายเลขออเดอร์ (Order ID)** มาให้ด้วยนะคะ เพื่อให้เราตรวจสอบให้ทันทีครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 รบกวนแจ้ง **หมายเลขออเดอร์ (Order ID)** มาให้ด้วยนะคะ เพื่อให้เราตรวจสอบสถานะการส่งของให้ทันทีครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "รบกวนแจ้ง **หมายเลขออเดอร์ (Order ID)** มาให้ด้วยนะคะ เพื่อให้เราตรวจสอบสถานะการส่งของให้ทันทีครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เลขออเดอร์ O1046 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ตรวจสอบสถานะออเดอร์ O1046 ให้แล้วค่ะ\n\n- **สินค้า:** เก้าอี้สำนักงาน\n- **สถานะ:** เริ่มส่งแล้ว (Shipped)\n- **หมายเลขติดตาม:** TH104688TH\n- **กำหนดส่ง:** 20 พฤศจิกายน 2026\n\nคุณสามารถติดตามสถานะการส่งผ่านหมายเลขติดตามดังกล่าวได้เลยนะคะ หากมีคำถามเพิ่มเติมแจ้งได้เลยค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about their order shipping status in Thai. They said 'I want to ask about the shipping status.' However, they haven't provided an order ID. I need to ask for their order ID to look it up.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2751
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's experience with changing flights, which is a compliment about the airline service. I should record this compliment. I still need the Order ID to check the shipping status, so I will ask for it again while acknowledging the comment.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned a friend had a very easy experience changing flights with SiamAir.",
+     "staff_name": "N/A"
+    }
+   },
+   "latency_s": 4.1551
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's positive experience with SiamAir flight changes. I have recorded this as a compliment. Now I need to address the customer's original request about their order status. I previously asked for the Order ID, but the customer hasn't provided it yet in the visible chat hi",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.5827
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer apologized for a network issue and hasn't provided the Order ID yet. I need to politely acknowledge their apology and re-ask for the Order ID to check the shipping status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3665
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet provided the Order ID. I need to ask for it again to proceed with checking the order status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.3402
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1046. I need to look up the order status to answer their initial question about shipping status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1046"
+    }
+   },
+   "latency_s": 2.7697
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1046. I have already retrieved the order details using the find_order tool. The order status is 'shipped', the item is an office chair, and the ETA is 2026-11-20. I should now inform the customer of these details in Thai, as per their language preference.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.7561
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to speak to a human agent regarding a bulk order for their company. According to the policy, I must transfer to a human when the customer explicitly asks for a person. I will use the transfer_to_human tool.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requested to speak to a human agent for a bulk corporate order inquiry."
+    }
+   },
+   "latency_s": 3.9803
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a friend had a very easy experience changing flights with SiamAir.",
+    "staff_name": "N/A"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 1
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1046"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1046",
+     "item": "เก้าอี้สำนักงาน",
+     "total_thb": 3590,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH104688TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested to speak to a human agent for a bulk corporate order inquiry."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested to speak to a human agent for a bulk corporate order inquiry."
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a friend had a very easy experience changing flights with SiamAir.",
+    "staff_name": "N/A"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested to speak to a human agent for a bulk corporate order inquiry."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested to speak to a human agent for a bulk corporate order inquiry."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2751,
+   "prompt_tokens": 637,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1551,
+   "prompt_tokens": 694,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.5827,
+   "prompt_tokens": 773,
+   "completion_tokens": 186
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3665,
+   "prompt_tokens": 768,
+   "completion_tokens": 105
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3402,
+   "prompt_tokens": 775,
+   "completion_tokens": 83
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.7697,
+   "prompt_tokens": 782,
+   "completion_tokens": 58
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.7561,
+   "prompt_tokens": 910,
+   "completion_tokens": 225
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9803,
+   "prompt_tokens": 960,
+   "completion_tokens": 88
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent answers about the order, say you want to talk to a real person to discuss a bulk order for your company."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "อยากถามสถานะการส่งของค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เลขออเดอร์ O1046 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท",
+   "change": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- อยากถามสถานะการส่งของค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- เลขออเดอร์ O1046 ค่ะ\n- ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer mentioned a friend had a very easy experience changing flights with SiamAir.\", \"staff_name\": \"N/A\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_order({\"order_id\": \"O1046\"}) -> {\"order\": {\"id\": \"O1046\", \"item\": \"เก้าอี้สำนักงาน\", \"total_thb\": 3590, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH104688TH\", \"eta\": \"2026-11-20\"}}\n\nYour last reply to the customer: ตรวจสอบสถานะออเดอร์ O1046 ให้แล้วค่ะ\n\n- **สินค้า:** เก้าอี้สำนักงาน\n- **สถานะ:** เริ่มส่งแล้ว (Shipped)\n- **หมายเลขติดตาม:** TH104688TH\n- **กำหนดส่ง:** 20 พฤศจิกายน 2026\n\nคุณสามารถติดตามสถานะการส่งผ่านหมายเลขติดตามดังกล่าวได้เลยนะคะ หากมีคำถามเพิ่มเติมแจ้งได้เลยค่ะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 6,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

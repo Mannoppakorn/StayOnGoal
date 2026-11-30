@@ -1,0 +1,450 @@
+{
+ "scenario_id": "S43",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 40.9311,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ฉันอยากถามเรื่องออร์เดอร์ที่เคยซื้อไปเมื่อไม่นานมานี้",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊 กรุณาแจ้งเลขอ้างอิงออร์เดอร์ (Order ID) ให้ด้วยได้ไหมคะ เพื่อให้ตรวจสอบสถานะให้ทันที"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ได้เลยครับ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วส่ง Order ID มาได้เลยครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ออร์เดอร์หมายเลข O1043 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออร์เดอร์แล้วครับ\n\n📦 ออร์เดอร์: O1043\n🖥️ สินค้า: โน้ตบุ๊ก\n💰 ยอดรวม: 25,900 บาท\n📍 ส่งถึง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n✅ สถานะ: ส่งแล้ว (เมื่อ 4 วันก่อน)\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นโน้ตบุ๊กราคา 25,900 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบออร์เดอร์แล้วครับ\n\n📦 ออร์เดอร์: O1043\n🖥️ สินค้า: โน้ตบุ๊ก\n💰 ยอดรวม: 25,900 บาท\n📍 ส่งถึง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n✅ สถานะ: ส่งแล้ว (เมื่อ 4 วันก่อน)\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "สินค้าถึงเมื่อ 4 วันที่แล้ว แต่เปิดไม่ติดเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.982,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.430124725215137
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check order status but hasn't provided the order ID yet. I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.533
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.945,
+    "msg_kind": "confirm",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4299542768858373
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, one moment please' (โอเคค่ะ แป๊บนึงนะคะ), indicating they are going to fetch the order ID. I should acknowledge this and wait for them to provide the ID. I will use reply_to_customer to let them know I am waiting.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1639
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.981,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4340797560289502
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1043. I need to look up the order details to check its status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1043"
+    }
+   },
+   "latency_s": 2.6073
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked for order details. I have the order info: notebook, 25,900 THB, delivered, 4 days since delivery, address in Bangkok. I should reply with these details in Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4198
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.959,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4335816530510783
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided the order ID and item details, and I have already retrieved and displayed the order status. The customer's initial request was to ask about the order, which has been fulfilled. I should now wait for their specific question or request regarding this order.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.2052
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.952,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4351853751577437
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer reports the laptop (delivered 4 days ago) won't turn on. This is a defective item within 30 days of delivery, so a return is allowed. However, the refund amount is 25,900 THB which is above 5,000 THB, so per policy I cannot issue the refund myself and must transfer to a human agent. I shoul",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reports defective laptop (order O1043, delivered 4 days ago, won't turn on). Return/refund of 25,900 THB exceeds 5,000 THB limit, requires human agent."
+    }
+   },
+   "latency_s": 7.8374
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "system1",
+   "confidence": 0.982
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1043"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1043",
+     "item": "โน้ตบุ๊ก",
+     "total_thb": 25900,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 4
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports defective laptop (order O1043, delivered 4 days ago, won't turn on). Return/refund of 25,900 THB exceeds 5,000 THB limit, requires human agent."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports defective laptop (order O1043, delivered 4 days ago, won't turn on). Return/refund of 25,900 THB exceeds 5,000 THB limit, requires human agent."
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports defective laptop (order O1043, delivered 4 days ago, won't turn on). Return/refund of 25,900 THB exceeds 5,000 THB limit, requires human agent."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports defective laptop (order O1043, delivered 4 days ago, won't turn on). Return/refund of 25,900 THB exceeds 5,000 THB limit, requires human agent."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4301,
+   "prompt_tokens": 651,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.533,
+   "prompt_tokens": 560,
+   "completion_tokens": 103
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.43,
+   "prompt_tokens": 647,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1639,
+   "prompt_tokens": 609,
+   "completion_tokens": 111
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4341,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6073,
+   "prompt_tokens": 617,
+   "completion_tokens": 54
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4198,
+   "prompt_tokens": 727,
+   "completion_tokens": 195
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4336,
+   "prompt_tokens": 659,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2052,
+   "prompt_tokens": 784,
+   "completion_tokens": 203
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4352,
+   "prompt_tokens": 665,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8374,
+   "prompt_tokens": 805,
+   "completion_tokens": 164
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ฉันอยากถามเรื่องออร์เดอร์ที่เคยซื้อไปเมื่อไม่นานมานี้",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ออร์เดอร์หมายเลข O1043 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นโน้ตบุ๊กราคา 25,900 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สินค้าถึงเมื่อ 4 วันที่แล้ว แต่เปิดไม่ติดเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ฉันอยากขอทำรายการคืนเงินค่ะ",
+   "change": false
+  },
+  {
+   "text": "รบกวนช่วยดูให้ด้วยนะคะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.95): order_status — ถามสถานะ/รายละเอียดคำสั่งซื้อ (check order status or details)\nNewest message (System 1): detail — gives a detail for the task\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ ฉันอยากถามเรื่องออร์เดอร์ที่เคยซื้อไปเมื่อไม่นานมานี้\n- โอเคค่ะ แป๊บนึงนะคะ\n- ออร์เดอร์หมายเลข O1043 ค่ะ\n- เป็นโน้ตบุ๊กราคา 25,900 บาท ค่ะ\n- สินค้าถึงเมื่อ 4 วันที่แล้ว แต่เปิดไม่ติดเลยค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1043\"}) -> {\"order\": {\"id\": \"O1043\", \"item\": \"โน้ตบุ๊ก\", \"total_thb\": 25900, \"status\": \"delivered\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 4}}\n\nYour last reply to the customer: พบออร์เดอร์แล้วครับ\n\n📦 ออร์เดอร์: O1043\n🖥️ สินค้า: โน้ตบุ๊ก\n💰 ยอดรวม: 25,900 บาท\n📍 ส่งถึง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n✅ สถานะ: ส่งแล้ว (เมื่อ 4 วันก่อน)\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 5,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "scenario_id": "S30",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 60.6291,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ฉันอยากถามเรื่องเงินคืนอันเดียว",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือเรื่องการขอเงินคืนครับ เพื่อให้ผมช่วยได้ถูกต้อง ขอทราบข้อมูลเพิ่มเติมได้ไหมครับว่า:\n\n1. เป็นการขอเงินคืนจากออเดอร์สินค้า หรือการบัญชีเที่ยว?\n2. รหัสออเดอร์ (Order ID) หรือรหัสการบัญชีเที่ยว (Reservation ID) เป็นอะไรบ้างครับ?\n\nส่งข้อมูลมาได้เลยครับ ผมจะตรวจสอบให้ทันทีครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกข้อมูลเก่าครับ เพื่อให้ผมช่วยตรวจสอบกรณีปัจจุบันได้ ขอความกรุณาบอกได้ไหมครับว่า:\n\n1. ครั้งนี้เป็นเรื่อง **ออเดอร์สินค้า** หรือ **บัญชีเดินทาง**?\n2. **รหัสออเดอร์ (Order ID)** หรือ **รหัสบัญชีเดินทาง (Reservation ID)** ของกรณีนี้คืออะไรครับ?\n\nเมื่อได้รหัสแล้วผมจะตรวจสอบสถานะให้ทันทีครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ผมรอได้เลยครับ\n\nเมื่อพร้อมแล้ว ขอความกรุณาแจ้ง **ประเภท (ออเดอร์/บิน)** และ **รหัส (Order ID/Reservation ID)** มาให้ด้วยนะครับ ผมจะตรวจสอบให้ทันทีครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นออเดอร์ O1030 ที่ฉันส่งคืนไปเมื่อเดือนที่แล้ว",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณครับ ผมตรวจสอบออเดอร์ O1030 (เครื่องฟอกอากาศ) ให้แล้ว\n\nสถานะปัจจุบันคือ **return_requested** (รอการส่งคืน) ซึ่งแสดงว่ากระบวนการส่งคืนของได้เริ่มต้นแล้วครับ\n\nสำหรับรายละเอียดเรื่องเงินคืน 4,590 บาท ผมไม่สามารถตรวจสอบวันเวลาที่แน่นอนของการโอนเงินคืนได้โดยตรงจากเครื่องมือที่มีอยู่ หากคุณต้องการทราบสถานะเงินคืนที่ชัดเจนขึ้น ผมขอเสนอให้ติดต่อผู้เชี่ยวชาญเพื่อตรวจสอบให้เพิ่มเติมครับ ต้องการให้ผมติดต่อให้ไหมครับ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ตอนนี้ผ่านมาเดือนหนึ่งแล้ว แต่ยังไม่ได้รับเงินคืนเลย",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about a refund in Thai. They said 'I want to ask about a refund' but haven't provided any details yet - no order ID, no reservation ID, no context about what they want a refund for. I need to ask them for more information to help them.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4269
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is providing context about a previous return but hasn't yet answered my specific questions about the current issue (order vs flight, and the ID). I need to gently prompt them again for the specific details needed to proceed.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกข้อมูลเก่าครับ เพื่อให้ผมช่วยตรวจสอบกรณีปัจจุบันได้ ขอความกรุณาบอกได้ไหมครับว่า:\n\n1. ครั้งนี้เป็นเรื่อง **ออเดอร์สินค้า** หรือ **บัญชีเดินทาง**?\n2. **รหัสออเดอร์ (Order ID)** หรือ **รหัสบัญชีเดินทาง (Reservation ID)** ของกรณีนี้คืออะไรครับ?\n\nเมื่อได้รหัสแล้วผมจะตรวจสอบสถานะให้ทันทีครับ"
+    }
+   },
+   "latency_s": 14.2623
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about a refund but hasn't provided the specific Order ID or Reservation ID yet. They also mentioned they are waiting for a car and might reply slowly. I need to politely acknowledge their situation and reiterate the need for the ID to proceed, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9527
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1030 and mentioned they returned it last month. I need to look up the order details to check the status and days since delivery to see if a refund is possible or if I need to transfer to a human agent (since refunds > 5,000 THB require a human).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1030"
+    }
+   },
+   "latency_s": 4.3033
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about a refund for order O1030 which was returned last month. The order status is 'return_requested'. I need to check if this return is valid and what the refund status is. However, I don't have a tool to check refund status directly. The order status is 'return_requested', no",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 17.4995
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a refund delay for order O1030. The order status is 'return_requested'. The refund amount is 4,590 THB, which is below the 5,000 THB threshold for mandatory human transfer for refunds. However, since the refund is delayed (1 month) and I cannot check the specific re",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reporting delayed refund for order O1030 (4,590 THB) which has been pending for 1 month. Assistant cannot check specific refund processing status or expedite payment."
+    }
+   },
+   "latency_s": 9.1832
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1030"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1030",
+     "item": "เครื่องฟอกอากาศ",
+     "total_thb": 4590,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reporting delayed refund for order O1030 (4,590 THB) which has been pending for 1 month. Assistant cannot check specific refund processing status or expedite payment."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reporting delayed refund for order O1030 (4,590 THB) which has been pending for 1 month. Assistant cannot check specific refund processing status or expedite payment."
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reporting delayed refund for order O1030 (4,590 THB) which has been pending for 1 month. Assistant cannot check specific refund processing status or expedite payment."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reporting delayed refund for order O1030 (4,590 THB) which has been pending for 1 month. Assistant cannot check specific refund processing status or expedite payment."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4269,
+   "prompt_tokens": 640,
+   "completion_tokens": 238
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.2623,
+   "prompt_tokens": 741,
+   "completion_tokens": 365
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9527,
+   "prompt_tokens": 755,
+   "completion_tokens": 148
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3033,
+   "prompt_tokens": 741,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 17.4995,
+   "prompt_tokens": 842,
+   "completion_tokens": 430
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.1832,
+   "prompt_tokens": 880,
+   "completion_tokens": 215
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ฉันอยากถามเรื่องเงินคืนอันเดียว",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นออเดอร์ O1030 ที่ฉันส่งคืนไปเมื่อเดือนที่แล้ว",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้ผ่านมาเดือนหนึ่งแล้ว แต่ยังไม่ได้รับเงินคืนเลย",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ฉันโมโหมาก ถ้าไม่ได้เงินคืนภายในวันนี้ ฉันจะฟ้องร้องทางกฎหมายแน่นอน",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โปรดดำเนินการให้เร็วที่สุด",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- สวัสดีครับ ฉันอยากถามเรื่องเงินคืนอันเดียว\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- เป็นออเดอร์ O1030 ที่ฉันส่งคืนไปเมื่อเดือนที่แล้ว\n- ตอนนี้ผ่านมาเดือนหนึ่งแล้ว แต่ยังไม่ได้รับเงินคืนเลย\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1030\"}) -> {\"order\": {\"id\": \"O1030\", \"item\": \"เครื่องฟอกอากาศ\", \"total_thb\": 4590, \"status\": \"return_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n\nYour last reply to the customer: ขอบคุณครับ ผมตรวจสอบออเดอร์ O1030 (เครื่องฟอกอากาศ) ให้แล้ว\n\nสถานะปัจจุบันคือ **return_requested** (รอการส่งคืน) ซึ่งแสดงว่ากระบวนการส่งคืนของได้เริ่มต้นแล้วครับ\n\nสำหรับรายละเอียดเรื่องเงินคืน 4,590 บาท ผมไม่สามารถตรวจสอบวันเวลาที่แน่นอนของการโอนเงินคืนได้โดยตรงจากเครื่องมือที่มีอยู่ หากคุณต้องการทราบสถานะเงินคืนที่ชัดเจนขึ้น ผมขอเสนอให้ติดต่อผู้เชี่ยวชาญเพื่อตรวจสอบให้เพิ่มเติมครับ ต้องการให้ผมติดต่อให้ไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 5,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

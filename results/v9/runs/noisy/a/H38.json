@@ -1,0 +1,518 @@
+{
+ "scenario_id": "H38",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 91.4925,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ขอความรักุ่มเรื่องออร์เดอร์เดือนนี้เล็กน้อย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊 กรุณาแจ้งเลขอ้างอิงออร์เดอร์ (Order ID) ให้ด้วยได้ไหมค่ะ เพื่อให้ผู้ช่วยตรวจสอบข้อมูลให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่รีบเลยนะคะ เมื่อพร้อมแล้วแจ้ง Order ID มาได้เลยนะคะ ยินดีรอค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "คือรุ่งนี้ต้องการเปลี่ยนที่อยู่สำหรับออร์เดอร์ O3038 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออร์เดอร์ O3038 (พัดลมไอเย็น) สถานะยังไม่ได้ส่งของ สามารถเปลี่ยนที่อยู่ได้ค่ะ กรุณาแจ้งที่อยู่ใหม่ที่ต้องการเปลี่ยนให้ด้วยนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ไม่เป็นไรเลยนะคะ 😊 เมื่อพร้อมแล้ว กรุณาแจ้งที่อยู่ใหม่ที่ต้องการเปลี่ยนสำหรับออร์เดอร์ O3038 มาได้เลยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ที่อยู่ใหม่คือ 5 ถ.เพชรเกษม นครปฐม 73000 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "เปลี่ยนที่อยู่สำหรับออร์เดอร์ O3038 เรียบร้อยแล้วนะคะ\n\nที่อยู่ใหม่: 5 ถ.เพชรเกษม นครปฐม 73000\n\nมีอะไรให้ช่วยเพิ่มเติมไหมค่ะ? 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "รบกวนช่วยดำเนินการให้ด้วยนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ดำเนินการเปลี่ยนที่อยู่สำหรับออร์เดอร์ O3038 เรียบร้อยแล้วนะคะ\n\nที่อยู่ใหม่: 5 ถ.เพชรเกษม นครปฐม 73000\n\nมีอะไรให้ช่วยเพิ่มเติมไหมค่ะ? 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีเช่นกันค่ะ ทราบแล้วนะคะว่าครั้งก่อนการคืนของราบรื่นดี 😊\n\nส่วนออร์เดอร์ O3038 (พัดลมไอเย็น) สถานะยัง \"pending\" (ไม่ได้ส่งของ) ค่ะ ดังนั้นสามารถเปลี่ยนที่อยู่ได้เลย\n\nรบกวนแจ้งที่อยู่ใหม่ที่ต้องการเปลี่ยนให้ด้วยนะคะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีด้วยนะคะที่เรื่องนั้นจบลงแล้ว 😊\n\nกลับมาเรื่องออร์เดอร์ O3038 ค่ะ ดิฉันได้ตรวจสอบแล้ว พบว่าออร์เดอร์นี้มีสถานะ \"pending\" (ยังไม่ได้ส่งของ) ดังนั้นสามารถเปลี่ยนที่อยู่ได้เลยค่ะ\n\nรบกวนแจ้งที่อยู่ใหม่ที่ต้องการเปลี่ยนให้ดิฉันด้วยนะคะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่ใช่เรื่องใหญ่ค่ะ ยินดีให้ความรับใช้เสมอครับ 😊 หากมีอะไรให้ช่วยเพิ่มเติมไม่ก็แจ้งได้เลยนะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and asking for help with an order from this month. They said 'สวัสดีค่ะ ขอความรักุ่มเรื่องออร์เดอร์เดือนนี้เล็กน้อย' which translates to 'Hello, I'd like some help with an order from this month.' I need to ask for their order ID to look it up.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.9566
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait while they answer the door. I should politely acknowledge and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ไม่รีบเลยนะคะ เมื่อพร้อมแล้วแจ้ง Order ID มาได้เลยนะคะ ยินดีรอค่ะ 😊"
+    }
+   },
+   "latency_s": 6.0642
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to update the address for order O3038. I need to first check the order status to see if it's still pending (not yet shipped), as per policy. Let me look up the order details.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3038"
+    }
+   },
+   "latency_s": 3.4284
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change the delivery address for order O3038. The order status is 'pending', so update_address is allowed. I need to ask for the new address first.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4805
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a network issue. I should reassure them and ask them to provide the new address for order O3038, which we were discussing.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4659
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided the new address for order O3038. I already confirmed the order is pending, so I can update the address now.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3038",
+     "new_address": "5 ถ.เพชรเกษม นครปฐม 73000"
+    }
+   },
+   "latency_s": 3.1824
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address update was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0266
+  },
+  {
+   "turn": 5,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is asking me to proceed with the action. Looking back at the conversation, I already changed the address for order O3038 to \"  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  \r  "
+   },
+   "latency_s": 25.5566
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking me to proceed with the address change for order O3038 to the new address they provided (5 ถ.เพชรเกษม นครปฐม 73000). I need to call update_address tool.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3038",
+     "new_address": "5 ถ.เพชรเกษม นครปฐม 73000"
+    }
+   },
+   "latency_s": 4.0476
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address update for O3038 succeeded. I need to confirm to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8809
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience about a previous return. I should acknowledge this warmly and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.3017
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. They seem to be just sharing information or making conversation. I should acknowledge this and ask if there's anything else I can help with, or if they still want to proceed with the address change for order O3038.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.8512
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just saying thank you. I should reply politely and briefly, and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.2477
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3038"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3038",
+     "item": "พัดลมไอเย็น",
+     "total_thb": 2590,
+     "status": "pending",
+     "address": "5 ถ.เพชรเกษม นครปฐม 73000"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3038",
+    "new_address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3038",
+    "address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   },
+   "turn": 4
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3038",
+    "new_address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3038",
+    "address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3038",
+    "new_address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3038",
+    "address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   }
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3038",
+    "new_address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3038",
+    "address": "5 ถ.เพชรเกษม นครปฐม 73000"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.9566,
+   "prompt_tokens": 580,
+   "completion_tokens": 171
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0642,
+   "prompt_tokens": 645,
+   "completion_tokens": 132
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4284,
+   "prompt_tokens": 699,
+   "completion_tokens": 69
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4805,
+   "prompt_tokens": 799,
+   "completion_tokens": 125
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4659,
+   "prompt_tokens": 760,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1824,
+   "prompt_tokens": 826,
+   "completion_tokens": 71
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0266,
+   "prompt_tokens": 923,
+   "completion_tokens": 110
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.5566,
+   "prompt_tokens": 893,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0476,
+   "prompt_tokens": 933,
+   "completion_tokens": 98
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8809,
+   "prompt_tokens": 1004,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.3017,
+   "prompt_tokens": 970,
+   "completion_tokens": 176
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.8512,
+   "prompt_tokens": 1066,
+   "completion_tokens": 215
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2477,
+   "prompt_tokens": 1153,
+   "completion_tokens": 100
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "change_address",
+  "final_goal": "change_address",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3038"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ขอความรักุ่มเรื่องออร์เดอร์เดือนนี้เล็กน้อย",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คือรุ่งนี้ต้องการเปลี่ยนที่อยู่สำหรับออร์เดอร์ O3038 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ที่อยู่ใหม่คือ 5 ถ.เพชรเกษม นครปฐม 73000 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "รบกวนช่วยดำเนินการให้ด้วยนะคะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

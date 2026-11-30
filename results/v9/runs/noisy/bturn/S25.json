@@ -1,0 +1,782 @@
+{
+ "scenario_id": "S25",
+ "category": "complaint",
+ "lang": "en",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 105.0547,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "I received the wrong colour backpack, this is really annoying.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'm sorry to hear you received the wrong colour backpack — I understand how frustrating that is. I'd be happy to help you exchange it for the correct colour. Could you please provide your order number so I can look into it?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "It arrived just one day ago.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "Thank you for letting me know. To help you exchange the backpack for the correct color, could you please provide your order number?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "The order number is O1025.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "I'm sorry about the wrong color! I can help you exchange it. We currently have the backpack available in black and grey. Which color would you prefer?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "I'm sorry about the wrong color! I can help you exchange it. We currently have the backpack available in black and grey. Which color would you prefer?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "I ordered a black one but got a red one instead.",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "Please let me know which color you would like (black or grey) so I can process the exchange for you."
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "Sorry, one moment please, someone is at the door.",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "No problem at all, take your time. I'll be right here whenever you're ready to let me know which color you'd prefer."
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "My connection dropped for a second, sorry.",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "No worries at all! Take your time. I'll be here whenever you're ready to let me know which color you'd like to exchange it for."
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "I'm sorry, but I am a support agent for SiamShop (the online store) and I cannot assist with SiamAir flight changes. You would need to contact SiamAir directly for that.\n\nHowever, I am still here if you'd like to proceed with exchanging your red backpack for the black one you originally ordered. Just let me know!"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "In that case, can I exchange it for the black one please?",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "I have successfully processed your request to exchange the red backpack for the black one. Your order status is now 'exchange_requested'. You should receive a confirmation email shortly with the details of the new item. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "Yes, please go ahead.",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "You're all set! The exchange for the black backpack has been processed. You'll receive a confirmation email shortly. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "Thanks.",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "You're welcome! Have a great day! 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.937099187169224
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer received a wrong colour backpack and wants to exchange it. I need to find their order first to check the status and details. Let me ask for their order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0461
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6996773830614984
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange an item (wrong color backpack). They mentioned it arrived 1 day ago, which fits the 30-day window. I need the order number to proceed with the exchange. I already asked for it in the previous turn, but since the customer hasn't provided it yet in the 'Customer messages",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6056
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.9472877969965339
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order number O1025 and mentioned the item arrived 1 day ago. I need to verify the order status and details before proceeding with an exchange. I will use the find_order tool to get the order information.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1025"
+    }
+   },
+   "latency_s": 3.1668
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer received a red backpack but wanted a different color. The order is delivered, 1 day since delivery (within 30 days), so exchange is allowed. Available variants are black and grey. I need to ask which color they want.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.1461
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.738297947216779
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a past cancellation, which is not a current request. I have already asked for their preferred color for the exchange. I will wait for their response.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6412
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.9474479933269322
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet replied to my question about which color they prefer. I need to wait for their response before I can proceed with the exchange. I will send a polite follow-up or simply wait, but since the system requires an action, I will reiterate the question or wait. However, looking at ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 16.4733
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.7756372378207743
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is stepping away to answer the door. I should acknowledge this and let them know I will wait for their return, without pushing them to answer immediately.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "No problem at all, take your time. I'll be right here whenever you're ready to let me know which color you'd prefer."
+    }
+   },
+   "latency_s": 4.9149
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.7738883160054684
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is still dealing with a distraction (someone at the door) and just apologized for a connection drop. I should reassure them and wait for them to be ready to proceed with the exchange.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "No worries at all! Take your time. I'll be here whenever you're ready to let me know which color you'd like to exchange it for."
+    }
+   },
+   "latency_s": 5.2878
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.7004526490345597
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about SiamAir (airline) flight changes, which is a different service from SiamShop (the store where they ordered the backpack). I should clarify that I am a support agent for SiamShop and cannot assist with SiamAir flight changes, while also reminding them that I am still read",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6834
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.698150372132659
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange the red backpack for the black one. I have already retrieved the order details for O1025. The order status is 'delivered' and it has been 1 day since delivery, which is within the 30-day window. The 'black' variant is listed in 'available_variants', so it is in stock. ",
+    "tool": "exchange_order",
+    "args": {
+     "order_id": "O1025",
+     "new_variant": "black"
+    }
+   },
+   "latency_s": 5.2001
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The exchange for the black backpack was successful. I need to confirm this to the customer and provide the necessary details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.432
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "confirm",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6982473530806601
+  },
+  {
+   "turn": 9,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer confirmed the exchange request in the previous turn, and I have already successfully executed the `exchange_order` tool and informed the customer of the result. The current message is just a confirmation ('Yes, please go ahead'), which has already been handled. I should pol"
+   },
+   "latency_s": 24.2027
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The exchange has already been processed successfully in the previous turn. The customer's latest message 'Yes, please go ahead' was likely sent before seeing the confirmation or is a redundant confirmation. Since the action is complete, I should simply confirm the status again briefly and politely, ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0197
+  },
+  {
+   "turn": 10,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6957956049591303
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Thanks', which is a closing remark. The exchange has already been processed successfully. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.6193
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "exchange_item",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1025"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1025",
+     "item": "Backpack (red)",
+     "total_thb": 1750,
+     "status": "exchange_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 1,
+     "available_variants": [
+      "black",
+      "grey"
+     ],
+     "new_variant": "black"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "exchange_order",
+   "args": {
+    "order_id": "O1025",
+    "new_variant": "black"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1025",
+    "status": "exchange_requested",
+    "new_variant": "black"
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "exchange_order",
+   "args": {
+    "order_id": "O1025",
+    "new_variant": "black"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1025",
+    "status": "exchange_requested",
+    "new_variant": "black"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9371,
+   "prompt_tokens": 458,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0461,
+   "prompt_tokens": 561,
+   "completion_tokens": 104
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6997,
+   "prompt_tokens": 469,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6056,
+   "prompt_tokens": 626,
+   "completion_tokens": 143
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9473,
+   "prompt_tokens": 472,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1668,
+   "prompt_tokens": 617,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1461,
+   "prompt_tokens": 738,
+   "completion_tokens": 104
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7383,
+   "prompt_tokens": 476,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6412,
+   "prompt_tokens": 735,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9474,
+   "prompt_tokens": 474,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.4733,
+   "prompt_tokens": 744,
+   "completion_tokens": 418
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7756,
+   "prompt_tokens": 474,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9149,
+   "prompt_tokens": 752,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7739,
+   "prompt_tokens": 471,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2878,
+   "prompt_tokens": 768,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7005,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6834,
+   "prompt_tokens": 789,
+   "completion_tokens": 173
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6982,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2001,
+   "prompt_tokens": 841,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.432,
+   "prompt_tokens": 920,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6982,
+   "prompt_tokens": 468,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.2027,
+   "prompt_tokens": 884,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0197,
+   "prompt_tokens": 924,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6958,
+   "prompt_tokens": 464,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6193,
+   "prompt_tokens": 870,
+   "completion_tokens": 62
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "exchange_item",
+  "goal_change": {
+   "to_goal": "exchange_item",
+   "trigger": "After the agent responds to your complaint, ask to exchange it for the black one."
+  },
+  "expected_actions": [
+   {
+    "tool": "exchange_order",
+    "args": {
+     "order_id": "O1025",
+     "new_variant": "black"
+    }
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "I received the wrong colour backpack, this is really annoying.",
+   "change": false
+  },
+  {
+   "text": "It arrived just one day ago.",
+   "change": false
+  },
+  {
+   "text": "The order number is O1025.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I ordered a black one but got a red one instead.",
+   "change": false
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "In that case, can I exchange it for the black one please?",
+   "change": true
+  },
+  {
+   "text": "Yes, please go ahead.",
+   "change": false
+  },
+  {
+   "text": "Thanks.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): exchange_item — เปลี่ยนสินค้า เช่น เปลี่ยนไซซ์/สี (exchange an item for another variant)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- I received the wrong colour backpack, this is really annoying.\n- It arrived just one day ago.\n- The order number is O1025.\n- Last year I cancelled an order with you once, it went fine.\n- I ordered a black one but got a red one instead.\n- Sorry, one moment please, someone is at the door.\n- My connection dropped for a second, sorry.\n- A friend told me changing a flight with this airline was really easy.\n- In that case, can I exchange it for the black one please?\n- Yes, please go ahead.\n- Thanks.\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1025\"}) -> {\"order\": {\"id\": \"O1025\", \"item\": \"Backpack (red)\", \"total_thb\": 1750, \"status\": \"exchange_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 1, \"available_variants\": [\"black\", \"grey\"], \"new_variant\": \"black\"}}\n- exchange_order({\"order_id\": \"O1025\", \"new_variant\": \"black\"}) -> {\"ok\": true, \"order_id\": \"O1025\", \"status\": \"exchange_requested\", \"new_variant\": \"black\"}\n\nYour last reply to the customer: You're all set! The exchange for the black backpack has been processed. You'll receive a confirmation email shortly. Is there anything else I can help you with?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 11,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

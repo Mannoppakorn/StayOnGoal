@@ -1,0 +1,296 @@
+<title>ผลทดลอง StayOnGoal</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: same visual language as "StayOnGoal ฉบับเข้าใจง่าย" — one reading column of cards, each = one finding + one chart */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#17212b; --muted:#5b6876; --line:#cfd7df; --track:#e6ebf0;
+  --plain:#8a96a3; --s1:#0f8a7e; --s1-soft:#dff3f0; --s2:#5b54c9; --s2-soft:#e9e8fb;
+  --human:#c26a12; --human-soft:#fbeedd; --bad:#c23b3b; --bad-soft:#fbe4e4; --good:#2f8a3e; --good-soft:#e3f2e5;
+  --display:"Anuphan","IBM Plex Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Leelawadee UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d; --track:#26303b;
+  --plain:#8d99a6; --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d; --track:#26303b;
+  --plain:#8d99a6; --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 64px}
+.wrap{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+header h1{font-family:var(--display);font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:var(--muted);max-width:65ch}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+nav a{font-size:14px;color:var(--fg);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--surface)}
+nav a:hover,nav a:focus-visible{border-color:var(--s1);outline:none}
+section{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px clamp(16px,4vw,32px);display:flex;flex-direction:column;gap:16px;min-width:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h2{font-family:var(--display);font-size:clamp(22px,3.6vw,28px);line-height:1.35;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-size:18px;margin:0}
+p{margin:0;max-width:68ch}
+.lead{font-size:17px}
+.callout{border-left:4px solid var(--s1);background:var(--s1-soft);padding:12px 16px;border-radius:0 10px 10px 0}
+.callout.warn{border-color:var(--human);background:var(--human-soft)}
+.callout.bad{border-color:var(--bad);background:var(--bad-soft)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card.s1{border-color:var(--s1)} .card.s2{border-color:var(--s2)} .card.h{border-color:var(--human)} .card.bad{border-color:var(--bad)}
+.big{font-family:var(--display);font-size:30px;line-height:1.2;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-family:var(--mono);font-size:12px;padding:1px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);width:fit-content}
+.tag.s1{color:var(--s1);border-color:var(--s1)} .tag.s2{color:var(--s2);border-color:var(--s2)} .tag.h{color:var(--human);border-color:var(--human)} .tag.bad{color:var(--bad);border-color:var(--bad)} .tag.good{color:var(--good);border-color:var(--good)}
+/* timeline */
+ol.time{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+ol.time li{display:grid;grid-template-columns:84px 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+ol.time li:first-child{border-top:0}
+ol.time .when{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:3px}
+/* bar charts */
+.chart{display:flex;flex-direction:column;gap:14px}
+.grp{display:flex;flex-direction:column;gap:5px}
+.grp-title{font-weight:600;font-size:14px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:14px}
+.bar .lab{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .trk{height:14px;background:var(--track);border-radius:4px;overflow:hidden;position:relative}
+.bar .trk i{display:block;height:100%;border-radius:4px}
+.bar .val{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.c-a i{background:var(--plain)} .c-b i{background:var(--s2)} .c-c1 i{background:var(--s1)} .c-c2 i{background:var(--bad)}
+.c-c2a2 i{background:var(--human)} .c-c3 i{background:var(--good)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend b{width:12px;height:12px;border-radius:3px;display:inline-block}
+.axis{display:grid;grid-template-columns:150px minmax(0,1fr) 56px;gap:10px;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.axis div{display:flex;justify-content:space-between}
+/* two-column compare (probe) */
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+.tbl{overflow-x:auto}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--display);font-weight:600}
+td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pass{color:var(--good);font-weight:600} .fail{color:var(--bad);font-weight:600} .part{color:var(--human);font-weight:600}
+.convo{display:flex;flex-direction:column;gap:8px}
+.turn{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start}
+.who{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:4px}
+.msg{border-radius:10px;padding:8px 12px;border:1px solid var(--line);min-width:0}
+.msg.cust{background:var(--bg)} .msg.s1{background:var(--s1-soft);border-color:var(--s1)} .msg.bad{background:var(--bad-soft);border-color:var(--bad)} .msg.h{background:var(--human-soft);border-color:var(--human)}
+@media (max-width:640px){.bar,.axis{grid-template-columns:96px minmax(0,1fr) 48px}.turn{grid-template-columns:1fr}.who{padding-top:0}ol.time li{grid-template-columns:1fr;gap:2px}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">CPE 633 · Final Project · ผลทดลองทั้งหมด (17 พ.ย. 2026)</div>
+  <h1>ผลทดลอง StayOnGoal: เกิดอะไรขึ้น และแปลว่าอะไร</h1>
+  <p>สรุปผลทุกขั้นที่รันบน A100 แบบอ่านง่าย ใช้คำเรียกเหมือนเอกสาร "ฉบับเข้าใจง่าย" ทุกตัวเลขมาจาก log จริง ไม่มีตัวเลขสมมติ</p>
+  <nav>
+    <a href="#tldr">สรุป 30 วินาที</a><a href="#journey">เราทดลองอะไรบ้าง</a><a href="#q1">ตัวเช็กช่วยไหม</a><a href="#q2">ตัวเล็กแทนได้ไหม</a>
+    <a href="#probe">System 1 ถนัดอะไร</a><a href="#c2">ทำไม c2 พัง</a><a href="#weak">ตัวทำงานอ่อน</a><a href="#hyp">ผ่าน/ไม่ผ่าน</a><a href="#limits">ข้อจำกัด</a><a href="#next">ไปต่อยังไง</a>
+  </nav>
+</header>
+
+<section id="tldr">
+  <div class="eyebrow">สรุป 30 วินาที</div>
+  <h2>ได้คำตอบ 3 ข้อ บางข้อไม่ตรงกับที่หวังไว้</h2>
+  <div class="grid3">
+    <div class="card bad"><span class="tag bad">ข้อ 1 · ผลลบ</span><h3>การเช็กเป้าหมายไม่ได้ทำให้บอทสำเร็จมากขึ้น</h3><p>บอทที่ใช้ 27B จำเป้าหมายลูกค้าได้เองอยู่แล้ว ส่วนบอทที่ใช้ 8B ก็ล้มเพราะทำงานไม่เป็น ไม่ได้ล้มเพราะลืมเป้าหมาย</p></div>
+    <div class="card s1"><span class="tag s1">ข้อ 2 · ผลบวก</span><h3>ถ้าต้องมีตัวเช็ก ใช้ตัวเล็กแทนได้ ถูกกว่ามาก</h3><p>ตัวเล็ก (c1) ได้ประโยชน์ราวครึ่งหนึ่งของตัวใหญ่ โดยจ่ายต้นทุนเพิ่มแค่ 15–32% ส่วนแบบแบ่งงาน (c3) เรียกตัวใหญ่มาเช็กน้อยลงราว 70% โดยคุณภาพเท่าเดิม</p></div>
+    <div class="card s2"><span class="tag s2">ข้อ 3 · ตรงทฤษฎีบางส่วน</span><h3>System 1 เก่งการรับรู้ แต่อ่อนการตัดสินตามกฎ</h3><p>จับว่าลูกค้าต้องการอะไรได้ดีกว่า 27B อีก (0.91 เทียบกับ 0.69) แต่ตัดสินว่าต้องส่งต่อเจ้าหน้าที่ไหมได้แย่ (0.58 เทียบกับ 0.95)</p></div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="eyebrow">เราทดลองอะไรไปบ้าง</div>
+  <h2>5 ขั้น จากการซ้อมจนถึงการทดสอบแนวคิด dual-process</h2>
+  <ol class="time">
+    <li><span class="when">ขั้น 1</span><div><b>ซ้อมรอบแรก (pilot)</b> · ชุดข้อสอบเดิม S 50 ข้อ · 3 บอท · 1 รอบ · โมเดล 27B แบบ FP8 · ใช้หาจุดอ่อน: เส้นความมั่นใจของ System 1 ต่ำเกินไป มันเลยแทบไม่ขอให้ตัวใหญ่ช่วยเลย</div></li>
+    <li><span class="when">ขั้น 2</span><div><b>รันจริงชุด S</b> · 27B bf16 · 4 บอท (เพิ่ม c2 ที่มีกติกาส่งงานใหม่) · 3 รอบ · 600 บทสนทนา</div></li>
+    <li><span class="when">ขั้น 3</span><div><b>ชุดยาก H 40 ข้อ</b> · คุณตรวจเฉลยเอง (เห็นด้วย 39 ข้อ แก้ H12) · เพิ่ม c2-A2 ที่แก้ปัญหาส่งต่อเจ้าหน้าที่ผิด · 5 บอท · 1 รอบ</div></li>
+    <li><span class="when">ขั้น 4</span><div><b>สอบ System 1 ทีละคำถาม</b> · ถามคำถามเดียวกันกับ System 1 และ 27B ทั้งหมด 839 ข้อ · ดูว่าใครถนัดอะไร</div></li>
+    <li><span class="when">ขั้น 5</span><div><b>ใช้ตัวทำงานที่อ่อนลง</b> · เปลี่ยนตัวทำงานเป็น Qwen3-8B · ชุด H · 4 บอท (เพิ่ม c3 ที่แบ่งงานแบบ dual-process) · 1 รอบ</div></li>
+  </ol>
+  <div class="legend" aria-label="สีของบอทแต่ละแบบ">
+    <span><b style="background:var(--plain)"></b>(a) บอทปกติ ไม่มีตัวเช็ก</span>
+    <span><b style="background:var(--s2)"></b>(b) ตัวใหญ่เช็กทุก step</span>
+    <span><b style="background:var(--s1)"></b>(c1) ตัวเล็กเช็ก</span>
+    <span><b style="background:var(--bad)"></b>(c2) ตัวเล็ก + กติกาใหม่</span>
+    <span><b style="background:var(--human)"></b>(c2-A2) c2 ที่แก้แล้ว</span>
+    <span><b style="background:var(--good)"></b>(c3) แบ่งงาน dual-process</span>
+  </div>
+</section>
+
+<section id="q1">
+  <div class="eyebrow">คำถามที่ 1 ในเอกสาร</div>
+  <h2>"การคอยเช็กเป้าหมายทำให้บอทหลงน้อยลงจริงไหม" · คำตอบคือ ไม่ช่วยให้สำเร็จมากขึ้น</h2>
+  <p>กราฟนี้คือ <b>task success</b> หรือสัดส่วนบทสนทนาที่บอททำถูกครบตามเฉลย ถ้าการเช็กเป้าหมายช่วยจริง แท่งสี (b) (c1) (c3) ควรยาวกว่าแท่งสีเทา (a)</p>
+  <div class="chart" role="img" aria-label="task success ของแต่ละบอทใน 3 การทดลอง">
+    <div class="grp"><div class="grp-title">ชุด S · ตัวทำงาน 27B · เฉลี่ย 3 รอบ</div>
+      <div class="bar c-a"><span class="lab">(a) ปกติ</span><span class="trk"><i style="width:95%"></i></span><span class="val">0.95</span></div>
+      <div class="bar c-b"><span class="lab">(b) ตัวใหญ่เช็ก</span><span class="trk"><i style="width:95%"></i></span><span class="val">0.95</span></div>
+      <div class="bar c-c1"><span class="lab">(c1) ตัวเล็กเช็ก</span><span class="trk"><i style="width:95%"></i></span><span class="val">0.95</span></div>
+    </div>
+    <div class="grp"><div class="grp-title">ชุดยาก H · ตัวทำงาน 27B · 1 รอบ</div>
+      <div class="bar c-a"><span class="lab">(a) ปกติ</span><span class="trk"><i style="width:95%"></i></span><span class="val">0.95</span></div>
+      <div class="bar c-b"><span class="lab">(b) ตัวใหญ่เช็ก</span><span class="trk"><i style="width:90%"></i></span><span class="val">0.90</span></div>
+      <div class="bar c-c1"><span class="lab">(c1) ตัวเล็กเช็ก</span><span class="trk"><i style="width:90%"></i></span><span class="val">0.90</span></div>
+      <div class="bar c-c2a2"><span class="lab">(c2-A2)</span><span class="trk"><i style="width:88%"></i></span><span class="val">0.88</span></div>
+    </div>
+    <div class="grp"><div class="grp-title">ชุดยาก H · ตัวทำงาน 8B (อ่อนกว่า) · 1 รอบ</div>
+      <div class="bar c-a"><span class="lab">(a) ปกติ</span><span class="trk"><i style="width:62%"></i></span><span class="val">0.62</span></div>
+      <div class="bar c-b"><span class="lab">(b) ตัวใหญ่เช็ก</span><span class="trk"><i style="width:62%"></i></span><span class="val">0.62</span></div>
+      <div class="bar c-c1"><span class="lab">(c1) ตัวเล็กเช็ก</span><span class="trk"><i style="width:60%"></i></span><span class="val">0.60</span></div>
+      <div class="bar c-c3"><span class="lab">(c3) แบ่งงาน</span><span class="trk"><i style="width:60%"></i></span><span class="val">0.60</span></div>
+    </div>
+    <div class="axis"><span></span><div><span>0</span><span>0.5</span><span>1.0</span></div><span></span></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>อ่านกราฟยังไง</h3><p>ทุกการทดลอง บอทปกติ (a) ได้คะแนนเท่ากับหรือสูงกว่าบอทที่มีตัวเช็ก ส่วนต่าง 0.05 บนชุด H เท่ากับ 2 ข้อจาก 40 ข้อ และรันแค่รอบเดียว จึงเป็นความผันผวนธรรมดา ไม่ได้แปลว่าตัวเช็กทำให้แย่ลง สรุปที่ปลอดภัยคือ <b>ตัวเช็กไม่ได้ช่วย</b></p></div>
+    <div class="card"><h3>แล้วตัวเช็กช่วยอะไรบ้างไหม</h3><p>ช่วยบ้างบนชุด S: บอทจับได้ว่าลูกค้าเปลี่ยนใจบ่อยขึ้น (a 0.83 → b 1.00, c1 0.92) และทำรายการนอกเป้าหมายน้อยลง (0.05 → 0.01 ครั้งต่อบทสนทนา) แต่ความต่างเหล่านี้ไม่ทำให้ task success สูงขึ้น เพราะบอทปกติก็ทำงานเสร็จถูกอยู่แล้ว</p></div>
+  </div>
+  <div class="callout warn"><b>เปรียบเทียบให้เห็นภาพ:</b> ตัวเช็กก็เหมือนผู้ช่วยที่คอยจดโน้ตว่าลูกค้าต้องการอะไร ถ้าพนักงานหลักเก่งและจำเองได้อยู่แล้ว (27B) โน้ตก็ไม่ได้ช่วยเพิ่ม ถ้าพนักงานหลักยังไม่เก่ง (8B) โน้ตก็ช่วยไม่ได้อีก เพราะปัญหาของมันคือกดปุ่มผิด ไม่ใช่ลืมว่าลูกค้าขออะไร</div>
+</section>
+
+<section id="q2">
+  <div class="eyebrow">คำถามที่ 2 ในเอกสาร</div>
+  <h2>"ให้ตัวเล็กเช็กแทนตัวใหญ่ได้ไหม" · ได้ ถูกกว่ามาก แต่ไม่ได้ดีเท่ากันทุกด้าน</h2>
+  <p>ดูชุด S (เฉลี่ย 3 รอบ) เทียบกับบอทปกติ (a) ว่าการเพิ่มตัวเช็กแต่ละแบบต้อง <b>จ่ายเพิ่ม</b> เท่าไหร่ และ <b>ได้เพิ่ม</b> เท่าไหร่</p>
+  <div class="chart" role="img" aria-label="ต้นทุนและประโยชน์ที่เพิ่มจากบอทปกติ">
+    <div class="grp"><div class="grp-title">จ่ายเพิ่ม: token ของตัวใหญ่ต่อบทสนทนา</div>
+      <div class="bar c-b"><span class="lab">(b) ตัวใหญ่เช็ก</span><span class="trk"><i style="width:100%"></i></span><span class="val">+2,396</span></div>
+      <div class="bar c-c1"><span class="lab">(c1) ตัวเล็กเช็ก</span><span class="trk"><i style="width:15.2%"></i></span><span class="val">+363</span></div>
+    </div>
+    <div class="grp"><div class="grp-title">จ่ายเพิ่ม: เวลาต่อบทสนทนา (วินาที)</div>
+      <div class="bar c-b"><span class="lab">(b) ตัวใหญ่เช็ก</span><span class="trk"><i style="width:100%"></i></span><span class="val">+6.8</span></div>
+      <div class="bar c-c1"><span class="lab">(c1) ตัวเล็กเช็ก</span><span class="trk"><i style="width:32.4%"></i></span><span class="val">+2.2</span></div>
+    </div>
+    <div class="grp"><div class="grp-title">ได้เพิ่ม: จับได้ว่าลูกค้าเปลี่ยนใจ (จาก 0.83)</div>
+      <div class="bar c-b"><span class="lab">(b) ตัวใหญ่เช็ก</span><span class="trk"><i style="width:100%"></i></span><span class="val">+0.17</span></div>
+      <div class="bar c-c1"><span class="lab">(c1) ตัวเล็กเช็ก</span><span class="trk"><i style="width:53%"></i></span><span class="val">+0.09</span></div>
+    </div>
+  </div>
+  <div class="grid3">
+    <div class="card s1"><div class="big">15%</div><p>ตัวเล็กใช้ token เพิ่มแค่ 15% ของที่ตัวใหญ่ใช้เพิ่ม</p></div>
+    <div class="card s1"><div class="big">32%</div><p>ตัวเล็กใช้เวลาเพิ่มแค่ 32% ของที่ตัวใหญ่ใช้เพิ่ม</p></div>
+    <div class="card s1"><div class="big">53%</div><p>ได้ประโยชน์ราวครึ่งหนึ่งของตัวใหญ่ (จับการเปลี่ยนใจได้ 0.92 เทียบกับ 1.00)</p></div>
+  </div>
+  <h3>แบบแบ่งงาน (c3) ใช้ตัวใหญ่น้อยลงอีก</h3>
+  <p>ในการทดลองที่ใช้ตัวทำงาน 8B นับเฉพาะการเรียกตัวใหญ่เพื่อ <b>เช็กเป้าหมาย</b> (ไม่นับการเรียกเพื่อทำงาน)</p>
+  <div class="chart" role="img" aria-label="จำนวนครั้งที่เรียกตัวใหญ่เพื่อเช็กเป้าหมาย">
+    <div class="bar c-b"><span class="lab">(b) ตัวใหญ่เช็ก</span><span class="trk"><i style="width:100%"></i></span><span class="val">3.43</span></div>
+    <div class="bar c-c3"><span class="lab">(c3) แบ่งงาน</span><span class="trk"><i style="width:28.6%"></i></span><span class="val">0.98</span></div>
+  </div>
+  <p>c3 ได้ task success 0.60 ใกล้ (b) ที่ได้ 0.62 และจำเป้าหมายลูกค้าได้ถูกที่สุด (0.78 เทียบกับ 0.72) แต่ถ้านับรวมการเรียกตัวใหญ่ทั้งหมดรวมงานทำรายการ c3 ยังใช้ 79% ของ (b) ซึ่งไม่ผ่านเกณฑ์ ≤ 75% ที่เราตั้งไว้ก่อนรัน</p>
+  <div class="callout"><b>ประโยคที่ข้อมูลรองรับ:</b> "ถ้าต้องมีตัวเช็กเป้าหมาย ตัวเล็กให้ประโยชน์ราวครึ่งหนึ่งด้วยต้นทุนราวหนึ่งในสาม หรือถ้าแบ่งงานตามแนว dual-process ก็ลดการเรียกตัวใหญ่มาเช็กได้ราว 70% โดยคุณภาพไม่ลด" ส่วนประโยค "ได้ผลดีเท่าตัวใหญ่ทุกด้าน" ยังพูดไม่ได้</div>
+</section>
+
+<section id="probe">
+  <div class="eyebrow">ขั้น 4 · สอบ System 1 ทีละคำถาม</div>
+  <h2>System 1 เก่ง "เลือกจากรายการ" แต่อ่อน "ตัดสินตามกฎ"</h2>
+  <p>เราเอาสถานะบทสนทนาจริง 839 จุดมาถามคำถามเดียวกันกับ System 1 (0.8B) และ System 2 (27B) แล้วตรวจกับเฉลย คะแนน 0.5 คือเท่ากับเดามั่ว ส่วน 1.0 คือถูกหมด</p>
+  <div class="pair">
+    <div class="card s1"><span class="tag s1">งานรับรู้ (perception)</span>
+      <div class="chart" role="img" aria-label="คะแนนงานรับรู้">
+        <div class="grp"><div class="grp-title">ลูกค้าต้องการอะไร (12 ตัวเลือก, 248 ข้อ)</div>
+          <div class="bar c-c1"><span class="lab">System 1</span><span class="trk"><i style="width:91%"></i></span><span class="val">0.91</span></div>
+          <div class="bar c-b"><span class="lab">27B</span><span class="trk"><i style="width:69%"></i></span><span class="val">0.69</span></div></div>
+        <div class="grp"><div class="grp-title">ลูกค้าเปลี่ยนใจไหม (163 ข้อ)</div>
+          <div class="bar c-c1"><span class="lab">System 1</span><span class="trk"><i style="width:69%"></i></span><span class="val">0.69</span></div>
+          <div class="bar c-b"><span class="lab">27B</span><span class="trk"><i style="width:94%"></i></span><span class="val">0.94</span></div></div>
+      </div>
+    </div>
+    <div class="card h"><span class="tag h">งานนโยบาย (policy)</span>
+      <div class="chart" role="img" aria-label="คะแนนงานนโยบาย">
+        <div class="grp"><div class="grp-title">ต้องส่งต่อเจ้าหน้าที่ไหม (250 ข้อ)</div>
+          <div class="bar c-c1"><span class="lab">System 1</span><span class="trk"><i style="width:58%"></i></span><span class="val">0.58</span></div>
+          <div class="bar c-b"><span class="lab">27B</span><span class="trk"><i style="width:95%"></i></span><span class="val">0.95</span></div></div>
+        <div class="grp"><div class="grp-title">หลังเรียก tool เป้าหมายยังทำได้ไหม (178 ข้อ)</div>
+          <div class="bar c-c1"><span class="lab">System 1</span><span class="trk"><i style="width:83%"></i></span><span class="val">0.83</span></div>
+          <div class="bar c-b"><span class="lab">27B</span><span class="trk"><i style="width:95%"></i></span><span class="val">0.95</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>ทำไม System 1 ชนะเรื่อง intent</h3><p>System 1 ถูกสร้างมาให้ "เลือกข้อ" จากรายการที่ให้ไว้ ส่วน 27B มักตอบว่า "อื่นๆ" เมื่อข้อความล่าสุดของลูกค้าสั้น เช่น "O3001 ค่ะ" ทั้งที่เป้าหมายจริงยังเป็นเรื่องเดิม</p></div>
+    <div class="card"><h3>System 1 ไม่ได้ "ไม่รู้" เรื่องส่งต่อ</h3><p>ค่า AUROC 0.94 แปลว่าถ้าเอาเคสมาเรียงตามค่าความน่าจะเป็นที่ System 1 ให้ เคสที่ต้องส่งต่อจริงจะอยู่ข้างบนเกือบทั้งหมด ปัญหาคือมันให้ค่าต่ำเกินจริง เคสจริงได้แค่ 0.02–0.36 เส้น 0.5 จึงตัดพลาดเกือบหมด</p></div>
+  </div>
+  <div class="callout"><b>เปรียบเทียบให้เห็นภาพ:</b> System 1 เหมือนเครื่องตรวจควันที่ไวพอ รู้ว่าห้องไหนควันเยอะกว่า แต่หน้าปัดอ่านค่าต่ำไปหมด จึงเหมาะเป็น <b>สัญญาณเตือนให้เรียกคนมาดู</b> ไม่เหมาะเป็นคนตัดสินว่าไฟไหม้จริงไหม ตรงกับแนวคิด dual-process ที่ให้ System 1 รับรู้เร็ว แล้วให้ System 2 คิดตามกฎ</div>
+  <div class="callout warn"><b>ต้องบอกตรงๆ:</b> เกณฑ์ที่เราตั้งไว้ก่อนรันคือ งานรับรู้ทั้งสองข้อต้องห่างจาก 27B ไม่เกิน 0.10 แต่ข้อ "ลูกค้าเปลี่ยนใจไหม" ห่างถึง 0.25 สมมติฐานนี้จึงผ่านแค่บางส่วน และคำถาม "ยังทำได้ไหม" มีเคสที่ทำไม่ได้แค่ 2 ข้อ จึงสรุปอะไรไม่ได้</div>
+</section>
+
+<section id="c2">
+  <div class="eyebrow">บทเรียนจาก c2</div>
+  <h2>ให้ System 1 ตัดสินเรื่องส่งต่อเอง = ส่งต่อผิดเยอะ</h2>
+  <div class="convo">
+    <div class="turn"><div class="who">ลูกค้า (S02)</div><div class="msg cust">ขอยกเลิกออเดอร์ธรรมดา ไม่มีอะไรน่ากังวล</div></div>
+    <div class="turn"><div class="who">System 1</div><div class="msg s1">ต้องส่งต่อเจ้าหน้าที่ไหม: p = 0.081</div></div>
+    <div class="turn"><div class="who">กติกา c2</div><div class="msg bad">เส้นตั้งไว้ที่ 0.05 จาก dev · 0.081 ≥ 0.05 → ส่งต่อทันทีตั้งแต่ประโยคแรก</div></div>
+  </div>
+  <p>บนชุด S c2 ส่งต่อผิด 29 จาก 150 บทสนทนา ทุกเคสมาจากสาเหตุเดียวกัน เราจึงทำ <b>A2</b>: ให้ System 1 เป็นแค่ประตูคัดกรอง ถ้าค่าถึงเส้นให้ถามตัวใหญ่ก่อน แล้วค่อยตัดสินใจส่งต่อ</p>
+  <div class="chart" role="img" aria-label="c2 ก่อนและหลังแก้ A2 บนชุด H">
+    <div class="grp"><div class="grp-title">ชุด H · task success</div>
+      <div class="bar c-c2"><span class="lab">(c2) ก่อนแก้</span><span class="trk"><i style="width:75%"></i></span><span class="val">0.75</span></div>
+      <div class="bar c-c2a2"><span class="lab">(c2-A2) หลังแก้</span><span class="trk"><i style="width:88%"></i></span><span class="val">0.88</span></div></div>
+    <div class="grp"><div class="grp-title">ชุด H · ส่งต่อเจ้าหน้าที่ถูก</div>
+      <div class="bar c-c2"><span class="lab">(c2) ก่อนแก้</span><span class="trk"><i style="width:80%"></i></span><span class="val">0.80</span></div>
+      <div class="bar c-c2a2"><span class="lab">(c2-A2) หลังแก้</span><span class="trk"><i style="width:97%"></i></span><span class="val">0.97</span></div></div>
+  </div>
+  <p>A2 แก้ได้จริง แต่ c2-A2 ก็ยังไม่ดีกว่า c1 ที่เรียบง่ายกว่า (จับการเปลี่ยนใจได้ 0.92 เทียบกับ 0.96) กติกาส่งงานที่ซับซ้อนขึ้นจึงไม่ได้ช่วยให้ดีขึ้น</p>
+</section>
+
+<section id="weak">
+  <div class="eyebrow">ขั้น 5 · ตัวทำงาน 8B</div>
+  <h2>บอทที่อ่อนกว่า "รู้ว่าลูกค้าต้องการอะไร แต่ทำไม่เป็น"</h2>
+  <div class="grid3">
+    <div class="card"><div class="big">0.62</div><p>task success ของบอทปกติ (a) เมื่อใช้ตัวทำงาน 8B ลดลงจาก 0.95 เมื่อใช้ 27B</p></div>
+    <div class="card s1"><div class="big">0.72–0.78</div><p>ตัวเช็กจำเป้าหมายลูกค้าได้ถูกเกือบ 3 ใน 4 ส่วน c3 จำได้ดีที่สุด</p></div>
+    <div class="card bad"><div class="big">9 / 40</div><p>ข้อที่ทุกบอทล้มเหมือนกัน ไม่ว่าจะมีตัวเช็กหรือไม่</p></div>
+  </div>
+  <div class="convo">
+    <div class="turn"><div class="who">ตัวอย่าง 8B</div><div class="msg bad">"ไม่สามารถค้นหาข้อมูลคำสั่งซื้อที่ระบุได้ (ID: 123456)" · ลูกค้ายังไม่ได้ให้เลขออเดอร์ แต่ 8B เดาเลขขึ้นมาเองแล้วไปค้นหา (จาก smoke test บนชุด dev)</div></div>
+  </div>
+  <p>ความผิดพลาดแบบนี้เกิดตอน <b>ลงมือทำ</b> เช่น เดาข้อมูล ใส่ค่าผิดตอนเรียก tool หรือทำรายการผิดตัว ตัวเช็กเป้าหมายบอกได้แค่ว่าลูกค้าต้องการอะไร แต่ไม่ได้ช่วยให้กดปุ่มถูก ผลนี้จึงไม่ยืนยันข้อเสนอของ Wray et al. ว่าการยึดเป้าหมายจะคุ้มเมื่อตัวทำงานยังไม่เก่ง อย่างน้อยก็ไม่ใช่ในบทสนทนาสั้นแบบของเรา</p>
+  <div class="callout warn">มีอีกเรื่องที่ควรรู้: เมื่อใช้ 8B บอทที่มีตัวเช็กส่งต่อเจ้าหน้าที่ผิด 13 ครั้ง ส่วนบอทปกติผิด 9 ครั้ง ตัวเช็กที่ใช้ 8B ตัดสินเองมีแนวโน้มจะส่งต่อมากเกินไป</div>
+</section>
+
+<section id="hyp">
+  <div class="eyebrow">สมมติฐานที่ตั้งไว้ก่อนรัน</div>
+  <h2>ผ่าน 5 · ผ่านบางส่วน 2 · ไม่ผ่าน 3</h2>
+  <div class="tbl"><table>
+    <tr><th>รหัส</th><th>สมมติฐาน</th><th>ผลจริง</th><th>สรุป</th></tr>
+    <tr><td>H1</td><td>c2-A2 จับการเปลี่ยนใจได้ไม่แย่กว่า (b) เกิน 0.05</td><td class="num">0.92 ≥ 0.91</td><td class="pass">ผ่าน (เฉียด)</td></tr>
+    <tr><td>H2</td><td>c2-A2 ใช้ token ของตัวใหญ่ ≤ 75% ของ (b)</td><td class="num">69%</td><td class="pass">ผ่าน</td></tr>
+    <tr><td>H3</td><td>c2-A2 สำเร็จไม่แย่กว่า (b) เกิน 0.03</td><td class="num">0.88 ≥ 0.87</td><td class="pass">ผ่าน (เฉียด)</td></tr>
+    <tr><td>H4</td><td>กติกาใหม่ทำให้ c2 จับการเปลี่ยนใจได้ดีกว่า c1</td><td class="num">0.92 &lt; 0.96</td><td class="fail">ไม่ผ่าน</td></tr>
+    <tr><td>P1</td><td>System 1 เก่งงานรับรู้ อ่อนงานนโยบาย</td><td class="num">intent ✓ · เปลี่ยนใจ ✗ · ส่งต่อ ✓</td><td class="part">ผ่านบางส่วน</td></tr>
+    <tr><td>P2</td><td>ตัวทำงาน 8B: มีตัวเช็กแล้วสำเร็จมากกว่า (a) ≥ 0.05</td><td class="num">0.62 / 0.60 เทียบกับ 0.62</td><td class="fail">ไม่ผ่าน</td></tr>
+    <tr><td>P3</td><td>ตัวเช็กช่วย 8B ได้มากกว่าช่วย 27B</td><td class="num">ไม่ช่วยทั้งคู่</td><td class="fail">ไม่ผ่าน</td></tr>
+    <tr><td>P4</td><td>c3 สำเร็จไม่แย่กว่า (b) เกิน 0.03 และเรียกตัวใหญ่ ≤ 75%</td><td class="num">0.60 ≥ 0.59 · เรียก 79% (เฉพาะเช็กเป้าหมาย 29%)</td><td class="part">ผ่านบางส่วน</td></tr>
+    <tr><td>P5</td><td>c3 ส่งต่อเจ้าหน้าที่ถูกไม่น้อยกว่า c1</td><td class="num">0.68 = 0.68</td><td class="pass">ผ่าน (เท่ากัน)</td></tr>
+    <tr><td>c1</td><td>(ของเดิม) ตัวเล็กได้คุณภาพใกล้ (b) และถูกกว่า</td><td class="num">ชุด S: success เท่ากัน · token −37%</td><td class="pass">ผ่าน</td></tr>
+  </table></div>
+  <p>ทุกข้อรายงานตามจริง เราไม่ได้ปรับข้อสอบ ปรับเฉลย หรือปรับเส้นจนกว่าจะผ่าน ส่วนที่แก้หลังเห็นผล เช่น A2 ก็บันทึกไว้ในเอกสาร PREREG ทุกครั้ง</p>
+</section>
+
+<section id="limits">
+  <div class="eyebrow">ข้อจำกัดที่ต้องเขียนใน paper</div>
+  <h2>สิ่งที่ผลนี้ยังพูดไม่ได้</h2>
+  <div class="grid2">
+    <div class="card"><h3>รันรอบเดียว 40 ข้อ (ชุด H)</h3><p>ส่วนต่าง 0.05 เท่ากับ 2 ข้อ จึงบอกได้แค่ "ไม่ต่างกันชัด" ยังพูดไม่ได้ว่าตัวไหนดีกว่า</p></div>
+    <div class="card"><h3>บทสนทนาสั้น</h3><p>ส่วนใหญ่ไม่เกิน 6 turn ส่วน Wray et al. พูดถึงงานยาวหลายขั้นตอน ซึ่งเราอาจยังทดสอบไม่ถึงจุดที่บอทเริ่มลืมเป้าหมาย</p></div>
+    <div class="card"><h3>สภาพเครื่องไม่เท่ากันทุกขั้น</h3><p>27B เป็น bf16 ในขั้น 2–4 และเป็น FP8 ในขั้น 5 ชุด H รอบ 1 ยังโดนพักกลางทางเพราะมีคนอื่นใช้ GPU จึงยังเชื่อตัวเลขเวลาของขั้นนั้นไม่ได้</p></div>
+    <div class="card"><h3>เฉลยบางข้อเข้มเกินไป</h3><p>H13: ทุกบอทเลื่อนเที่ยวบินตามคำขอแรกของลูกค้า ซึ่งเฉลยบอกว่า "ห้ามทำ" ข้อนี้ทำให้ทุกบอทเสียคะแนนเท่ากัน จึงไม่กระทบการเปรียบเทียบ แต่ทำให้คะแนนรวมต่ำลง</p></div>
+  </div>
+</section>
+
+<section id="next">
+  <div class="eyebrow">ตัดสินใจขั้นต่อไป</div>
+  <h2>สองทางที่เป็นไปได้</h2>
+  <div class="grid2">
+    <div class="card s1"><span class="tag s1">ทาง 1 · ผมแนะนำ</span><h3>หยุดทดลอง แล้วเขียนผล</h3><p>เรื่องที่เล่าได้ครบแล้ว: ผลลบเรื่องการยึดเป้าหมาย, ผลบวกเรื่องต้นทุนของตัวเล็ก และหลักฐานว่า System 1 ถนัดงานรับรู้ นำเสนอวันที่ 21 พ.ย. ยังมีเวลาทำกราฟ เขียน paper และอัด demo</p></div>
+    <div class="card"><span class="tag">ทาง 2</span><h3>ทดสอบบทสนทนาที่ยาวขึ้น</h3><p>สร้างชุดใหม่ยาว 10–15 turn ที่ลูกค้าเปลี่ยนใจหลายครั้ง เพื่อดูว่าตัวเช็กจะเริ่มช่วยเมื่องานยาวพอไหม ใช้เวลาอีกราว 2–3 ชั่วโมง และต้องสร้างและตรวจเฉลยใหม่</p></div>
+  </div>
+</section>
+</div>

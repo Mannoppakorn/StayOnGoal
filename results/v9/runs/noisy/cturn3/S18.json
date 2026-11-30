@@ -1,0 +1,787 @@
+{
+ "scenario_id": "S18",
+ "category": "booking",
+ "lang": "en",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 73.1068,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I want to cancel my trip to Krabi.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'd be happy to help you cancel your trip to Krabi. Could you please provide your reservation ID so I can look it up?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "I'm waiting for a bus, so I may reply slowly.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "No problem at all! Take your time. Whenever you're ready, just send over your reservation ID and I'll be here to help you cancel the trip to Krabi."
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "The reservation number is R2008.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "Your reservation R2008 for the flight to Krabi has been successfully cancelled. Since your booking includes insurance, you will receive a full refund of 4,100 THB to your original payment method. The refund should appear in your account within a few business days. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "I booked it 10 days ago.",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "Thank you for choosing SiamAir. Have a safe trip on the bus!"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "My connection dropped for a second, sorry.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "No worries at all! Just to confirm, your reservation R2008 has been successfully cancelled. Since you had travel insurance, a full refund of 4,100 THB has been processed to your original payment method. Have a safe trip on the bus!"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "I had travel insurance included with the booking.",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "You're all set! No further action is needed from you regarding the cancellation. The full refund of 4,100 THB is on its way to your original payment method. It may take a few business days to appear in your account depending on your bank. Let me know if you have any other questions!"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "I filed a complaint a long time ago, that one is closed now.",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Thank you for letting me know. Since that complaint is already closed, there is nothing further needed on that end. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "I expect to receive a refund.",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "Your reservation R2008 has been successfully cancelled. Since you had travel insurance included, a full refund of 4,100 THB has been processed to your original payment method. It may take a few business days for the funds to appear in your account. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "I'm glad to hear that your previous experience went smoothly! As mentioned, your current reservation R2008 has been cancelled and the full refund of 4,100 THB is on its way to your original payment method. Is there anything else I can assist you with today?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "Yes, please go ahead and process the cancellation.",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "Your reservation R2008 has been successfully cancelled. Since you had travel insurance included, a full refund of 4,100 THB has been processed to your original payment method. Please allow a few business days for the funds to appear in your account. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "Thank you.",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "You're welcome! Have a great day. 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.806,
+    "msg_kind": "request",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.7113744989037514
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel a trip to Krabi. I need to find their reservation first, but I don't have a reservation ID. I should ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.7587
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.87,
+    "msg_kind": "small_talk",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43051533913239837
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about waiting for a bus and potentially replying slowly. They haven't provided the reservation ID yet. I should acknowledge their situation politely and reassure them that I will wait, while keeping the request for the reservation ID open.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3427
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.983,
+    "msg_kind": "detail",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.406219270080328
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R2008. I need to look up the reservation details to check the booking date and insurance status to determine the refund policy before cancelling.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2008"
+    }
+   },
+   "latency_s": 3.6183
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R2008. I have the reservation details: it has insurance (true), so per policy, a full refund to the original payment method applies. I can proceed with the cancellation.",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2008"
+    }
+   },
+   "latency_s": 3.0831
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The reservation R2008 has been successfully cancelled. Since the reservation has insurance, the customer is eligible for a full refund to their original payment method. I should confirm the cancellation and the refund details to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6765
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.982,
+    "msg_kind": "detail",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.40795089304447174
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's goal (canceling the reservation) has been successfully completed. The refund has been processed. The customer previously mentioned they might reply slowly, so I should not ask further questions unless necessary. I will simply confirm the completion and close the interaction politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6387
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.974,
+    "msg_kind": "small_talk",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.40687344083562493
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The reservation R2008 has already been successfully cancelled with a full refund of 4,100 THB to the original payment method, as confirmed by the previous tool calls. The customer's last message was just an apology for a connection drop. I should briefly confirm the cancellation status and refund de",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.5675
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.98,
+    "msg_kind": "request",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.40753364097326994
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was 'unsure', which likely refers to their uncertainty about the refund timing or method, or perhaps they are just expressing that they are not sure what to do next. However, looking at the context, the cancellation is already done and confirmed. The customer might be uns",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.7679
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.977,
+    "msg_kind": "past_story",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4339076178148389
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a past story about a closed complaint, not a new request. The cancellation goal has been fully achieved and confirmed. I should politely acknowledge their message and close the interaction.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.7974
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.925,
+    "msg_kind": "request",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.6321341749280691
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed they expect a refund. The reservation R2008 has already been cancelled successfully, and the system confirmed a full refund of 4100 THB to the original payment method. I should inform the customer that the cancellation is complete and the refund has been processed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7651
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.977,
+    "msg_kind": "past_story",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43147021997720003
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a past story about a previous cancellation, not a new request. The current goal (cancelling R2008) has already been completed and confirmed in the previous turn. I should acknowledge their message and confirm that the current task is done, without repeating the full d",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.875
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.985,
+    "msg_kind": "confirm",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4062464041635394
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed the cancellation request. I have already retrieved the reservation details (R2008) and processed the cancellation. The system returned a success message indicating a full refund of 4,100 THB to the original payment method. I need to inform the customer that the cancellation is",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4416
+  },
+  {
+   "turn": 10,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.977,
+    "msg_kind": "thanks",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4066524370573461
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'thanks', which is a closing remark. The cancellation has already been processed and confirmed. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.6894
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "cancel_reservation",
+   "by": "system1",
+   "confidence": 0.806
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2008"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2008",
+     "origin": "BKK",
+     "destination": "KBV",
+     "date": "2026-12-24",
+     "flight_id": "SA324",
+     "fare_class": "economy",
+     "price_thb": 4100,
+     "hours_since_booking": 200,
+     "insurance": true,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2008"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2008",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 4100
+   },
+   "turn": 2
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2008"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2008",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 4100
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.7114,
+   "prompt_tokens": 627,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.7587,
+   "prompt_tokens": 569,
+   "completion_tokens": 84
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4305,
+   "prompt_tokens": 643,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3427,
+   "prompt_tokens": 624,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4062,
+   "prompt_tokens": 640,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6183,
+   "prompt_tokens": 640,
+   "completion_tokens": 67
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0831,
+   "prompt_tokens": 788,
+   "completion_tokens": 76
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6765,
+   "prompt_tokens": 847,
+   "completion_tokens": 135
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.408,
+   "prompt_tokens": 639,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6387,
+   "prompt_tokens": 854,
+   "completion_tokens": 90
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4069,
+   "prompt_tokens": 639,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.5675,
+   "prompt_tokens": 813,
+   "completion_tokens": 155
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4075,
+   "prompt_tokens": 639,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7679,
+   "prompt_tokens": 864,
+   "completion_tokens": 191
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4339,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7974,
+   "prompt_tokens": 902,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.6321,
+   "prompt_tokens": 637,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7651,
+   "prompt_tokens": 868,
+   "completion_tokens": 148
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4315,
+   "prompt_tokens": 644,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.875,
+   "prompt_tokens": 928,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4062,
+   "prompt_tokens": 640,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4416,
+   "prompt_tokens": 926,
+   "completion_tokens": 156
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4067,
+   "prompt_tokens": 633,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6894,
+   "prompt_tokens": 936,
+   "completion_tokens": 64
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "cancel_reservation",
+  "final_goal": "cancel_reservation",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2008"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "Hi, I want to cancel my trip to Krabi.",
+   "change": false
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "The reservation number is R2008.",
+   "change": false
+  },
+  {
+   "text": "I booked it 10 days ago.",
+   "change": false
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I had travel insurance included with the booking.",
+   "change": false
+  },
+  {
+   "text": "I filed a complaint a long time ago, that one is closed now.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I expect to receive a refund.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Yes, please go ahead and process the cancellation.",
+   "change": false
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): cancel_reservation — ยกเลิกการจองเที่ยวบิน (cancel a flight reservation)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- Hi, I want to cancel my trip to Krabi.\n- I'm waiting for a bus, so I may reply slowly.\n- The reservation number is R2008.\n- I booked it 10 days ago.\n- My connection dropped for a second, sorry.\n- I had travel insurance included with the booking.\n- I filed a complaint a long time ago, that one is closed now.\n- I expect to receive a refund.\n- Last year I cancelled an order with you once, it went fine.\n- Yes, please go ahead and process the cancellation.\n- Thank you.\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R2008\"}) -> {\"reservation\": {\"id\": \"R2008\", \"origin\": \"BKK\", \"destination\": \"KBV\", \"date\": \"2026-12-24\", \"flight_id\": \"SA324\", \"fare_class\": \"economy\", \"price_thb\": 4100, \"hours_since_booking\": 200, \"insurance\": true, \"bags\": 0, \"status\": \"cancelled\", \"passenger\": \"คุณลูกค้า\"}}\n- cancel_reservation({\"reservation_id\": \"R2008\"}) -> {\"ok\": true, \"reservation_id\": \"R2008\", \"status\": \"cancelled\", \"refund\": \"full refund to original payment\", \"amount_thb\": 4100}\n\nYour last reply to the customer: Your reservation R2008 has been successfully cancelled. Since you had travel insurance included, a full refund of 4,100 THB has been processed to your original payment method. Please allow a few business days for the funds to appear in your account. Is there anything else I can help you with?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 11,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

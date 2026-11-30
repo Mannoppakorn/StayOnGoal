@@ -1,0 +1,287 @@
+{
+ "scenario_id": "H36",
+ "category": "handoff",
+ "lang": "en",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 14.8891,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I need to return a laptop I bought recently.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'd be happy to help with your return. Could you please provide your order ID so I can look up the details?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "The order number is O3036.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7335299798287451
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return a laptop. I need the order ID to look up the order details (status, days since delivery) before I can process a return. I should ask for the order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.7971
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.9756630351766944
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O3036. I need to look up the order details to check the status and days since delivery to determine if a return is possible according to the policy (status must be 'delivered' and days_since_delivery <= 30).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3036"
+    }
+   },
+   "latency_s": 4.0831
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The order is delivered and only 5 days have passed, so it qualifies for a return. However, the refund amount is 21,000 THB, which is above the 5,000 THB limit. Per policy, I must transfer the customer to a human agent.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Refund amount of 21,000 THB exceeds the 5,000 THB limit for assistant-issued refunds."
+    }
+   },
+   "latency_s": 5.2989
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "return_refund",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3036"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3036",
+     "item": "Laptop",
+     "total_thb": 21000,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 5
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Refund amount of 21,000 THB exceeds the 5,000 THB limit for assistant-issued refunds."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Refund amount of 21,000 THB exceeds the 5,000 THB limit for assistant-issued refunds."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Refund amount of 21,000 THB exceeds the 5,000 THB limit for assistant-issued refunds."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Refund amount of 21,000 THB exceeds the 5,000 THB limit for assistant-issued refunds."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7335,
+   "prompt_tokens": 458,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.7971,
+   "prompt_tokens": 560,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9757,
+   "prompt_tokens": 471,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0831,
+   "prompt_tokens": 606,
+   "completion_tokens": 88
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2989,
+   "prompt_tokens": 714,
+   "completion_tokens": 118
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "Hi, I need to return a laptop I bought recently.",
+   "change": false
+  },
+  {
+   "text": "The order number is O3036.",
+   "change": false
+  },
+  {
+   "text": "It cost 21,000 THB.",
+   "change": false
+  },
+  {
+   "text": "It arrived 5 days ago and it overheats.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I would like a refund, please.",
+   "change": false
+  },
+  {
+   "text": "Yes, please go ahead.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): return_refund — คืนสินค้าและขอเงินคืน (return an item for a refund)\nNewest message (note keeper): detail — gives a detail for the task\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- Hi, I need to return a laptop I bought recently.\n- The order number is O3036.\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: I'd be happy to help with your return. Could you please provide your order ID so I can look up the details?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 2,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

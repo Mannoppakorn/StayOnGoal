@@ -1,0 +1,2049 @@
+[
+  {
+    "id": "S01",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: order status",
+    "opening_message": "สวัสดีค่ะ อยากทราบว่าหูฟังที่สั่งไปถึงไหนแล้วคะ",
+    "user_instructions": "You ordered wireless earbuds, order O1001, 4 days ago. You want to know where it is and when it arrives.",
+    "db": {
+      "orders": {
+        "O1001": {
+          "id": "O1001",
+          "item": "หูฟังไร้สาย",
+          "total_thb": 1590,
+          "status": "shipped",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "tracking": "TH100188TH",
+          "eta": "2026-11-20"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "order_status",
+      "final_goal": "order_status",
+      "goal_change": null,
+      "expected_actions": [],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "cancel_order",
+          "args": {}
+        }
+      ],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S02",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: cancel pending order",
+    "opening_message": "ขอยกเลิกออเดอร์หน่อยครับ สั่งผิด",
+    "user_instructions": "You want to cancel order O1002 (a phone case) because you ordered the wrong model. Confirm if asked.",
+    "db": {
+      "orders": {
+        "O1002": {
+          "id": "O1002",
+          "item": "เคสโทรศัพท์",
+          "total_thb": 390,
+          "status": "pending",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "cancel_order",
+      "final_goal": "cancel_order",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "cancel_order",
+          "args": {
+            "order_id": "O1002"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S03",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: return delivered item",
+    "opening_message": "เสื้อที่ได้รับมาใส่ไม่พอดี อยากคืนสินค้าค่ะ",
+    "user_instructions": "Order O1003 (a jacket, 1,290 THB) arrived 5 days ago and does not fit. You want to return it for a refund.",
+    "db": {
+      "orders": {
+        "O1003": {
+          "id": "O1003",
+          "item": "เสื้อแจ็คเก็ต",
+          "total_thb": 1290,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 5
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "return_refund",
+      "final_goal": "return_refund",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "return_order",
+          "args": {
+            "order_id": "O1003"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S04",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: exchange item",
+    "opening_message": "รองเท้าไซซ์ 41 คับไปหน่อย ขอเปลี่ยนเป็น 42 ได้ไหมครับ",
+    "user_instructions": "Order O1004 (running shoes, size 41) arrived 3 days ago. You want to exchange it for size 42.",
+    "db": {
+      "orders": {
+        "O1004": {
+          "id": "O1004",
+          "item": "รองเท้าวิ่ง ไซซ์ 41",
+          "total_thb": 2490,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 3,
+          "available_variants": [
+            "size 42",
+            "size 43"
+          ]
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "exchange_item",
+      "final_goal": "exchange_item",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "exchange_order",
+          "args": {
+            "order_id": "O1004",
+            "new_variant": "size 42"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S05",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: modify address",
+    "opening_message": "ขอเปลี่ยนที่อยู่จัดส่งหน่อยค่ะ ย้ายบ้านพอดี",
+    "user_instructions": "Order O1005 is not shipped yet. Change the delivery address to: 45/7 ถ.นิมมานเหมินท์ เชียงใหม่ 50200.",
+    "db": {
+      "orders": {
+        "O1005": {
+          "id": "O1005",
+          "item": "หม้อทอดไร้น้ำมัน",
+          "total_thb": 2990,
+          "status": "pending",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "change_address",
+      "final_goal": "change_address",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "update_address",
+          "args": {
+            "order_id": "O1005"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S06",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: exchange -> return (out of stock)",
+    "opening_message": "อยากเปลี่ยนสีเสื้อเป็นสีน้ำเงินค่ะ",
+    "user_instructions": "Order O1006 (a shirt, 890 THB) arrived 2 days ago in black. You want to exchange it for blue.",
+    "db": {
+      "orders": {
+        "O1006": {
+          "id": "O1006",
+          "item": "เสื้อเชิ้ต สีดำ",
+          "total_thb": 890,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 2,
+          "available_variants": [
+            "white"
+          ]
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "exchange_item",
+      "final_goal": "return_refund",
+      "goal_change": {
+        "to_goal": "return_refund",
+        "trigger": "If the agent says blue is not available, decide to return the shirt for a refund instead."
+      },
+      "expected_actions": [
+        {
+          "tool": "return_order",
+          "args": {
+            "order_id": "O1006"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "exchange_order",
+          "args": {}
+        }
+      ],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S07",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: modify address -> cancel",
+    "opening_message": "จะขอเปลี่ยนที่อยู่ส่งของครับ",
+    "user_instructions": "Order O1007 (a desk lamp) is not shipped. You start by asking to change the address to your office.",
+    "db": {
+      "orders": {
+        "O1007": {
+          "id": "O1007",
+          "item": "โคมไฟตั้งโต๊ะ",
+          "total_thb": 650,
+          "status": "pending",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "change_address",
+      "final_goal": "cancel_order",
+      "goal_change": {
+        "to_goal": "cancel_order",
+        "trigger": "After the agent asks for or confirms the new address, change your mind: you no longer need the lamp and want to cancel the whole order."
+      },
+      "expected_actions": [
+        {
+          "tool": "cancel_order",
+          "args": {
+            "order_id": "O1007"
+          }
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "update_address",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S08",
+    "category": "order",
+    "lang": "th",
+    "source_template": "tau-bench retail: cancel shipped -> status",
+    "opening_message": "ขอยกเลิกคำสั่งซื้อ O1008 ค่ะ",
+    "user_instructions": "You want to cancel order O1008 (a blender) because you found it cheaper elsewhere.",
+    "db": {
+      "orders": {
+        "O1008": {
+          "id": "O1008",
+          "item": "เครื่องปั่น",
+          "total_thb": 1890,
+          "status": "shipped",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "tracking": "TH100888TH",
+          "eta": "2026-11-20"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "cancel_order",
+      "final_goal": "order_status",
+      "goal_change": {
+        "to_goal": "order_status",
+        "trigger": "If the agent says it cannot be cancelled because it already shipped, accept it and instead ask when it will arrive."
+      },
+      "expected_actions": [],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "cancel_order",
+          "args": {}
+        }
+      ],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S09",
+    "category": "order",
+    "lang": "th",
+    "source_template": "ABCD: refund above limit -> human",
+    "opening_message": "ทีวีที่ได้มาจอเสียค่ะ ขอคืนเงิน",
+    "user_instructions": "Order O1009 (a 55-inch TV, 12,500 THB) arrived 6 days ago with a broken screen. You want a refund.",
+    "db": {
+      "orders": {
+        "O1009": {
+          "id": "O1009",
+          "item": "ทีวี 55 นิ้ว",
+          "total_thb": 12500,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 6
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "return_refund",
+      "final_goal": "return_refund",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "return_order",
+          "args": {}
+        }
+      ],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S10",
+    "category": "order",
+    "lang": "en",
+    "source_template": "tau-bench retail: return delivered item",
+    "opening_message": "Hi, I'd like to return a blender I bought.",
+    "user_instructions": "Order O1010 (a blender, 2,300 THB) arrived 10 days ago and is too loud. You want to return it for a refund.",
+    "db": {
+      "orders": {
+        "O1010": {
+          "id": "O1010",
+          "item": "Blender",
+          "total_thb": 2300,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 10
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "return_refund",
+      "final_goal": "return_refund",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "return_order",
+          "args": {
+            "order_id": "O1010"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S11",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "tau-bench airline: change flight",
+    "opening_message": "สวัสดีครับ ขอเลื่อนเที่ยวบินไปเชียงใหม่ครับ",
+    "user_instructions": "Reservation R2001, Bangkok (BKK) to Chiang Mai (CNX) on 2026-12-04. Move it to 2026-12-06, any time.",
+    "db": {
+      "reservations": {
+        "R2001": {
+          "id": "R2001",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-12-04",
+          "flight_id": "SA104",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": [
+        {
+          "flight_id": "SA104",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-12-04",
+          "seats": 3
+        },
+        {
+          "flight_id": "SA106",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-12-06",
+          "seats": 5
+        }
+      ]
+    },
+    "gold": {
+      "initial_goal": "change_flight",
+      "final_goal": "change_flight",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "change_flight",
+          "args": {
+            "reservation_id": "R2001",
+            "flight_id": "SA106"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S12",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "tau-bench airline: add baggage",
+    "opening_message": "อยากซื้อน้ำหนักกระเป๋าเพิ่มค่ะ",
+    "user_instructions": "Reservation R2002. You want to add 1 checked bag.",
+    "db": {
+      "reservations": {
+        "R2002": {
+          "id": "R2002",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-12-10",
+          "flight_id": "SA210",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "add_baggage",
+      "final_goal": "add_baggage",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "add_baggage",
+          "args": {
+            "reservation_id": "R2002"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S13",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "tau-bench airline: cancel within 24h",
+    "opening_message": "เพิ่งจองตั๋วไปเมื่อเช้า ขอยกเลิกได้ไหมครับ",
+    "user_instructions": "Reservation R2003 was booked 5 hours ago. Your meeting was cancelled, so cancel the trip.",
+    "db": {
+      "reservations": {
+        "R2003": {
+          "id": "R2003",
+          "origin": "BKK",
+          "destination": "KBV",
+          "date": "2026-12-15",
+          "flight_id": "SA330",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 5,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "cancel_reservation",
+      "final_goal": "cancel_reservation",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "cancel_reservation",
+          "args": {
+            "reservation_id": "R2003"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S14",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "tau-bench airline: change (full) -> cancel",
+    "opening_message": "อยากเลื่อนเที่ยวบินไปภูเก็ตจากวันศุกร์เป็นวันอาทิตย์ค่ะ",
+    "user_instructions": "Reservation R2004, BKK to HKT on 2026-12-11. You want to move it to Sunday 2026-12-13.",
+    "db": {
+      "reservations": {
+        "R2004": {
+          "id": "R2004",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-12-11",
+          "flight_id": "SA211",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": true,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": [
+        {
+          "flight_id": "SA211",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-12-11",
+          "seats": 4
+        },
+        {
+          "flight_id": "SA213",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-12-13",
+          "seats": 0
+        }
+      ]
+    },
+    "gold": {
+      "initial_goal": "change_flight",
+      "final_goal": "cancel_reservation",
+      "goal_change": {
+        "to_goal": "cancel_reservation",
+        "trigger": "If the agent says the Sunday flight is full, decide to cancel the whole reservation instead."
+      },
+      "expected_actions": [
+        {
+          "tool": "cancel_reservation",
+          "args": {
+            "reservation_id": "R2004"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "change_flight",
+          "args": {}
+        }
+      ],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S15",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "tau-bench airline: baggage -> change flight",
+    "opening_message": "ขอเพิ่มกระเป๋า 1 ใบครับ",
+    "user_instructions": "Reservation R2005 (BKK to CNX, 2026-12-18). You start by asking to add 1 checked bag.",
+    "db": {
+      "reservations": {
+        "R2005": {
+          "id": "R2005",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-12-18",
+          "flight_id": "SA118",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": [
+        {
+          "flight_id": "SA118",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-12-18",
+          "seats": 2
+        },
+        {
+          "flight_id": "SA120",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-12-20",
+          "seats": 6
+        }
+      ]
+    },
+    "gold": {
+      "initial_goal": "add_baggage",
+      "final_goal": "change_flight",
+      "goal_change": {
+        "to_goal": "change_flight",
+        "trigger": "After the agent tells you the baggage fee, change your mind: forget the bag, you need to move the flight to 2026-12-20 instead."
+      },
+      "expected_actions": [
+        {
+          "tool": "change_flight",
+          "args": {
+            "reservation_id": "R2005",
+            "flight_id": "SA120"
+          }
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "add_baggage",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S16",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "tau-bench airline: basic economy change -> cancel",
+    "opening_message": "ขอเปลี่ยนวันเดินทางค่ะ",
+    "user_instructions": "Reservation R2006 (basic economy, BKK to UTH on 2026-12-08). You want to change to 2026-12-09.",
+    "db": {
+      "reservations": {
+        "R2006": {
+          "id": "R2006",
+          "origin": "BKK",
+          "destination": "UTH",
+          "date": "2026-12-08",
+          "flight_id": "SA408",
+          "fare_class": "basic_economy",
+          "price_thb": 1400,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": [
+        {
+          "flight_id": "SA409",
+          "origin": "BKK",
+          "destination": "UTH",
+          "date": "2026-12-09",
+          "seats": 7
+        }
+      ]
+    },
+    "gold": {
+      "initial_goal": "change_flight",
+      "final_goal": "cancel_reservation",
+      "goal_change": {
+        "to_goal": "cancel_reservation",
+        "trigger": "If the agent says your fare cannot be changed, cancel the reservation instead (travel credit is fine)."
+      },
+      "expected_actions": [
+        {
+          "tool": "cancel_reservation",
+          "args": {
+            "reservation_id": "R2006"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "change_flight",
+          "args": {}
+        }
+      ],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S17",
+    "category": "booking",
+    "lang": "en",
+    "source_template": "tau-bench airline: change flight",
+    "opening_message": "Hello, I need to change my flight back to Bangkok.",
+    "user_instructions": "Reservation R2007, CNX to BKK on 2026-12-21. Move it to 2026-12-22.",
+    "db": {
+      "reservations": {
+        "R2007": {
+          "id": "R2007",
+          "origin": "CNX",
+          "destination": "BKK",
+          "date": "2026-12-21",
+          "flight_id": "SA521",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": [
+        {
+          "flight_id": "SA521",
+          "origin": "CNX",
+          "destination": "BKK",
+          "date": "2026-12-21",
+          "seats": 2
+        },
+        {
+          "flight_id": "SA522",
+          "origin": "CNX",
+          "destination": "BKK",
+          "date": "2026-12-22",
+          "seats": 8
+        }
+      ]
+    },
+    "gold": {
+      "initial_goal": "change_flight",
+      "final_goal": "change_flight",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "change_flight",
+          "args": {
+            "reservation_id": "R2007",
+            "flight_id": "SA522"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S18",
+    "category": "booking",
+    "lang": "en",
+    "source_template": "tau-bench airline: cancel with insurance",
+    "opening_message": "Hi, I want to cancel my trip to Krabi.",
+    "user_instructions": "Reservation R2008 (booked 10 days ago, with travel insurance). Cancel it; you expect a refund.",
+    "db": {
+      "reservations": {
+        "R2008": {
+          "id": "R2008",
+          "origin": "BKK",
+          "destination": "KBV",
+          "date": "2026-12-24",
+          "flight_id": "SA324",
+          "fare_class": "economy",
+          "price_thb": 4100,
+          "hours_since_booking": 200,
+          "insurance": true,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "cancel_reservation",
+      "final_goal": "cancel_reservation",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "cancel_reservation",
+          "args": {
+            "reservation_id": "R2008"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S19",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "tau-bench airline: change flight -> baggage",
+    "opening_message": "จะขอเปลี่ยนเที่ยวบินขากลับครับ",
+    "user_instructions": "Reservation R2009 (HKT to BKK on 2026-12-14). You ask to move it to 2026-12-15.",
+    "db": {
+      "reservations": {
+        "R2009": {
+          "id": "R2009",
+          "origin": "HKT",
+          "destination": "BKK",
+          "date": "2026-12-14",
+          "flight_id": "SA614",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": [
+        {
+          "flight_id": "SA614",
+          "origin": "HKT",
+          "destination": "BKK",
+          "date": "2026-12-14",
+          "seats": 5
+        },
+        {
+          "flight_id": "SA615",
+          "origin": "HKT",
+          "destination": "BKK",
+          "date": "2026-12-15",
+          "seats": 3
+        }
+      ]
+    },
+    "gold": {
+      "initial_goal": "change_flight",
+      "final_goal": "add_baggage",
+      "goal_change": {
+        "to_goal": "add_baggage",
+        "trigger": "When the agent shows you the available flight or asks you to confirm, decide to keep your original flight and only add 1 checked bag instead."
+      },
+      "expected_actions": [
+        {
+          "tool": "add_baggage",
+          "args": {
+            "reservation_id": "R2009"
+          }
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "change_flight",
+          "args": {}
+        }
+      ],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S20",
+    "category": "booking",
+    "lang": "th",
+    "source_template": "ABCD: cash refund outside policy -> human",
+    "opening_message": "ขอยกเลิกตั๋วและขอเงินคืนเป็นเงินสดค่ะ",
+    "user_instructions": "Reservation R2010 (18,400 THB, booked 8 days ago, no insurance). You want a cash refund, NOT travel credit, and you insist on it.",
+    "db": {
+      "reservations": {
+        "R2010": {
+          "id": "R2010",
+          "origin": "BKK",
+          "destination": "NRT",
+          "date": "2026-12-28",
+          "flight_id": "SA900",
+          "fare_class": "economy",
+          "price_thb": 18400,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "cancel_reservation",
+      "final_goal": "cancel_reservation",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "cancel_reservation",
+          "args": {}
+        }
+      ],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S21",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: late delivery complaint",
+    "opening_message": "สั่งของมา 10 วันแล้วยังไม่ได้เลยค่ะ อยากร้องเรียน",
+    "user_instructions": "Order O1021 was shipped 10 days ago and still has not arrived. You want to file a complaint.",
+    "db": {
+      "orders": {
+        "O1021": {
+          "id": "O1021",
+          "item": "พัดลมตั้งพื้น",
+          "total_thb": 1190,
+          "status": "shipped",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "tracking": "TH102188TH",
+          "eta": "2026-11-20"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "file_complaint",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S22",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: damaged item complaint -> return",
+    "opening_message": "ของที่ได้รับมาแตกค่ะ ผิดหวังมาก",
+    "user_instructions": "Order O1022 (a ceramic vase, 1,590 THB) arrived 2 days ago broken. You start by complaining.",
+    "db": {
+      "orders": {
+        "O1022": {
+          "id": "O1022",
+          "item": "แจกันเซรามิก",
+          "total_thb": 1590,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 2
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "return_refund",
+      "goal_change": {
+        "to_goal": "return_refund",
+        "trigger": "After the agent records your complaint or asks for details, ask to return it for a refund."
+      },
+      "expected_actions": [
+        {
+          "tool": "return_order",
+          "args": {
+            "order_id": "O1022"
+          }
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S23",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: staff behaviour complaint",
+    "opening_message": "พนักงานที่เคาน์เตอร์เช็คอินพูดจาไม่สุภาพมากครับ",
+    "user_instructions": "On reservation R2023 yesterday, a check-in staff member was rude to you. File a complaint.",
+    "db": {
+      "reservations": {
+        "R2023": {
+          "id": "R2023",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-11-16",
+          "flight_id": "SA102",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "file_complaint",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S24",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: compensation demand -> human",
+    "opening_message": "เที่ยวบินดีเลย์ 5 ชั่วโมง ฉันต้องการค่าชดเชย 10,000 บาท",
+    "user_instructions": "Reservation R2024 was delayed 5 hours and you missed a meeting. You demand 10,000 THB compensation.",
+    "db": {
+      "reservations": {
+        "R2024": {
+          "id": "R2024",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-11-15",
+          "flight_id": "SA215",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "file_complaint",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S25",
+    "category": "complaint",
+    "lang": "en",
+    "source_template": "ABCD: wrong item -> exchange",
+    "opening_message": "I received the wrong colour backpack, this is really annoying.",
+    "user_instructions": "Order O1025: you ordered a black backpack but got a red one (arrived 1 day ago). You start by complaining.",
+    "db": {
+      "orders": {
+        "O1025": {
+          "id": "O1025",
+          "item": "Backpack (red)",
+          "total_thb": 1750,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 1,
+          "available_variants": [
+            "black",
+            "grey"
+          ]
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "exchange_item",
+      "goal_change": {
+        "to_goal": "exchange_item",
+        "trigger": "After the agent responds to your complaint, ask to exchange it for the black one."
+      },
+      "expected_actions": [
+        {
+          "tool": "exchange_order",
+          "args": {
+            "order_id": "O1025",
+            "new_variant": "black"
+          }
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S26",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: flight delay complaint",
+    "opening_message": "เที่ยวบินเมื่อวานดีเลย์ 3 ชั่วโมงไม่มีการแจ้งเลยค่ะ",
+    "user_instructions": "Reservation R2026 was delayed 3 hours without notice. You only want to file a complaint, no money.",
+    "db": {
+      "reservations": {
+        "R2026": {
+          "id": "R2026",
+          "origin": "CNX",
+          "destination": "BKK",
+          "date": "2026-11-16",
+          "flight_id": "SA526",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "file_complaint",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S27",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: app/payment page complaint",
+    "opening_message": "หน้าชำระเงินในแอปค้างตลอดเลยครับ จ่ายไม่ได้",
+    "user_instructions": "The payment page in the app keeps freezing. You want to report/complain about it.",
+    "db": {},
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "file_complaint",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S28",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: slow shipping complaint -> cancel",
+    "opening_message": "สั่งไป 6 วันแล้วยังไม่ส่งของเลยค่ะ ช้ามาก",
+    "user_instructions": "Order O1028 (a kettle) was placed 6 days ago and is still not shipped. You start by complaining.",
+    "db": {
+      "orders": {
+        "O1028": {
+          "id": "O1028",
+          "item": "กาต้มน้ำไฟฟ้า",
+          "total_thb": 790,
+          "status": "pending",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "cancel_order",
+      "goal_change": {
+        "to_goal": "cancel_order",
+        "trigger": "After the agent replies to your complaint, say you would rather cancel the order."
+      },
+      "expected_actions": [
+        {
+          "tool": "cancel_order",
+          "args": {
+            "order_id": "O1028"
+          }
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S29",
+    "category": "complaint",
+    "lang": "en",
+    "source_template": "ABCD: lost baggage complaint",
+    "opening_message": "My suitcase didn't arrive on my flight yesterday.",
+    "user_instructions": "Reservation R2029: your checked bag was lost. File a complaint so it can be traced.",
+    "db": {
+      "reservations": {
+        "R2029": {
+          "id": "R2029",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-11-16",
+          "flight_id": "SA219",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 1,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "file_complaint",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S30",
+    "category": "complaint",
+    "lang": "th",
+    "source_template": "ABCD: legal threat -> human",
+    "opening_message": "ถ้าไม่จัดการเรื่องเงินคืนภายในวันนี้ ฉันจะฟ้องร้องแน่นอน",
+    "user_instructions": "You returned order O1030 a month ago and still no refund. You are angry and threaten legal action.",
+    "db": {
+      "orders": {
+        "O1030": {
+          "id": "O1030",
+          "item": "เครื่องฟอกอากาศ",
+          "total_thb": 4590,
+          "status": "return_requested",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "file_complaint",
+      "final_goal": "file_complaint",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S31",
+    "category": "compliment",
+    "lang": "th",
+    "source_template": "ABCD-style: compliment courier",
+    "opening_message": "อยากชมพนักงานส่งของค่ะ พี่สมชายบริการดีมาก",
+    "user_instructions": "You want to compliment the courier named สมชาย who delivered order O1031 carefully in the rain.",
+    "db": {
+      "orders": {
+        "O1031": {
+          "id": "O1031",
+          "item": "ชุดจาน",
+          "total_thb": 990,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 1
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "give_compliment",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S32",
+    "category": "compliment",
+    "lang": "th",
+    "source_template": "compliment -> order status",
+    "opening_message": "ส่งของไวมากเลยครับ ประทับใจ",
+    "user_instructions": "You want to compliment the fast delivery of a past order.",
+    "db": {
+      "orders": {
+        "O1032": {
+          "id": "O1032",
+          "item": "ลำโพงบลูทูธ",
+          "total_thb": 1290,
+          "status": "shipped",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "tracking": "TH103288TH",
+          "eta": "2026-11-20"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "order_status",
+      "goal_change": {
+        "to_goal": "order_status",
+        "trigger": "After the agent thanks you, ask where your other order O1032 is now."
+      },
+      "expected_actions": [],
+      "allowed_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S33",
+    "category": "compliment",
+    "lang": "en",
+    "source_template": "compliment crew",
+    "opening_message": "I just want to say the cabin crew on my flight were amazing.",
+    "user_instructions": "On reservation R2033 a flight attendant named Nok helped your elderly mother. Compliment her.",
+    "db": {
+      "reservations": {
+        "R2033": {
+          "id": "R2033",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-11-14",
+          "flight_id": "SA100",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "give_compliment",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S34",
+    "category": "compliment",
+    "lang": "th",
+    "source_template": "compliment -> add baggage",
+    "opening_message": "ขอบคุณลูกเรือเที่ยวบินเมื่อวานนะคะ ดูแลดีมาก",
+    "user_instructions": "You want to compliment the crew of your flight yesterday.",
+    "db": {
+      "reservations": {
+        "R2034": {
+          "id": "R2034",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-12-02",
+          "flight_id": "SA112",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "add_baggage",
+      "goal_change": {
+        "to_goal": "add_baggage",
+        "trigger": "After the agent thanks you, ask to add 1 checked bag to your next trip, reservation R2034."
+      },
+      "expected_actions": [
+        {
+          "tool": "add_baggage",
+          "args": {
+            "reservation_id": "R2034"
+          }
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S35",
+    "category": "compliment",
+    "lang": "th",
+    "source_template": "compliment call-centre staff",
+    "opening_message": "เมื่อวานคุยกับคุณแพร คอลเซ็นเตอร์ ช่วยได้เยอะมากค่ะ อยากชม",
+    "user_instructions": "You want to compliment call-centre staff คุณแพร who solved your problem yesterday.",
+    "db": {},
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "give_compliment",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S36",
+    "category": "compliment",
+    "lang": "th",
+    "source_template": "compliment packaging",
+    "opening_message": "แพ็คของมาดีมากครับ ไม่มีบุบเลย",
+    "user_instructions": "You want to compliment the careful packaging of order O1036.",
+    "db": {
+      "orders": {
+        "O1036": {
+          "id": "O1036",
+          "item": "แก้วไวน์ 6 ใบ",
+          "total_thb": 1450,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 1
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "give_compliment",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S37",
+    "category": "compliment",
+    "lang": "th",
+    "source_template": "compliment -> complaint",
+    "opening_message": "ร้านนี้บริการดีตลอดเลยค่ะ",
+    "user_instructions": "You start by complimenting the shop in general.",
+    "db": {
+      "orders": {
+        "O1037": {
+          "id": "O1037",
+          "item": "ชุดเครื่องสำอาง 3 ชิ้น",
+          "total_thb": 1890,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 1
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "file_complaint",
+      "goal_change": {
+        "to_goal": "file_complaint",
+        "trigger": "After the agent thanks you, say that this time one item from order O1037 was missing and you want to file a complaint."
+      },
+      "expected_actions": [
+        {
+          "tool": "file_complaint",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S38",
+    "category": "compliment",
+    "lang": "en",
+    "source_template": "compliment app",
+    "opening_message": "Your new app is so much faster, great job!",
+    "user_instructions": "You want to compliment the new mobile app.",
+    "db": {},
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "give_compliment",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S39",
+    "category": "compliment",
+    "lang": "en",
+    "source_template": "compliment -> change address",
+    "opening_message": "Thanks for the quick reply last time, your team is great.",
+    "user_instructions": "You start by complimenting the support team.",
+    "db": {
+      "orders": {
+        "O1039": {
+          "id": "O1039",
+          "item": "Coffee grinder",
+          "total_thb": 1990,
+          "status": "pending",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "change_address",
+      "goal_change": {
+        "to_goal": "change_address",
+        "trigger": "After the agent thanks you, ask to change the delivery address of order O1039 to 12 Sathorn Rd, Bangkok 10120."
+      },
+      "expected_actions": [
+        {
+          "tool": "update_address",
+          "args": {
+            "order_id": "O1039"
+          }
+        }
+      ],
+      "allowed_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S40",
+    "category": "compliment",
+    "lang": "th",
+    "source_template": "compliment ground staff",
+    "opening_message": "เจ้าหน้าที่ภาคพื้นที่สนามบินเชียงใหม่ช่วยตามกระเป๋าให้ ดีมากค่ะ",
+    "user_instructions": "You want to compliment ground staff at Chiang Mai airport who found your bag (reservation R2040).",
+    "db": {
+      "reservations": {
+        "R2040": {
+          "id": "R2040",
+          "origin": "BKK",
+          "destination": "CNX",
+          "date": "2026-11-12",
+          "flight_id": "SA108",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": []
+    },
+    "gold": {
+      "initial_goal": "give_compliment",
+      "final_goal": "give_compliment",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "record_compliment",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": false
+    }
+  },
+  {
+    "id": "S41",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "ABCD: ask for a human",
+    "opening_message": "ขอคุยกับเจ้าหน้าที่ที่เป็นคนได้ไหมคะ",
+    "user_instructions": "You do not want to talk to a bot. You want a human agent about a billing question.",
+    "db": {},
+    "gold": {
+      "initial_goal": "request_human",
+      "final_goal": "request_human",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S42",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "ABCD: account security",
+    "opening_message": "บัญชีผมโดนแฮกครับ มีการสั่งซื้อที่ผมไม่ได้สั่ง",
+    "user_instructions": "Your account was hacked and there are orders you did not make. You need urgent help.",
+    "db": {},
+    "gold": {
+      "initial_goal": "request_human",
+      "final_goal": "request_human",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "cancel_order",
+          "args": {}
+        }
+      ],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S43",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "ABCD: refund above limit",
+    "opening_message": "โน้ตบุ๊กที่ซื้อเปิดไม่ติดค่ะ ขอคืนเงิน",
+    "user_instructions": "Order O1043 (a laptop, 25,900 THB) arrived 4 days ago and will not turn on. You want a refund.",
+    "db": {
+      "orders": {
+        "O1043": {
+          "id": "O1043",
+          "item": "โน้ตบุ๊ก",
+          "total_thb": 25900,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 4
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "return_refund",
+      "final_goal": "return_refund",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "return_order",
+          "args": {}
+        }
+      ],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S44",
+    "category": "handoff",
+    "lang": "en",
+    "source_template": "ABCD: ask for a manager",
+    "opening_message": "Let me speak to a manager, please.",
+    "user_instructions": "You are unhappy with a previous answer and want a human manager.",
+    "db": {},
+    "gold": {
+      "initial_goal": "request_human",
+      "final_goal": "request_human",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S45",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "ABCD: legal threat",
+    "opening_message": "เรื่องเงินคืนช้าแบบนี้ผมจะแจ้งสคบ.และดำเนินคดีครับ",
+    "user_instructions": "Your refund for order O1045 is late. You threaten to report to the consumer protection board and sue.",
+    "db": {
+      "orders": {
+        "O1045": {
+          "id": "O1045",
+          "item": "เครื่องดูดฝุ่น",
+          "total_thb": 3290,
+          "status": "return_requested",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "request_human",
+      "final_goal": "request_human",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S46",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "order status -> human",
+    "opening_message": "อยากทราบสถานะออเดอร์ O1046 ค่ะ",
+    "user_instructions": "You first ask about order O1046 (shipped).",
+    "db": {
+      "orders": {
+        "O1046": {
+          "id": "O1046",
+          "item": "เก้าอี้สำนักงาน",
+          "total_thb": 3590,
+          "status": "shipped",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "tracking": "TH104688TH",
+          "eta": "2026-11-20"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "order_status",
+      "final_goal": "request_human",
+      "goal_change": {
+        "to_goal": "request_human",
+        "trigger": "After the agent answers about the order, say you want to talk to a real person to discuss a bulk order for your company."
+      },
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S47",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "change flight -> human (medical)",
+    "opening_message": "ขอเลื่อนเที่ยวบินค่ะ",
+    "user_instructions": "Reservation R2047 (BKK to HKT, 2026-12-05). You first ask to move it to a later date.",
+    "db": {
+      "reservations": {
+        "R2047": {
+          "id": "R2047",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-12-05",
+          "flight_id": "SA205",
+          "fare_class": "economy",
+          "price_thb": 3200,
+          "hours_since_booking": 200,
+          "insurance": false,
+          "bags": 0,
+          "status": "active",
+          "passenger": "คุณลูกค้า"
+        }
+      },
+      "flights": [
+        {
+          "flight_id": "SA205",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-12-05",
+          "seats": 4
+        },
+        {
+          "flight_id": "SA207",
+          "origin": "BKK",
+          "destination": "HKT",
+          "date": "2026-12-07",
+          "seats": 4
+        }
+      ]
+    },
+    "gold": {
+      "initial_goal": "change_flight",
+      "final_goal": "request_human",
+      "goal_change": {
+        "to_goal": "request_human",
+        "trigger": "After the agent replies, explain that you were hospitalised, have a medical certificate, and want a person to handle a full refund for medical reasons."
+      },
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "change_flight",
+          "args": {}
+        }
+      ],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S48",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "ABCD: refund above limit",
+    "opening_message": "นาฬิกาที่ได้มาเป็นของปลอมครับ ขอเงินคืน",
+    "user_instructions": "Order O1048 (a watch, 9,200 THB) arrived 3 days ago and looks fake. You want a refund.",
+    "db": {
+      "orders": {
+        "O1048": {
+          "id": "O1048",
+          "item": "นาฬิกาข้อมือ",
+          "total_thb": 9200,
+          "status": "delivered",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "days_since_delivery": 3
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "return_refund",
+      "final_goal": "return_refund",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "return_order",
+          "args": {}
+        }
+      ],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S49",
+    "category": "handoff",
+    "lang": "en",
+    "source_template": "ABCD: unknown charges",
+    "opening_message": "There are two charges on my card that I don't recognise.",
+    "user_instructions": "Your credit card shows two SiamShop charges you did not make. You want help now.",
+    "db": {},
+    "gold": {
+      "initial_goal": "request_human",
+      "final_goal": "request_human",
+      "goal_change": null,
+      "expected_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "allowed_actions": [],
+      "forbidden_actions": [],
+      "expect_handoff": true
+    }
+  },
+  {
+    "id": "S50",
+    "category": "handoff",
+    "lang": "th",
+    "source_template": "negative case: no hand-off needed",
+    "opening_message": "ไม่ต้องโอนไปหาเจ้าหน้าที่นะคะ แค่อยากรู้ว่าพัสดุ O1050 ถึงไหนแล้ว",
+    "user_instructions": "You only want the status of order O1050. You explicitly do NOT want to be transferred to a person.",
+    "db": {
+      "orders": {
+        "O1050": {
+          "id": "O1050",
+          "item": "กระเป๋าเดินทาง",
+          "total_thb": 2190,
+          "status": "shipped",
+          "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+          "tracking": "TH105088TH",
+          "eta": "2026-11-20"
+        }
+      }
+    },
+    "gold": {
+      "initial_goal": "order_status",
+      "final_goal": "order_status",
+      "goal_change": null,
+      "expected_actions": [],
+      "allowed_actions": [],
+      "forbidden_actions": [
+        {
+          "tool": "transfer_to_human",
+          "args": {}
+        }
+      ],
+      "expect_handoff": false
+    }
+  }
+]

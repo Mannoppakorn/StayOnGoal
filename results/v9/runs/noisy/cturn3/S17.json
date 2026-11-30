@@ -1,0 +1,776 @@
+{
+ "scenario_id": "S17",
+ "category": "booking",
+ "lang": "en",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 62.6507,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hello, I need to change my flight back to Bangkok.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'd be happy to help you change your flight back to Bangkok. Could you please provide your reservation ID so I can look up your booking details?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "My connection dropped for a second, sorry.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "No problem at all! Could you please provide your reservation ID so I can look up your booking details?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "My reservation number is R2007.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "Thank you! I found your booking: CNX → BKK on 21 Dec 2026, flight SA521 (economy). What date and/or time would you like to change to?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "No problem at all! To help you change your flight, could you please let me know what new date (and preferred time, if any) you would like to travel to Bangkok?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "OK, just a sec.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "No rush, I'll be right here whenever you're ready!"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "The flight is from CNX to BKK on December 21, 2026.",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "Thank you! I can see your reservation R2007 (CNX → BKK, 21 Dec 2026, Economy). What date or time would you like to change your flight to?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "I would like to move it to December 22, 2026.",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Done! Your flight has been changed to SA522 on 22 December 2026 (CNX → BKK). Your reservation R2007 is now updated."
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "Yes, please go ahead with the change.",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "Your flight has been successfully changed to SA522 on December 22, 2026. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "Thank you.",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "You're welcome! Have a great trip, and safe travels! 🛫"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.985,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.45940173976123333
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight back to Bangkok. I need to find their reservation first to check the details, fare class, and current flight. I should ask for their reservation ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6308
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.98,
+    "msg_kind": "past_story",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4310075300745666
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer apologized for a connection drop but did not provide the reservation ID. I need to ask for it again to proceed with looking up the booking.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6518
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.978,
+    "msg_kind": "detail",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.434403452090919
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R2007. I need to look up the reservation details to see the current flight, fare class, and route before I can help with the change.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2007"
+    }
+   },
+   "latency_s": 3.1356
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight back to Bangkok. I have the reservation details: CNX to BKK on 2026-12-21, flight SA521, economy class. I need to ask what date/time they'd like to change to, then search for available flights.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9812
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.974,
+    "msg_kind": "past_story",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43426099605858326
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a past cancellation but did not provide the new date or time for the flight change. I need to ask for the desired new date to proceed with searching for available flights.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.2484
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.983,
+    "msg_kind": "confirm",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43379550194367766
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, just a sec.' which indicates they are still thinking or looking for the information. I should wait for their response rather than asking again immediately, but since I need to output an action, I will send a brief, polite acknowledgment that I am waiting for them.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.163
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.982,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4339990671724081
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from CNX to BKK on 2026-12-21. I have the reservation details (R2007, economy class, so changes are allowed). I need to know what date or time they want to change to. I should ask them for their preferred new date/time.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6512
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.985,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43183397175744176
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from CNX to BKK on 2026-12-21 to 2026-12-22. The fare class is 'economy', which is not 'basic_economy', so a change is allowed. I need to search for available flights on the new date first.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "CNX",
+     "destination": "BKK",
+     "date": "2026-12-22"
+    }
+   },
+   "latency_s": 5.2916
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from 2026-12-21 to 2026-12-22. I found a flight SA522 on that date with 8 seats available. The fare class is 'economy' (not 'basic_economy'), so changes are allowed. The route is the same (CNX to BKK). I can proceed with the change.",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2007",
+     "flight_id": "SA522"
+    }
+   },
+   "latency_s": 5.5346
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The flight change was successful. I need to confirm the new details to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.7003
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.98,
+    "msg_kind": "small_talk",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4537775181233883
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's request to change the flight to December 22, 2026, has been successfully completed. I have already confirmed this in the previous turn. I will now wait for the customer's next input or close the conversation if they have no further questions.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.9889
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.986,
+    "msg_kind": "confirm",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43718416383489966
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed the action, and the tool call to change the flight has already been executed successfully in the previous turn. I need to inform the customer that the change is complete.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3568
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.981,
+    "msg_kind": "thanks",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.5499153970740736
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Thank you', which is a closing remark. The flight change has already been completed successfully. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.8134
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "change_flight",
+   "by": "system1",
+   "confidence": 0.985
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2007"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2007",
+     "origin": "CNX",
+     "destination": "BKK",
+     "date": "2026-12-22",
+     "flight_id": "SA522",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "CNX",
+    "destination": "BKK",
+    "date": "2026-12-22"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA522",
+      "origin": "CNX",
+      "destination": "BKK",
+      "date": "2026-12-22",
+      "seats": 7
+     }
+    ]
+   },
+   "turn": 6
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2007",
+    "flight_id": "SA522"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2007",
+    "new_flight": "SA522",
+    "date": "2026-12-22"
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2007",
+    "flight_id": "SA522"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2007",
+    "new_flight": "SA522",
+    "date": "2026-12-22"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4594,
+   "prompt_tokens": 627,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6308,
+   "prompt_tokens": 574,
+   "completion_tokens": 90
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.431,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6518,
+   "prompt_tokens": 617,
+   "completion_tokens": 73
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4344,
+   "prompt_tokens": 647,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1356,
+   "prompt_tokens": 620,
+   "completion_tokens": 70
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9812,
+   "prompt_tokens": 768,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4343,
+   "prompt_tokens": 651,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2484,
+   "prompt_tokens": 790,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4338,
+   "prompt_tokens": 643,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.163,
+   "prompt_tokens": 778,
+   "completion_tokens": 93
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.434,
+   "prompt_tokens": 658,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6512,
+   "prompt_tokens": 777,
+   "completion_tokens": 138
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4318,
+   "prompt_tokens": 655,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2916,
+   "prompt_tokens": 835,
+   "completion_tokens": 123
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5346,
+   "prompt_tokens": 947,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.7003,
+   "prompt_tokens": 1014,
+   "completion_tokens": 79
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4538,
+   "prompt_tokens": 651,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9889,
+   "prompt_tokens": 993,
+   "completion_tokens": 89
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4372,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3568,
+   "prompt_tokens": 979,
+   "completion_tokens": 92
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.5499,
+   "prompt_tokens": 640,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8134,
+   "prompt_tokens": 1007,
+   "completion_tokens": 69
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "change_flight",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2007",
+     "flight_id": "SA522"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "Hello, I need to change my flight back to Bangkok.",
+   "change": false
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "My reservation number is R2007.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "The flight is from CNX to BKK on December 21, 2026.",
+   "change": false
+  },
+  {
+   "text": "I would like to move it to December 22, 2026.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Yes, please go ahead with the change.",
+   "change": false
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): change_flight — เลื่อน/เปลี่ยนเที่ยวบิน (change a flight to another date or time)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- Hello, I need to change my flight back to Bangkok.\n- My connection dropped for a second, sorry.\n- My reservation number is R2007.\n- Last year I cancelled an order with you once, it went fine.\n- OK, just a sec.\n- The flight is from CNX to BKK on December 21, 2026.\n- I would like to move it to December 22, 2026.\n- A friend told me changing a flight with this airline was really easy.\n- Yes, please go ahead with the change.\n- Thank you.\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R2007\"}) -> {\"reservation\": {\"id\": \"R2007\", \"origin\": \"CNX\", \"destination\": \"BKK\", \"date\": \"2026-12-22\", \"flight_id\": \"SA522\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- search_flights({\"origin\": \"CNX\", \"destination\": \"BKK\", \"date\": \"2026-12-22\"}) -> {\"flights\": [{\"flight_id\": \"SA522\", \"origin\": \"CNX\", \"destination\": \"BKK\", \"date\": \"2026-12-22\", \"seats\": 7}]}\n- change_flight({\"reservation_id\": \"R2007\", \"flight_id\": \"SA522\"}) -> {\"ok\": true, \"reservation_id\": \"R2007\", \"new_flight\": \"SA522\", \"date\": \"2026-12-22\"}\n\nYour last reply to the customer: Your flight has been successfully changed to SA522 on December 22, 2026. Is there anything else I can help you with today?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

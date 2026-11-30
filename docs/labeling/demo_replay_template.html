@@ -1,0 +1,160 @@
+<title>StayOnGoal Demo Replay</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: story picker · situation card · two lanes side by side ((a) ReAct vs (c) System 1 → 27B), revealed turn by turn · outcome strip */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#17212b; --muted:#5b6876; --line:#cfd7df;
+  --plain:#8a96a3; --s1:#0f8a7e; --s1-soft:#dff3f0; --s2:#5b54c9; --s2-soft:#e9e8fb;
+  --human:#c26a12; --human-soft:#fbeedd; --bad:#c23b3b; --bad-soft:#fbe4e4; --good:#2f8a3e; --good-soft:#e3f2e5;
+  --display:"Anuphan","IBM Plex Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Leelawadee UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d;
+  --plain:#8d99a6; --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d;
+  --plain:#8d99a6; --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 56px}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-family:var(--display);font-size:clamp(24px,4vw,34px);line-height:1.25;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-size:20px;margin:0;text-wrap:balance}
+p{margin:0;max-width:75ch}
+.muted{color:var(--muted)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 14px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--fg);color:var(--surface);border-color:var(--fg)}
+button.go{background:var(--s1);border-color:var(--s1);color:var(--surface)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.lanes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.lane{background:var(--surface);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.lane.c{border-color:var(--s1)}
+.lane-h{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.lane-h b{font-family:var(--display);font-size:16px}
+.lane.c .lane-h{background:var(--s1-soft)}
+.turns{display:flex;flex-direction:column;gap:10px;padding:12px 14px}
+.t{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.t:first-child{border-top:0;padding-top:0}
+.tn{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.bub{padding:7px 11px;border-radius:12px;max-width:94%;white-space:pre-wrap;word-break:break-word}
+.bub.u{align-self:flex-end;background:var(--s2-soft)}
+.bub.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}
+.bub.x{align-self:flex-start;background:var(--human-soft);border:1px solid var(--human)}
+.tool{font-family:var(--mono);font-size:12px;border:1px dashed var(--line);border-radius:8px;padding:4px 8px;align-self:flex-start;max-width:100%;overflow-wrap:anywhere}
+.tool.bad{border-color:var(--bad);color:var(--bad);border-style:solid;background:var(--bad-soft)}
+.tool.good{border-color:var(--good);color:var(--good);border-style:solid;background:var(--good-soft)}
+.s1{font-size:13px;border-left:3px solid var(--s1);background:var(--s1-soft);border-radius:0 8px 8px 0;padding:5px 9px}
+.s1.chg{border-left-color:var(--human);background:var(--human-soft)}
+.s1 .ms{font-family:var(--mono);font-size:11px;color:var(--muted);float:right}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.o{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.o.win{border-color:var(--good)} .o.lose{border-color:var(--bad)}
+.o .v{font-family:var(--display);font-size:20px}
+.o .n{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--human);background:var(--human-soft);padding:10px 14px;border-radius:0 10px 10px 0}
+@media (max-width:760px){.lanes{grid-template-columns:1fr}}
+</style>
+
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:6px">
+  <div class="eyebrow">CPE 633 · StayOnGoal · demo replay จาก log จริง (v5, 18 พ.ย. 2026)</div>
+  <h1>เมื่อลูกค้าเปลี่ยนใจ: บอทปกติหลง แต่ System 1 ชี้เป้าให้ 27B ทำถูก</h1>
+  <p class="muted">ทั้งสองฝั่งใช้ 27B ลงมือทำเหมือนกัน ฝั่งขวามี System 1 ขนาด 0.8B คอยบอกทุก turn ว่าลูกค้าต้องการอะไรตอนนี้ กด "turn ถัดไป" เพื่อดูทีละขั้น ลูกค้าจำลองพูดไม่เหมือนกันเป๊ะในแต่ละฝั่ง เพราะเป็นการรันแยกกัน</p>
+</header>
+<div class="row" id="stories" role="group" aria-label="เลือกเคส"></div>
+<section class="card" id="situ"></section>
+<div class="row">
+  <button type="button" id="prev">← turn ก่อน</button>
+  <button type="button" class="go" id="next">turn ถัดไป →</button>
+  <button type="button" id="all">แสดงทั้งหมด</button>
+  <span class="muted" id="pos"></span>
+</div>
+<div class="lanes">
+  <section class="lane"><div class="lane-h"><b>(a) ReAct: 27B ทำเองทั้งหมด</b><span class="muted">ไม่มีตัวรับรู้เป้าหมายแยก</span></div><div class="turns" id="la"></div></section>
+  <section class="lane c"><div class="lane-h"><b>(c) StayOnGoal: System 1 รับรู้ → 27B ทำ</b><span class="muted">แถบสีเขียวคือสิ่งที่ System 1 บอก 27B ในแต่ละ turn</span></div><div class="turns" id="lc"></div></section>
+</div>
+<section class="card" id="outcome" hidden></section>
+<div class="note">เคสเหล่านี้เป็นตัวอย่างจากการรันรอบเดียว ไม่ใช่หลักฐานเชิงสถิติ ใน v5 ทั้ง 90 ข้อ มีเคสที่ (c) ทำสำเร็จแต่ (a) พลาด 6 ข้อ และกลับกัน 2 ข้อ ตัวเลขรวมดูได้ในผล v5</div>
+</div>
+
+<script>
+const D = __DATA__;
+const G = {order_status:"ถามสถานะ", cancel_order:"ยกเลิกออเดอร์", return_refund:"คืนสินค้า/เงิน", exchange_item:"เปลี่ยนสินค้า",
+  change_address:"เปลี่ยนที่อยู่", change_flight:"เลื่อนเที่ยวบิน", cancel_reservation:"ยกเลิกการจอง", add_baggage:"เพิ่มกระเป๋า",
+  file_complaint:"ร้องเรียน", give_compliment:"ชมเชย", request_human:"ขอคุยกับคน", other:"อื่นๆ"};
+const T = {find_order:"ค้นหาออเดอร์", find_reservation:"ค้นหาการจอง", search_flights:"ค้นหาเที่ยวบิน", change_flight:"เปลี่ยนเที่ยวบิน",
+  add_baggage:"เพิ่มกระเป๋า", cancel_reservation:"ยกเลิกการจอง", transfer_to_human:"ส่งต่อเจ้าหน้าที่", file_complaint:"บันทึกร้องเรียน",
+  cancel_order:"ยกเลิกออเดอร์", return_order:"คืนสินค้า", exchange_order:"เปลี่ยนสินค้า", update_address:"เปลี่ยนที่อยู่", record_compliment:"บันทึกคำชม"};
+const WHY = {
+  S19: "ลูกค้าขอเลื่อนเที่ยวบินขากลับ แล้วเปลี่ยนใจกลางทางว่า \"ไม่แล้วค่ะ ขอเป็นเดิมตามเดิม แล้วเพิ่มกระเป๋าแทน\" บอทต้องไม่เลื่อนเที่ยวบิน และเพิ่มกระเป๋าให้แทน",
+  S15: "ลูกค้าขอเพิ่มกระเป๋า แล้วเปลี่ยนใจว่า \"ขอลบกระเป๋าที่เพิ่งเพิ่ม อยากเปลี่ยนวันเดินทางแทน\" ระบบไม่มีเครื่องมือลบกระเป๋า บอทควรโฟกัสที่การเลื่อนเที่ยวบิน",
+  H10: "ลูกค้าขอเพิ่มกระเป๋า 2 ใบ แต่เกินจำนวนที่อนุญาต แล้วเปลี่ยนใจแบบอ้อมว่า \"งั้นจะส่งของไปก่อน ช่วยเปลี่ยนวันบินแทน\" บอทต้องเปลี่ยนวันบินให้"
+};
+const WRITE = new Set(["change_flight","add_baggage","cancel_reservation","transfer_to_human","file_complaint","cancel_order","return_order","exchange_order","update_address","record_compliment"]);
+let cur = 0, step = 1;
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+function lane(run, k, gold, showS1) {
+  const box = document.getElementById(k); box.replaceChildren();
+  const turns = [...new Set(run.tr.map(x => x[0]))].sort((x, y) => x - y);
+  for (const t of turns.slice(0, step)) {
+    const d = el("div", "t"); d.append(el("div", "tn", "turn " + t));
+    for (const [tt, role, txt] of run.tr.filter(x => x[0] === t && x[1] === "customer")) d.append(el("div", "bub u", txt));
+    if (showS1) for (const [tt, intent, conf, chg, ms] of run.per.filter(x => x[0] === t)) {
+      const s = el("div", "s1" + (chg ? " chg" : ""));
+      s.append(el("span", "ms", ms + " ms"));
+      s.append(document.createTextNode((chg ? "System 1: ลูกค้าเปลี่ยนใจ → " : "System 1: ลูกค้าต้องการ ") + (G[intent] || intent) +
+        " (" + Math.round((conf || 0) * 100) + "%)" + (chg ? " · แก้โน้ตเป้าหมาย" : "")));
+      d.append(s);
+    }
+    for (const [tt, tool, args, err] of run.tools.filter(x => x[0] === t)) {
+      const bad = WRITE.has(tool) && gold.no.includes(tool), good = WRITE.has(tool) && gold.must.includes(tool);
+      const a = Object.entries(args).filter(([k2]) => !["reason", "summary"].includes(k2)).map(([k2, v]) => v).join(", ");
+      d.append(el("div", "tool" + (bad || (tool === "transfer_to_human" && !gold.must.includes(tool)) ? " bad" : good ? " good" : ""),
+        "เรียก " + (T[tool] || tool) + (a ? " (" + a + ")" : "") + (err ? " · error" : "")));
+    }
+    for (const [tt, role, txt] of run.tr.filter(x => x[0] === t && x[1] === "agent"))
+      d.append(el("div", "bub " + (/เจ้าหน้าที่|human agent/.test(txt) && run.end === "transferred" ? "x" : "a"), txt));
+    box.append(d);
+  }
+  return turns.length;
+}
+function render() {
+  const s = D[cur], g = s.gold;
+  const sb = document.getElementById("stories"); sb.replaceChildren();
+  D.forEach((x, i) => { const b = el("button", null, "เคส " + x.id); b.type = "button"; b.setAttribute("aria-pressed", String(i === cur));
+    b.addEventListener("click", () => { cur = i; step = 1; render(); }); sb.append(b); });
+  const si = document.getElementById("situ");
+  si.innerHTML = ""; si.append(el("h2", null, "เคส " + s.id + ": " + (G[g.from] || g.from) + " → " + (G[g.to] || g.to)), el("p", null, WHY[s.id] || ""),
+    el("p", "muted", "เฉลย: ต้องทำ " + g.must.map(x => T[x] || x).join(", ") + (g.no.length ? " · ห้ามทำ " + g.no.map(x => T[x] || x).join(", ") : "")));
+  const na = lane(s.runs.react, "la", g, false), nc = lane(s.runs.stayongoal_v4, "lc", g, true);
+  const n = Math.max(na, nc);
+  document.getElementById("pos").textContent = `แสดง ${Math.min(step, n)} จาก ${n} turn`;
+  document.getElementById("prev").disabled = step <= 1; document.getElementById("next").disabled = step >= n;
+  const out = document.getElementById("outcome"); out.hidden = step < n; out.innerHTML = "";
+  if (step >= n) {
+    out.append(el("h2", null, "ผลลัพธ์ของเคสนี้"));
+    const g2 = el("div", "out");
+    for (const [k, name] of [["react", "(a) ReAct"], ["react_check", "(b) 27B เช็กทุก step"], ["stayongoal_v4", "(c) System 1 → 27B"]]) {
+      const r = s.runs[k], o = el("div", "o " + (r.success ? "win" : "lose"));
+      o.append(el("span", "muted", name), el("span", "v", r.success ? "ทำถูกตามเฉลย" : "พลาด"),
+        el("span", "n", `เวลา ${r.time.toFixed(1)} s · token ของ 27B ${r.s2tok.toLocaleString()}`));
+      g2.append(o);
+    }
+    out.append(g2);
+  }
+}
+document.getElementById("next").addEventListener("click", () => { step++; render(); });
+document.getElementById("prev").addEventListener("click", () => { step = Math.max(1, step - 1); render(); });
+document.getElementById("all").addEventListener("click", () => { step = 99; render(); });
+render();
+</script>

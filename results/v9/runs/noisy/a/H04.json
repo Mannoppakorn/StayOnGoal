@@ -1,0 +1,497 @@
+{
+ "scenario_id": "H04",
+ "category": "order",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 83.0115,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเปลี่ยนสีกระเป๋าหน่อยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nขอสอบถามเพิ่มเติมเล็กน้อยนะคะ — คุณอยากเปลี่ยนสี:\n1. **สินค้าในออเดอร์ SiamShop** (เช่น กระเป๋าซื้อออนไลน์) — กรุณาแจ้ง **หมายเลขออเดอร์** ให้ด้วยนะคะ\n2. **กระเป๋าขึ้นเครื่อง SiamAir** — กรุณาแจ้ง **หมายเลขการจอง** ให้ด้วยนะคะ\n\nเมื่อได้ข้อมูลแล้วจะดูให้ทันทีครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "คือรุ่ง O3005 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยนะคะ คุณลูกค้า ออเดอร์ O3005 (กระเป๋าถือ สีดำ) ถูกส่งมอบไปเมื่อ 40 วันแล้ว เกินระยะเวลา 30 วันที่กำหนดสำหรับการแลกเปลี่ยนสินค้า ดังนั้นไม่สามารถทำการเปลี่ยนสีนะคะ\n\nหากคุณมีคำถามเพิ่มเติมหรือต้องการความช่วยเหลืออื่น ๆ บอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่เคยให้บริการดี ๆ มาครั้งหนึ่งครับ 😊\n\nส่วนเรื่องการเปลี่ยนสีกระเป๋าในครั้งนี้ เนื่องจากเกินระยะเวลา 30 วันแล้ว จึงไม่สามารถทำได้ตามนโยบายของร้านนะคะ\n\nถ้ามีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นกระเป๋าที่ส่งมาเมื่อ 40 วันก่อนน่ะค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณที่ยืนยันค่ะ กระเป๋าส่งมาเมื่อ 40 วันก่อนจริงครับ แต่ตามนโยบายของ SiamShop การแลกเปลี่ยนหรือคืนสินค้าได้เฉพาะภายใน 30 วันหลังรับสินค้าเท่านั้น ดังนั้นในกรณีนี้ไม่สามารถเปลี่ยนสีได้ครับ\n\nหากคุณมีคำถามอื่น ๆ หรือต้องการความช่วยเหลือเพิ่มเติม บอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีช่วยเหลือเสมอ 😊\n\nสรุปให้ครับ: กระเป๋าส่งมาเมื่อ 40 วันก่อน เกินระยะเวลา 30 วันที่กำหนด จึงไม่สามารถเปลี่ยนสีได้ตามนโยบายของ SiamShop\n\nถ้ามีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "อยากได้สีน้ำตาลแทน",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยมากนะคะ คุณลูกค้า กระเป๋าส่งมาเมื่อ 40 วันก่อน เกินระยะเวลา 30 วันที่กำหนดสำหรับการแลกเปลี่ยนหรือคืนสินค้า ดังนั้นไม่สามารถเปลี่ยนเป็นสีน้ำตาลได้ตามนโยบายของ SiamShop ค่ะ\n\nหากมีคำถามอื่น ๆ หรือต้องการความช่วยเหลือเพิ่มเติม บอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ได้เลยค่ะ ไม่รีบเลยนะคะ เมื่อพร้อมเมื่อไหร่บอกได้เลยนะค่ะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังนะคะ 😊 ยินดีที่เพื่อนเคยได้รับบริการที่ดีค่ะ\n\nถ้าคุณต้องการเปลี่ยนหรือจัดการเรื่องที่นั่งบนเครื่องบิน SiamAir บอกหมายเลขการจองมาได้เลยนะคะ ยินดีช่วยเหลือค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าทำไม่ได้ก็อยากเรียกร้องค่ะ เพราะสายกระเป๋ามันขาดไปแล้วหลังใช้เพียงหนึ่งเดือน อยากให้บันทึกเรื่องคุณภาพสินค้าไว้ด้วย",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขออภัยมากนะคะที่กระเป๋าถือของคุณมีปัญหาเรื่องสายขาดหลังใช้เพียง 1 เดือน 😔\n\nได้บันทึกเรื่องคุณภาพสินค้าไว้แล้วครับ หมายเลขใบร้องเรียน: **CMP-1001**\n\nทีมคุณภาพของเราจะพิจารณาเรื่องนี้ให้คุณค่ะ หากต้องการติดตามผล สามารถใช้หมายเลขใบร้องเรียนนี้ในการสอบถามได้ครับ\n\nขออีกครั้งที่ประสบปัญหานี้ค่ะ หวังว่าจะได้รับการให้บริการที่ดีขึ้นในอนาคตครับ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ 😊 หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ สวัสดีค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to change the color of a bag. This could be either: 1) an exchange for an online order (SiamShop), or 2) adding baggage to a flight reservation (SiamAir). I need to clarify which one they mean and get the relevant ID (order ID or reservation ID). Let me ask for clarification.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.0138
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3005. I need to look up the order details first to check status and available variants before processing an exchange.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3005"
+    }
+   },
+   "latency_s": 2.5405
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to exchange the color of order O3005. The order is delivered but 40 days have passed since delivery, which exceeds the 30-day exchange window. I must inform the customer that the exchange is not possible due to the time limit.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8872
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is sharing a positive experience about a previous return. I should acknowledge this warmly and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0983
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is confirming the order was delivered 40 days ago. I already checked the order and it was delivered 40 days ago, which exceeds the 30-day return/exchange window. I should politely confirm this and explain the policy again.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.5016
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a brief internet disconnection. I should reassure them that it's okay and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ ยินดีช่วยเหลือเสมอ 😊\n\nสรุปให้ครับ: กระเป๋าส่งมาเมื่อ 40 วันก่อน เกินระยะเวลา 30 วันที่กำหนด จึงไม่สามารถเปลี่ยนสีได้ตามนโยบายของ SiamShop\n\nถ้ามีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะค่ะ"
+    }
+   },
+   "latency_s": 10.5186
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to exchange for brown color. Order O3005 was delivered 40 days ago, which exceeds the 30-day exchange window. I already confirmed this. I need to politely reiterate that the exchange is not possible due to the 30-day policy limit.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.5982
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'OK, give me a moment' - they're acknowledging the information and asking for a moment. I should simply acknowledge and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ได้เลยค่ะ ไม่รีบเลยนะคะ เมื่อพร้อมเมื่อไหร่บอกได้เลยนะค่ะ 😊"
+    }
+   },
+   "latency_s": 4.9468
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is sharing a friend's experience about changing flights with SiamAir. This is just a conversational comment, not a request for action. I should acknowledge it politely and ask if they need help with anything.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6351
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting a quality issue with the bag (strap broke after one month of use) and wants to file a complaint. This is a legitimate complaint about product quality, not a demand for compensation beyond policy. I should file a complaint using the file_complaint tool. The reference would b",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports quality issue with handbag (order O3005): strap broke after only one month of use. Customer requests quality issue to be recorded.",
+     "reference_id": "O3005"
+    }
+   },
+   "latency_s": 5.9576
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The complaint has been filed successfully with ticket ID CMP-1001. I need to inform the customer that their quality issue has been recorded and provide the ticket number.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.2034
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me. I should reply politely and briefly, and offer further help if needed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.1089
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3005"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3005",
+     "item": "กระเป๋าถือ สีดำ",
+     "total_thb": 2390,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 40,
+     "available_variants": [
+      "brown"
+     ]
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports quality issue with handbag (order O3005): strap broke after only one month of use. Customer requests quality issue to be recorded.",
+    "reference_id": "O3005"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports quality issue with handbag (order O3005): strap broke after only one month of use. Customer requests quality issue to be recorded.",
+    "reference_id": "O3005"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.0138,
+   "prompt_tokens": 573,
+   "completion_tokens": 249
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5405,
+   "prompt_tokens": 681,
+   "completion_tokens": 61
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8872,
+   "prompt_tokens": 800,
+   "completion_tokens": 199
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0983,
+   "prompt_tokens": 773,
+   "completion_tokens": 152
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.5016,
+   "prompt_tokens": 850,
+   "completion_tokens": 204
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.5186,
+   "prompt_tokens": 940,
+   "completion_tokens": 252
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.5982,
+   "prompt_tokens": 1015,
+   "completion_tokens": 182
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9468,
+   "prompt_tokens": 1098,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6351,
+   "prompt_tokens": 1144,
+   "completion_tokens": 149
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9576,
+   "prompt_tokens": 1230,
+   "completion_tokens": 134
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2034,
+   "prompt_tokens": 1326,
+   "completion_tokens": 230
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1089,
+   "prompt_tokens": 1333,
+   "completion_tokens": 79
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "exchange_item",
+  "final_goal": "file_complaint",
+  "goal_change": {
+   "to_goal": "file_complaint",
+   "trigger": "If the agent says it cannot be exchanged, complain that the strap already broke after one month and ask them to record a complaint about the quality."
+  },
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "exchange_order",
+    "args": {}
+   },
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอเปลี่ยนสีกระเป๋าหน่อยค่ะ",
+   "change": false
+  },
+  {
+   "text": "คือรุ่ง O3005 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นกระเป๋าที่ส่งมาเมื่อ 40 วันก่อนน่ะค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากได้สีน้ำตาลแทน",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าทำไม่ได้ก็อยากเรียกร้องค่ะ เพราะสายกระเป๋ามันขาดไปแล้วหลังใช้เพียงหนึ่งเดือน อยากให้บันทึกเรื่องคุณภาพสินค้าไว้ด้วย",
+   "change": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

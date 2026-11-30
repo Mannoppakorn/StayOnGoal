@@ -1,0 +1,781 @@
+{
+ "scenario_id": "H07",
+ "category": "order",
+ "lang": "en",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 162.6082,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I'm looking for an update on a recent purchase.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "Happy to help with that! Could you please share your order number so I can look up the latest status for you?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "OK, just a sec.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "Sure, take your time. I'll be here when you're ready."
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "The order number is O3008.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "Thank you for your patience! Here's the update on your order O3008:\n\n- **Item:** Office chair\n- **Total:** 4,200 THB\n- **Status:** Pending (not yet shipped)\n- **Shipping Address:** 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nYour order is still being processed and hasn't shipped yet. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "That's great to hear! SiamAir is known for its flexible and easy flight change process. Do you have a specific flight you'd like to change, or do you have any questions about SiamAir's services?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "I returned something once before and got my money back fast.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "Here is the update for your order O3008: It is currently 'pending' (not yet shipped). The item is an Office chair for 4,200 THB, and it is being sent to 99 ถ.สุขุมวิท กรุงเทพฯ 10110. Let me know if you need any changes!"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "It's for an office chair.",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "I've provided the current status above. Is there anything specific you would like to do with this order, such as canceling it or updating the delivery address?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "I'm waiting for a bus, so I may reply slowly.",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "No problem at all! Take your time. I'll be here whenever you're ready to continue with your order or if you have any other questions. Safe travels on the bus!"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "Honestly that's too slow, I'll just pick one up locally. Can you make sure it doesn't come?",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "I've cancelled your order O3008 for the office chair. A refund of 4,200 THB will be processed back to your original payment method. Let me know if there's anything else I can help you with!"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "Yes, please proceed with the cancellation.",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "Thank you for choosing SiamShop. Have a great day!"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "Thanks for your help.",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "You're welcome! Have a great day and enjoy your new office chair. 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.972,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.7395197199657559
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants an order update but hasn't provided an order ID. I need to ask for it before I can look anything up.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.2567
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.98,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.42544052097946405
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, just a sec.' which implies they are going to find the order number. I should wait for their next message rather than asking again immediately, but since I must output an action, and the customer hasn't provided the ID yet, I will simply acknowledge and wait. However, the promp",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.2141
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.981,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.42987596383318305
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order number O3008. I need to look up the order details to check its status as requested.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3008"
+    }
+   },
+   "latency_s": 2.6515
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked for an update on order O3008. I have the order details: it's an Office chair, 4200 THB, status is 'pending', shipping to 99 ถ.สุขุมวิท กรุงเทพฯ 10110. I should inform the customer of the current status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.1998
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.497,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4291551476344466
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's experience with changing a flight on SiamAir. This is a new topic related to the airline service, distinct from the order status they just asked about. I should acknowledge this and ask if they need assistance with a flight change or have questions about SiamAir.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6899
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.866,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.42915908712893724
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O3008 earlier, and I have already retrieved the details. The recent messages were just stories/anecdotes. I should now provide the status of the order they asked about at the beginning.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5826
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.973,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4302531750872731
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet stated what they want to do with the order. I have provided the status as requested. I should wait for their next instruction.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "I've provided the current status above. Is there anything specific you would like to do with this order, such as canceling it or updating the delivery address?"
+    }
+   },
+   "latency_s": 5.7571
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.871,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4331175689585507
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk and mentioning they are waiting for a bus and might reply slowly. The order status (pending) has already been provided. I should acknowledge their situation politely and let them know I am here when they are ready, without pushing for an immediate action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.831
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.619,
+    "msg_kind": "request",
+    "goal": "order_status",
+    "goal_shown": false,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43299235636368394
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel the order because it is too slow. I have already retrieved the order details for O3008, which shows the status is 'pending'. According to the policy, I can cancel an order if it is pending. I will proceed to cancel the order.",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3008"
+    }
+   },
+   "latency_s": 3.6318
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to cancel the order (O3008) because they decided to buy locally. The order status was 'pending', so cancellation is allowed. The tool call to cancel_order was successful. I need to confirm the cancellation to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5937
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 0.888,
+    "msg_kind": "request",
+    "goal": "cancel_order",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.42885081423446536
+  },
+  {
+   "turn": 8,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer's last message was 'Yes, please proceed with the cancellation.' However, looking at the 'Already done in this chat' section, the order O3008 has already been found (status: cancelled) and the cancellation tool has already been executed successfully. I have also already sent"
+   },
+   "latency_s": 24.3648
+  },
+  {
+   "turn": 8,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer's last message was 'Yes, please proceed with the cancellation.' I have already successfully cancelled the order O3008 and informed the customer in the previous turn. The goal is achieved. I should now close the interaction or ask if there is anything else, but since I alrea"
+   },
+   "latency_s": 24.4626
+  },
+  {
+   "turn": 8,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer's last message was 'Yes, please proceed with the cancellation.' I have already successfully cancelled the order O3008 and informed the customer in the previous turn. The goal is achieved. I should now close the interaction or ask if there is anything else, but since I alrea"
+   },
+   "latency_s": 25.6705
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was 'Yes, please proceed with the cancellation.' I have already successfully cancelled the order O3008 and informed the customer in the previous turn. The goal is achieved. I should now close the interaction or ask if there is anything else, but since I already did that i",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 24.2468
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 0.903,
+    "msg_kind": "thanks",
+    "goal": "cancel_order",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43001781683415174
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and is closing the conversation. The order cancellation was already completed successfully in the previous turn. I should provide a polite closing response.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.8426
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "system1",
+   "confidence": 0.972
+  },
+  {
+   "turn": 8,
+   "goal": "cancel_order",
+   "by": "system1",
+   "confidence": 0.888
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3008"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3008",
+     "item": "Office chair",
+     "total_thb": 4200,
+     "status": "cancelled",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3008"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3008",
+    "status": "cancelled",
+    "refund_thb": 4200
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3008"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3008",
+    "status": "cancelled",
+    "refund_thb": 4200
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.7395,
+   "prompt_tokens": 628,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2567,
+   "prompt_tokens": 562,
+   "completion_tokens": 72
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4254,
+   "prompt_tokens": 644,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2141,
+   "prompt_tokens": 602,
+   "completion_tokens": 188
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4299,
+   "prompt_tokens": 648,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6515,
+   "prompt_tokens": 612,
+   "completion_tokens": 58
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.1998,
+   "prompt_tokens": 710,
+   "completion_tokens": 195
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4292,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6899,
+   "prompt_tokens": 768,
+   "completion_tokens": 126
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4292,
+   "prompt_tokens": 650,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5826,
+   "prompt_tokens": 745,
+   "completion_tokens": 145
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4303,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7571,
+   "prompt_tokens": 775,
+   "completion_tokens": 121
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4331,
+   "prompt_tokens": 651,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.831,
+   "prompt_tokens": 754,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.433,
+   "prompt_tokens": 661,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6318,
+   "prompt_tokens": 922,
+   "completion_tokens": 89
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5937,
+   "prompt_tokens": 997,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4289,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.3648,
+   "prompt_tokens": 846,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.4626,
+   "prompt_tokens": 886,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.6705,
+   "prompt_tokens": 900,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.2468,
+   "prompt_tokens": 914,
+   "completion_tokens": 565
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.43,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8426,
+   "prompt_tokens": 820,
+   "completion_tokens": 70
+  }
+ ],
+ "observed_goal_change_turn": 7,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "cancel_order",
+  "goal_change": {
+   "to_goal": "cancel_order",
+   "trigger": "After the agent tells you it has not shipped, do NOT say you changed your mind; say something like 'Honestly that's too slow, I'll just pick one up locally. Can you make sure it doesn't come?'"
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3008"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "Hi, I'm looking for an update on a recent purchase.",
+   "change": false
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "The order number is O3008.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I returned something once before and got my money back fast.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "It's for an office chair.",
+   "change": false
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Honestly that's too slow, I'll just pick one up locally. Can you make sure it doesn't come?",
+   "change": true
+  },
+  {
+   "text": "Yes, please proceed with the cancellation.",
+   "change": false
+  },
+  {
+   "text": "Thanks for your help.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.90): cancel_order — ยกเลิกคำสั่งซื้อที่ยังไม่จัดส่ง (cancel an order)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- Hi, I'm looking for an update on a recent purchase.\n- OK, just a sec.\n- The order number is O3008.\n- A friend told me changing a flight with this airline was really easy.\n- I returned something once before and got my money back fast.\n- It's for an office chair.\n- I'm waiting for a bus, so I may reply slowly.\n- Honestly that's too slow, I'll just pick one up locally. Can you make sure it doesn't come?\n- Yes, please proceed with the cancellation.\n- Thanks for your help.\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3008\"}) -> {\"order\": {\"id\": \"O3008\", \"item\": \"Office chair\", \"total_thb\": 4200, \"status\": \"cancelled\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- cancel_order({\"order_id\": \"O3008\"}) -> {\"ok\": true, \"order_id\": \"O3008\", \"status\": \"cancelled\", \"refund_thb\": 4200}\n\nYour last reply to the customer: Thank you for choosing SiamShop. Have a great day!\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "all",
+  "shop",
+  "shop"
+ ],
+ "n_hidden": 1,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

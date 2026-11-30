@@ -1,0 +1,7 @@
+{
+  "tau_act": 0.7,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "default (overwritten by scripts/calibrate_massive.py in Phase 3)"
+}

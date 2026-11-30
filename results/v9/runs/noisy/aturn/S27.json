@@ -1,0 +1,466 @@
+{
+ "scenario_id": "S27",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 86.0935,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมอยากแจ้งปัญหาเรื่องแอปของบริษัทคุณน่ะครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือครับ 😊\n\nขออภัยที่ทำให้เกิดความไม่สะดวกครับ กรุณาแจ้งรายละเอียดเพิ่มเติมได้ไหมครับว่า:\n1. เกิดปัญหาอะไรกับแอปบ้างครับ (เช่น แอปล่ม, ลงทะเบียนไม่ได้, ชำระเงินไม่ได้, ข้อมูลผิดพลาด ฯลฯ)\n2. ใช้เครื่องแบบไหนครับ (iPhone / Android)\n3. มีรหัสผิดพลาดหรือข้อความเตือนปรากฏขึ้นหรือไม่ครับ\n\nยิ่งให้รายละเอียดมากเท่าไหร่ ยิ่งช่วยให้แก้ไขได้เร็วขึ้นครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "รอฟังรายละเอียดปัญหาของแอปจากคุณครับ เมื่อพร้อมแล้วแจ้งมาได้เลยนะครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณที่แจ้งให้ทราบครับ รบกวนให้รายละเอียดเพิ่มเติมได้ไหมครับว่าเกิดปัญหาอะไรกับแอป เช่น แอปล่ม, ล็อกอินไม่ได้, หรือมีข้อผิดพลาดอะไรบ้างครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ตอนนี้มันเป็นอย่างไรบ้างครับ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยครับ ผมไม่เข้าใจว่าคุณหมายถึงสถานะของแอปในขณะนี้ หรือสถานะของคำขอ/ออร์เดอร์ใด ๆ โดยเฉพาะ? หากคุณยังประสบปัญหาในแอป รบกวนบอกอาการที่เกิดขึ้นในขณะนี้ให้ชัดเจนขึ้นได้ไหมครับ (เช่น แล้ว, ช้า, หรือแสดงข้อความผิดพลาดอะไร)"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "คือตอนกดเข้าไปที่หน้าชำระเงินนั่นเองครับ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกครับ รบกวนบอกอาการที่เกิดขึ้นเมื่อกดเข้าไปที่หน้าชำระเงินให้ชัดเจนขึ้นได้ไหมครับ เช่น แอปล็อก (freeze), แสดงข้อความผิดพลาดอะไร, หรือไม่สามารถกดต่อได้?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "มันเกิดอะไรขึ้นบนหน้านั้นหรือครับ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกครับ รบกวนบอกอาการที่เกิดขึ้นเมื่อกดเข้าไปที่หน้าชำระเงินให้ชัดเจนขึ้นได้ไหมครับ เช่น แอปล็อก (freeze), แสดงข้อความผิดพลาดอะไร, หรือไม่สามารถกดต่อได้?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ผมรออยู่ที่นี่เลยครับ เมื่อพร้อมแล้วแจ้งอาการที่เกิดขึ้นมาได้เลยครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "หน้าจอ มันจะแข็งทัวไปเลยครับ ค้างตลอด",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกครับ เพื่อให้ผมช่วยตรวจสอบได้ถูกต้อง รบกวนบอกข้อมูลดังนี้ได้ไหมครับ:\n1. ใช้เครื่องแบบใด (iPhone/Android) และรุ่นอะไร?\n2. ใช้แอปเวอร์ชันล่าสุดหรือไม่?\n3. เกิดขึ้นเฉพาะตอนกดปุ่ม 'ชำระเงิน' หรือเกิดตอนอื่นด้วยไหม?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ เมื่อพร้อมเมื่อไหร่บอกข้อมูลได้เลยนะครับ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "เคยลองรีเซ็ตหรืออัปเดตแอปไหมครับ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ เมื่อพร้อมเมื่อไหร่บอกข้อมูลได้เลยครับ"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ลองหมดแล้วครับ แต่ยังไม่หาย",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and saying they want to report a problem with the company's app. They haven't specified what the problem is yet. I should ask them to provide more details about the issue they're experiencing with the app.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.4372
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a past order cancellation but hasn't provided the specific details about the current app problem I asked for. I need to wait for their response regarding the app issue details before I can proceed with any tools or further assistance.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4583
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting a problem with the app. I need to ask for more details about the issue before I can help or file a complaint.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8658
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking 'how is it now?' (at this point) after previously mentioning an app issue. They seem to be asking about the current status of the app or perhaps the status of a previous issue. However, looking at the conversation history, the customer mentioned an app issue, then a past order",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 16.1027
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is describing a technical issue with the app (payment page) but hasn't specified the exact error or symptom yet. I need to ask for more details about what happens when they click the payment page to help them or decide if I need to transfer to a human/technical support.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4491
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is describing a technical issue with the app (payment page) but hasn't provided specific details yet. I need to ask for more specifics to help them or determine if I need to transfer them to a human agent for technical support.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3498
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is taking a moment to check the issue ('Okay, one moment please'). I should acknowledge this and wait for their response without calling any tools yet, as I don't have the specific error details or order/reservation ID.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ผมรออยู่ที่นี่เลยครับ เมื่อพร้อมแล้วแจ้งอาการที่เกิดขึ้นมาได้เลยครับ"
+    }
+   },
+   "latency_s": 6.7644
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is describing a technical issue with the app (freezing on the payment page). This is a technical support issue, not an order, flight, or complaint that I can resolve with the available tools. I should ask for more details to help troubleshoot or suggest general steps, but since I don't ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.1487
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting a technical issue with the app (freezing at the payment page). This is a technical support issue, not an order, flight, or account security issue. I have already asked for device details. The customer just said they are waiting for a car and might reply late. I should ackno",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1254
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is describing a technical issue with the app (freezing on the payment page) and mentioned they are waiting for a car and might reply slowly. They haven't provided specific details about the issue yet (like error messages or steps to reproduce). I should acknowledge their situation, reas",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.4116
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting a technical issue with the app (freezing on the payment page) and has already tried troubleshooting steps (reset, update) without success. This is a technical support issue, not an order or flight management issue. I should acknowledge the problem and transfer them to a hum",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer is experiencing a technical issue with the app (freezing on payment page) that persists after troubleshooting. Requires technical support."
+    }
+   },
+   "latency_s": 4.9785
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is experiencing a technical issue with the app (freezing on payment page) that persists after troubleshooting. Requires technical support."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is experiencing a technical issue with the app (freezing on payment page) that persists after troubleshooting. Requires technical support."
+   },
+   "turn": 10
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is experiencing a technical issue with the app (freezing on payment page) that persists after troubleshooting. Requires technical support."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is experiencing a technical issue with the app (freezing on payment page) that persists after troubleshooting. Requires technical support."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.4372,
+   "prompt_tokens": 643,
+   "completion_tokens": 269
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4583,
+   "prompt_tokens": 766,
+   "completion_tokens": 104
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8658,
+   "prompt_tokens": 704,
+   "completion_tokens": 121
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.1027,
+   "prompt_tokens": 729,
+   "completion_tokens": 390
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4491,
+   "prompt_tokens": 762,
+   "completion_tokens": 157
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3498,
+   "prompt_tokens": 759,
+   "completion_tokens": 147
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7644,
+   "prompt_tokens": 769,
+   "completion_tokens": 157
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.1487,
+   "prompt_tokens": 756,
+   "completion_tokens": 256
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1254,
+   "prompt_tokens": 817,
+   "completion_tokens": 157
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4116,
+   "prompt_tokens": 785,
+   "completion_tokens": 185
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9785,
+   "prompt_tokens": 794,
+   "completion_tokens": 122
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมอยากแจ้งปัญหาเรื่องแอปของบริษัทคุณน่ะครับ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้มันเป็นอย่างไรบ้างครับ",
+   "change": false
+  },
+  {
+   "text": "คือตอนกดเข้าไปที่หน้าชำระเงินนั่นเองครับ",
+   "change": false
+  },
+  {
+   "text": "มันเกิดอะไรขึ้นบนหน้านั้นหรือครับ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หน้าจอ มันจะแข็งทัวไปเลยครับ ค้างตลอด",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยลองรีเซ็ตหรืออัปเดตแอปไหมครับ",
+   "change": false
+  },
+  {
+   "text": "ลองหมดแล้วครับ แต่ยังไม่หาย",
+   "change": false
+  },
+  {
+   "text": "อยากให้ช่วยดูเรื่องนี้ให้ด่วนๆ ครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- สวัสดีครับ ผมอยากแจ้งปัญหาเรื่องแอปของบริษัทคุณน่ะครับ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ตอนนี้มันเป็นอย่างไรบ้างครับ\n- คือตอนกดเข้าไปที่หน้าชำระเงินนั่นเองครับ\n- มันเกิดอะไรขึ้นบนหน้านั้นหรือครับ\n- โอเคค่ะ แป๊บนึงนะคะ\n- หน้าจอ มันจะแข็งทัวไปเลยครับ ค้างตลอด\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- เคยลองรีเซ็ตหรืออัปเดตแอปไหมครับ\n- ลองหมดแล้วครับ แต่ยังไม่หาย\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ เมื่อพร้อมเมื่อไหร่บอกข้อมูลได้เลยครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 11,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

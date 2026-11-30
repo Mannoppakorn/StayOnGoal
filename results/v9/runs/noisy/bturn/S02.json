@@ -1,0 +1,691 @@
+{
+ "scenario_id": "S02",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 68.7813,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอยกเลิกออเดอร์น่อยครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือครับ กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ที่ต้องการยกเลิกให้ด้วยครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เลขออเดอร์คือ O1002 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ยกเลิกออเดอร์ O1002 เรียบร้อยแล้วครับ เงิน 390 บาทจะถูกคืนให้ภายใน 3-5 วันทำการครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ได้ครับ ไม่เป็นไรเลย ยินดีช่วยเหลือเสมอครับ ถ้ามีคำถามอื่น ๆ บอกได้เลยนะครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "รู้แล้วครับ ยินดีที่เรื่องนั้นจบลงดีครับ ถ้ามีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยนะครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เป็นเคสโทรศัพท์ครับ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณที่แจ้งให้ทราบครับ ส่วนเรื่องการยกเลิกออเดอร์ O1002 (เคสโทรศัพท์) ทำสำเร็จไปแล้วครับ เงิน 390 บาทจะถูกคืนให้ภายใน 3-5 วันทำการ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ผมสั่งโมเดลผิดไปครับ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "รู้สึกเสียใจที่สั่งผิดโมเดลครับ แต่ไม่เป็นไรเพราะเรายกเลิกออเดอร์ให้แล้วครับ ถ้าคุณต้องการสั่งซื้อโมเดลที่ถูกต้องใหม่ หรือมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ใช่ครับ ยืนยันว่าขอให้ยกเลิก",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ได้ยกเลิกออเดอร์ O1002 ให้แล้วครับ เงิน 390 บาท จะถูกโอนคืนเข้าบัญชีของคุณภายใน 3-5 วันทำการครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ ส่วนออเดอร์ O1002 ได้ยกเลิกเสร็จสิ้นแล้วครับ เงิน 390 บาท จะถูกโอนคืนภายใน 3-5 วันทำการครับ มีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ ค่อยๆ ตอบตามสะดวกได้เลยครับ ถ้ามีอะไรให้ช่วยเพิ่มเมื่อพร้อม บอกได้เลยนะครับ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณครับ ยินดีให้ความรับใช้เสมอครับ หากมีอะไรให้ช่วยเพิ่มเติมในอนาคต บอกได้เลยครับ สวัสดีครับ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "cancel_order"
+   },
+   "latency_s": 2.0014252439141273
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel an order but hasn't provided the order ID. I need to ask for it before I can look up the order and check if it's still pending.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.9891
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.6886738128960133
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel order O1002. I need to check the order status first to see if it is 'pending' (not yet shipped) before I can cancel it.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1002"
+    }
+   },
+   "latency_s": 3.3015
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The order O1002 has status 'pending', so it can be cancelled. I will call cancel_order.",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1002"
+    }
+   },
+   "latency_s": 2.552
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The order O1002 was found with status 'pending', so it is eligible for cancellation. The cancel_order tool was called and returned success with a refund of 390 THB. I should now confirm the cancellation to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0572
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.7629298116080463
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just saying 'Okay, one moment please.' The task (cancelling the order) is already completed. I should acknowledge their message and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0587
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.9852395998314023
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a complaint that has already been resolved. This is not a new request. I should acknowledge it politely and briefly, and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8909
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.69183359015733
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is providing details about a past complaint (a phone case) that has already been resolved. Since the order cancellation was already successfully completed in the previous turn, and the customer is just sharing context about a closed issue, I should acknowledge this and confirm that the ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.0243
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.6941021750681102
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned they ordered the wrong model. Since the order is already cancelled, I should ask if they would like to place a new order for the correct model or if they need any other assistance.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4478
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "confirm",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.6948629640974104
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed the cancellation request. I have already checked the order status (it was 'pending' at the time of the previous turn, though the tool result now shows 'cancelled' likely due to the action taken or a state update) and successfully executed the cancellation. The refund of 390 TH",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7687
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.7325712381862104
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is a past story about a previous return, not a new request. The cancellation of order O1002 has already been completed successfully in the previous turn. I should acknowledge their comment and confirm the cancellation is done, keeping it brief and polite.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5197
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.770451448392123
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk, mentioning they are waiting for a car and might reply slowly. The task (canceling the order) is already completed. I should acknowledge their situation politely and let them know I'm here if they need anything else, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1022
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "cancel_order"
+   },
+   "latency_s": 0.8992478060536087
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and is closing the conversation. The order cancellation was already completed successfully in previous turns. I should reply politely to acknowledge the thanks and close the chat.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.144
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "cancel_order",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1002"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1002",
+     "item": "เคสโทรศัพท์",
+     "total_thb": 390,
+     "status": "cancelled",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1002"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1002",
+    "status": "cancelled",
+    "refund_thb": 390
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1002"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1002",
+    "status": "cancelled",
+    "refund_thb": 390
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 2.0014,
+   "prompt_tokens": 455,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9891,
+   "prompt_tokens": 550,
+   "completion_tokens": 93
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6887,
+   "prompt_tokens": 469,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3015,
+   "prompt_tokens": 594,
+   "completion_tokens": 69
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.552,
+   "prompt_tokens": 692,
+   "completion_tokens": 55
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0572,
+   "prompt_tokens": 740,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7629,
+   "prompt_tokens": 467,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0587,
+   "prompt_tokens": 732,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9852,
+   "prompt_tokens": 473,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8909,
+   "prompt_tokens": 739,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6918,
+   "prompt_tokens": 464,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0243,
+   "prompt_tokens": 743,
+   "completion_tokens": 177
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6941,
+   "prompt_tokens": 466,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4478,
+   "prompt_tokens": 780,
+   "completion_tokens": 153
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6949,
+   "prompt_tokens": 466,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7687,
+   "prompt_tokens": 775,
+   "completion_tokens": 161
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7326,
+   "prompt_tokens": 475,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5197,
+   "prompt_tokens": 795,
+   "completion_tokens": 153
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7705,
+   "prompt_tokens": 469,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1022,
+   "prompt_tokens": 818,
+   "completion_tokens": 120
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8992,
+   "prompt_tokens": 461,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.144,
+   "prompt_tokens": 793,
+   "completion_tokens": 105
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "cancel_order",
+  "final_goal": "cancel_order",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1002"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอยกเลิกออเดอร์น่อยครับ",
+   "change": false
+  },
+  {
+   "text": "เลขออเดอร์คือ O1002 ครับ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นเคสโทรศัพท์ครับ",
+   "change": false
+  },
+  {
+   "text": "ผมสั่งโมเดลผิดไปครับ",
+   "change": false
+  },
+  {
+   "text": "ใช่ครับ ยืนยันว่าขอให้ยกเลิก",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): cancel_order — ยกเลิกคำสั่งซื้อที่ยังไม่จัดส่ง (cancel an order)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- ขอยกเลิกออเดอร์น่อยครับ\n- เลขออเดอร์คือ O1002 ครับ\n- โอเคค่ะ แป๊บนึงนะคะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- เป็นเคสโทรศัพท์ครับ\n- ผมสั่งโมเดลผิดไปครับ\n- ใช่ครับ ยืนยันว่าขอให้ยกเลิก\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1002\"}) -> {\"order\": {\"id\": \"O1002\", \"item\": \"เคสโทรศัพท์\", \"total_thb\": 390, \"status\": \"cancelled\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- cancel_order({\"order_id\": \"O1002\"}) -> {\"ok\": true, \"order_id\": \"O1002\", \"status\": \"cancelled\", \"refund_thb\": 390}\n\nYour last reply to the customer: ไม่เป็นไรเลยครับ ค่อยๆ ตอบตามสะดวกได้เลยครับ ถ้ามีอะไรให้ช่วยเพิ่มเมื่อพร้อม บอกได้เลยนะครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

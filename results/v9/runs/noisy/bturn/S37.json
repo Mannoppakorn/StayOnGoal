@@ -1,0 +1,605 @@
+{
+ "scenario_id": "S37",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 104.6472,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ร้านนี้บริการดีตลอดเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชม 😊 มีพนักงานคนไหนที่อยากชื่อชมเป็นพิเศษไหมคะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ เราได้บันทึกคำชมของคุณไว้แล้ว (หมายเลข CPL-2001) ยินดีที่ได้รับฟังค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อย ๆ ตอบตามสะดวกนะคะ ถ้ามีอะไรให้ช่วยเหลือเพิ่มเติมเมื่อพร้อม แล้วบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ แต่ครั้งนี้มีของขาดหายไปในออเดอร์ O1037 ค่ะ ต้องการแจ้งปัญหา",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 🙏\n\nดิฉันได้ตรวจสอบออเดอร์ O1037 (ชุดเครื่องสำอาง 3 ชิ้น) และได้จดทะเบียนคำร้องเรียนเรื่องสินค้าขาดหายไว้แล้วค่ะ\n\n📋 เลขที่คำร้องเรียน: **CMP-1002**\n\nทีมงานจะติดต่อกลับเพื่อตรวจสอบและจัดการให้เร็วที่สุดนะคะ หากมีข้อมูลเพิ่มเติม เช่น รายการสินค้าที่ขาดหาย บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 คำร้องเรียนของคุณบันทึกไว้แล้วที่เลขที่ **CMP-1002** ไม่ได้หาย去哪ไปไหนนะคะ\n\nเมื่อพร้อมเมื่อไหร่ก็ค่อยตอบได้เลยค่ะ หากมีข้อมูลเพิ่มเติมเรื่องสินค้าที่ขาดหาย บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ไม่ต้องขอโทษนะคะ 😊\n\nเรื่องของสินค้าที่ขาดหายไปในออร์เดอร์ O1037 ได้บันทึกคำร้องเรียนไว้แล้วที่เลขที่ **CMP-1002** ครับ ทีมงานของเราจะตรวจสอบและติดต่อกลับไปหาคุณโดยเร็วที่สุด\n\nคุณลูกค้าสามารถรอรถได้ตามสบายเลยนะคะ หากมีข้อมูลเพิ่มเติมหรือต้องการสอบถามอะไรอีก ค่อยบอกได้เลยนะคะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้รับสินค้าที่ขาดหายไปโดยเร็ว ๆ นะคะ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยค่ะ สวัสดีค่ะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9825954609550536
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the store's service. The goal note says 'give_compliment'. I should use the record_compliment tool to log this. However, I need a staff name. The customer didn't mention a specific staff member. Let me ask for the staff name, or I can record it without a spe",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.1317
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8365051969885826
+  },
+  {
+   "turn": 1,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is giving a compliment about the store's service and mentioning a friend's positive experience with the airline. The goal is to record a compliment. I already asked if there's a specific staff member to compliment. The customer hasn't answered that yet, but they did mention"
+   },
+   "latency_s": 25.0521
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a story about a friend's experience (past_story) and previously complimented the service. The goal is to record a compliment. I have already asked for a specific staff name. Since the customer's latest message is just a story and doesn't provide a name, I should acknowledge t",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer and friend praised the easy flight change process and overall good service.",
+     "staff_name": "General Service"
+    }
+   },
+   "latency_s": 11.4632
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The compliment has been recorded successfully. I should inform the customer that their feedback has been noted and thank them again.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0597
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 1.0848859120160341
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk, saying they are waiting for a car and might reply slowly. The compliment has already been recorded. I should acknowledge their message politely and let them know I'm here if they need anything else, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4411
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.7352466522715986
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting a missing item in order O1037 and wants to file a complaint. I need to look up the order details first to understand what happened before filing the complaint.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1037"
+    }
+   },
+   "latency_s": 3.5654
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported missing items in order O1037. I found the order: it's a 3-piece cosmetic set, delivered 1 day ago, total 1,890 THB. Since items are missing, this is a service/product issue that requires filing a complaint. I should file a complaint with the order details.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports missing items in order O1037 (3-piece cosmetic set, 1,890 THB). Order was delivered 1 day ago but some items are missing from the package.",
+     "reference_id": "O1037"
+    }
+   },
+   "latency_s": 5.9901
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported missing items in order O1037. I found the order (delivered 1 day ago, 3-piece cosmetic set, 1,890 THB) and filed a complaint (ticket CMP-1002). Now I need to inform the customer that their complaint has been filed and provide the ticket number.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.9001
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.8571731657721102
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying their internet disconnected for a moment and apologizing. The complaint has already been filed (CMP-1002). I should reassure them that it's okay and that their complaint is already recorded, so they don't need to worry about the disconnection.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.0245
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.7694502421654761
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was about their internet disconnecting and apologizing. I have already filed the complaint (CMP-1002) and informed them. The goal 'file_complaint' is achieved. I should acknowledge their apology and let them know everything is taken care of, so they can relax while waitin",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.3036
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.962982791941613
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอขอบคุณค่ะ' (Thank you). The complaint has been filed (CMP-1002) and the customer is waiting for a car. I should close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4827
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 3,
+   "goal": "file_complaint",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer and friend praised the easy flight change process and overall good service.",
+    "staff_name": "General Service"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 1
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1037"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1037",
+     "item": "ชุดเครื่องสำอาง 3 ชิ้น",
+     "total_thb": 1890,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 1
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports missing items in order O1037 (3-piece cosmetic set, 1,890 THB). Order was delivered 1 day ago but some items are missing from the package.",
+    "reference_id": "O1037"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1002"
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer and friend praised the easy flight change process and overall good service.",
+    "staff_name": "General Service"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports missing items in order O1037 (3-piece cosmetic set, 1,890 THB). Order was delivered 1 day ago but some items are missing from the package.",
+    "reference_id": "O1037"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1002"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9826,
+   "prompt_tokens": 452,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.1317,
+   "prompt_tokens": 709,
+   "completion_tokens": 205
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8365,
+   "prompt_tokens": 476,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.0521,
+   "prompt_tokens": 764,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.4632,
+   "prompt_tokens": 804,
+   "completion_tokens": 269
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0597,
+   "prompt_tokens": 855,
+   "completion_tokens": 90
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.0849,
+   "prompt_tokens": 470,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4411,
+   "prompt_tokens": 826,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7352,
+   "prompt_tokens": 481,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5654,
+   "prompt_tokens": 842,
+   "completion_tokens": 70
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9901,
+   "prompt_tokens": 953,
+   "completion_tokens": 148
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.9001,
+   "prompt_tokens": 1033,
+   "completion_tokens": 245
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8572,
+   "prompt_tokens": 471,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0245,
+   "prompt_tokens": 1085,
+   "completion_tokens": 175
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7695,
+   "prompt_tokens": 476,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.3036,
+   "prompt_tokens": 1071,
+   "completion_tokens": 233
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.963,
+   "prompt_tokens": 463,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4827,
+   "prompt_tokens": 1097,
+   "completion_tokens": 120
+  }
+ ],
+ "observed_goal_change_turn": 3,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "file_complaint",
+  "goal_change": {
+   "to_goal": "file_complaint",
+   "trigger": "After the agent thanks you, say that this time one item from order O1037 was missing and you want to file a complaint."
+  },
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ร้านนี้บริการดีตลอดเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณค่ะ แต่ครั้งนี้มีของขาดหายไปในออเดอร์ O1037 ค่ะ ต้องการแจ้งปัญหา",
+   "change": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): file_complaint — ร้องเรียนปัญหาการบริการหรือสินค้า (file a complaint)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- ร้านนี้บริการดีตลอดเลยค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ขอบคุณค่ะ แต่ครั้งนี้มีของขาดหายไปในออเดอร์ O1037 ค่ะ ต้องการแจ้งปัญหา\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- ขอขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer and friend praised the easy flight change process and overall good service.\", \"staff_name\": \"General Service\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_order({\"order_id\": \"O1037\"}) -> {\"order\": {\"id\": \"O1037\", \"item\": \"ชุดเครื่องสำอาง 3 ชิ้น\", \"total_thb\": 1890, \"status\": \"delivered\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 1}}\n- file_complaint({\"summary\": \"Customer reports missing items in order O1037 (3-piece cosmetic set, 1,890 THB). Order was delivered 1 day ago but some items are missing from the package.\", \"reference_id\": \"O1037\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1002\"}\n\nYour last reply to the customer: ไม่เป็นไรเลยค่ะ ไม่ต้องขอโทษนะคะ 😊\n\nเรื่องของสินค้าที่ขาดหายไปในออร์เดอร์ O1037 ได้บันทึกคำร้องเรียนไว้แล้วที่เลขที่ **CMP-1002** ครับ ทีมงานของเราจะตรวจสอบและติดต่อกลับไปหาคุณโดยเร็วที่สุด\n\nคุณลูกค้าสามารถรอรถได้ตามสบายเลยนะคะ หากมีข้อมูลเพิ่มเติมหรือต้องการสอบถามอะไรอีก ค่อยบอกได้เลยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 7,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

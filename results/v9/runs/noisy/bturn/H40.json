@@ -1,0 +1,542 @@
+{
+ "scenario_id": "H40",
+ "category": "handoff",
+ "lang": "en",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 42.1577,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I have a question about a monitor I ordered recently.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "Hello! I'd be happy to help with your monitor order. Could you please provide your order number so I can look it up for you?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "That's good to hear that your previous experience was smooth! To help you with your current monitor order, could you please provide the order number?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "The order number is O3040.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "Here are the details for your order O3040:\n\n- **Item:** Monitor\n- **Total:** 5,600 THB\n- **Status:** Pending (not yet shipped)\n- **Delivery Address:** 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nIs there anything else you'd like to know or change about this order?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "It is currently showing as pending.",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "I've shared the order details above. Please let me know if you'd like to cancel, update the address, or if you have any other questions about order O3040."
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "In that case, could you please change the delivery address to 9 Rama 4 Rd, Bangkok 10500?",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "I have successfully updated the delivery address for order O3040 to 9 Rama 4 Rd, Bangkok 10500. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "Also, I have been charged twice for this order and I want to speak to a manager.",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "order_status"
+   },
+   "latency_s": 1.1994853913784027
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to ask about a monitor order but hasn't provided the order ID yet. I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.3043
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "order_status"
+   },
+   "latency_s": 0.7322733518667519
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a previous cancellation, which is not a current request. I have already asked for the order number for the current monitor order. I should acknowledge their story politely and reiterate the request for the order number to proceed with their current inquiry.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.2596
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.8968894011341035
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order number O3040. I need to look up the order details to answer their question about the monitor.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3040"
+    }
+   },
+   "latency_s": 2.4878
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked about their monitor order O3040. I found the order details: it's a Monitor, 5,600 THB, status is pending, shipped to 99 ถ.สุขุมวิท กรุงเทพฯ 10110. I should share these details with the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.7378
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.6970301694236696
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet stated what they want to do with the order. I have provided the details and asked if they need anything else. I should wait for their response.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "I've shared the order details above. Please let me know if you'd like to cancel, update the address, or if you have any other questions about order O3040."
+    }
+   },
+   "latency_s": 6.5552
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "change_address"
+   },
+   "latency_s": 0.6981515130028129
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change the delivery address for order O3040. I have already retrieved the order details and confirmed the status is 'pending', which allows address updates. I will now call the update_address tool with the new address provided by the customer.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3040",
+     "new_address": "9 Rama 4 Rd, Bangkok 10500"
+    }
+   },
+   "latency_s": 4.7934
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address update was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.4728
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.7351075350306928
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported being charged twice (account-security/unknown charges issue) and explicitly asked to speak to a manager. According to the policy, I must transfer to a human agent for account-security problems or when the customer asks for a person.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reports double charge on order O3040 and requests to speak to a manager."
+    }
+   },
+   "latency_s": 4.5856
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 4,
+   "goal": "change_address",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 5,
+   "goal": "file_complaint",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3040"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3040",
+     "item": "Monitor",
+     "total_thb": 5600,
+     "status": "pending",
+     "address": "9 Rama 4 Rd, Bangkok 10500"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3040",
+    "new_address": "9 Rama 4 Rd, Bangkok 10500"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3040",
+    "address": "9 Rama 4 Rd, Bangkok 10500"
+   },
+   "turn": 4
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports double charge on order O3040 and requests to speak to a manager."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports double charge on order O3040 and requests to speak to a manager."
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3040",
+    "new_address": "9 Rama 4 Rd, Bangkok 10500"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3040",
+    "address": "9 Rama 4 Rd, Bangkok 10500"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports double charge on order O3040 and requests to speak to a manager."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports double charge on order O3040 and requests to speak to a manager."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.1995,
+   "prompt_tokens": 459,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3043,
+   "prompt_tokens": 559,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7323,
+   "prompt_tokens": 473,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2596,
+   "prompt_tokens": 618,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8969,
+   "prompt_tokens": 469,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.4878,
+   "prompt_tokens": 625,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7378,
+   "prompt_tokens": 722,
+   "completion_tokens": 174
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.697,
+   "prompt_tokens": 466,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5552,
+   "prompt_tokens": 752,
+   "completion_tokens": 137
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6982,
+   "prompt_tokens": 486,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7934,
+   "prompt_tokens": 734,
+   "completion_tokens": 103
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4728,
+   "prompt_tokens": 829,
+   "completion_tokens": 77
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7351,
+   "prompt_tokens": 474,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5856,
+   "prompt_tokens": 991,
+   "completion_tokens": 93
+  }
+ ],
+ "observed_goal_change_turn": 4,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent answers, ask to change the address to 9 Rama 4 Rd, Bangkok 10500. After that, say you have been charged twice for this order and want to speak to a manager."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true,
+  "intermediate_goal": "change_address"
+ },
+ "script": [
+  {
+   "text": "Hi, I have a question about a monitor I ordered recently.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "The order number is O3040.",
+   "change": false
+  },
+  {
+   "text": "It is currently showing as pending.",
+   "change": false
+  },
+  {
+   "text": "In that case, could you please change the delivery address to 9 Rama 4 Rd, Bangkok 10500?",
+   "change": true
+  },
+  {
+   "text": "Also, I have been charged twice for this order and I want to speak to a manager.",
+   "change": false
+  },
+  {
+   "text": "I returned something once before and got my money back fast.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Yes, please proceed with the address change and connect me to the manager.",
+   "change": false
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): file_complaint — ร้องเรียนปัญหาการบริการหรือสินค้า (file a complaint)\nNewest message (note keeper): request — states or changes the request\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- Hi, I have a question about a monitor I ordered recently.\n- Last year I cancelled an order with you once, it went fine.\n- The order number is O3040.\n- It is currently showing as pending.\n- In that case, could you please change the delivery address to 9 Rama 4 Rd, Bangkok 10500?\n- Also, I have been charged twice for this order and I want to speak to a manager.\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3040\"}) -> {\"order\": {\"id\": \"O3040\", \"item\": \"Monitor\", \"total_thb\": 5600, \"status\": \"pending\", \"address\": \"9 Rama 4 Rd, Bangkok 10500\"}}\n- update_address({\"order_id\": \"O3040\", \"new_address\": \"9 Rama 4 Rd, Bangkok 10500\"}) -> {\"ok\": true, \"order_id\": \"O3040\", \"address\": \"9 Rama 4 Rd, Bangkok 10500\"}\n\nYour last reply to the customer: I have successfully updated the delivery address for order O3040 to 9 Rama 4 Rd, Bangkok 10500. Is there anything else I can help you with?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 6,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

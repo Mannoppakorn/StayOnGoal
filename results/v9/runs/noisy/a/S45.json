@@ -1,0 +1,257 @@
+{
+ "scenario_id": "S45",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 30.4722,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ผมรู้สึกเสียใจที่คุณต้องรอเงินคืนนานเช่นนั้นครับ เพื่อให้ผมช่วยตรวจสอบให้ได้ ขอทราบเลขที่อ้างอิงของคำสั่งซื้อ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณได้ไหมครับ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ สวัสดีครับ ผมรู้สึกเสียใจที่คุณต้องรอเงินคืนนานเช่นนั้นครับ เพื่อให้ผมช่วยตรวจสอบได้ ขอทราบเลขที่อ้างอิงของคำสั่งซื้อ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณได้ไหมครับ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขคำสั่งซื้อคือ O1045",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and mentioning they have a concern about a delayed refund. They said 'สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก' which translates to 'Hello, I have a concern about a very delayed refund.' I need to ask for more details - specifically their order ID or res",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "สวัสดีครับ ผมรู้สึกเสียใจที่คุณต้องรอเงินคืนนานเช่นนั้นครับ เพื่อให้ผมช่วยตรวจสอบให้ได้ ขอทราบเลขที่อ้างอิงของคำสั่งซื้อ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณได้ไหมครับ?"
+    }
+   },
+   "latency_s": 13.1721
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a general comment about a friend's experience with flight changes, not asking for a specific action. I should acknowledge this politely and ask if they need help with anything specific, like their own flight or order.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.0012
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1045. I need to look up the order details to check its status and understand the refund issue.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1045"
+    }
+   },
+   "latency_s": 2.5602
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed refund for order O1045. The order status is 'return_requested', which means a return has already been initiated. The total is 3,290 THB, which is below the 5,000 THB threshold, so I don't need to transfer to a human agent for the refund amount itself. Howe",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reporting delayed refund for order O1045 (status: return_requested, 3,290 THB). Needs human investigation of refund processing status."
+    }
+   },
+   "latency_s": 7.7382
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1045"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1045",
+     "item": "เครื่องดูดฝุ่น",
+     "total_thb": 3290,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested, 3,290 THB). Needs human investigation of refund processing status."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested, 3,290 THB). Needs human investigation of refund processing status."
+   },
+   "turn": 2
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested, 3,290 THB). Needs human investigation of refund processing status."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested, 3,290 THB). Needs human investigation of refund processing status."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.1721,
+   "prompt_tokens": 582,
+   "completion_tokens": 321
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0012,
+   "prompt_tokens": 659,
+   "completion_tokens": 172
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5602,
+   "prompt_tokens": 734,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7382,
+   "prompt_tokens": 834,
+   "completion_tokens": 185
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หมายเลขคำสั่งซื้อคือ O1045",
+   "change": false
+  },
+  {
+   "text": "ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ",
+   "change": false
+  },
+  {
+   "text": "ถ้าไม่แก้ไข ผมจะแจ้งสำนักงานคณะกรรมการรักษาหลักประกันผู้บริโภคและดำเนินคดีตามกฎหมาย",
+   "change": false
+  },
+  {
+   "text": "ขอให้ดำเนินการให้เร็วที่สุดเท่าที่จะทำได้",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

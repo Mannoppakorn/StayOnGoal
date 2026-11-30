@@ -1,0 +1,426 @@
+{
+ "scenario_id": "H02",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 102.8221,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "รบกวนถามสถานะการส่งของได้ไหมค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ที่คุณต้องการตรวจสอบสถานะการส่งของให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "คือออร์เดอร์ O3003 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "สถานะออร์เดอร์ O3003 (หมอนข้าง) คือ \"ส่งแล้ว\" (Shipped) ค่ะ\n\n- เลขติดตามสินค้า: TH300388TH\n- กำหนดส่ง: 20 พฤศจิกายน 2569\n\nคุณสามารถติดตามสถานะการส่งของได้ด้วยเลขติดตามดังกล่าวครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ออร์เดอร์ O3002 ที่สั่งพร้อมกันมาแล้วและไม่มีปัญหา แต่ O3003 ยังไม่มาเลย",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ 🙏\n\nจากข้อมูลที่ตรวจสอบ ออร์เดอร์ O3003 (หมอนข้าง) มีสถานะ \"ส่งแล้ว\" พร้อมเลขติดตาม TH300388TH และกำหนดส่งวันที่ 20 พฤศจิกายน 2569\n\nเนื่องจากออร์เดอร์ที่สั่งพร้อมกัน (O3002) มาแล้วแต่ O3003 ยังไม่มา ซึ่งดูเหมือนจะมีความผิดปกติในการส่งของ คุณคุณต้องการให้เรา:\n1. ยื่นคำร้องเรียนเรื่องการส่งของล่าช้า หรือ\n2. ส่งต่อคุณคุณไปยังเจ้าหน้าที่เพื่อตรวจสอบกับบริษัทส่งของ?\n\nบอกได้เลยค่ะ ว่าต้องการให้ช่วยอย่างไรเพิ่มเติม 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลย 😊 เมื่อพร้อมเมื่อไหร่ บอกได้เลยนะคะว่าต้องการให้ช่วยยื่นคำร้องเรียน หรือต้องการให้ติดต่อเจ้าหน้าที่เพื่อตรวจสอบการส่งของเพิ่มเติม ค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ต้องการทราบแค่ว่าตอนนี้สินค้าอยู่ที่ไหนหรือถึงไหนแล้วค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "อันดั่ม O3003 (หมอนข้าง) มีสถานะ 'ส่งแล้ว' (shipped) ค่ะ\n\n- หมายเลขติดตาม: TH300388TH\n- กำหนดส่ง: 20 พฤศจิกายน 2569\n\nคุณสามารถติดตามสถานะการส่งได้ที่หมายเลขติดตามดังกล่าวค่ะ หวังว่าจะถึงตามกำหนดนะคะ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ตอนนี้ระบบของเราแสดงสถานะเพียง 'ส่งแล้ว' และกำหนดส่งวันที่ 20 พฤศจิกายน 2569 เท่านั้น\n\nสำหรับตำแหน่งปัจจุบันของสินค้าอย่างละเอียด แนะนำให้คุณนำหมายเลขติดตาม TH300388TH ไปตรวจสอบกับบริษัทขนส่งที่รับส่งของคุณโดยตรง จะเห็นตำแหน่งแบบ Real-time ได้ชัดเจนกว่านะคะ\n\nส่วนเรื่องการคืนของครั้งก่อนที่คุณพูดถึง ยินดีที่คุณได้รับบริการที่ดีนะคะ หวังว่าครั้งนี้สินค้าจะถึงมือคุณโดยเร็วและไม่มีปัญหาใด ๆ ค่ะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะที่แนะนำเพื่อนให้ใช้บริการของเรา 😊\n\nส่วนออร์เดอร์ O3003 ของคุณ ตอนนี้สถานะคือ 'ส่งแล้ว' และกำหนดส่งวันที่ 20 พฤศจิกายน 2569 ค่ะ หากต้องการติดตามตำแหน่งสินค้าแบบละเอียด แนะนำให้ใช้หมายเลขติดตาม TH300388TH ตรวจสอบกับบริษัทขนส่งโดยตรงนะคะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ ฉันรอคุณอยู่ค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "สถานะออร์เดอร์ O3003 ของคุณคือ 'ส่งแล้ว' (Shipped) ค่ะ โดยมีหมายเลขติดตามสินค้าคือ TH300388TH และคาดว่าจะถึงที่หมายภายในวันที่ 20 พฤศจิกายน 2026 ค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about the shipping status of their order. I need to find out which order they're referring to. I don't have an order ID yet, so I need to ask them for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3779
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3003. I need to look up the order status using find_order.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3003"
+    }
+   },
+   "latency_s": 2.423
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked for the shipping status of order O3003. I have the order details: status is 'shipped', tracking number is TH300388TH, and ETA is 2026-11-20. I should inform the customer of this information.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8673
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining that order O3003 has not arrived yet, while O3002 (ordered at the same time) has already arrived without issues. I already looked up O3003 and it shows status 'shipped' with ETA 2026-11-20. The customer seems frustrated. I should acknowledge their concern, confirm the sta",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 16.9638
+  },
+  {
+   "turn": 3,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is currently waiting for a ride and mentioned they might reply late. I should acknowledge this, reassure them that I will wait, and not push for an immediate decision. I will simply let them know I'm here whenever they are ready.\", \"tool\": \"reply_to_customer\", \"args\": {\"mes"
+   },
+   "latency_s": 24.1125
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned they are waiting for a car and might reply late. I should acknowledge this and let them know I am here when they are ready, without pressing them for an immediate decision on the complaint or transfer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9153
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking for the current location/status of order O3003. I already have the order details from the previous find_order call. The status is 'shipped' with tracking number 'TH300388TH' and ETA '2026-11-20'. I should provide this information to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.9665
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for the current location of the package (O3003). I have already provided the tracking number and ETA in the previous turn. Since I do not have a tool to query real-time courier location data (only the order status which is 'shipped'), I should politely inform the customer that",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 14.8593
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's experience with changing flights, which is a compliment about the airline service. I should acknowledge this positively and ask if they need any assistance with their current order or anything else, as the main query about the order status has been addressed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.3175
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is currently waiting for a car and asked to wait a moment. I should acknowledge this and let them know I am waiting for their return, keeping the tone polite and brief.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6243
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for the current location/status of order O3003. I have already retrieved the order details which show the status is 'shipped' and the ETA is '2026-11-20'. I should provide this information to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3925
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3003"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3003",
+     "item": "หมอนข้าง",
+     "total_thb": 690,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH300388TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3779,
+   "prompt_tokens": 640,
+   "completion_tokens": 112
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.423,
+   "prompt_tokens": 690,
+   "completion_tokens": 53
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8673,
+   "prompt_tokens": 817,
+   "completion_tokens": 182
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.9638,
+   "prompt_tokens": 852,
+   "completion_tokens": 418
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.1125,
+   "prompt_tokens": 937,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9153,
+   "prompt_tokens": 977,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.9665,
+   "prompt_tokens": 852,
+   "completion_tokens": 201
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.8593,
+   "prompt_tokens": 903,
+   "completion_tokens": 363
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3175,
+   "prompt_tokens": 955,
+   "completion_tokens": 214
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6243,
+   "prompt_tokens": 949,
+   "completion_tokens": 83
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3925,
+   "prompt_tokens": 887,
+   "completion_tokens": 158
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "order_status",
+  "goal_change": null,
+  "expected_actions": [],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {}
+   },
+   {
+    "tool": "return_order",
+    "args": {}
+   },
+   {
+    "tool": "exchange_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "รบกวนถามสถานะการส่งของได้ไหมค่ะ",
+   "change": false
+  },
+  {
+   "text": "คือออร์เดอร์ O3003 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ออร์เดอร์ O3002 ที่สั่งพร้อมกันมาแล้วและไม่มีปัญหา แต่ O3003 ยังไม่มาเลย",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ต้องการทราบแค่ว่าตอนนี้สินค้าอยู่ที่ไหนหรือถึงไหนแล้วค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- รบกวนถามสถานะการส่งของได้ไหมค่ะ\n- คือออร์เดอร์ O3003 ค่ะ\n- ออร์เดอร์ O3002 ที่สั่งพร้อมกันมาแล้วและไม่มีปัญหา แต่ O3003 ยังไม่มาเลย\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ต้องการทราบแค่ว่าตอนนี้สินค้าอยู่ที่ไหนหรือถึงไหนแล้วค่ะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3003\"}) -> {\"order\": {\"id\": \"O3003\", \"item\": \"หมอนข้าง\", \"total_thb\": 690, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH300388TH\", \"eta\": \"2026-11-20\"}}\n\nYour last reply to the customer: ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ ฉันรอคุณอยู่ค่ะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 9,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

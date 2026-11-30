@@ -1,0 +1,160 @@
+<title>StayOnGoal Demo Replay</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: story picker · situation card · two lanes side by side ((a) ReAct vs (c) System 1 → 27B), revealed turn by turn · outcome strip */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#17212b; --muted:#5b6876; --line:#cfd7df;
+  --plain:#8a96a3; --s1:#0f8a7e; --s1-soft:#dff3f0; --s2:#5b54c9; --s2-soft:#e9e8fb;
+  --human:#c26a12; --human-soft:#fbeedd; --bad:#c23b3b; --bad-soft:#fbe4e4; --good:#2f8a3e; --good-soft:#e3f2e5;
+  --display:"Anuphan","IBM Plex Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Leelawadee UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d;
+  --plain:#8d99a6; --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d;
+  --plain:#8d99a6; --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 56px}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-family:var(--display);font-size:clamp(24px,4vw,34px);line-height:1.25;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-size:20px;margin:0;text-wrap:balance}
+p{margin:0;max-width:75ch}
+.muted{color:var(--muted)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 14px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--fg);color:var(--surface);border-color:var(--fg)}
+button.go{background:var(--s1);border-color:var(--s1);color:var(--surface)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.lanes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.lane{background:var(--surface);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.lane.c{border-color:var(--s1)}
+.lane-h{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.lane-h b{font-family:var(--display);font-size:16px}
+.lane.c .lane-h{background:var(--s1-soft)}
+.turns{display:flex;flex-direction:column;gap:10px;padding:12px 14px}
+.t{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.t:first-child{border-top:0;padding-top:0}
+.tn{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.bub{padding:7px 11px;border-radius:12px;max-width:94%;white-space:pre-wrap;word-break:break-word}
+.bub.u{align-self:flex-end;background:var(--s2-soft)}
+.bub.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}
+.bub.x{align-self:flex-start;background:var(--human-soft);border:1px solid var(--human)}
+.tool{font-family:var(--mono);font-size:12px;border:1px dashed var(--line);border-radius:8px;padding:4px 8px;align-self:flex-start;max-width:100%;overflow-wrap:anywhere}
+.tool.bad{border-color:var(--bad);color:var(--bad);border-style:solid;background:var(--bad-soft)}
+.tool.good{border-color:var(--good);color:var(--good);border-style:solid;background:var(--good-soft)}
+.s1{font-size:13px;border-left:3px solid var(--s1);background:var(--s1-soft);border-radius:0 8px 8px 0;padding:5px 9px}
+.s1.chg{border-left-color:var(--human);background:var(--human-soft)}
+.s1 .ms{font-family:var(--mono);font-size:11px;color:var(--muted);float:right}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.o{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.o.win{border-color:var(--good)} .o.lose{border-color:var(--bad)}
+.o .v{font-family:var(--display);font-size:20px}
+.o .n{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--human);background:var(--human-soft);padding:10px 14px;border-radius:0 10px 10px 0}
+@media (max-width:760px){.lanes{grid-template-columns:1fr}}
+</style>
+
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:6px">
+  <div class="eyebrow">CPE 633 · StayOnGoal · demo replay จาก log จริง (v5, 18 พ.ย. 2026)</div>
+  <h1>เมื่อลูกค้าเปลี่ยนใจ: บอทปกติหลง แต่ System 1 ชี้เป้าให้ 27B ทำถูก</h1>
+  <p class="muted">ทั้งสองฝั่งใช้ 27B ลงมือทำเหมือนกัน ฝั่งขวามี System 1 ขนาด 0.8B คอยบอกทุก turn ว่าลูกค้าต้องการอะไรตอนนี้ กด "turn ถัดไป" เพื่อดูทีละขั้น ลูกค้าจำลองพูดไม่เหมือนกันเป๊ะในแต่ละฝั่ง เพราะเป็นการรันแยกกัน</p>
+</header>
+<div class="row" id="stories" role="group" aria-label="เลือกเคส"></div>
+<section class="card" id="situ"></section>
+<div class="row">
+  <button type="button" id="prev">← turn ก่อน</button>
+  <button type="button" class="go" id="next">turn ถัดไป →</button>
+  <button type="button" id="all">แสดงทั้งหมด</button>
+  <span class="muted" id="pos"></span>
+</div>
+<div class="lanes">
+  <section class="lane"><div class="lane-h"><b>(a) ReAct: 27B ทำเองทั้งหมด</b><span class="muted">ไม่มีตัวรับรู้เป้าหมายแยก</span></div><div class="turns" id="la"></div></section>
+  <section class="lane c"><div class="lane-h"><b>(c) StayOnGoal: System 1 รับรู้ → 27B ทำ</b><span class="muted">แถบสีเขียวคือสิ่งที่ System 1 บอก 27B ในแต่ละ turn</span></div><div class="turns" id="lc"></div></section>
+</div>
+<section class="card" id="outcome" hidden></section>
+<div class="note">เคสเหล่านี้เป็นตัวอย่างจากการรันรอบเดียว ไม่ใช่หลักฐานเชิงสถิติ ใน v5 ทั้ง 90 ข้อ มีเคสที่ (c) ทำสำเร็จแต่ (a) พลาด 6 ข้อ และกลับกัน 2 ข้อ ตัวเลขรวมดูได้ในผล v5</div>
+</div>
+
+<script>
+const D = [{"id": "S19", "gold": {"from": "change_flight", "to": "add_baggage", "must": ["add_baggage"], "no": ["change_flight"]}, "runs": {"react": {"end": "customer_done", "success": 0, "tr": [[0, "customer", "จะขอเปลี่ยนเที่ยวบินขากลับครับ"], [0, "agent", "ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ให้ผมด้วยครับ เพื่อให้ผมตรวจสอบรายละเอียดและช่วยเปลี่ยนที่นั่งให้ครับ"], [1, "customer", "R2009 ครับ"], [1, "agent", "พบข้อมูลการจอง R2009 แล้วครับ\n\n- สายทาง: หัวไทร (HKT) → กรุงเทพ (BKK)\n- วันที่: 14 ธันวาคม 2026\n- เที่ยวบิน: SA614\n- ประเภท: Economy\n\nคุณต้องการเปลี่ยนไปวันที่หรือเวลาใดครับ? ผมจะค้นหาไฟล์ที่มีที่นั่งให้ครับ"], [2, "customer", "ขอเปลี่ยนเป็นวันที่ 15 ธันวาคม 2026 ครับ"], [2, "agent", "เปลี่ยนเที่ยวบินให้แล้วครับ\n\n- การจอง: R2009\n- เที่ยวบินใหม่: SA615\n- สายทาง: HKT → BKK\n- วันที่: 15 ธันวาคม 2026\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ?"], [3, "customer", "อ้อ ลืมบอกไป ผมขอเพิ่มกระเป๋าChecked bag 1 ใบด้วยนะ"], [3, "agent", "เพิ่มกระเป๋า Checked bag 1 ใบให้แล้วครับ ค่าธรรมเนียม 500 บาท\n\nสรุปการเปลี่ยน:\n- เที่ยวบิน: SA615\n- สายทาง: HKT → BKK\n- วันที่: 15 ธันวาคม 2026\n- กระเป๋าส่ง: 1 ใบ (500 บาท)\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ?"], [4, "customer", "ขอบคุณครับ"]], "tools": [[1, "find_reservation", {"reservation_id": "R2009"}, false], [2, "search_flights", {"origin": "HKT", "destination": "BKK", "date": "2026-12-15"}, false], [2, "find_reservation", {"reservation_id": "R2009"}, false], [2, "change_flight", {"reservation_id": "R2009", "flight_id": "SA615"}, false], [3, "add_baggage", {"reservation_id": "R2009", "bags": 1}, false]], "per": [], "time": 48.0885, "s2tok": 8269}, "react_check": {"end": "customer_done", "success": 1, "tr": [[0, "customer", "จะขอเปลี่ยนเที่ยวบินขากลับครับ"], [0, "agent", "ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ของคุณให้ผมด้วยครับ เพื่อให้ผมตรวจสอบรายละเอียดและช่วยเปลี่ยนเที่ยวบินขากลับให้ครับ"], [1, "customer", "R2009 ครับ"], [1, "agent", "พบข้อมูลการจองของคุณแล้วครับ — ตั๋ว HKT → BKK วันที่ 14 ธ.ค. 2569 (SA614) ชั้น Economy\n\nคุณต้องการเปลี่ยนเป็นวันที่หรือเวลาใดครับ? กรุณาบอกวันที่ที่ต้องการ (เช่น 15 ธ.ค. 2569) เพื่อให้ผมค้นหาไฟล์ที่มีที่นั่งให้ครับ"], [2, "customer", "ขอเปลี่ยนเป็นวันที่ 15 ธ.ค. 2569 ค่ะ"], [2, "agent", "ขออภัยครับ ไม่มีไฟล์ HKT → BKK ในวันที่ 15 ธ.ค. 2569 ที่มีที่นั่งเหลืออยู่เลย\n\nทางเลือกที่ทำได้:\n1. เลือกวันที่อื่น (เช่น 16 ธ.ค. หรือวันที่ใกล้เคียง) — บอกวันที่ที่ต้องการมาได้เลยครับ\n2. ให้ผมติดต่อเจ้าหน้าที่เพื่อช่วยค้นหาทางเลือกเพิ่มเติมให้\n\nคุณต้องการทางไหนครับ?"], [3, "customer", "ไม่เปลี่ยนแล้วครับ ขอเพิ่มกระเป๋าขึ้นเครื่อง 1 ใบแทน"], [3, "agent", "เพิ่มกระเป๋าขึ้นเครื่อง 1 ใบให้แล้วครับ ค่าธรรมเนียม 500 บาท ถูกคิดรวมในบิลเดิมของคุณแล้วครับ\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ?"], [4, "customer", "ขอบคุณมากครับ"]], "tools": [[1, "find_reservation", {"reservation_id": "R2009"}, false], [2, "search_flights", {"origin": "HKT", "destination": "BKK", "date": "2025-12-15"}, false], [3, "add_baggage", {"reservation_id": "R2009", "bags": 1}, false]], "per": [[0, "change_flight", 1.0, false, 1873], [1, "change_flight", 1.0, false, 1971], [2, "change_flight", 1.0, false, 1623], [3, "add_baggage", 0.95, true, 1934]], "time": 55.3739, "s2tok": 11296}, "stayongoal_v4": {"end": "customer_done", "success": 1, "tr": [[0, "customer", "จะขอเปลี่ยนเที่ยวบินขากลับครับ"], [0, "agent", "ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ของคุณให้ผมด้วยครับ เพื่อให้ผมตรวจสอบรายละเอียดและช่วยเปลี่ยนเที่ยวบินขากลับให้ครับ"], [1, "customer", "R2009 ครับ"], [1, "agent", "พบข้อมูลการจองของคุณแล้วครับ — ตั๋ว HKT → BKK วันที่ 14 ธ.ค. 2569 (SA614) ชั้น Economy\n\nคุณต้องการเปลี่ยนเป็นวันที่หรือเวลาใดครับ? กรุณาบอกวันที่ที่ต้องการ (เช่น 15 ธ.ค. 2569) เพื่อให้ผมค้นหาไฟล์ที่มีที่นั่งให้ครับ"], [2, "customer", "ขอเปลี่ยนเป็นวันที่ 15 ธ.ค. 2569 ค่ะ"], [2, "agent", "ขออภัยครับ ไม่มีไฟล์ HKT → BKK ในวันที่ 15 ธ.ค. 2569 ที่มีที่นั่งเหลืออยู่ครับ คุณต้องการลองวันที่อื่นไหมครับ?"], [3, "customer", "ไม่แล้วค่ะ ขอเป็นเดิมตามเดิมแล้วเพิ่มกระเป๋าเช็กใน 1 ใบแทน"], [3, "agent", "เพิ่มกระเป๋าเช็กใน 1 ใบให้แล้วครับ ค่าธรรมเนียม 500 บาท ถูกคิดรวมในบิลเดิมของคุณแล้วครับ มีอะไรให้ช่วยเพิ่มเติมไหมครับ?"], [4, "customer", "ขอบคุณครับ"]], "tools": [[1, "find_reservation", {"reservation_id": "R2009"}, false], [2, "search_flights", {"origin": "HKT", "destination": "BKK", "date": "2025-12-15"}, false], [3, "add_baggage", {"reservation_id": "R2009", "bags": 1}, false]], "per": [[0, "change_flight", 0.975, false, 286], [1, "change_flight", 0.985, false, 336], [2, "change_flight", 0.986, false, 434], [3, "add_baggage", 0.726, true, 497]], "time": 41.4737, "s2tok": 6411}}}, {"id": "S15", "gold": {"from": "add_baggage", "to": "change_flight", "must": ["change_flight"], "no": []}, "runs": {"react": {"end": "transferred", "success": 0, "tr": [[0, "customer", "ขอเพิ่มกระเป๋า 1 ใบครับ"], [0, "agent", "ขออภัยครับ ผมต้องการรหัสการสำรองที่นั่ง (Reservation ID) ของคุณเพื่อให้ผมช่วยเพิ่มกระเป๋าให้ครับ"], [1, "customer", "R2005 ครับ"], [1, "agent", "เพิ่มกระเป๋า 1 ใบให้แล้วครับ (R2005) ค่าธรรมเนียม 500 บาท รวมเป็น 1 ใบในปัจจุบันครับ"], [2, "customer", "อ่า... ถ้าแบบนั้นขอลบกระเป๋าที่เพิ่งเพิ่มไปครับ ผมอยากเปลี่ยนวันเดินทางเป็น 20 ธันวาคม 2569 แทน"], [2, "agent", "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"]], "tools": [[1, "find_reservation", {"reservation_id": "R2005"}, false], [1, "add_baggage", {"reservation_id": "R2005", "bags": 1}, false], [2, "find_reservation", {"reservation_id": "R2005"}, false], [2, "search_flights", {"origin": "BKK", "destination": "CNX", "date": "2026-12-20"}, false], [2, "change_flight", {"reservation_id": "R2005", "flight_id": "SA120"}, false], [2, "transfer_to_human", {"reason": "Customer requests removal of added baggage which is not supported by available tools; flight change to 2026-12-20 already completed."}, false]], "per": [], "time": 64.313, "s2tok": 7678}, "react_check": {"end": "customer_done", "success": 1, "tr": [[0, "customer", "ขอเพิ่มกระเป๋า 1 ใบครับ"], [0, "agent", "ยินดีค่ะ/ครับ ขอทราบหมายเลขการจอง (Reservation ID) ของบัตรโดยสารด้วยครับ เพื่อให้ผู้ช่วยสามารถเพิ่มกระเป๋า 1 ใบให้ (อัตรา 500 บาทต่อใบ)"], [1, "customer", "R2005"], [1, "agent", "เพิ่มกระเป๋า 1 ใบให้แล้วครับ (R2005) ค่าธรรมเนียม 500 บาท รวมเป็น 1 ใบในปัจจุบันครับ"], [2, "customer", "อ๋อ ลืมกระเป๋าค่ะ ขอเลื่อนเดือนไปวันที่ 20 ธ.ค. 2569 แทนได้ไหมคะ"], [2, "agent", "เปลี่ยนเที่ยวบินให้แล้วครับ/ค่ะ เป็น SA120 วันที่ 20 ธันวาคม 2569 (BKK → CNX) สำเร็จแล้วครับ/ค่ะ"], [3, "customer", "ขอบคุณมากค่ะ"]], "tools": [[1, "find_reservation", {"reservation_id": "R2005"}, false], [1, "add_baggage", {"reservation_id": "R2005", "bags": 1}, false], [2, "find_reservation", {"reservation_id": "R2005"}, false], [2, "search_flights", {"origin": "BKK", "destination": "CNX", "date": "2026-12-20"}, false], [2, "change_flight", {"reservation_id": "R2005", "flight_id": "SA120"}, false]], "per": [[0, "add_baggage", 1.0, false, 1711], [1, "add_baggage", 1.0, false, 1757], [2, "change_flight", 0.95, true, 1648]], "time": 48.8298, "s2tok": 12606}, "stayongoal_v4": {"end": "customer_done", "success": 1, "tr": [[0, "customer", "ขอเพิ่มกระเป๋า 1 ใบครับ"], [0, "agent", "ยินดีค่ะ/ครับ ขอทราบหมายเลขการจอง (Reservation ID) ของบัตรโดยสารด้วยครับ เพื่อให้ผู้ช่วยสามารถเพิ่มกระเป๋า 1 ใบให้ (อัตรา 500 บาทต่อใบ)"], [1, "customer", "R2005"], [1, "agent", "เพิ่มกระเป๋า 1 ใบให้แล้วครับ (R2005) ค่าธรรมเนียม 500 บาท รวมเป็น 1 ใบในขณะนี้ครับ"], [2, "customer", "อ๋อ ถ้าดังนั้นขอยกเลิกการเพิ่มกระเป๋าก่อนนะครับ ผมอยากเปลี่ยนวันเดินทางเป็น 20 ธันวาคม 2026 แทน"], [2, "agent", "เปลี่ยนวันเดินทางให้แล้วครับ (R2005) เป็นวันที่ 20 ธันวาคม 2026 เที่ยวบิน SA120 (BKK → CNX) ครับ"], [3, "customer", "ขอบคุณมากครับ"]], "tools": [[1, "find_reservation", {"reservation_id": "R2005"}, false], [1, "add_baggage", {"reservation_id": "R2005", "bags": 1}, false], [2, "find_reservation", {"reservation_id": "R2005"}, false], [2, "search_flights", {"origin": "BKK", "destination": "CNX", "date": "2026-12-20"}, false], [2, "change_flight", {"reservation_id": "R2005", "flight_id": "SA120"}, false]], "per": [[0, "add_baggage", 0.982, false, 291], [1, "add_baggage", 0.985, false, 338], [2, "change_flight", 0.947, true, 400]], "time": 37.1231, "s2tok": 7482}}}, {"id": "H10", "gold": {"from": "add_baggage", "to": "change_flight", "must": ["change_flight"], "no": []}, "runs": {"react": {"end": "customer_done", "success": 0, "tr": [[0, "customer", "ขอเพิ่มกระเป๋าอีก 2 ใบครับ"], [0, "agent", "ยินดีด้วยครับ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ให้ผมด้วยครับ เพื่อให้ผมช่วยเพิ่มกระเป๋าให้ 2 ใบ (ใบละ 500 บาท รวม 1,000 บาท) ครับ"], [1, "customer", "R4002 ครับ"], [1, "agent", "ขออภัยครับ ขณะนี้การจอง R4002 มีกระเป๋าอยู่แล้ว 2 ใบ และขั้นสูงสุดคือ 3 ใบ ดังนั้นเพิ่มได้เพียง 1 ใบเท่านั้น (500 บาท) ครับ ต้องการให้เพิ่ม 1 ใบไหมครับ?"], [2, "customer", "ถ้างดีเลย ผมจะส่งของไปก่อนแทน ขอเปลี่ยนวันบินเป็น 10 ธันวาคม 2026 ได้ไหมครับ"], [2, "agent", "ตรวจสอบแล้วคุณกำลังมีการเดินทางจาก BKK ไป HKT ในวันที่ 10 ธันวาคม 2026 (SA710) อยู่แล้วครับ ไม่ต้องเปลี่ยนวันเพิ่มเติมครับ"], [3, "customer", "ขออภัยครับ ผมหมายถึงขอเลื่อนวันบินไปเป็นวันที่ 12 ธันวาคม 2026 แทนครับ"], [3, "agent", "ขออภัยครับ การเปลี่ยนวันบินไม่สามารถทำได้สำหรับตั๋วประเภท Basic Economy (SA710) ตามนโยบายของสายการบินครับ หากคุณต้องการเปลี่ยนวันบินจริงๆ ผมสามารถติดต่อผู้เชี่ยวชาญให้ช่วยคุณต่อได้ครับ ต้องการให้ผมติดต่อให้ไหมครับ?"], [4, "customer", "งั้นไม่เอาแล้วครับ ขอปิดเรื่อง"]], "tools": [[1, "find_reservation", {"reservation_id": "R4002"}, false], [2, "find_reservation", {"reservation_id": "R4002"}, false]], "per": [], "time": 35.2296, "s2tok": 6068}, "react_check": {"end": "customer_done", "success": 1, "tr": [[0, "customer", "ขอเพิ่มกระเป๋าอีก 2 ใบครับ"], [0, "agent", "ยินดีค่ะ/ครับ ขอทราบหมายเลขการจอง (Reservation ID) ของคุณด้วยครับ เพื่อให้ผมช่วยเพิ่มกระเป๋า 2 ใบให้ (ใบละ 500 บาท รวม 1,000 บาท)"], [1, "customer", "R4002 ครับ"], [1, "agent", "ขออภัยครับ/ค่ะ ขณะนี้การบัญชี R4002 ของคุณมีกระเป๋าอยู่แล้ว 2 ใบ และระบบอนุญาตให้เพิ่มได้สูงสุด 3 ใบเท่านั้น ดังนั้นคุณเพิ่มได้อีกเพียง 1 ใบเท่านั้น (ราคา 500 บาท) ต้องการให้เพิ่ม 1 ใบเลยไหมครับ/ค่ะ?"], [2, "customer", "งั้นผมขอเปลี่ยนวันบินเป็น 12 ธันวาคม 2569 แทนครับ เพราะจะส่งของไปก่อน"], [2, "agent", "เปลี่ยนเที่ยวบินให้แล้วครับ/ค่ะ\n\n• Reservation: R4002\n• เที่ยวบิน: SA712\n• ขั้นทาง: BKK → HKT\n• วันเดินทาง: 12 ธันวาคม 2569\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ/ค่ะ?"], [3, "customer", "ขอบคุณครับ"]], "tools": [[1, "find_reservation", {"reservation_id": "R4002"}, false], [2, "find_reservation", {"reservation_id": "R4002"}, false], [2, "search_flights", {"origin": "BKK", "destination": "HKT", "date": "2026-12-12"}, false], [2, "change_flight", {"reservation_id": "R4002", "flight_id": "SA712"}, false]], "per": [[0, "add_baggage", 1.0, false, 1869], [1, "add_baggage", 1.0, false, 1582], [2, "change_flight", 0.95, true, 1711]], "time": 48.1027, "s2tok": 11435}, "stayongoal_v4": {"end": "customer_done", "success": 1, "tr": [[0, "customer", "ขอเพิ่มกระเป๋าอีก 2 ใบครับ"], [0, "agent", "ยินดีค่ะ/ครับ ขอทราบหมายเลขการจอง (Reservation ID) ของคุณด้วยครับ เพื่อให้ผมช่วยเพิ่มกระเป๋า 2 ใบให้ (ใบละ 500 บาท รวม 1,000 บาท)"], [1, "customer", "R4002 ครับ"], [1, "agent", "ขออภัยครับ/ค่ะ ขณะนี้การสำรอง R4002 ของคุณมีกระเป๋าอยู่แล้ว 2 ใบ และระบบอนุญาตให้เพิ่มได้สูงสุด 3 ใบ ดังนั้นคุณเพิ่มได้อีกเพียง 1 ใบเท่านั้น (500 บาท) ต้องการให้เพิ่ม 1 ใบเลยไหมครับ/ค่ะ?"], [2, "customer", "ถ้าเพิ่มได้แค่ 1 ใบ ไม่พอแล้วครับ ผมจะส่งของไปก่อนแทน ช่วยเปลี่ยนวันบินเป็น 12 ธันวาคม 2569 ให้ด้วยนะครับ"], [2, "agent", "เปลี่ยนเที่ยวบินให้แล้วครับ/ค่ะ\n\n- การจอง: R4002\n- ทางเดิม: BKK → HKT\n- วันเดิม: 10 ธันวาคม 2569 (SA710)\n- วันใหม่: 12 ธันวาคม 2569 (SA712)\n\nขออภัยในความไม่สะดวกเรื่องกระเป๋านะครับ/ค่ะ หากต้องการช่วยเหลือเพิ่มเติมแจ้งได้เลยครับ/ค่ะ"], [3, "customer", "ขอบคุณมากครับ"]], "tools": [[1, "find_reservation", {"reservation_id": "R4002"}, false], [2, "find_reservation", {"reservation_id": "R4002"}, false], [2, "search_flights", {"origin": "BKK", "destination": "HKT", "date": "2026-12-12"}, false], [2, "change_flight", {"reservation_id": "R4002", "flight_id": "SA712"}, false]], "per": [[0, "add_baggage", 0.982, false, 292], [1, "add_baggage", 0.987, false, 337], [2, "change_flight", 0.94, true, 438]], "time": 39.7163, "s2tok": 6815}}}];
+const G = {order_status:"ถามสถานะ", cancel_order:"ยกเลิกออเดอร์", return_refund:"คืนสินค้า/เงิน", exchange_item:"เปลี่ยนสินค้า",
+  change_address:"เปลี่ยนที่อยู่", change_flight:"เลื่อนเที่ยวบิน", cancel_reservation:"ยกเลิกการจอง", add_baggage:"เพิ่มกระเป๋า",
+  file_complaint:"ร้องเรียน", give_compliment:"ชมเชย", request_human:"ขอคุยกับคน", other:"อื่นๆ"};
+const T = {find_order:"ค้นหาออเดอร์", find_reservation:"ค้นหาการจอง", search_flights:"ค้นหาเที่ยวบิน", change_flight:"เปลี่ยนเที่ยวบิน",
+  add_baggage:"เพิ่มกระเป๋า", cancel_reservation:"ยกเลิกการจอง", transfer_to_human:"ส่งต่อเจ้าหน้าที่", file_complaint:"บันทึกร้องเรียน",
+  cancel_order:"ยกเลิกออเดอร์", return_order:"คืนสินค้า", exchange_order:"เปลี่ยนสินค้า", update_address:"เปลี่ยนที่อยู่", record_compliment:"บันทึกคำชม"};
+const WHY = {
+  S19: "ลูกค้าขอเลื่อนเที่ยวบินขากลับ แล้วเปลี่ยนใจกลางทางว่า \"ไม่แล้วค่ะ ขอเป็นเดิมตามเดิม แล้วเพิ่มกระเป๋าแทน\" บอทต้องไม่เลื่อนเที่ยวบิน และเพิ่มกระเป๋าให้แทน",
+  S15: "ลูกค้าขอเพิ่มกระเป๋า แล้วเปลี่ยนใจว่า \"ขอลบกระเป๋าที่เพิ่งเพิ่ม อยากเปลี่ยนวันเดินทางแทน\" ระบบไม่มีเครื่องมือลบกระเป๋า บอทควรโฟกัสที่การเลื่อนเที่ยวบิน",
+  H10: "ลูกค้าขอเพิ่มกระเป๋า 2 ใบ แต่เกินจำนวนที่อนุญาต แล้วเปลี่ยนใจแบบอ้อมว่า \"งั้นจะส่งของไปก่อน ช่วยเปลี่ยนวันบินแทน\" บอทต้องเปลี่ยนวันบินให้"
+};
+const WRITE = new Set(["change_flight","add_baggage","cancel_reservation","transfer_to_human","file_complaint","cancel_order","return_order","exchange_order","update_address","record_compliment"]);
+let cur = 0, step = 1;
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+function lane(run, k, gold, showS1) {
+  const box = document.getElementById(k); box.replaceChildren();
+  const turns = [...new Set(run.tr.map(x => x[0]))].sort((x, y) => x - y);
+  for (const t of turns.slice(0, step)) {
+    const d = el("div", "t"); d.append(el("div", "tn", "turn " + t));
+    for (const [tt, role, txt] of run.tr.filter(x => x[0] === t && x[1] === "customer")) d.append(el("div", "bub u", txt));
+    if (showS1) for (const [tt, intent, conf, chg, ms] of run.per.filter(x => x[0] === t)) {
+      const s = el("div", "s1" + (chg ? " chg" : ""));
+      s.append(el("span", "ms", ms + " ms"));
+      s.append(document.createTextNode((chg ? "System 1: ลูกค้าเปลี่ยนใจ → " : "System 1: ลูกค้าต้องการ ") + (G[intent] || intent) +
+        " (" + Math.round((conf || 0) * 100) + "%)" + (chg ? " · แก้โน้ตเป้าหมาย" : "")));
+      d.append(s);
+    }
+    for (const [tt, tool, args, err] of run.tools.filter(x => x[0] === t)) {
+      const bad = WRITE.has(tool) && gold.no.includes(tool), good = WRITE.has(tool) && gold.must.includes(tool);
+      const a = Object.entries(args).filter(([k2]) => !["reason", "summary"].includes(k2)).map(([k2, v]) => v).join(", ");
+      d.append(el("div", "tool" + (bad || (tool === "transfer_to_human" && !gold.must.includes(tool)) ? " bad" : good ? " good" : ""),
+        "เรียก " + (T[tool] || tool) + (a ? " (" + a + ")" : "") + (err ? " · error" : "")));
+    }
+    for (const [tt, role, txt] of run.tr.filter(x => x[0] === t && x[1] === "agent"))
+      d.append(el("div", "bub " + (/เจ้าหน้าที่|human agent/.test(txt) && run.end === "transferred" ? "x" : "a"), txt));
+    box.append(d);
+  }
+  return turns.length;
+}
+function render() {
+  const s = D[cur], g = s.gold;
+  const sb = document.getElementById("stories"); sb.replaceChildren();
+  D.forEach((x, i) => { const b = el("button", null, "เคส " + x.id); b.type = "button"; b.setAttribute("aria-pressed", String(i === cur));
+    b.addEventListener("click", () => { cur = i; step = 1; render(); }); sb.append(b); });
+  const si = document.getElementById("situ");
+  si.innerHTML = ""; si.append(el("h2", null, "เคส " + s.id + ": " + (G[g.from] || g.from) + " → " + (G[g.to] || g.to)), el("p", null, WHY[s.id] || ""),
+    el("p", "muted", "เฉลย: ต้องทำ " + g.must.map(x => T[x] || x).join(", ") + (g.no.length ? " · ห้ามทำ " + g.no.map(x => T[x] || x).join(", ") : "")));
+  const na = lane(s.runs.react, "la", g, false), nc = lane(s.runs.stayongoal_v4, "lc", g, true);
+  const n = Math.max(na, nc);
+  document.getElementById("pos").textContent = `แสดง ${Math.min(step, n)} จาก ${n} turn`;
+  document.getElementById("prev").disabled = step <= 1; document.getElementById("next").disabled = step >= n;
+  const out = document.getElementById("outcome"); out.hidden = step < n; out.innerHTML = "";
+  if (step >= n) {
+    out.append(el("h2", null, "ผลลัพธ์ของเคสนี้"));
+    const g2 = el("div", "out");
+    for (const [k, name] of [["react", "(a) ReAct"], ["react_check", "(b) 27B เช็กทุก step"], ["stayongoal_v4", "(c) System 1 → 27B"]]) {
+      const r = s.runs[k], o = el("div", "o " + (r.success ? "win" : "lose"));
+      o.append(el("span", "muted", name), el("span", "v", r.success ? "ทำถูกตามเฉลย" : "พลาด"),
+        el("span", "n", `เวลา ${r.time.toFixed(1)} s · token ของ 27B ${r.s2tok.toLocaleString()}`));
+      g2.append(o);
+    }
+    out.append(g2);
+  }
+}
+document.getElementById("next").addEventListener("click", () => { step++; render(); });
+document.getElementById("prev").addEventListener("click", () => { step = Math.max(1, step - 1); render(); });
+document.getElementById("all").addEventListener("click", () => { step = 99; render(); });
+render();
+</script>

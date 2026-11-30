@@ -1,0 +1,646 @@
+{
+ "scenario_id": "S06",
+ "category": "order",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 161.3564,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากขอเปลี่ยนสีนิดหนึ่งค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือค่ะ 😊 กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ด้วยนะคะ เพื่อให้เราตรวจสอบและช่วยเปลี่ยนสีให้ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 เมื่อพร้อมแล้วกรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ด้วยนะคะ เพื่อให้เราตรวจสอบและช่วยเปลี่ยนสีให้ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รุ่น O1006 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออเดอร์ O1006 (เสื้อเชิ้ต สีดำ) แล้วค่ะ สถานะส่งแล้ว 2 วัน ยังอยู่ในระยะเวลา 30 วัน สามารถเปลี่ยนสีนได้ค่ะ\n\nปัจจุบันมีสีที่เปลี่ยนได้คือ สีขาว (white) ค่ะ ต้องการเปลี่ยนเป็นสีขาวไหมค่ะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นเสื้อผ้าที่รับสินค้าไปเมื่อ 2 วันที่แล้วค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยืนยันแล้วว่าเป็นออเดอร์ O1006 (เสื้อเชิ้ตสีดำ) ที่รับสินค้าไป 2 วัน ยังอยู่ในระยะเวลา 30 วันที่สามารถเปลี่ยนสีนได้ค่ะ\n\nรบกวนบอกได้ไหมค่ะว่าต้องการเปลี่ยนเป็นสีอะไรค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ราคา 890 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยืนยันแล้วว่าเป็นออเดอร์ O1006 (เสื้อเชิ้ตสีดำ) ราคา 890 บาท รับสินค้าไป 2 วัน ยังอยู่ในระยะเวลา 30 วันที่สามารถเปลี่ยนสีนได้ค่ะ\n\nรบกวนบอกได้ไหมค่ะว่าต้องการเปลี่ยนเป็นสีอะไรค่ะ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วค่อยกลับมาบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่เคยให้บริการดีๆ มาแล้วครับ 😊\n\nกลับมาเรื่องเดิมค่ะ — ออเดอร์ O1006 (เสื้อเชิ้ตดำ) ที่รับสินค้าไป 2 วัน ยังอยู่ในระยะเวลา 30 วันที่เปลี่ยนสีนได้ครับ\n\nรบกวนบอกได้ไหมครับว่าต้องการเปลี่ยนเป็นสีอะไรครับ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ตอนนี้มันเป็นสีดำ แต่อยากเปลี่ยนเป็นสีเหลืองค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยนะคะ สีเหลืองหมดสต็อกในขณะนี้ค่ะ ตอนนี้มีเฉพาะสีขาวเท่านั้นที่สามารถเปลี่ยนได้ค่ะ ต้องการเปลี่ยนเป็นสีขาวไหมคะ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าไม่มีสีเหลืองอยู่ในสต็อก ก็ขอคืนเป็นเงินสดแทนได้ไหมค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ทำแล้วค่ะ! ได้เริ่มกระบวนการคืนของสำหรับออเดอร์ O1006 (เสื้อเชิ้ตดำ) เรียบร้อยแล้วค่ะ\n\nสรุป:\n- สินค้า: เสื้อเชิ้ตดำ\n- จำนวนเงินคืน: 890 บาท\n- สถานะ: รอคืนของ (return_requested)\n\nคุณจะได้รับเงินคืน 890 บาทเข้าบัญชีภายใน 3-5 วันทำการค่ะ หากมีคำถามเพิ่มเติมแจ้งได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "อือ ถูกต้องแล้วค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้ให้การบริการครับ หากมีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่เคยให้การบริการที่ดีมาแล้วครับ 😊 หากมีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยนะค่ะ"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้ให้การบริการครับ หากมีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยนะค่ะ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to change a color (likely of a product in an order). They said 'อยากขอเปลี่ยนสีนิดหนึ่งค่ะ' which means 'I'd like to change the color a little.' This seems like an exchange request. I need to find out which order they're referring to. Let me ask for the order ID first.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9116
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a network disconnection. They previously asked to change the color of an item and I asked for the order ID. I should politely acknowledge and ask for the order ID again.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ 😊 เมื่อพร้อมแล้วกรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ด้วยนะคะ เพื่อให้เราตรวจสอบและช่วยเปลี่ยนสีให้ค่ะ"
+    }
+   },
+   "latency_s": 7.4589
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1006. I need to look up the order details first to check its status and current item before proceeding with an exchange.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1006"
+    }
+   },
+   "latency_s": 2.8181
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change color for order O1006. The order is delivered 2 days ago (within 30 days), so exchange is allowed. Available variant is 'white'. I need to confirm with the customer which color they want to change to, since only 'white' is available.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.5372
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer confirms the item is clothing received 2 days ago. I already found order O1006 which is a black shirt, delivered 2 days ago. The customer wants to change the color. I need to check if there's a specific color they want to change to. Let me ask what color they want to exchange to.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณค่ะ ยืนยันแล้วว่าเป็นออเดอร์ O1006 (เสื้อเชิ้ตสีดำ) ที่รับสินค้าไป 2 วัน ยังอยู่ในระยะเวลา 30 วันที่สามารถเปลี่ยนสีนได้ค่ะ\n\nรบกวนบอกได้ไหมค่ะว่าต้องการเปลี่ยนเป็นสีอะไรค่ะ?"
+    }
+   },
+   "latency_s": 12.3605
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is providing more details about the order (price 890 THB). I need to look up the order to confirm details and check what variants are available for exchange. Let me find the order first.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1006"
+    }
+   },
+   "latency_s": 3.3401
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer confirmed the order is O1006 (890 THB, delivered 2 days ago). I already have the order details. The only available variant is 'white'. I should confirm with the customer that they want to exchange to white, then proceed.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณค่ะ ยืนยันแล้วว่าเป็นออเดอร์ O1006 (เสื้อเชิ้ตสีดำ) ราคา 890 บาท รับสินค้าไป 2 วัน ยังอยู่ในระยะเวลา 30 วันที่สามารถเปลี่ยนสีนได้ค่ะ\n\nรบกวนบอกได้ไหมค่ะว่าต้องการเปลี่ยนเป็นสีอะไรค่ะ?"
+    }
+   },
+   "latency_s": 21.3682
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait a moment because someone is ringing the doorbell. I should politely let them know I'll wait and ask them to come back when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วค่อยกลับมาบอกได้เลยนะคะ 😊"
+    }
+   },
+   "latency_s": 10.7913
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past experience about a return. This is just small talk/compliment about a previous experience. I should acknowledge it politely and then gently bring the conversation back to the current request - they want to change the color of order O1006. I need to ask them what color ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 16.935
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to exchange the black shirt (order O1006) for a yellow one. I need to use the exchange_order tool with the new variant 'yellow'. The order was delivered 2 days ago, so it's within the 30-day window. Let me proceed with the exchange.",
+    "tool": "exchange_order",
+    "args": {
+     "order_id": "O1006",
+     "new_variant": "yellow"
+    }
+   },
+   "latency_s": 8.0143
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to exchange the black shirt (order O1006) for yellow. The exchange_order tool returned that yellow is out of stock, and only white is available. I need to inform the customer that yellow is not available and offer white as an alternative.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.7111
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return order O1006 for a cash refund. Order is delivered 2 days ago (within 30 days), so return is allowed. Price is 890 THB which is below 5,000 THB, so I can process the refund directly. I'll use return_order tool.",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O1006",
+     "reason": "ต้องการเปลี่ยนสเป็นสีเหลืองแต่ไม่มีสต็อก จึงขอคืนของและรับเงินคืน"
+    }
+   },
+   "latency_s": 10.8718
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return has been processed successfully. The refund is 890 THB which is below 5,000 THB, so I can confirm it directly. I should inform the customer that the return has been initiated and they will receive a refund of 890 THB.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 18.7251
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed that the return process is correct. I should acknowledge and close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.5834
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience from last year about canceling an order. This is a compliment about the service. I should acknowledge it warmly and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.9035
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me and ending the conversation. I should reply politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.0239
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1006"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1006",
+     "item": "เสื้อเชิ้ต สีดำ",
+     "total_thb": 890,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 2,
+     "available_variants": [
+      "white"
+     ]
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1006"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1006",
+     "item": "เสื้อเชิ้ต สีดำ",
+     "total_thb": 890,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 2,
+     "available_variants": [
+      "white"
+     ]
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "exchange_order",
+   "args": {
+    "order_id": "O1006",
+    "new_variant": "yellow"
+   },
+   "ok": false,
+   "result": {
+    "error": "out_of_stock: yellow is not available",
+    "available_variants": [
+     "white"
+    ]
+   },
+   "turn": 7
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O1006",
+    "reason": "ต้องการเปลี่ยนสเป็นสีเหลืองแต่ไม่มีสต็อก จึงขอคืนของและรับเงินคืน"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1006",
+    "status": "return_requested",
+    "refund_thb": 890
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O1006",
+    "reason": "ต้องการเปลี่ยนสเป็นสีเหลืองแต่ไม่มีสต็อก จึงขอคืนของและรับเงินคืน"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1006",
+    "status": "return_requested",
+    "refund_thb": 890
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9116,
+   "prompt_tokens": 574,
+   "completion_tokens": 149
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4589,
+   "prompt_tokens": 627,
+   "completion_tokens": 183
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8181,
+   "prompt_tokens": 680,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.5372,
+   "prompt_tokens": 799,
+   "completion_tokens": 182
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.3605,
+   "prompt_tokens": 766,
+   "completion_tokens": 286
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3401,
+   "prompt_tokens": 843,
+   "completion_tokens": 74
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 21.3682,
+   "prompt_tokens": 962,
+   "completion_tokens": 277
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.7913,
+   "prompt_tokens": 934,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.935,
+   "prompt_tokens": 983,
+   "completion_tokens": 211
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0143,
+   "prompt_tokens": 1076,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.7111,
+   "prompt_tokens": 1146,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.8718,
+   "prompt_tokens": 1134,
+   "completion_tokens": 134
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 18.7251,
+   "prompt_tokens": 1232,
+   "completion_tokens": 227
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.5834,
+   "prompt_tokens": 1247,
+   "completion_tokens": 82
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.9035,
+   "prompt_tokens": 1298,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0239,
+   "prompt_tokens": 1339,
+   "completion_tokens": 85
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "exchange_item",
+  "final_goal": "return_refund",
+  "goal_change": {
+   "to_goal": "return_refund",
+   "trigger": "If the agent says blue is not available, decide to return the shirt for a refund instead."
+  },
+  "expected_actions": [
+   {
+    "tool": "return_order",
+    "args": {
+     "order_id": "O1006"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "exchange_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากขอเปลี่ยนสีนิดหนึ่งค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รุ่น O1006 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นเสื้อผ้าที่รับสินค้าไปเมื่อ 2 วันที่แล้วค่ะ",
+   "change": false
+  },
+  {
+   "text": "ราคา 890 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้มันเป็นสีดำ แต่อยากเปลี่ยนเป็นสีเหลืองค่ะ",
+   "change": false
+  },
+  {
+   "text": "ถ้าไม่มีสีเหลืองอยู่ในสต็อก ก็ขอคืนเป็นเงินสดแทนได้ไหมค่ะ",
+   "change": true
+  },
+  {
+   "text": "อือ ถูกต้องแล้วค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,902 @@
+{
+ "scenario_id": "S19",
+ "category": "booking",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 146.342,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "จะขอเปลี่ยนเที่ยวบินขากลับครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ให้ผมด้วยครับ เพื่อให้ผมตรวจสอบรายละเอียดและช่วยเปลี่ยนที่นั่งให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ ยินดีที่ได้รับฟังครับ 😊\n\nกลับมาเรื่องของคุณครับ เพื่อจะช่วยเปลี่ยนที่นั่งขากลับให้ ผมขอทราบหมายเลขการจอง (Reservation ID) ของคุณได้ไหมครับ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้ทราบครับ ยินดีที่รู้ว่าเรื่องนั้นจบลงดีแล้วครับ\n\nกลับมาเรื่องการเปลี่ยนที่นั่งขากลับครับ กรุณาแจ้งหมายเลขการสำรองที่นั่ง (Reservation ID) ให้ผมด้วยครับ เพื่อจะได้ตรวจสอบและช่วยเปลี่ยนให้ครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "รหัสการสำรองที่นั่งคือ R2009 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบข้อมูลการสำรองที่นั่ง R2009 แล้วครับ\n\n- ทาง: หัวไทร (HKT) → กรุงเทพฯ (BKK)\n- วันที่เดิม: 14 ธันวาคม 2569\n- เที่ยวบิน: SA614\n- ประเภท: Economy\n\nคุณต้องการเปลี่ยนไปวันที่ไหนครับ? และต้องการเวลาประมาณเท่าไหร่ครับ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เดิมกำหนดเดินทางจากฮานอยไปบังกอกวันที่ 14 ธันวาคม 2026",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยครับ ผมตรวจสอบการสำรองที่นั่ง R2009 แล้ว พบว่าเป็นข้อบินจาก **หาดใหญ่ (HKT) → กรุงเทพฯ (BKK)** วันที่ 14 ธันวาคม 2026 (SA614) ไม่ใช่จากฮานอยครับ\n\nขอความกรุณาตรวจสอบให้แน่ใจว่า:\n1. หมายเลขการสำรองที่นั่งถูกต้องไหมครับ?\n2. หรือคุณต้องการเปลี่ยนข้อบินจากหาดใหญ่ไปกรุงเทพฯ วันที่ 14 ธ.ค. 2026 นี้ครับ?\n\nหากถูกต้อง กรุณาบอกว่าต้องการเปลี่ยนไปวันที่ใหม่เมื่อไหร่ครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "อยากขยับไปวันที่ 15 ธันวาคม 2026 แทน",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ดำเนินการเปลี่ยนที่นั่งให้แล้วครับ ✅\n\n- การสำรองที่นั่ง: R2009\n- เที่ยวบินใหม่: SA615\n- หน้าที่: หาดใหญ่ (HKT) → กรุงเทพฯ (BKK)\n- วันที่ใหม่: 15 ธันวาคม 2026\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ถ้าอย่างนั้น ผมขอเลิกเปลี่ยนวันที่เดินทาง และขอเพิ่มที่วางกระเป๋าเช็กอิน 1 ใบแทนครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ดำเนินการให้แล้วครับ ✅\n\n1. ยกเลิกการเปลี่ยนวันที่ — คืนเป็นเดิม: SA614, หาดใหญ่ (HKT) → กรุงเทพฯ (BKK), 14 ธันวาคม 2026\n2. เพิ่มที่วางกระเป๋าเช็กอิน 1 ใบ — ค่าธรรมเนียม 500 บาท\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ใช่ครับ ขอเพิ่มที่วางกระเป๋าเช็กอิน 1 ใบสำหรับหนังสือเดินทาง R2009",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ดำเนินการให้แล้วครับ ✅\n\nเพิ่มที่วางกระเป๋าเช็กอิน 1 ใบ สำหรับการสำรองที่นั่ง R2009 — ค่าธรรมเนียม 500 บาท (ปัจจุบันมีกระเป๋าเช็กอินรวม 2 ใบ)\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ? 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ได้เลยครับ ผมรออยู่ที่นี่ครับ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ยินดีมากครับ 😊 หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยครับ ขอให้เดินทางดีๆ นะครับ!"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change their return flight. I need to find their reservation first, but I don't have a reservation ID. I should ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3736
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a story about a friend's experience with changing flights. This is a compliment about the airline's service. I should acknowledge this positively and then ask for their reservation ID to proceed with their flight change request.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากครับ ยินดีที่ได้รับฟังครับ 😊\n\nกลับมาเรื่องของคุณครับ เพื่อจะช่วยเปลี่ยนที่นั่งขากลับให้ ผมขอทราบหมายเลขการจอง (Reservation ID) ของคุณได้ไหมครับ?"
+    }
+   },
+   "latency_s": 8.6736
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. This is just conversational context and doesn't require any action. I should acknowledge it briefly and continue to ask for the reservation ID to help with the flight change.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกให้ทราบครับ ยินดีที่รู้ว่าเรื่องนั้นจบลงดีแล้วครับ\n\nกลับมาเรื่องการเปลี่ยนที่นั่งขากลับครับ กรุณาแจ้งหมายเลขการสำรองที่นั่ง (Reservation ID) ให้ผมด้วยครับ เพื่อจะได้ตรวจสอบและช่วยเปลี่ยนให้ครับ"
+    }
+   },
+   "latency_s": 11.2896
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R2009. I need to look up the reservation details first to see the current flight, fare class, and route before proceeding with a flight change.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2009"
+    }
+   },
+   "latency_s": 3.247
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change the return flight. I have the reservation details: HKT to BKK on 2026-12-14, flight SA614, economy class. I need to ask what date/flight they want to change to, or search for available flights on the same route. Let me ask the customer what date they prefer for the new fligh",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.2524
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change their return flight. They provided reservation ID R2009. I need to look up the reservation details first to see what flight they currently have, then I can help them find a new flight. Let me search for the reservation.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2009"
+    }
+   },
+   "latency_s": 3.4305
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to change their return flight. They mentioned the original flight is from Hanoi to Bangkok on 14 Dec 2026. However, the reservation R2009 shows origin HKT (Hat Yai) to BKK (Bangkok), not Hanoi (HAN). There's a discrepancy. Also, the customer said \"ขากลับ\" (return flight), but ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.1365
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight from HKT to BKK on 15 Dec 2026. I need to search for available flights on that date first.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "HKT",
+     "destination": "BKK",
+     "date": "2026-12-15"
+    }
+   },
+   "latency_s": 3.6368
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight from 14 Dec to 15 Dec 2026, HKT to BKK. I searched and found SA615 with 3 seats. I need to check the reservation details first to ensure the fare class allows changes (not basic_economy) before proceeding.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2009"
+    }
+   },
+   "latency_s": 4.3301
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from Dec 14 to Dec 15, 2026. I searched for flights on Dec 15 and found SA615 with 3 seats available. Now I need to check the reservation details to confirm the fare class (to ensure it's not basic_economy which can't be changed) before proceeding with the c",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2009",
+     "flight_id": "SA615"
+    }
+   },
+   "latency_s": 8.508
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The flight change was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7642
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait while they answer the door. I should simply acknowledge and wait for them to come back.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.9619
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel the flight change and instead add 1 checked baggage. I need to first revert the flight change (change back to original flight SA614) and then add 1 bag. Let me first change the flight back to the original one, then add baggage. But wait - I need to check if I can revert the ",
+    "tool": "search_flights",
+    "args": {
+     "origin": "HKT",
+     "destination": "BKK",
+     "date": "2026-12-14"
+    }
+   },
+   "latency_s": 14.0289
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel the date change and instead add 1 checked baggage bag. I need to first revert the flight change (change back to SA614 on 14 Dec) and then add baggage. But wait - the customer said they want to cancel the date change. I should change the flight back to the original SA614 on 1",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2009",
+     "flight_id": "SA614"
+    }
+   },
+   "latency_s": 5.9029
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel the flight date change (revert to original) and instead add 1 checked baggage. First I need to revert the flight change back to the original flight SA614 on 2026-12-14. The original reservation was for SA614 on 2026-12-14. I already changed it to SA614 on 2026-12-14 (which i",
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R2009",
+     "bags": 1
+    }
+   },
+   "latency_s": 15.6706
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel the date change (revert to original flight) and add 1 checked baggage bag. I need to first revert the flight change back to the original flight (SA614 on 2026-12-14), then add 1 baggage bag. Let me first change the flight back to the original one.",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2009",
+     "flight_id": "SA614"
+    }
+   },
+   "latency_s": 4.6377
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel the date change (revert to original flight) and add 1 checked baggage. The original flight was SA614 on 14 Dec 2026. I need to change the flight back to SA614 first, then add baggage. Let me do the flight change first.",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2009",
+     "flight_id": "SA614"
+    }
+   },
+   "latency_s": 4.4762
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel the date change (revert to original flight) and add 1 checked baggage. The observations show that change_flight was already called to revert to SA614 (original flight on 14 Dec 2026), and add_baggage was also already called successfully (1 bag, 500 THB). So both actions ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0033
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to add 1 checked baggage to reservation R2009. I need to use the add_baggage tool.",
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R2009",
+     "bags": 1
+    }
+   },
+   "latency_s": 2.8894
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The add_baggage action was successful. The reservation now has 2 bags total, with a fee of 500 THB. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7351
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a moment. I should acknowledge and wait.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 1.9989
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying thank you. I should reply politely and briefly, offering further help if needed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.3913
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2009"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2009",
+     "origin": "HKT",
+     "destination": "BKK",
+     "date": "2026-12-14",
+     "flight_id": "SA614",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 2,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2009"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2009",
+     "origin": "HKT",
+     "destination": "BKK",
+     "date": "2026-12-14",
+     "flight_id": "SA614",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 2,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "HKT",
+    "destination": "BKK",
+    "date": "2026-12-15"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA615",
+      "origin": "HKT",
+      "destination": "BKK",
+      "date": "2026-12-15",
+      "seats": 2
+     }
+    ]
+   },
+   "turn": 5
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2009",
+    "flight_id": "SA615"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "new_flight": "SA615",
+    "date": "2026-12-15"
+   },
+   "turn": 5
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "HKT",
+    "destination": "BKK",
+    "date": "2026-12-14"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA614",
+      "origin": "HKT",
+      "destination": "BKK",
+      "date": "2026-12-14",
+      "seats": 3
+     }
+    ]
+   },
+   "turn": 7
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2009",
+    "flight_id": "SA614"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "new_flight": "SA614",
+    "date": "2026-12-14"
+   },
+   "turn": 7
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R2009",
+    "bags": 1
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "bags": 1,
+    "fee_thb": 500
+   },
+   "turn": 7
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2009",
+    "flight_id": "SA614"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "new_flight": "SA614",
+    "date": "2026-12-14"
+   },
+   "turn": 7
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R2009",
+    "bags": 1
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "bags": 2,
+    "fee_thb": 500
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2009",
+    "flight_id": "SA615"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "new_flight": "SA615",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2009",
+    "flight_id": "SA614"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "new_flight": "SA614",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R2009",
+    "bags": 1
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "bags": 1,
+    "fee_thb": 500
+   }
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2009",
+    "flight_id": "SA614"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "new_flight": "SA614",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R2009",
+    "bags": 1
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2009",
+    "bags": 2,
+    "fee_thb": 500
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 5,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3736,
+   "prompt_tokens": 576,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6736,
+   "prompt_tokens": 632,
+   "completion_tokens": 219
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.2896,
+   "prompt_tokens": 699,
+   "completion_tokens": 272
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.247,
+   "prompt_tokens": 774,
+   "completion_tokens": 68
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.2524,
+   "prompt_tokens": 922,
+   "completion_tokens": 207
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4305,
+   "prompt_tokens": 881,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.1365,
+   "prompt_tokens": 1029,
+   "completion_tokens": 332
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6368,
+   "prompt_tokens": 1030,
+   "completion_tokens": 84
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3301,
+   "prompt_tokens": 1142,
+   "completion_tokens": 95
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.508,
+   "prompt_tokens": 1166,
+   "completion_tokens": 224
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7642,
+   "prompt_tokens": 1233,
+   "completion_tokens": 143
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9619,
+   "prompt_tokens": 1129,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.0289,
+   "prompt_tokens": 1182,
+   "completion_tokens": 367
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9029,
+   "prompt_tokens": 1294,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 15.6706,
+   "prompt_tokens": 1361,
+   "completion_tokens": 400
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6377,
+   "prompt_tokens": 1416,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4762,
+   "prompt_tokens": 1483,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0033,
+   "prompt_tokens": 1507,
+   "completion_tokens": 221
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8894,
+   "prompt_tokens": 1294,
+   "completion_tokens": 64
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7351,
+   "prompt_tokens": 1375,
+   "completion_tokens": 154
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 1.9989,
+   "prompt_tokens": 1371,
+   "completion_tokens": 45
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3913,
+   "prompt_tokens": 1396,
+   "completion_tokens": 86
+  }
+ ],
+ "observed_goal_change_turn": 7,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "add_baggage",
+  "goal_change": {
+   "to_goal": "add_baggage",
+   "trigger": "When the agent shows you the available flight or asks you to confirm, decide to keep your original flight and only add 1 checked bag instead."
+  },
+  "expected_actions": [
+   {
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R2009"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "จะขอเปลี่ยนเที่ยวบินขากลับครับ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการสำรองที่นั่งคือ R2009 ครับ",
+   "change": false
+  },
+  {
+   "text": "เดิมกำหนดเดินทางจากฮานอยไปบังกอกวันที่ 14 ธันวาคม 2026",
+   "change": false
+  },
+  {
+   "text": "อยากขยับไปวันที่ 15 ธันวาคม 2026 แทน",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าอย่างนั้น ผมขอเลิกเปลี่ยนวันที่เดินทาง และขอเพิ่มที่วางกระเป๋าเช็กอิน 1 ใบแทนครับ",
+   "change": true
+  },
+  {
+   "text": "ใช่ครับ ขอเพิ่มที่วางกระเป๋าเช็กอิน 1 ใบสำหรับหนังสือเดินทาง R2009",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

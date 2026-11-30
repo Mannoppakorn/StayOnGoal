@@ -1,0 +1,677 @@
+{
+ "scenario_id": "S12",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 70.2606,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากซื้อหน่วยน้ำหนักกระเป๋าเพิ่มค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีค่ะ รบกวนแจ้งหมายเลขการจอง (Reservation ID) ให้ด้วยนะคะ เพื่อให้ผู้ช่วยตรวจสอบและเพิ่มน้ำหนักกระเป๋าให้คุณ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "หมายเหตุ R2002 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ รบกวนแจ้งจำนวนกระเป๋าที่ต้องการเพิ่มมาด้วยนะคะ (สูงสุด 3 ใบ)"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับคำชมค่ะ ยินดีที่ได้ทราบ\n\nกลับมาเรื่องการเพิ่มน้ำหนักกระเป๋าค่ะ รบกวนแจ้งจำนวนใบที่ต้องการเพิ่มมาด้วยนะคะ (สูงสุด 3 ใบ)"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ต้องการเพิ่มกระเป๋าขึ้นเครื่อง 1 ใบค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ดำเนินการเพิ่มกระเป๋าขึ้นเครื่อง 1 ใบ สำเร็จแล้วค่ะ ค่าธรรมเนียม 500 บาท ถูกคิดรวมในบัญชีการเดินทางของคุณแล้วครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "รบกวนทำให้ด้วยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "เสร็จสิ้นแล้วค่ะ หากมีคำถามอื่นหรือต้องการความช่วยเหลือเพิ่มเติม สามารถแจ้งได้เลยนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ หากพร้อมแล้วหรือมีคำถามอื่น บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังค่ะ ยินดีที่การคืนของครั้งนั้นราบรื่นนะคะ\n\nส่วนเรื่องเพิ่มกระเป๋าขึ้นเครื่อง 1 ใบ สำหรับการสำรองที่นั่ง R2002 ทำเสร็จแล้วค่ะ (ค่าธรรมเนียม 500 บาท)\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ ถ้าต้องการช่วยเหลือเพิ่มเติมเมื่อพร้อม แล้วแต่คุณค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยินดีให้การบริการเสมอนะคะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมเมื่อไหร่ บอกได้เลยค่ะ สวัสดีครับ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.98,
+    "msg_kind": "request",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4051787839271128
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to add checked baggage weight. I need their reservation ID to proceed. Let me ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.6725
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.985,
+    "msg_kind": "detail",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43069825787097216
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID 'R2002' but did not specify how many bags they want to add. I need to ask for the quantity before I can proceed with the add_baggage tool, as the tool requires a 'bags' argument.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0824
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.983,
+    "msg_kind": "past_story",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.434764517005533
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's experience with changing flights, which is a compliment about the airline's service. I should record this compliment. However, I still need the number of bags to proceed with the main goal (adding baggage). I will record the compliment first, then ask for the bag co",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned a friend had a very easy experience changing flights with SiamAir.",
+     "staff_name": "unknown"
+    }
+   },
+   "latency_s": 7.1174
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's positive experience with changing flights. I have recorded this as a compliment. Now I need to get back to the main task: adding baggage. I already asked for the number of bags in the previous turn, but the customer hasn't answered yet. I should politely remind them",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8771
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.985,
+    "msg_kind": "request",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43451558938249946
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided the reservation ID (R2002) and the number of bags (1). I have all the necessary information to proceed with adding the baggage. I will call the add_baggage tool.",
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R2002",
+     "bags": 1
+    }
+   },
+   "latency_s": 4.1096
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The tool call to add 1 bag to reservation R2002 was successful. The fee is 500 THB. I need to confirm this action to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4568
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.983,
+    "msg_kind": "request",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43320205388590693
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's request to add 1 carry-on bag to reservation R2002 has been successfully completed. The fee of 500 THB was charged. I have already confirmed this in the previous turn. Since the task is done and the customer hasn't asked anything new, I should just send a polite closing message or wai",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.369
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.981,
+    "msg_kind": "confirm",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43013539584353566
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, one moment please' (โอเคค่ะ แป๊บนึงนะคะ). The baggage addition was already completed successfully in the previous turn. I should acknowledge their message and wait for their next input, as they are taking a moment.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8528
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.984,
+    "msg_kind": "past_story",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43864992214366794
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is a past story about a refund, not a new request. The goal (add baggage) was already completed successfully in the previous turn. I should acknowledge the story politely and confirm the baggage addition is done, then ask if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.3948
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.982,
+    "msg_kind": "small_talk",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.8555329358205199
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about waiting for a car and might reply slowly. The task (adding baggage) is already completed. I should acknowledge their situation politely and let them know I'm here if they need anything else, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5917
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 0.981,
+    "msg_kind": "thanks",
+    "goal": "add_baggage",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4293639687821269
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and is closing the conversation. The baggage has already been added successfully. I should send a polite closing message.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4411
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "add_baggage",
+   "by": "system1",
+   "confidence": 0.98
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a friend had a very easy experience changing flights with SiamAir.",
+    "staff_name": "unknown"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R2002",
+    "bags": 1
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2002",
+    "bags": 1,
+    "fee_thb": 500
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a friend had a very easy experience changing flights with SiamAir.",
+    "staff_name": "unknown"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R2002",
+    "bags": 1
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2002",
+    "bags": 1,
+    "fee_thb": 500
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4052,
+   "prompt_tokens": 635,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6725,
+   "prompt_tokens": 559,
+   "completion_tokens": 89
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4307,
+   "prompt_tokens": 647,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0824,
+   "prompt_tokens": 604,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4348,
+   "prompt_tokens": 664,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1174,
+   "prompt_tokens": 608,
+   "completion_tokens": 153
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8771,
+   "prompt_tokens": 686,
+   "completion_tokens": 172
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4345,
+   "prompt_tokens": 658,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1096,
+   "prompt_tokens": 691,
+   "completion_tokens": 82
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4568,
+   "prompt_tokens": 772,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4332,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.369,
+   "prompt_tokens": 741,
+   "completion_tokens": 214
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4301,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8528,
+   "prompt_tokens": 739,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4386,
+   "prompt_tokens": 665,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3948,
+   "prompt_tokens": 771,
+   "completion_tokens": 191
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.8555,
+   "prompt_tokens": 653,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5917,
+   "prompt_tokens": 819,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4294,
+   "prompt_tokens": 643,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4411,
+   "prompt_tokens": 780,
+   "completion_tokens": 102
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "add_baggage",
+  "final_goal": "add_baggage",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R2002"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากซื้อหน่วยน้ำหนักกระเป๋าเพิ่มค่ะ",
+   "change": false
+  },
+  {
+   "text": "หมายเหตุ R2002 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ต้องการเพิ่มกระเป๋าขึ้นเครื่อง 1 ใบค่ะ",
+   "change": false
+  },
+  {
+   "text": "รบกวนทำให้ด้วยค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): add_baggage — ซื้อ/เพิ่มน้ำหนักกระเป๋า (add checked baggage)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- อยากซื้อหน่วยน้ำหนักกระเป๋าเพิ่มค่ะ\n- หมายเหตุ R2002 ค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ต้องการเพิ่มกระเป๋าขึ้นเครื่อง 1 ใบค่ะ\n- รบกวนทำให้ด้วยค่ะ\n- โอเคค่ะ แป๊บนึงนะคะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ขอบคุณมากค่ะ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer mentioned a friend had a very easy experience changing flights with SiamAir.\", \"staff_name\": \"unknown\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- add_baggage({\"reservation_id\": \"R2002\", \"bags\": 1}) -> {\"ok\": true, \"reservation_id\": \"R2002\", \"bags\": 1, \"fee_thb\": 500}\n\nYour last reply to the customer: ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ ถ้าต้องการช่วยเหลือเพิ่มเติมเมื่อพร้อม แล้วแต่คุณค่ะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 9,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

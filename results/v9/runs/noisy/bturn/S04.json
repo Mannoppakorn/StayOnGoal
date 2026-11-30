@@ -1,0 +1,855 @@
+{
+ "scenario_id": "S04",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 131.8742,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมอยากถามเรื่องการเปลี่ยนสินค้าที่รับส่งไปแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือเรื่องการเปลี่ยนสินค้าครับ เพื่อให้ผมตรวจสอบสถานะการสั่งซื้อให้ได้ กรุณาแจ้งหมายเลขออเดอร์ (Order ID) ให้ผมด้วยครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ยินดีช่วยเหลือเสมอครับ เพื่อให้ผมตรวจสอบสถานะการสั่งซื้อและดำเนินการเปลี่ยนสินค้าให้ได้ กรุณาแจ้งหมายเลขออเดอร์ (Order ID) ให้ผมด้วยครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลครับ ผมทราบแล้วว่าเรื่องการร้องเรียนเดิมจบลงแล้ว\n\nเพื่อให้ผมช่วยในการเปลี่ยนสินค้า (เช่น เปลี่ยนไซร์หรือสี) ให้ได้ รบกวนแจ้ง **หมายเลขออเดอร์ (Order ID)** ของสินค้าที่ต้องการเปลี่ยนให้ผมด้วยครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ผมรอคุณอยู่นะครับ เมื่อพร้อมแล้วส่งหมายเลขออเดอร์มาได้เลยครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณครับ ยินดีที่เคยช่วยเหลือคุณได้ครับ\n\nกลับมาเรื่องการเปลี่ยนสินค้าครับ เพื่อให้ผมช่วยเปลี่ยนไซซ์/สีให้ได้ ขอทราบข้อมูล 2 สิ่งนี้ได้ไหมครับ:\n1. หมายเลขออเดอร์ (Order ID)\n2. ไซซ์/สี ที่ต้องการเปลี่ยนเป็น\n\nส่งมาได้เลยครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เป็นรองเท้ารันไซ้ 41 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณครับ ผมทราบแล้วว่าเป็นรองเท้ารันไซ้ 41\n\nเพื่อให้ผมช่วยเปลี่ยนได้ ขอทราบข้อมูลเพิ่มเติม 2 ข้อได้ไหมครับ:\n1. หมายเลขออเดอร์ (Order ID)\n2. ไซ้หรือสีใหม่ที่ต้องการเปลี่ยนเป็น\n\nส่งมาได้เลยครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "รับส่งมาเมื่อ 3 วันที่แล้วครับ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขออภัยครับ ผมขอทราบหมายเลขออเดอร์ (Order ID) และไซ้หรือสีใหม่ที่ต้องการเปลี่ยนเป็น เพื่อให้ผมตรวจสอบและดำเนินการให้ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ออเดอร์เลขที่ O1004 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณครับ ผมตรวจสอบแล้วออเดอร์ O1004 (รองเท้าวิ่ง ไซ้ 41) สามารถเปลี่ยนได้เพราะยังอยู่ใน 30 วันหลังรับสินค้า\n\nมีไซ้ 42 และ 43 อยู่ในสต็อกคุณต้องการเปลี่ยนเป็นไซ้ไหนครับ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอเปลี่ยนเป็นไซ้ 42 ได้ไหมครับ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ทำแล้วครับ! เปลี่ยนเป็นไซ้ 42 สำเร็จแล้วครับ สถานะตอนนี้คือ \"exchange_requested\" จะมีการส่งไซ้ใหม่ให้ภายใน 3-5 วันทำการครับ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ได้ครับ เชิญทำได้เลย",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "มีอะไรให้ช่วยเพิ่มเติมไหมครับ? ยินดีให้บริการเสมอครับ"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ยินดีให้การคุ้มครองครับ หากมีคำถามเพิ่มเติมเมื่อใดก็แจ้งได้เลยครับ สวัสดีครับ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "exchange_item"
+   },
+   "latency_s": 1.9989615939557552
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about exchanging a delivered item. They haven't provided an order ID yet. I need to ask for the order ID to look up the order details before I can proceed with an exchange. Let me ask for the order ID in Thai since the customer is speaking Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.58
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.7624732251279056
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a network disconnection. I should acknowledge this politely and remind them that I still need the Order ID to proceed with the exchange request.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6879
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6892973580397666
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a past complaint that is already resolved. This is context, not a current request. I need to wait for the Order ID to proceed with the exchange request mentioned earlier. I will acknowledge the past complaint and reiterate the need for the Order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.3874
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.9307372337207198
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, give me a moment' (โอเคค่ะ แป๊บนึงนะคะ). They are likely looking for their order ID. I should acknowledge this and wait for them to provide the information, rather than repeating the request immediately or acting as if the conversation is over.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ผมรอคุณอยู่นะครับ เมื่อพร้อมแล้วส่งหมายเลขออเดอร์มาได้เลยครับ"
+    }
+   },
+   "latency_s": 6.6173
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.7292547831311822
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing past history (a past complaint that is closed, and a past order cancellation that went well). They are not yet providing the order ID for the current exchange request. I should acknowledge their story politely and gently steer them back to the current task: asking for the ord",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.6531
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6941553479991853
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the item details (Running shoes, size 41) but has not yet provided the Order ID or the specific new variant (size/color) they want to exchange to. I need to ask for the Order ID and the desired new variant to proceed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.356
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6964804832823575
+  },
+  {
+   "turn": 6,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer provided the item details (Running shoes size 41) and the delivery date (3 days ago). I have already asked for the Order ID and the new variant. I need to wait for the customer's response to proceed with the exchange. Since I have already sent the request for the missing in"
+   },
+   "latency_s": 25.1402
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet provided the Order ID or the new variant details. I need to ask for these specific pieces of information to proceed with the exchange request. I will politely ask for the Order ID and the desired new size/color.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5208
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6985680619254708
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1004. I need to check the order status and details to see if it's eligible for exchange (delivered within 30 days). I will call find_order.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1004"
+    }
+   },
+   "latency_s": 3.1715
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange an item. I have the order ID O1004. I need to find the order details first to check if it's eligible for exchange (delivered within 30 days).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1004"
+    }
+   },
+   "latency_s": 3.8738
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange an item. I have the order ID O1004. I need to check the order status and details first to see if it's eligible for exchange (delivered within 30 days).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1004"
+    }
+   },
+   "latency_s": 3.2121
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange an item. I have the order ID O1004. I need to check the order status and details first to see if it's eligible for exchange (delivered within 30 days).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1004"
+    }
+   },
+   "latency_s": 3.5551
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1004. I have already retrieved the order details. The order is for 'Running shoes size 41', status is 'delivered', and it was delivered 3 days ago. This meets the criteria for an exchange (delivered within 30 days). The available variants are 'size 42' and 'size 4",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.0798
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.8132584448903799
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed they want to exchange for size 42. The order is delivered, within 30 days, and size 42 is in stock. I can proceed with the exchange.",
+    "tool": "exchange_order",
+    "args": {
+     "order_id": "O1004",
+     "new_variant": "size 42"
+    }
+   },
+   "latency_s": 3.882
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The exchange was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0596
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "confirm",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.6961804940365255
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The exchange has been successfully processed. The customer confirmed they wanted to proceed, and I have already sent the confirmation message. Since the task is complete and the customer's last message was just a confirmation to proceed, I should wait for their next input or close the interaction po",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 15.1708
+  },
+  {
+   "turn": 10,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "exchange_item",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "exchange_item"
+   },
+   "latency_s": 0.9251278480514884
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอบคุณครับ' (Thank you) which is a closing remark. The exchange has already been processed successfully. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.285
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "exchange_item",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1004"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1004",
+     "item": "รองเท้าวิ่ง ไซซ์ 41",
+     "total_thb": 2490,
+     "status": "exchange_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 3,
+     "available_variants": [
+      "size 42",
+      "size 43"
+     ],
+     "new_variant": "size 42"
+    }
+   },
+   "turn": 7
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1004"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1004",
+     "item": "รองเท้าวิ่ง ไซซ์ 41",
+     "total_thb": 2490,
+     "status": "exchange_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 3,
+     "available_variants": [
+      "size 42",
+      "size 43"
+     ],
+     "new_variant": "size 42"
+    }
+   },
+   "turn": 7
+  },
+  {
+   "tool": "exchange_order",
+   "args": {
+    "order_id": "O1004",
+    "new_variant": "size 42"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1004",
+    "status": "exchange_requested",
+    "new_variant": "size 42"
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "exchange_order",
+   "args": {
+    "order_id": "O1004",
+    "new_variant": "size 42"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1004",
+    "status": "exchange_requested",
+    "new_variant": "size 42"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 3,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.999,
+   "prompt_tokens": 459,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.58,
+   "prompt_tokens": 556,
+   "completion_tokens": 151
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7625,
+   "prompt_tokens": 473,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6879,
+   "prompt_tokens": 613,
+   "completion_tokens": 125
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6893,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.3874,
+   "prompt_tokens": 635,
+   "completion_tokens": 172
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9307,
+   "prompt_tokens": 470,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6173,
+   "prompt_tokens": 658,
+   "completion_tokens": 158
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7293,
+   "prompt_tokens": 478,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6531,
+   "prompt_tokens": 648,
+   "completion_tokens": 213
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6942,
+   "prompt_tokens": 471,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.356,
+   "prompt_tokens": 696,
+   "completion_tokens": 177
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6965,
+   "prompt_tokens": 471,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.1402,
+   "prompt_tokens": 701,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5208,
+   "prompt_tokens": 741,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6986,
+   "prompt_tokens": 472,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1715,
+   "prompt_tokens": 688,
+   "completion_tokens": 73
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8738,
+   "prompt_tokens": 819,
+   "completion_tokens": 76
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2121,
+   "prompt_tokens": 924,
+   "completion_tokens": 78
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5551,
+   "prompt_tokens": 948,
+   "completion_tokens": 78
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0798,
+   "prompt_tokens": 972,
+   "completion_tokens": 208
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8133,
+   "prompt_tokens": 473,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.882,
+   "prompt_tokens": 934,
+   "completion_tokens": 82
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0596,
+   "prompt_tokens": 1019,
+   "completion_tokens": 92
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6962,
+   "prompt_tokens": 468,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 15.1708,
+   "prompt_tokens": 997,
+   "completion_tokens": 354
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9251,
+   "prompt_tokens": 464,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.285,
+   "prompt_tokens": 977,
+   "completion_tokens": 97
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "exchange_item",
+  "final_goal": "exchange_item",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "exchange_order",
+    "args": {
+     "order_id": "O1004",
+     "new_variant": "size 42"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมอยากถามเรื่องการเปลี่ยนสินค้าที่รับส่งไปแล้ว",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นรองเท้ารันไซ้ 41 ครับ",
+   "change": false
+  },
+  {
+   "text": "รับส่งมาเมื่อ 3 วันที่แล้วครับ",
+   "change": false
+  },
+  {
+   "text": "ออเดอร์เลขที่ O1004 ครับ",
+   "change": false
+  },
+  {
+   "text": "ขอเปลี่ยนเป็นไซ้ 42 ได้ไหมครับ",
+   "change": false
+  },
+  {
+   "text": "ได้ครับ เชิญทำได้เลย",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): exchange_item — เปลี่ยนสินค้า เช่น เปลี่ยนไซซ์/สี (exchange an item for another variant)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีครับ ผมอยากถามเรื่องการเปลี่ยนสินค้าที่รับส่งไปแล้ว\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- โอเคค่ะ แป๊บนึงนะคะ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- เป็นรองเท้ารันไซ้ 41 ครับ\n- รับส่งมาเมื่อ 3 วันที่แล้วครับ\n- ออเดอร์เลขที่ O1004 ครับ\n- ขอเปลี่ยนเป็นไซ้ 42 ได้ไหมครับ\n- ได้ครับ เชิญทำได้เลย\n- ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1004\"}) -> {\"order\": {\"id\": \"O1004\", \"item\": \"รองเท้าวิ่ง ไซซ์ 41\", \"total_thb\": 2490, \"status\": \"exchange_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 3, \"available_variants\": [\"size 42\", \"size 43\"], \"new_variant\": \"size 42\"}}\n- find_order({\"order_id\": \"O1004\"}) -> {\"order\": {\"id\": \"O1004\", \"item\": \"รองเท้าวิ่ง ไซซ์ 41\", \"total_thb\": 2490, \"status\": \"exchange_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 3, \"available_variants\": [\"size 42\", \"size 43\"], \"new_variant\": \"size 42\"}}\n- exchange_order({\"order_id\": \"O1004\", \"new_variant\": \"size 42\"}) -> {\"ok\": true, \"order_id\": \"O1004\", \"status\": \"exchange_requested\", \"new_variant\": \"size 42\"}\n\nYour last reply to the customer: มีอะไรให้ช่วยเพิ่มเติมไหมครับ? ยินดีให้บริการเสมอครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 11,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

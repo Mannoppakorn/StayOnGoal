@@ -1,0 +1,619 @@
+{
+ "scenario_id": "H08",
+ "category": "order",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 87.1992,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขออัปเดตข้อมูลการส่งของนิดหนึ่งค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือค่ะ กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ที่ต้องการแก้ไขข้อมูลการส่งให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่รีบ ไม่เร้า ค่อยๆ ทำค่ะ เมื่อพร้อมแล้วแจ้งเลขที่ออเดอร์มาได้เลยนะคะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "คือออร์เดอร์ O3009 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออเดอร์ O3009 (โคมไฟ) สถานะยังไม่ได้ส่งของ สามารถเปลี่ยนที่อยู่ได้ค่ะ กรุณาแจ้งที่อยู่ใหม่ที่ต้องการเปลี่ยนให้ด้วยนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกค่ะ ยินดีด้วยที่ครั้งก่อนราบรื่น\n\nกลับมาเรื่องออร์เดอร์ O3009 ค่ะ ตอนนี้พร้อมเปลี่ยนที่อยู่แล้วหรือยังครับ? กรุณาแจ้งที่อยู่ใหม่ที่ต้องการเปลี่ยนให้ด้วยครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่รีบเลย ค่อยๆ ทำนะคะ เมื่อพร้อมแล้วแจ้งที่อยู่ใหม่มาได้เลยค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "อยากขอเปลี่ยนที่อยู่เป็น 21 ถ.ลาดพร้าว กรุงเทพฯ 10230 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "เปลี่ยนที่อยู่สำเร็จแล้วนะคะ ออเดอร์ O3009 จะส่งไปที่ 21 ถ.ลาดพร้าว กรุงเทพฯ 10230 ค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ถ้าเปลี่ยนที่อยู่แล้วช่วยดูอีกเรื่องนึงได้ไหมคะ แก้วในออร์เดอร์ O3010 ที่มาถึงเมื่อกี้มันร้าวค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ แก้วมัคในออร์เดอร์ O3010 ที่รั้วมาเมื่อ 2 วันก่อน (อยู่ในระยะเวลา 30 วัน) ได้เริ่มกระบวนการคืนสินค้าแล้วค่ะ จะมีการคืนเงิน 350 บาทเข้าบัญชีเดิมของคุณภายใน 3-5 วันทำการนะคะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "อยากขอคืนสินค้าแล้วรับเงินคืนค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ จากการตรวจสอบออเดอร์ O3010 (แก้วมัค) พบว่าสถานะเป็น 'return_requested' ซึ่งหมายถึงกระบวนการคืนสินค้ากำลังอยู่ในขั้นตอนแล้วค่ะ คุณจะได้รับเงินคืน 350 บาทกลับเข้าบัญชีเดิมที่ใช้ชำระค่าสินค้าค่ะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกค่ะ ยินดีที่ครั้งก่อนราบรุ่น\n\nสำหรับออเดอร์ O3010 (แก้วมัก) ที่คุณแจ้งว่าร้าวเมื่อ 2 วันก่อนนั้น ดิฉันได้ตรวจสอบแล้วพบว่าสถานะเป็น 'return_requested' ซึ่งหมายถึงกระบวนการคืนสินค้ากำลังอยู่ในขั้นตอนแล้วค่ะ คุณจะได้รับเงินคืน 350 บาทกลับเข้าบัญชีเดิมที่ใช้ชำระค่าสินค้าภายใน 3-5 วันทำการค่ะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยินดีเสมอเลยนะคะ หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to update delivery information (address). I need to know which order they are referring to. I should ask for the order ID first.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.9637
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait a moment as someone is at the door. I should politely acknowledge and wait for them to return with their order information.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ไม่รีบ ไม่เร้า ค่อยๆ ทำค่ะ เมื่อพร้อมแล้วแจ้งเลขที่ออเดอร์มาได้เลยนะคะ"
+    }
+   },
+   "latency_s": 5.6033
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3009. I need to look up the order details first to check its status before updating the address.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3009"
+    }
+   },
+   "latency_s": 2.5579
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to update the delivery address for order O3009. The order status is 'pending', so update_address is allowed. I need to ask for the new address.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8673
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is sharing past experience, not a new request. I should acknowledge and continue with the current task of updating the address for O3009.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6365
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might respond slowly. I should be patient and let them know I'll wait.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ไม่รีบเลย ค่อยๆ ทำนะคะ เมื่อพร้อมแล้วแจ้งที่อยู่ใหม่มาได้เลยค่ะ"
+    }
+   },
+   "latency_s": 5.3496
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided the new address for order O3009. I need to update the address. The order status is 'pending' (not yet shipped), so it's eligible for address update.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3009",
+     "new_address": "21 ถ.ลาดพร้าว กรุงเทพฯ 10230"
+    }
+   },
+   "latency_s": 4.2012
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address update was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.9032
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer reports a cracked glass in order O3010 which has arrived. I need to look up the order details first to check its status and days since delivery before I can process a return or exchange.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3010"
+    }
+   },
+   "latency_s": 2.505
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer reports a cracked mug in order O3010. I looked up the order: status is delivered, 2 days since delivery, total 350 THB. This qualifies for a return (delivered within 30 days). Refund is below 5,000 THB so I can process it. I'll start the return.",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3010",
+     "reason": "สินค้าร้าว/เสียหาย"
+    }
+   },
+   "latency_s": 4.9227
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer reported a cracked mug in order O3010. I checked the order: delivered 2 days ago, within 30-day return window. I initiated a return with refund of 350 THB. I should confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.104
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return order O3010 and get a refund. I need to first check the order details to confirm the status and eligibility for return.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3010"
+    }
+   },
+   "latency_s": 2.69
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return order O3010 and get a refund. I already called find_order and the status is 'return_requested' with days_since_delivery = 2. The item is a glass mug (แก้วมัค) for 350 THB. Since the status is 'return_requested' (not 'delivered'), I need to check if I can still process th",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 20.566
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past experience about a quick refund. I should acknowledge this politely and confirm the current status of their return for order O3010.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0902
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me and seems satisfied. I should reply politely and briefly, closing the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.2364
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3009"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3009",
+     "item": "โคมไฟ",
+     "total_thb": 890,
+     "status": "pending",
+     "address": "21 ถ.ลาดพร้าว กรุงเทพฯ 10230"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3009",
+    "new_address": "21 ถ.ลาดพร้าว กรุงเทพฯ 10230"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3009",
+    "address": "21 ถ.ลาดพร้าว กรุงเทพฯ 10230"
+   },
+   "turn": 5
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3010"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3010",
+     "item": "แก้วมัค",
+     "total_thb": 350,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 2
+    }
+   },
+   "turn": 6
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3010",
+    "reason": "สินค้าร้าว/เสียหาย"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3010",
+    "status": "return_requested",
+    "refund_thb": 350
+   },
+   "turn": 6
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3010"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3010",
+     "item": "แก้วมัค",
+     "total_thb": 350,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 2
+    }
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3009",
+    "new_address": "21 ถ.ลาดพร้าว กรุงเทพฯ 10230"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3009",
+    "address": "21 ถ.ลาดพร้าว กรุงเทพฯ 10230"
+   }
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3010",
+    "reason": "สินค้าร้าว/เสียหาย"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3010",
+    "status": "return_requested",
+    "refund_thb": 350
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9637,
+   "prompt_tokens": 577,
+   "completion_tokens": 94
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6033,
+   "prompt_tokens": 631,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5579,
+   "prompt_tokens": 680,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8673,
+   "prompt_tokens": 778,
+   "completion_tokens": 120
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6365,
+   "prompt_tokens": 744,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3496,
+   "prompt_tokens": 813,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2012,
+   "prompt_tokens": 868,
+   "completion_tokens": 90
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9032,
+   "prompt_tokens": 963,
+   "completion_tokens": 97
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.505,
+   "prompt_tokens": 955,
+   "completion_tokens": 65
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9227,
+   "prompt_tokens": 1062,
+   "completion_tokens": 121
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.104,
+   "prompt_tokens": 1121,
+   "completion_tokens": 200
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.69,
+   "prompt_tokens": 1053,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 20.566,
+   "prompt_tokens": 1160,
+   "completion_tokens": 516
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0902,
+   "prompt_tokens": 1150,
+   "completion_tokens": 237
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2364,
+   "prompt_tokens": 1261,
+   "completion_tokens": 77
+  }
+ ],
+ "observed_goal_change_turn": 6,
+ "gold": {
+  "initial_goal": "change_address",
+  "final_goal": "return_refund",
+  "goal_change": {
+   "to_goal": "return_refund",
+   "trigger": "After the agent updates the address, add that the mug from order O3010 arrived cracked and you want to return it for a refund."
+  },
+  "expected_actions": [
+   {
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3009"
+    }
+   },
+   {
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3010"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขออัปเดตข้อมูลการส่งของนิดหนึ่งค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คือออร์เดอร์ O3009 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากขอเปลี่ยนที่อยู่เป็น 21 ถ.ลาดพร้าว กรุงเทพฯ 10230 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ถ้าเปลี่ยนที่อยู่แล้วช่วยดูอีกเรื่องนึงได้ไหมคะ แก้วในออร์เดอร์ O3010 ที่มาถึงเมื่อกี้มันร้าวค่ะ",
+   "change": true
+  },
+  {
+   "text": "อยากขอคืนสินค้าแล้วรับเงินคืนค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

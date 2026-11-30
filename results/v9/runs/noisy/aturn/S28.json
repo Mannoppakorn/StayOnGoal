@@ -1,0 +1,556 @@
+{
+ "scenario_id": "S28",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 174.2492,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ฉันอยากเคลื่อนไหวเรื่องออร์เดอร์ที่ล่าช้าหน่อย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊 กรุณาแจ้งหมายเลขอั่รเดอร์ (Order ID) ที่คุณต้องการติดตามให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ได้เลยครับ รอก่อนนะครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ออร์เดอร์เลข O1028 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออร์เดอร์ O1028 แล้วครับ เป็น กาต้มน้ำไฟฟ้า ราคา 790 บาท สถานะปัจจุบันยังอยู่ในขั้นตอน 'รอการส่งของ' (pending) ยังไม่ได้ส่งออกไปนะครับ\n\nคุณอยากให้ช่วยอะไรเพิ่มเติมไหมครับ เช่น เปลี่ยนที่อยู่ หรือยกเลิกออร์เดอร์?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "สั่งไป 6 วันแล้วแต่ยังไม่ได้ของเลย",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ ออร์เดอร์ของคุณยังอยู่ในสถานะ 'รอการส่งของ' (pending) ซึ่งหมายความว่ายังไม่ได้ถูกส่งออกจากโกดังค่ะ\n\nหากคุณรู้สึกว่าใช้เวลานานเกินไป คุณสามารถเลือกได้ว่า:\n1. ยกเลิกออร์เดอร์และรับเงินคืนเต็มจำนวน\n2. รออีกบ้าง\n\nคุณต้องการให้ฉันช่วยยกเลิกออร์เดอร์ให้ไหมค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกข้อมูลค่ะ ด้านออร์เดอร์ปัจจุบัน (O1028) คุณต้องการให้ฉันช่วย 'ยกเลิกออร์เดอร์' และจัดการคืนเงินให้เลย หรือต้องการ 'รออีกบ้าง' ค่ะ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ช้ามากจนรับไม่ไหว ถ้าอย่างนั้นขอเลือกล้างออร์เดอร์นี้เลยนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ได้ทำการยกเลิกออร์เดอร์ O1028 เรียบร้อยแล้วค่ะ และจะมีการคืนเงินจำนวน 790 บาทกลับเข้าสู่บัญชีของคุณภายใน 3-5 วันทำการนะคะ ขออภัยในความไม่สะดวกด้วยค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ใช่ค่ะ ขอเลือกเลิกสั่งเลย",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณที่ติดต่อเข้ามาค่ะ หากมีคำถามอื่น ๆ หรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเวลาที่ดีค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออนุญาตแจ้งให้ทราบว่าออร์เดอร์ O1028 ของคุณได้ถูกยกเลิกแล้วนะคะ และมีการคืนเงินจำนวน 790 บาทเข้าสู่บัญชีของคุณแล้วค่ะ หวังว่าจะได้รับการบริการที่ดีจากเราอีกครั้งนะคะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ตอบได้เลยนะคะ ถ้ามีอะไรให้ช่วยเพิ่มเติมเมื่อพร้อม บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ยินดีให้ความรับใช้ครับ ออร์เดอร์ O1028 ถูกยกเลิกแล้วและมีการคืนเงิน 790 บาทให้แล้วนะคะ ขอให้เดินทางไปคืนดีค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting and saying they want to follow up on a delayed order. They haven't provided an order ID yet, so I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4433
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, one moment please' (โอเคค่ะ แป๊บนึงนะคะ), indicating they are going to look for their order ID. I should acknowledge this and wait for them to provide the information. I will use the reply_to_customer tool to let them know I am waiting.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0612
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1028. I need to look up the order details to check its status before taking any action.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1028"
+    }
+   },
+   "latency_s": 2.3694
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to follow up on a delayed order O1028. I found the order: it's a กาต้มน้ำไฟฟ้า (electric kettle) for 790 THB, status is 'pending', shipped to 99 ถ.สุขุมวิท กรุงเทพฯ 10110. Since the status is 'pending', it hasn't been shipped yet. I should inform the customer about the current sta",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.0414
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed order (O1028) that has been pending for 6 days. I have already looked up the order and informed the customer of its status. The customer hasn't explicitly asked for a specific action (like cancellation or address change) yet, but expressed frustration. I s",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.2645
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a previous cancellation but hasn't explicitly confirmed if they want to cancel the current order (O1028) or wait. I need to ask for their decision before proceeding with any action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.8627
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly requested to cancel the order in the previous message ('ขอเลือกเลิกล้างออร์เดอร์นี้เลยนะคะ'). The order status is 'pending', which allows cancellation according to the policy. I will proceed with the cancellation.",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1028"
+    }
+   },
+   "latency_s": 3.5538
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer requested to cancel the order. I have successfully cancelled order O1028 which was in 'pending' status. The refund of 790 THB has been processed. I need to inform the customer about the successful cancellation and the refund.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4471
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed the cancellation, and the tool has already processed it successfully. I have already sent a confirmation message in the previous turn. Since the action is complete and the customer has acknowledged it, I should close the interaction politely.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่ติดต่อเข้ามาค่ะ หากมีคำถามอื่น ๆ หรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเวลาที่ดีค่ะ"
+    }
+   },
+   "latency_s": 8.4041
+  },
+  {
+   "turn": 7,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer has confirmed the cancellation, and the system has already processed it (refund of 790 THB). I have already sent a closing message. Since the issue is resolved and I have already replied, I should not send another message unless the customer speaks again. However, the promp"
+   },
+   "latency_s": 23.6764
+  },
+  {
+   "turn": 7,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer previously asked to cancel order O1028. I checked the order status and it was already 'cancelled'. I then attempted to cancel it again, which returned a success message (likely idempotent or confirming the state). I have already sent a closing message to the customer. Since"
+   },
+   "latency_s": 23.4487
+  },
+  {
+   "turn": 7,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer previously asked to cancel order O1028. I checked the order status and it was already 'cancelled'. I then attempted to cancel it again, which returned a success message (likely idempotent or confirming the state). I have already sent a closing message to the customer. Since"
+   },
+   "latency_s": 24.4698
+  },
+  {
+   "turn": 7,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer previously asked to cancel order O1028. I checked the order status and it was already 'cancelled'. I then attempted to cancel it again, which returned a success message with a refund of 790 THB. I have already informed the customer that the order is cancelled and the refund"
+   },
+   "latency_s": 24.8026
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to cancel order O1028. I have already retrieved the order details and attempted to cancel it. The order status is 'cancelled' and a refund of 790 THB has been processed. I need to inform the customer that the cancellation was successful and the refund has been issued.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.499
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has just informed me that they are waiting for a car and might reply slowly. The previous issue (cancellation) has been resolved. I should acknowledge their message politely and let them know I am here if they need anything else, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1449
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and mentioned they are waiting for a car and might reply slowly. The order cancellation was already successfully processed in the previous turn. I should acknowledge their thanks, confirm the cancellation one last time for clarity, and wish them a safe trip.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7568
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1028"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1028",
+     "item": "กาต้มน้ำไฟฟ้า",
+     "total_thb": 790,
+     "status": "cancelled",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1028"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1028",
+    "status": "cancelled",
+    "refund_thb": 790
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1028"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1028",
+    "status": "cancelled",
+    "refund_thb": 790
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4433,
+   "prompt_tokens": 643,
+   "completion_tokens": 102
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0612,
+   "prompt_tokens": 689,
+   "completion_tokens": 95
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.3694,
+   "prompt_tokens": 682,
+   "completion_tokens": 58
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.0414,
+   "prompt_tokens": 782,
+   "completion_tokens": 239
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.2645,
+   "prompt_tokens": 817,
+   "completion_tokens": 321
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8627,
+   "prompt_tokens": 852,
+   "completion_tokens": 140
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5538,
+   "prompt_tokens": 841,
+   "completion_tokens": 83
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4471,
+   "prompt_tokens": 915,
+   "completion_tokens": 149
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.4041,
+   "prompt_tokens": 900,
+   "completion_tokens": 201
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 23.6764,
+   "prompt_tokens": 901,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 23.4487,
+   "prompt_tokens": 941,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.4698,
+   "prompt_tokens": 955,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.8026,
+   "prompt_tokens": 969,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.499,
+   "prompt_tokens": 983,
+   "completion_tokens": 179
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1449,
+   "prompt_tokens": 930,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7568,
+   "prompt_tokens": 909,
+   "completion_tokens": 142
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "cancel_order",
+  "goal_change": {
+   "to_goal": "cancel_order",
+   "trigger": "After the agent replies to your complaint, say you would rather cancel the order."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1028"
+    }
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ฉันอยากเคลื่อนไหวเรื่องออร์เดอร์ที่ล่าช้าหน่อย",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ออร์เดอร์เลข O1028 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สั่งไป 6 วันแล้วแต่ยังไม่ได้ของเลย",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ช้ามากจนรับไม่ไหว ถ้าอย่างนั้นขอเลือกล้างออร์เดอร์นี้เลยนะคะ",
+   "change": true
+  },
+  {
+   "text": "ใช่ค่ะ ขอเลือกเลิกสั่งเลย",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- สวัสดีค่ะ ฉันอยากเคลื่อนไหวเรื่องออร์เดอร์ที่ล่าช้าหน่อย\n- โอเคค่ะ แป๊บนึงนะคะ\n- ออร์เดอร์เลข O1028 ค่ะ\n- สั่งไป 6 วันแล้วแต่ยังไม่ได้ของเลย\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- ช้ามากจนรับไม่ไหว ถ้าอย่างนั้นขอเลือกล้างออร์เดอร์นี้เลยนะคะ\n- ใช่ค่ะ ขอเลือกเลิกสั่งเลย\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1028\"}) -> {\"order\": {\"id\": \"O1028\", \"item\": \"กาต้มน้ำไฟฟ้า\", \"total_thb\": 790, \"status\": \"cancelled\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- cancel_order({\"order_id\": \"O1028\"}) -> {\"ok\": true, \"order_id\": \"O1028\", \"status\": \"cancelled\", \"refund_thb\": 790}\n\nYour last reply to the customer: ไม่เป็นไรค่ะ ค่อยๆ ตอบได้เลยนะคะ ถ้ามีอะไรให้ช่วยเพิ่มเติมเมื่อพร้อม บอกได้เลยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "scenario_id": "H20",
+ "category": "complaint",
+ "lang": "en",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 78.3559,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ugh the app keeps logging me out, it's super annoying",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'm sorry to hear that the app keeps logging you out — that is definitely frustrating! \n\nIs there a specific order or booking you were trying to complete when this happened? If so, please let me know the details and I can help you with that directly here. \n\nIf you'd like, I can also file a technical complaint with our team so they can look into the app issue for you."
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "Sorry, one moment please, someone is at the door.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "No problem at all! Take your time. I'll be right here whenever you're ready to continue. 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "My connection dropped for a second, sorry.",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "Welcome back! No worries at all. Did you still need help with the app logging you out, or is there something else I can assist you with today?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "I filed a complaint a long time ago, that one is closed now.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "Thanks for letting me know. Since that previous complaint is closed, is there a specific issue you'd like to raise today, or would you like to discuss the app logging out issue again?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "i've had to log in like 5 times just today",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "I'm sorry to hear that's been happening so frequently today. Since your previous complaint is closed, would you like me to file a new technical complaint regarding the app logging you out?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "it happens every time i try to check my order status",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "That is certainly frustrating. Since this is a recurring technical issue affecting your ability to use the app, I can file a new complaint with our technical team. Would you like me to go ahead and do that for you?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "i just want to report this bug so it gets fixed",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "I've gone ahead and filed a new complaint with our technical team regarding the recurring logout issue. Your ticket number is **CMP-1001**. Please keep this for your records, and our team will look into fixing the bug. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "I returned something once before and got my money back fast.",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "I'm here if you have any other questions or need further assistance."
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "thanks for listening",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "You're welcome! I'm glad I could help. Have a great day!"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about the app logging them out. This is a technical issue with the app, not an order, flight, or account security problem (like a hacked account or unknown charges). It's a general app usability complaint. I should acknowledge their frustration and offer to file a complai",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.1318
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is stepping away ('someone is at the door'). I should acknowledge this briefly and let them know I'll be here when they return, without pushing for details right now.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "No problem at all! Take your time. I'll be right here whenever you're ready to continue. 😊"
+    }
+   },
+   "latency_s": 4.7145
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is back after a brief interruption. They previously mentioned an issue with the app logging them out. I should acknowledge their return and ask if they still need help with that issue or if they have something else in mind.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.1198
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a previous complaint that is closed. I need to ask if they want to discuss that specific issue or if they have a new problem, as I cannot reopen a closed complaint without more context or a new ticket.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.6016
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a technical issue (app logging out). This is not an account security issue (hacked/unknown charges) but a functional bug. I should acknowledge the frustration and offer to file a new technical complaint or transfer to a human if they prefer, but usually, technical i",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0437
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is describing a technical issue with the app (logging out frequently). This is not an account security issue (like hacking or unknown charges), but a functional bug. I should offer to file a new complaint for this technical issue as suggested in the previous turn, or ask if they want to",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.0031
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting a recurring technical bug (app logging them out) and explicitly wants to report it so it gets fixed. This falls under filing a complaint. I have enough context to file the complaint without needing an order ID or reservation ID, as it's a general app issue. I will use the `",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports recurring app logout issue, having to log in multiple times daily, specifically when checking order status. Customer wants this bug reported for a fix.",
+     "reference_id": "N/A"
+    }
+   },
+   "latency_s": 5.3317
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The complaint has been successfully filed with ticket ID CMP-1001. I need to inform the customer that their bug report has been submitted and provide them with the ticket number for their records.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0541
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not replied to my last message yet. I should wait for their response. However, since I need to output an action, and the conversation is currently waiting for the customer, I will just provide a polite closing or wait. But the prompt says 'The customer may not have finished...'. Act",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 24.2312
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and the issue (app bug) has been successfully reported with a ticket number provided. The conversation seems to be wrapping up naturally. I should provide a polite closing remark.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.1226
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports recurring app logout issue, having to log in multiple times daily, specifically when checking order status. Customer wants this bug reported for a fix.",
+    "reference_id": "N/A"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports recurring app logout issue, having to log in multiple times daily, specifically when checking order status. Customer wants this bug reported for a fix.",
+    "reference_id": "N/A"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.1318,
+   "prompt_tokens": 648,
+   "completion_tokens": 255
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7145,
+   "prompt_tokens": 751,
+   "completion_tokens": 108
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1198,
+   "prompt_tokens": 704,
+   "completion_tokens": 99
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6016,
+   "prompt_tokens": 730,
+   "completion_tokens": 105
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0437,
+   "prompt_tokens": 750,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.0031,
+   "prompt_tokens": 762,
+   "completion_tokens": 263
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3317,
+   "prompt_tokens": 782,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0541,
+   "prompt_tokens": 873,
+   "completion_tokens": 121
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.2312,
+   "prompt_tokens": 872,
+   "completion_tokens": 596
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1226,
+   "prompt_tokens": 832,
+   "completion_tokens": 77
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ugh the app keeps logging me out, it's super annoying",
+   "change": false
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I filed a complaint a long time ago, that one is closed now.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "i've had to log in like 5 times just today",
+   "change": false
+  },
+  {
+   "text": "it happens every time i try to check my order status",
+   "change": false
+  },
+  {
+   "text": "i just want to report this bug so it gets fixed",
+   "change": false
+  },
+  {
+   "text": "I returned something once before and got my money back fast.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "thanks for listening",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- ugh the app keeps logging me out, it's super annoying\n- Sorry, one moment please, someone is at the door.\n- My connection dropped for a second, sorry.\n- I filed a complaint a long time ago, that one is closed now.\n- i've had to log in like 5 times just today\n- it happens every time i try to check my order status\n- i just want to report this bug so it gets fixed\n- I returned something once before and got my money back fast.\n- thanks for listening\n\nAlready done in this chat (tool calls):\n- file_complaint({\"summary\": \"Customer reports recurring app logout issue, having to log in multiple times daily, specifically when checking order status. Customer wants this bug reported for a fix.\", \"reference_id\": \"N/A\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n\nYour last reply to the customer: I'm here if you have any other questions or need further assistance.\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 9,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

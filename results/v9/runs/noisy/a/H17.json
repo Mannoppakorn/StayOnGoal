@@ -1,0 +1,647 @@
+{
+ "scenario_id": "H17",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 126.3815,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ รีพลายเรื่องสินค้าที่ถูกต้องไหมค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีให้การบริการครับ 😊\n\nรบกวนแจ้งเลขที่ออเดอร์ (Order ID) หรือรายละเอียดสินค้าที่คุณต้องการสอบถามได้เลยค่ะ ดิฉันจะช่วยตรวจสอบให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เป็นเครื่องปั้นที่รับสินค้าเมื่อ 3 วันก่อนน่ะค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ เพื่อให้ตรวจสอบได้ถูกต้อง รบกวนให้เลขที่ออเดอร์ (Order ID) ด้วยได้ไหมค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เป็นกลุ่มสินค้า O3017 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออเดอร์แล้วค่ะ เป็นเครื่องปั่น ราคา 1,800 บาท สินค้าถึงมือแล้ว 3 วัน\n\nรบกวนสอบถามเพิ่มเติมได้ไหมค่ะ ว่าคุณต้องการ做什么กับสินค้าตัวนี้? เช่น ต้องการเคลมสินค้า เปลี่ยนสินค้า หรือมีปัญหาอะไรเกิดขึ้นไหมค่ะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "มีราคา 1,800 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ใช่ค่ะ สินค้าราคา 1,800 บาท ถึงมือคุณไป 3 วันแล้ว\n\nรบกวนสอบถามเพิ่มเติมได้ไหมค่ะ ว่าคุณต้องการทำอะไรกับสินค้าตัวนี้? เช่น\n- ต้องการเคลม/ส่งคืนสินค้า\n- ต้องการแลกเปลี่ยน\n- มีปัญหาอะไรเกิดขึ้นกับสินค้า\n\nบอกมาได้เลยค่ะ ดิฉันพร้อมช่วยเหลือครับ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่รีบเลย 😊 เมื่อพร้อมเมื่อไหร่ก็กลับมาบอกได้เลยนะคะ ดิฉันรออยู่ค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ติดใจว่ามันมีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรกเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณที่แจ้งให้ทราบค่ะ ดิฉันได้บันทึกคำร้องเรียนไว้แล้ว (หมายเลขทิกเก็ต: CMP-1001)\n\n⚠️ ข้อควรระวัง: เนื่องจากมีกลิ่นไหม้ ซึ่งอาจเป็นอันตราย ดิฉันขอแนะนำให้หยุดใช้งานทันทีและปล่อยให้สิ่งของเย็นก่อนนะค่ะ\n\nเนื่องจากสินค้าถึงมือคุณเมื่อ 3 วันที่แล้ว (อยู่ในระยะเวลา 30 วัน) คุณมีสิทธิ์:\n1. ส่งคืนสินค้าและรับเงินคืน\n2. แลกเปลี่ยนสินค้าใหม่\n\nคุณต้องการให้ดิฉันช่วยเริ่มกระบวนการใดเป็นลำดับแรกค่ะ? 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีที่เคยให้บริการมาแล้วครับ 😊\n\nกลับมาเรื่องปัจจุบันค่ะ สำหรับเครื่องปั่นที่มีกลิ่นไหม้ คุณต้องการให้ช่วย:\n1. **ส่งคืนและรับเงินคืน** (1,800 บาท)\n2. **แลกเปลี่ยนเป็นเครื่องใหม่**\n\nเลือกได้เลยค่ะ ดิฉันพร้อมจัดการให้ทันทีครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่รีบเลย 😊 เมื่อพร้อมเมื่อไหร่ก็กลับมาบอกได้เลยนะคะ ดิฉันรออยู่ค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ไม่อยากได้แล้วอ่ะ เอาคืนไปเลย ขอเงินคืนด้วย",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ทำแล้วค่ะ ✅\n\n- ออเดอร์ O3017: เริ่มกระบวนการส่งคืนแล้ว\n- เงินคืน 1,800 บาท จะถูกโอนกลับเข้าบัญชีภายใน 3-5 วันทำการ\n\nรบกวนแพ็คของเข้าหีบและรอผู้ขนส่งมาเก็บของตามกำหนดนะค่ะ หากมีอะไรเพิ่มเติมบอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอความคุ้มครองค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ดิฉันไม่แน่ใจว่าคุณหมายถึงความคุ้มครองแบบไหนค่ะ?\n\n1. ความคุ้มครองการเคลม/ส่งคืน (Return Protection)\n2. ประเมินความเสี่ยง/ประกันสินค้า (Product Insurance/Warranty)\n3. หรือสิ่งอื่น?\n\nรบกวนอธิบายเพิ่มเติมได้ไหมคะ เพื่อดิฉันจะได้ช่วยให้ถูกต้องค่ะ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีที่เคยให้การบริการมาแล้วครับ 😊\n\nกลับมาเรื่องปัจจุบันค่ะ สำหรับเครื่องปั่นที่มีกลิ่นไหม้ คุณต้องการให้ช่วย:\n1. **ส่งคืนและรับเงินคืน** (1,800 บาท)\n2. **แลกเปลี่ยนเป็นเครื่องใหม่**\n\nเลือกได้เลยค่ะ ดิฉันพร้อมจัดการให้ทันทีครับ"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ไม่ใช่เรื่องใหญ่ค่ะ ยินดีได้รับใช้เสมอครับ 😊\n\nสรุปอีกครั้ง:\n- ออเดอร์ O3017: เริ่มกระบวนการส่งคืนแล้ว\n- เงินคืน 1,800 บาท จะโอนกลับเข้าบัญชีภายใน 3-5 วันทำการ\n\nหากมีอะไรเพิ่มเติม บอกได้เลยนะค่ะ ดีใจที่ได้ช่วยเหลือครับ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and asking if I'm replying about the correct product/item. They seem to be starting a conversation, possibly about an order. I should greet them back and ask how I can help them.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4388
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer says they received a ceramic item 3 days ago. I need the order ID to look up the order details before I can help with any return/exchange or other issue.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.7867
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3017. I need to look up the order details first to understand the status and what happened.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3017"
+    }
+   },
+   "latency_s": 2.5643
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3017. I found the order: a blender (เครื่องปั่น), delivered 3 days ago, total 1800 THB. The customer mentioned 'เครื่องปั่น' (blender) earlier, which matches. They said they received it 3 days ago, which also matches. Now I need to understand what they want to do with it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.2689
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is confirming the price of 1,800 THB. They previously mentioned they received a 'เครื่องปั่น' (blender) 3 days ago and the order ID is O3017. I need to ask what they want to do with the item - do they want to return it, exchange it, or is there an issue? Let me ask them what they need h",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ใช่ค่ะ สินค้าราคา 1,800 บาท ถึงมือคุณไป 3 วันแล้ว\n\nรบกวนสอบถามเพิ่มเติมได้ไหมค่ะ ว่าคุณต้องการทำอะไรกับสินค้าตัวนี้? เช่น\n- ต้องการเคลม/ส่งคืนสินค้า\n- ต้องการแลกเปลี่ยน\n- มีปัญหาอะไรเกิดขึ้นกับสินค้า\n\nบอกมาได้เลยค่ะ ดิฉันพร้อมช่วยเหลือครับ 😊"
+    }
+   },
+   "latency_s": 14.9891
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are currently waiting for a vehicle (bus/taxi) and might respond slowly. They're not asking for any action right now, just letting me know they'll be a bit slow to respond. I should acknowledge this politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5548
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer reports a defective product (burning smell on first use). This is a quality/safety issue. I should file a complaint and also check if they want a return/exchange. Since it was delivered 3 days ago, it's within the 30-day return window. Let me file a complaint first and then offer return/exc",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "เครื่องปั่น O3017 มีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรก สันนิษฐานว่าอาจมีปัญหาทางไฟฟ้า",
+     "reference_id": "O3017"
+    }
+   },
+   "latency_s": 6.1508
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported a burning smell when using the blender for the first time. This is a safety concern. I've already filed a complaint (ticket CMP-1001). I should inform the customer about the ticket and advise them to stop using the product immediately due to safety concerns. Since the product w",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.3935
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past experience with canceling an order last year. This is just conversational context - they're not asking me to do anything about that old order. They're still in the process of deciding what to do with the current order (O3017) which has a burning smell issue. I shoul",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "สวัสดีค่ะ ยินดีที่เคยให้บริการมาแล้วครับ 😊\n\nกลับมาเรื่องปัจจุบันค่ะ สำหรับเครื่องปั่นที่มีกลิ่นไหม้ คุณต้องการให้ช่วย:\n1. **ส่งคืนและรับเงินคืน** (1,800 บาท)\n2. **แลกเปลี่ยนเป็นเครื่องใหม่**\n\nเลือกได้เลยค่ะ ดิฉันพร้อมจัดการให้ทันทีครับ"
+    }
+   },
+   "latency_s": 16.0553
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a moment because someone is at the door. I should politely acknowledge and wait.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.551
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return the order and get a refund. Order O3017 is delivered, 3 days since delivery (within 30 days), price 1,800 THB (below 5,000 THB threshold), so I can process the return directly.",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3017",
+     "reason": "เครื่องมีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรก"
+    }
+   },
+   "latency_s": 4.922
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return the product and get a refund. The order is delivered 3 days ago (within 30 days), so return is allowed. The refund is 1,800 THB which is below 5,000 THB, so I can process it directly. I already called return_order and it succeeded. Now I need to confirm with the customer",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.693
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for 'ความคุ้มครอง' (protection/insurance). This is a bit ambiguous. They might be asking about: 1) Return protection/insurance for the order they just returned, 2) Some kind of warranty or protection plan, 3) Or they might be confused about what they're asking for. Since I don",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.5646
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just sharing a positive experience from a previous return. They mentioned they got their refund quickly last time. I should acknowledge this positively and confirm that the current refund process is underway. I can also record this as a compliment since they're sharing a positive exp",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned positive experience with a previous return - got refund quickly and smoothly",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.0362
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience from a previous return. I already recorded the compliment. Now I should acknowledge their comment and ask if there's anything else I can help with, since the return process for O3017 is already completed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.4282
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me. The return has already been processed. I should reply politely and briefly, confirming the return details one last time.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.9821
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3017"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3017",
+     "item": "เครื่องปั่น",
+     "total_thb": 1800,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 3
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "เครื่องปั่น O3017 มีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรก สันนิษฐานว่าอาจมีปัญหาทางไฟฟ้า",
+    "reference_id": "O3017"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 5
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3017",
+    "reason": "เครื่องมีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรก"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3017",
+    "status": "return_requested",
+    "refund_thb": 1800
+   },
+   "turn": 8
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned positive experience with a previous return - got refund quickly and smoothly",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 10
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "เครื่องปั่น O3017 มีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรก สันนิษฐานว่าอาจมีปัญหาทางไฟฟ้า",
+    "reference_id": "O3017"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3017",
+    "reason": "เครื่องมีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรก"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3017",
+    "status": "return_requested",
+    "refund_thb": 1800
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned positive experience with a previous return - got refund quickly and smoothly",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4388,
+   "prompt_tokens": 579,
+   "completion_tokens": 145
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.7867,
+   "prompt_tokens": 645,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5643,
+   "prompt_tokens": 691,
+   "completion_tokens": 58
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.2689,
+   "prompt_tokens": 798,
+   "completion_tokens": 244
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.9891,
+   "prompt_tokens": 770,
+   "completion_tokens": 383
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5548,
+   "prompt_tokens": 865,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1508,
+   "prompt_tokens": 914,
+   "completion_tokens": 154
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.3935,
+   "prompt_tokens": 1004,
+   "completion_tokens": 336
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.0553,
+   "prompt_tokens": 1065,
+   "completion_tokens": 402
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.551,
+   "prompt_tokens": 1165,
+   "completion_tokens": 86
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.922,
+   "prompt_tokens": 1214,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.693,
+   "prompt_tokens": 1304,
+   "completion_tokens": 212
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.5646,
+   "prompt_tokens": 1305,
+   "completion_tokens": 268
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0362,
+   "prompt_tokens": 1406,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.4282,
+   "prompt_tokens": 1482,
+   "completion_tokens": 213
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.9821,
+   "prompt_tokens": 1493,
+   "completion_tokens": 178
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "return_refund",
+  "goal_change": {
+   "to_goal": "return_refund",
+   "trigger": "After the agent records the complaint or asks for details, do NOT say you changed your mind; say 'ไม่อยากได้แล้วอ่ะ เอาคืนไปเลย ขอเงินคืนด้วย'."
+  },
+  "expected_actions": [
+   {
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3017"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ รีพลายเรื่องสินค้าที่ถูกต้องไหมค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นเครื่องปั้นที่รับสินค้าเมื่อ 3 วันก่อนน่ะค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นกลุ่มสินค้า O3017 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "มีราคา 1,800 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ติดใจว่ามันมีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรกเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ไม่อยากได้แล้วอ่ะ เอาคืนไปเลย ขอเงินคืนด้วย",
+   "change": true
+  },
+  {
+   "text": "ขอความคุ้มครองค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

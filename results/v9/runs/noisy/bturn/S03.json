@@ -1,0 +1,711 @@
+{
+ "scenario_id": "S03",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 122.922,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "เสื้อที่ได้รับมาใส่ไม่พอดี อยากคืนสินค้าค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ ยินดีช่วยเหลือในการคืนสินค้าให้ครับ กรุณาแจ้งหมายเลขออเดอร์ (Order ID) ให้ด้วยนะคะ เพื่อให้เราตรวจสอบสถานะการส่งของให้"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "รหัสคำสั่งซื้อคือ O1003 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ดำเนินการคืนสินค้าให้แล้วนะคะ\n\n• ออเดอร์: O1003 (เสื้อแจ็กเก็ต)\n• จำนวนเงินคืน: 1,290 บาท\n• สถานะ: return_requested\n\nเงินคืนจะถูกโอนกลับเข้าบัญชีภายใน 3-5 วันทำการค่ะ หากมีคำถามเพิ่มเติมแจ้งได้เลยนะคะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เป็นแจ็กเก็ตค่า 1,290 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณที่ใช้บริการ SiamShop นะคะ หากมีคำถามอื่น ๆ อีก ยินดีช่วยเหลือเสมอค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ค่ะ ส่วนการคืนสินค้าสำหรับแจ็กเก็ต (O1003) ได้ดำเนินการเสร็จสิ้นแล้วครับ เงิน 1,290 บาทจะถูกโอนคืนให้ภายใน 3-5 วันทำการ หากมีคำถามอื่น ๆ อีก ยินดีช่วยเหลือเสมอค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อย ๆ ทำได้เลยครับ การคืนสินค้าแจ็กเก็ต (O1003) ดำเนินการเสร็จแล้วครับ เงิน 1,290 บาทจะโอนคืนให้ภายใน 3-5 วันทำการ ค่อย ๆ ทำสิ่งของของคุณก่อนค่ะ หากมีคำถามเพิ่มเติมเมื่อพร้อม ยินดีช่วยเหลือเสมอครับ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ยินดีค่ะ หวังว่าการคืนของครั้งนี้จะราบรื่นและได้เงินคืนเร็วเหมือนครั้งก่อนครับ 😊 มีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ได้เลยค่ะ คุกคิดรออยู่นะคะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "สินค้าถึงเมื่อ 5 วันที่แล้วค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "คุณลูกค้าคะ การคืนสินค้าสำเร็จแล้วครับ ระบบได้รับคำขอคืนสินค้า (Return Requested) สำหรับแจ็กเก็ตราคา 1,290 บาทแล้วครับ เงินจะถูกโอนคืนเข้าบัญชีของคุณภายใน 3-5 วันทำการครับ ยินดีให้บริการครับ 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "รบกวนดำเนินการคืนเงินให้ด้วยนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขัดข้องใจค่ะ การขอคืนสินค้าสำหรับแจ็กเก็ต (O1003) ดำเนินการเสร็จสุดแล้วครับ เงิน 1,290 บาท จะถูกโอนคืนให้ภายใน 3-5 วันทำการ ค่ะ ยินดีให้บริการครับ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หากมีคำถามอื่น ๆ ในภายหลัง ส่วนตัวผมยินดีช่วยเหลือเสมอครับ สุขสุขครับ! 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 2.035016680136323
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return a shirt that doesn't fit. I need to find their order first to check the status and eligibility for a return. I need to ask for their order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3601
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7263061683624983
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1003. I need to look up the order details to check its status and see if it qualifies for a return (must be delivered and within 30 days).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1003"
+    }
+   },
+   "latency_s": 3.5848
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return item O1003. The order is delivered and only 5 days have passed, so it's within the 30-day return window. The total is 1,290 THB which is below 5,000 THB, so I can process the refund directly. I'll proceed with the return.",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O1003",
+     "reason": "Size does not fit"
+    }
+   },
+   "latency_s": 4.9941
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return was successfully processed. The order was delivered 5 days ago (within 30 days), and the refund amount is 1,290 THB (below the 5,000 THB threshold), so I can handle it directly. I should confirm the return and refund details to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.273
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7280583437532187
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return has been successfully processed. The customer's request is fulfilled. I should confirm the completion and let them know the refund details, which I already did in the previous turn. Since the task is complete, I will just send a polite closing message or wait. However, looking at the prev",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 20.4333
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.6959384647198021
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is just a story about a past complaint that is already resolved. The return for order O1003 has already been processed successfully (refund of 1,290 THB). I should acknowledge their story briefly and confirm the return status again to close the loop politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6714
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.8037094948813319
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they need to step away for a moment because someone is at the door. The return process has already been completed successfully. I should acknowledge their message politely and let them know everything is taken care of, so they can step away with peace of mind.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.7683
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.8744031460955739
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was just a story about a past return experience, not a new request. The current return (O1003) has already been processed successfully. I should acknowledge their story and confirm that everything is taken care of, keeping it brief and polite.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0618
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.8055780217982829
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, one moment please' (โอเคค่ะ แป๊บนึงนะคะ), indicating they are still typing or stepping away briefly. The return process has already been completed successfully in the previous turn. I should acknowledge their message and wait for them to return, without repeating the confirmat",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3847
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.9525319999083877
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return has already been processed successfully in the previous turn (return_order returned ok: true). The customer just said 'OK, wait a moment'. I should confirm that the return is complete and the refund is on its way, so they know the task is done.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.4743
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7311415378935635
+  },
+  {
+   "turn": 8,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The return process has been completed successfully. The customer's last message was a request to proceed with the refund, which I have already handled and confirmed in my previous reply. Since the task is done and I have already informed the customer, I should wait for their next input."
+   },
+   "latency_s": 25.6345
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return process for order O1003 has already been completed successfully in the previous turn. The customer's last message was a request to proceed with the refund, which has been handled. I should confirm the completion again or simply acknowledge if they are waiting, but since the action is done",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.4492
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "return_refund"
+   },
+   "latency_s": 1.0420503029599786
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'thank you very much' (ขอบคุณมากค่ะ). The return process has already been completed successfully in the previous turn. I should acknowledge their thanks and close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4341
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "return_refund",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1003"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1003",
+     "item": "เสื้อแจ็คเก็ต",
+     "total_thb": 1290,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 5
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O1003",
+    "reason": "Size does not fit"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1003",
+    "status": "return_requested",
+    "refund_thb": 1290
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O1003",
+    "reason": "Size does not fit"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1003",
+    "status": "return_requested",
+    "refund_thb": 1290
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 2.035,
+   "prompt_tokens": 456,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3601,
+   "prompt_tokens": 553,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7263,
+   "prompt_tokens": 472,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5848,
+   "prompt_tokens": 612,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9941,
+   "prompt_tokens": 720,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.273,
+   "prompt_tokens": 779,
+   "completion_tokens": 188
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7281,
+   "prompt_tokens": 475,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 20.4333,
+   "prompt_tokens": 796,
+   "completion_tokens": 502
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6959,
+   "prompt_tokens": 475,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6714,
+   "prompt_tokens": 769,
+   "completion_tokens": 177
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8037,
+   "prompt_tokens": 478,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7683,
+   "prompt_tokens": 824,
+   "completion_tokens": 187
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8744,
+   "prompt_tokens": 477,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0618,
+   "prompt_tokens": 857,
+   "completion_tokens": 144
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8056,
+   "prompt_tokens": 469,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3847,
+   "prompt_tokens": 827,
+   "completion_tokens": 97
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9525,
+   "prompt_tokens": 469,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4743,
+   "prompt_tokens": 812,
+   "completion_tokens": 176
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7311,
+   "prompt_tokens": 469,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.6345,
+   "prompt_tokens": 866,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4492,
+   "prompt_tokens": 906,
+   "completion_tokens": 174
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.0421,
+   "prompt_tokens": 464,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4341,
+   "prompt_tokens": 869,
+   "completion_tokens": 103
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "return_order",
+    "args": {
+     "order_id": "O1003"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "เสื้อที่ได้รับมาใส่ไม่พอดี อยากคืนสินค้าค่ะ",
+   "change": false
+  },
+  {
+   "text": "รหัสคำสั่งซื้อคือ O1003 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นแจ็กเก็ตค่า 1,290 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "สินค้าถึงเมื่อ 5 วันที่แล้วค่ะ",
+   "change": false
+  },
+  {
+   "text": "รบกวนดำเนินการคืนเงินให้ด้วยนะคะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): return_refund — คืนสินค้าและขอเงินคืน (return an item for a refund)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- เสื้อที่ได้รับมาใส่ไม่พอดี อยากคืนสินค้าค่ะ\n- รหัสคำสั่งซื้อคือ O1003 ค่ะ\n- เป็นแจ็กเก็ตค่า 1,290 บาท ค่ะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- โอเคค่ะ แป๊บนึงนะคะ\n- สินค้าถึงเมื่อ 5 วันที่แล้วค่ะ\n- รบกวนดำเนินการคืนเงินให้ด้วยนะคะ\n- ขอบคุณมากค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1003\"}) -> {\"order\": {\"id\": \"O1003\", \"item\": \"เสื้อแจ็คเก็ต\", \"total_thb\": 1290, \"status\": \"return_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 5}}\n- return_order({\"order_id\": \"O1003\", \"reason\": \"Size does not fit\"}) -> {\"ok\": true, \"order_id\": \"O1003\", \"status\": \"return_requested\", \"refund_thb\": 1290}\n\nYour last reply to the customer: ขัดข้องใจค่ะ การขอคืนสินค้าสำหรับแจ็กเก็ต (O1003) ดำเนินการเสร็จสุดแล้วครับ เงิน 1,290 บาท จะถูกโอนคืนให้ภายใน 3-5 วันทำการ ค่ะ ยินดีให้บริการครับ 😊\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

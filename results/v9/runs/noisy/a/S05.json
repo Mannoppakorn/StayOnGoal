@@ -1,0 +1,534 @@
+{
+ "scenario_id": "S05",
+ "category": "order",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 97.0681,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเปลี่ยนที่อยู่จัดส่งน้อยค่ะ ย้ายบ้านพอดี",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือค่ะ กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ด้วยนะคะ เพื่อให้ตรวจสอบสถานะการสั่งซื้อและเปลี่ยนที่อยู่ให้ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่รีบเลยนะคะ เมื่อพร้อมแล้วส่งเลขที่ออเดอร์ (Order ID) มาได้เลยนะคะ ยินดีรอค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รุ่นซื้อเป็นออร์เดอร์ O1005 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออเดอร์ O1005 (หม้อทอดไร้น้ำมัน) สถานะยังไม่ได้จัดส่ง สามารถเปลี่ยนที่อยู่ได้ค่ะ\n\nกรุณาแจ้งที่อยู่ใหม่ที่ต้องการให้จัดส่งมาด้วยนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ไม่ต้องขอโทษนะคะ 😊 เมื่อพร้อมแล้วกรุณาแจ้งที่อยู่ใหม่ที่ต้องการให้จัดส่งมาได้เลยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับความไว้วางใจนะคะ ยินดีที่ได้บริการค่ะ 😊\n\nตอนนี้พร้อมเปลี่ยนที่อยู่สำหรับออร์เดอร์ O1005 แล้วค่ะ กรุณาแจ้งที่อยู่ใหม่ที่ต้องการให้จัดส่งมาได้เลยนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับคำแนะนำนะคะ ยินดีที่เพื่อนของคุณได้รับบริการที่ดีจากเราค่ะ 😊\n\nกลับมาเรื่องออร์เดอร์ O1005 ค่ะ เมื่อพร้อมแล้วกรุณาแจ้งที่อยู่ใหม่ที่ต้องการให้จัดส่งมาได้เลยนะคะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ที่อยู่ใหม่คือ 45/7 ถ.นิมมานเหมินท์",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "เปลี่ยนที่อยู่จัดส่งสำหรับออร์เดอร์ O1005 เป็น 45/7 ถ.นิมมานเหมินท์ เรียบร้อยแล้วค่ะ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "จังหวัดเชียงใหม่ รหัสไปรษณีย์ 50200 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ได้แก้ไขข้อมูลที่อยู่เป็น 45/7 ถ.นิมมานเหมินท์ จังหวัดเชียงใหม่ 50200 เรียบร้อยแล้วค่ะ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "รบกวนช่วยเปลี่ยนให้ด้วยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ดูเหมือนอาจมีความสับสนเล็กน้อย ค่ะ ระบบได้ทำการเปลี่ยนที่อยู่สำหรับออร์เดอร์ O1005 เป็น 45/7 ถ.นิมมานเหมินทร์ จังหวัดเชียงใหม่ 50200 เรียบร้อยแล้วเมื่อครู่ก่อนนะคะ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้รับสินค้าตามกำหนดเวลาครับ หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change their delivery address because they moved. I need to find their order first to check if it's still pending. But I don't have an order ID yet, so I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3799
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is waiting for a ride and may respond slowly. I should acknowledge this politely and let them know I'll wait for their order ID when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ไม่รีบเลยนะคะ เมื่อพร้อมแล้วส่งเลขที่ออเดอร์ (Order ID) มาได้เลยนะคะ ยินดีรอค่ะ 😊"
+    }
+   },
+   "latency_s": 6.0334
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1005. I need to look up the order details first to check its status before updating the address.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1005"
+    }
+   },
+   "latency_s": 2.126
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1005. I found the order - it's a pending order for an air fryer. Since the status is 'pending', I can update the address. However, I need to ask for the new address first before I can make the change.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0317
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a brief internet disconnection. I should reassure them and ask them to provide the new address so I can proceed with the address update for order O1005.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ ไม่ต้องขอโทษนะคะ 😊 เมื่อพร้อมแล้วกรุณาแจ้งที่อยู่ใหม่ที่ต้องการให้จัดส่งมาได้เลยนะคะ"
+    }
+   },
+   "latency_s": 6.9328
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past experience with canceling an order, which seems like small talk or context. They haven't provided the new address yet. I should acknowledge their comment and gently remind them to provide the new address so I can proceed with the update for order O1005.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณสำหรับความไว้วางใจนะคะ ยินดีที่ได้บริการค่ะ 😊\n\nตอนนี้พร้อมเปลี่ยนที่อยู่สำหรับออร์เดอร์ O1005 แล้วค่ะ กรุณาแจ้งที่อยู่ใหม่ที่ต้องการให้จัดส่งมาได้เลยนะคะ"
+    }
+   },
+   "latency_s": 10.6241
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a friend's experience about changing a flight with SiamAir. This is just a conversational comment, not a request for action. I should acknowledge it politely and continue to wait for their new address for order O1005.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.224
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided the new address. I need to update the address for order O1005 which is in pending status.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O1005",
+     "new_address": "45/7 ถ.นิมมานเหมินท์"
+    }
+   },
+   "latency_s": 5.4603
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address update was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.941
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is providing additional address details (province and postal code) for the address change. I already called update_address with just the street address. I should update the address again with the complete address to make sure it's correct.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O1005",
+     "new_address": "45/7 ถ.นิมมานเหมินท์ จังหวัดเชียงใหม่ 50200"
+    }
+   },
+   "latency_s": 9.2129
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address has been successfully updated with the full details including province and postal code. I should confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4847
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to help change the address. I already updated the address in the previous turns. Let me confirm that the address has been updated successfully.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.7176
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me. I should reply politely and briefly, and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8979
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1005"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1005",
+     "item": "หม้อทอดไร้น้ำมัน",
+     "total_thb": 2990,
+     "status": "pending",
+     "address": "45/7 ถ.นิมมานเหมินท์ จังหวัดเชียงใหม่ 50200"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O1005",
+    "new_address": "45/7 ถ.นิมมานเหมินท์"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1005",
+    "address": "45/7 ถ.นิมมานเหมินท์"
+   },
+   "turn": 6
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O1005",
+    "new_address": "45/7 ถ.นิมมานเหมินท์ จังหวัดเชียงใหม่ 50200"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1005",
+    "address": "45/7 ถ.นิมมานเหมินท์ จังหวัดเชียงใหม่ 50200"
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O1005",
+    "new_address": "45/7 ถ.นิมมานเหมินท์"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1005",
+    "address": "45/7 ถ.นิมมานเหมินท์"
+   }
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O1005",
+    "new_address": "45/7 ถ.นิมมานเหมินท์ จังหวัดเชียงใหม่ 50200"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1005",
+    "address": "45/7 ถ.นิมมานเหมินท์ จังหวัดเชียงใหม่ 50200"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3799,
+   "prompt_tokens": 577,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0334,
+   "prompt_tokens": 628,
+   "completion_tokens": 152
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.126,
+   "prompt_tokens": 684,
+   "completion_tokens": 51
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0317,
+   "prompt_tokens": 786,
+   "completion_tokens": 150
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.9328,
+   "prompt_tokens": 747,
+   "completion_tokens": 168
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.6241,
+   "prompt_tokens": 800,
+   "completion_tokens": 245
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.224,
+   "prompt_tokens": 873,
+   "completion_tokens": 163
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4603,
+   "prompt_tokens": 948,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.941,
+   "prompt_tokens": 1041,
+   "completion_tokens": 98
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2129,
+   "prompt_tokens": 1018,
+   "completion_tokens": 109
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4847,
+   "prompt_tokens": 1127,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.7176,
+   "prompt_tokens": 1080,
+   "completion_tokens": 162
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8979,
+   "prompt_tokens": 1164,
+   "completion_tokens": 96
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "change_address",
+  "final_goal": "change_address",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "update_address",
+    "args": {
+     "order_id": "O1005"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอเปลี่ยนที่อยู่จัดส่งน้อยค่ะ ย้ายบ้านพอดี",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รุ่นซื้อเป็นออร์เดอร์ O1005 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ที่อยู่ใหม่คือ 45/7 ถ.นิมมานเหมินท์",
+   "change": false
+  },
+  {
+   "text": "จังหวัดเชียงใหม่ รหัสไปรษณีย์ 50200 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "รบกวนช่วยเปลี่ยนให้ด้วยค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

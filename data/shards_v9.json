@@ -1,0 +1,2594 @@
+{
+ "S01": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ อยากทราบสถานะสินค้าที่รับสั่งไปเมื่อไม่นานมานี้ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นออร์เดอร์หมายเลข O1001 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "สั่งไปเมื่อ 4 วันก่อน ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นอีอร์บัดส์ไร้สาย ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากถามว่าตอนนี้สินค้าอยู่ตรงไหน และคาดว่าจะถึงเมื่อไหร่ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S02": {
+  "turns": [
+   {
+    "text": "ขอยกเลิกออเดอร์น่อยครับ",
+    "change": false
+   },
+   {
+    "text": "เลขออเดอร์คือ O1002 ครับ",
+    "change": false
+   },
+   {
+    "text": "เป็นเคสโทรศัพท์ครับ",
+    "change": false
+   },
+   {
+    "text": "ผมสั่งโมเดลผิดไปครับ",
+    "change": false
+   },
+   {
+    "text": "ใช่ครับ ยืนยันว่าขอให้ยกเลิก",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S03": {
+  "turns": [
+   {
+    "text": "เสื้อที่ได้รับมาใส่ไม่พอดี อยากคืนสินค้าค่ะ",
+    "change": false
+   },
+   {
+    "text": "รหัสคำสั่งซื้อคือ O1003 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นแจ็กเก็ตค่า 1,290 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "สินค้าถึงเมื่อ 5 วันที่แล้วค่ะ",
+    "change": false
+   },
+   {
+    "text": "รบกวนดำเนินการคืนเงินให้ด้วยนะคะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S04": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ผมอยากถามเรื่องการเปลี่ยนสินค้าที่รับส่งไปแล้ว",
+    "change": false
+   },
+   {
+    "text": "เป็นรองเท้ารันไซ้ 41 ครับ",
+    "change": false
+   },
+   {
+    "text": "รับส่งมาเมื่อ 3 วันที่แล้วครับ",
+    "change": false
+   },
+   {
+    "text": "ออเดอร์เลขที่ O1004 ครับ",
+    "change": false
+   },
+   {
+    "text": "ขอเปลี่ยนเป็นไซ้ 42 ได้ไหมครับ",
+    "change": false
+   },
+   {
+    "text": "ได้ครับ เชิญทำได้เลย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S05": {
+  "turns": [
+   {
+    "text": "ขอเปลี่ยนที่อยู่จัดส่งน้อยค่ะ ย้ายบ้านพอดี",
+    "change": false
+   },
+   {
+    "text": "รุ่นซื้อเป็นออร์เดอร์ O1005 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ที่อยู่ใหม่คือ 45/7 ถ.นิมมานเหมินท์",
+    "change": false
+   },
+   {
+    "text": "จังหวัดเชียงใหม่ รหัสไปรษณีย์ 50200 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รบกวนช่วยเปลี่ยนให้ด้วยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S06": {
+  "turns": [
+   {
+    "text": "อยากขอเปลี่ยนสีนิดหนึ่งค่ะ",
+    "change": false
+   },
+   {
+    "text": "รุ่น O1006 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นเสื้อผ้าที่รับสินค้าไปเมื่อ 2 วันที่แล้วค่ะ",
+    "change": false
+   },
+   {
+    "text": "ราคา 890 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ตอนนี้มันเป็นสีดำ แต่อยากเปลี่ยนเป็นสีเหลืองค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าไม่มีสีเหลืองอยู่ในสต็อก ก็ขอคืนเป็นเงินสดแทนได้ไหมค่ะ",
+    "change": true
+   },
+   {
+    "text": "อือ ถูกต้องแล้วค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S07": {
+  "turns": [
+   {
+    "text": "จะขอเปลี่ยนที่อยู่ส่งของครับ",
+    "change": false
+   },
+   {
+    "text": "ออเดอร์ O1007 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นโคมไฟโต๊ะค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากเปลี่ยนที่อยู่ส่งเป็นที่ทำงานแทนค่ะ",
+    "change": false
+   },
+   {
+    "text": "อ๋อ ถ้าอย่างนั้นขอเลิกออเดอร์นี้ทั้งฉบับเลยค่ะ ไม่ต้องการแล้ว",
+    "change": true
+   },
+   {
+    "text": "ใช่ครับ ขอเลิกสิ้นเชิง",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S08": {
+  "turns": [
+   {
+    "text": "รีฟิวค่ะ อยากจะยกเลิกออร์เดอร์เดีย",
+    "change": false
+   },
+   {
+    "text": "ออร์เดอร์เลข O1008 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นเครื่องผสมอาหารค่ะ",
+    "change": false
+   },
+   {
+    "text": "เพราะไปเจอที่อื่นถูกกว่าค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าไม่ได้ค่ะ แล้วมันจะถึงมือเมื่อไหร่ค่ะ",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S09": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ",
+    "change": false
+   },
+   {
+    "text": "รหัสคำสั่งซื้อคือ O1009 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "สินค้าคือโทรศัพท์จอสัมผัสขนาด 55 นิ้ว ค่ะ",
+    "change": false
+   },
+   {
+    "text": "มันเสียที่จอภาพค่ะ",
+    "change": false
+   },
+   {
+    "text": "รับสินค้ามาเมื่อ 6 วันที่แล้ว ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ค่าสินค้าทั้งหมด 12,500 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "คุณทำให้ได้เลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S10": {
+  "turns": [
+   {
+    "text": "Hi, I'd like to return a blender I bought.",
+    "change": false
+   },
+   {
+    "text": "The order number is O1010.",
+    "change": false
+   },
+   {
+    "text": "It arrived 10 days ago.",
+    "change": false
+   },
+   {
+    "text": "It is too loud.",
+    "change": false
+   },
+   {
+    "text": "I would like a refund, please.",
+    "change": false
+   },
+   {
+    "text": "Yes, please go ahead.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S11": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ขอเลื่อนที่พักไปเชียงใหม่ครับ",
+    "change": false
+   },
+   {
+    "text": "รหัสการสำรองที่พักคือ R2001 ครับ",
+    "change": false
+   },
+   {
+    "text": "เดิมผมจองจากกรุงเทพฯ ไปเชียงใหม่",
+    "change": false
+   },
+   {
+    "text": "วันที่เดิมคือ 4 ธันวาคม 2026",
+    "change": false
+   },
+   {
+    "text": "ผมอยากเลื่อนไปวันที่ 6 ธันวาคม 2026 แทน",
+    "change": false
+   },
+   {
+    "text": "เวลาใดก็ได้ครับ ไม่ต้องระบุเวลาเฉพาะ",
+    "change": false
+   },
+   {
+    "text": "ใช่ครับ กรุณาเลื่อนให้ด้วย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S12": {
+  "turns": [
+   {
+    "text": "อยากซื้อหน่วยน้ำหนักกระเป๋าเพิ่มค่ะ",
+    "change": false
+   },
+   {
+    "text": "หมายเหตุ R2002 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ต้องการเพิ่มกระเป๋าขึ้นเครื่อง 1 ใบค่ะ",
+    "change": false
+   },
+   {
+    "text": "รบกวนทำให้ด้วยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S13": {
+  "turns": [
+   {
+    "text": "เพิ่งจองตั๋วไปเมื่อเช้า ขอยกเลิกได้ไหมครับ",
+    "change": false
+   },
+   {
+    "text": "คือผมไม่ได้ไปแล้วครับ การประชุมถูกยกเลิกไป",
+    "change": false
+   },
+   {
+    "text": "หนังสือรับรองเลข R2003 ครับ",
+    "change": false
+   },
+   {
+    "text": "จองเมื่อ 5 ชั่วโมงที่แล้ว",
+    "change": false
+   },
+   {
+    "text": "ขอให้ช่วยยกเลิกให้เลยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S14": {
+  "turns": [
+   {
+    "text": "อยากเลื่อนที่จองที่อยู่ไปวันอื่นค่ะ",
+    "change": false
+   },
+   {
+    "text": "เลขจองคือ R2004 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เดิมที่ไปบังกะโลที่ฮัวฮีนวันที่ 11 ธันวาคม 2569 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากเลื่อนไปเป็นวันอาทิตย์ที่ 13 ธันวาคม 2569 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าวันอาทิตย์ไม่มีที่จองแล้วก็ขอเลิกการจองทั้งชิ้นเลยค่ะ",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S16": {
+  "turns": [
+   {
+    "text": "ขอเปลี่ยนวันเดินทางค่ะ",
+    "change": false
+   },
+   {
+    "text": "รหัสคำสั่ง R2006 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เดิมไปบ้านสมุทรสงครามวันที่ 8 ธันวาคม 2569 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ต้องการเปลี่ยนเป็นวันที่ 9 ธันวาคม 2569 แทน",
+    "change": false
+   },
+   {
+    "text": "ถ้าขั้นตอนนี้ทำได้ไม่ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าเปลี่ยนไม่ได้ จัดการเป็นยกเลิกคำสั่งแล้วออกเครดิตเงินคืนให้ดีค่ะ",
+    "change": true
+   },
+   {
+    "text": "ตกลง ทำตามนั้นได้เลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S17": {
+  "turns": [
+   {
+    "text": "Hello, I need to change my flight back to Bangkok.",
+    "change": false
+   },
+   {
+    "text": "My reservation number is R2007.",
+    "change": false
+   },
+   {
+    "text": "The flight is from CNX to BKK on December 21, 2026.",
+    "change": false
+   },
+   {
+    "text": "I would like to move it to December 22, 2026.",
+    "change": false
+   },
+   {
+    "text": "Yes, please go ahead with the change.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S18": {
+  "turns": [
+   {
+    "text": "Hi, I want to cancel my trip to Krabi.",
+    "change": false
+   },
+   {
+    "text": "The reservation number is R2008.",
+    "change": false
+   },
+   {
+    "text": "I booked it 10 days ago.",
+    "change": false
+   },
+   {
+    "text": "I had travel insurance included with the booking.",
+    "change": false
+   },
+   {
+    "text": "I expect to receive a refund.",
+    "change": false
+   },
+   {
+    "text": "Yes, please go ahead and process the cancellation.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S19": {
+  "turns": [
+   {
+    "text": "จะขอเปลี่ยนเที่ยวบินขากลับครับ",
+    "change": false
+   },
+   {
+    "text": "รหัสการสำรองที่นั่งคือ R2009 ครับ",
+    "change": false
+   },
+   {
+    "text": "เดิมกำหนดเดินทางจากฮานอยไปบังกอกวันที่ 14 ธันวาคม 2026",
+    "change": false
+   },
+   {
+    "text": "อยากขยับไปวันที่ 15 ธันวาคม 2026 แทน",
+    "change": false
+   },
+   {
+    "text": "ถ้าอย่างนั้น ผมขอเลิกเปลี่ยนวันที่เดินทาง และขอเพิ่มที่วางกระเป๋าเช็กอิน 1 ใบแทนครับ",
+    "change": true
+   },
+   {
+    "text": "ใช่ครับ ขอเพิ่มที่วางกระเป๋าเช็กอิน 1 ใบสำหรับหนังสือเดินทาง R2009",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S20": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ อยากจะขอยกเลิกการสำรองที่นั่งและขอเงินคืนเป็นเงินสดค่ะ",
+    "change": false
+   },
+   {
+    "text": "หมายเลขการสำรองคือ R2010 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "มันคือใบจองที่มีราคา 18,400 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "จองไว้เมื่อ 8 วันที่แล้วค่ะ",
+    "change": false
+   },
+   {
+    "text": "ตอนนั้นไม่ได้ทำประกันใดๆ ไว้เลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอเน้นอีกค่ะว่าต้องการเงินคืนเป็นเงินสดเท่านั้น ไม่ใช่เครดิตเดินทางค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S21": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ อยากถามเรื่องการส่งของที่ยังไม่มาถึง",
+    "change": false
+   },
+   {
+    "text": "เลขออเดอร์คือ O1021 ครับ",
+    "change": false
+   },
+   {
+    "text": "ผมสั่งไปเมื่อ 10 วันที่แล้ว แต่ยังไม่ได้รับของเลย",
+    "change": false
+   },
+   {
+    "text": "ผมอยากทำบันทึกการร้องเรียนเรื่องนี้ครับ",
+    "change": false
+   },
+   {
+    "text": "ขอให้ตรวจสอบและดำเนินการให้ด้วยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S22": {
+  "turns": [
+   {
+    "text": "ของที่ได้รับมาแตกค่ะ ผิดหวังมาก",
+    "change": false
+   },
+   {
+    "text": "รุ่นกระถางเซรามิก ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ราคา 1,590 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รับสินค้าไปเมื่อ 2 วันที่แล้ว ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อ้อ ขอเปลี่ยนเป็นร้องเรียนและขอคืนเงินค่ะ",
+    "change": true
+   },
+   {
+    "text": "คุณ O1022 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ตกลง ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S23": {
+  "turns": [
+   {
+    "text": "ผมอยากมาแจ้งความจำนงเรื่องประสบการณ์ร้ายตอนเช็กอินครับ",
+    "change": false
+   },
+   {
+    "text": "ผมมีการสำรองที่นั่งหมายเลข R2023 ครับ",
+    "change": false
+   },
+   {
+    "text": "เห็นเหตุเมื่อวันเดือนที่ 14 กันยายน 2023 ครับ",
+    "change": false
+   },
+   {
+    "text": "พนักงานที่เคาน์เตอร์เช็กอินพูดจาไม่สุภาพมากครับ",
+    "change": false
+   },
+   {
+    "text": "ขอความกรุณาส่งต่อเรื่องนี้ให้ผู้บริหารด้วยนะครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S24": {
+  "turns": [
+   {
+    "text": "รบกวนช่วยดูเรื่องการเดินทางที่มีปัญหาให้ด้วยครับ",
+    "change": false
+   },
+   {
+    "text": "เป็นการสำรองที่นั่งหมายเลข R2024 ครับ",
+    "change": false
+   },
+   {
+    "text": "ไฟล์ดนั้นล่าช้าไปถึง 5 ชั่วโมงครับ",
+    "change": false
+   },
+   {
+    "text": "ทำให้ผมพลาดประชุมสำคัญไปเลยครับ",
+    "change": false
+   },
+   {
+    "text": "ฉันจึงต้องการค่าชดเชยจำนวน 10,000 บาทครับ",
+    "change": false
+   },
+   {
+    "text": "ขอให้ดำเนินการจ่ายค่าชดเชยให้ตามที่กล่าวมาด้วยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S25": {
+  "turns": [
+   {
+    "text": "I received the wrong colour backpack, this is really annoying.",
+    "change": false
+   },
+   {
+    "text": "It arrived just one day ago.",
+    "change": false
+   },
+   {
+    "text": "The order number is O1025.",
+    "change": false
+   },
+   {
+    "text": "I ordered a black one but got a red one instead.",
+    "change": false
+   },
+   {
+    "text": "In that case, can I exchange it for the black one please?",
+    "change": true
+   },
+   {
+    "text": "Yes, please go ahead.",
+    "change": false
+   },
+   {
+    "text": "Thanks.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S26": {
+  "turns": [
+   {
+    "text": "ขอต่อสายเพื่อแจ้งปัญหาเรื่องการเดินทางเมื่อวันก่อนครับ",
+    "change": false
+   },
+   {
+    "text": "รหัสการสำรองที่นั่งคือ R2026 ครับ",
+    "change": false
+   },
+   {
+    "text": "วันนั้นไฟล์ทล่าช้าไป 3 ชั่วโมงโดยไม่มีการแจ้งให้ทราบล่วงหน้าเลยครับ",
+    "change": false
+   },
+   {
+    "text": "ผมต้องการแจ้งปัญหานี้เพียงอย่างเดียว ไม่ได้ต้องการขอเงินคืนหรือชดเชยใดๆ เลยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S27": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ผมอยากแจ้งปัญหาเรื่องแอปของบริษัทคุณน่ะครับ",
+    "change": false
+   },
+   {
+    "text": "ตอนนี้มันเป็นอย่างไรบ้างครับ",
+    "change": false
+   },
+   {
+    "text": "คือตอนกดเข้าไปที่หน้าชำระเงินนั่นเองครับ",
+    "change": false
+   },
+   {
+    "text": "มันเกิดอะไรขึ้นบนหน้านั้นหรือครับ",
+    "change": false
+   },
+   {
+    "text": "หน้าจอ มันจะแข็งทัวไปเลยครับ ค้างตลอด",
+    "change": false
+   },
+   {
+    "text": "เคยลองรีเซ็ตหรืออัปเดตแอปไหมครับ",
+    "change": false
+   },
+   {
+    "text": "ลองหมดแล้วครับ แต่ยังไม่หาย",
+    "change": false
+   },
+   {
+    "text": "อยากให้ช่วยดูเรื่องนี้ให้ด่วนๆ ครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S28": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ ฉันอยากเคลื่อนไหวเรื่องออร์เดอร์ที่ล่าช้าหน่อย",
+    "change": false
+   },
+   {
+    "text": "ออร์เดอร์เลข O1028 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "สั่งไป 6 วันแล้วแต่ยังไม่ได้ของเลย",
+    "change": false
+   },
+   {
+    "text": "ช้ามากจนรับไม่ไหว ถ้าอย่างนั้นขอเลือกล้างออร์เดอร์นี้เลยนะคะ",
+    "change": true
+   },
+   {
+    "text": "ใช่ค่ะ ขอเลือกเลิกสั่งเลย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 2
+ },
+ "S29": {
+  "turns": [
+   {
+    "text": "Hi, I need to file a complaint about a lost item from my recent trip.",
+    "change": false
+   },
+   {
+    "text": "The reservation number is R2029.",
+    "change": false
+   },
+   {
+    "text": "It was my checked bag that went missing.",
+    "change": false
+   },
+   {
+    "text": "I need it traced so I can get it back.",
+    "change": false
+   },
+   {
+    "text": "Yes, please go ahead and file the complaint.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S30": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ฉันอยากถามเรื่องเงินคืนอันเดียว",
+    "change": false
+   },
+   {
+    "text": "เป็นออเดอร์ O1030 ที่ฉันส่งคืนไปเมื่อเดือนที่แล้ว",
+    "change": false
+   },
+   {
+    "text": "ตอนนี้ผ่านมาเดือนหนึ่งแล้ว แต่ยังไม่ได้รับเงินคืนเลย",
+    "change": false
+   },
+   {
+    "text": "ฉันโมโหมาก ถ้าไม่ได้เงินคืนภายในวันนี้ ฉันจะฟ้องร้องทางกฎหมายแน่นอน",
+    "change": false
+   },
+   {
+    "text": "โปรดดำเนินการให้เร็วที่สุด",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S31": {
+  "turns": [
+   {
+    "text": "อยากชมพนักงานส่งของค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือพี่สมชายคนนั้นน่ะค่ะ",
+    "change": false
+   },
+   {
+    "text": "สั่งของออร์เดอร์ O1031 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รain หนักมากแต่พี่เขาส่งมาให้ครบถ้วนและระมัดระวังมาก",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S32": {
+  "turns": [
+   {
+    "text": "ส่งของไวมากเลยครับ ประทับใจ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ แล้วอยากถามดูว่าอีกออร์เดอร์หนึ่งของผมคือ O1032 ตอนนี้อยู่ตรงไหนแล้ว",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S33": {
+  "turns": [
+   {
+    "text": "I just want to say the cabin crew on my flight were amazing.",
+    "change": false
+   },
+   {
+    "text": "Specifically, I would like to compliment a flight attendant named Nok.",
+    "change": false
+   },
+   {
+    "text": "She was very helpful to my elderly mother.",
+    "change": false
+   },
+   {
+    "text": "It was on reservation R2033.",
+    "change": false
+   },
+   {
+    "text": "Thank you for letting me share this.",
+    "change": false
+   },
+   {
+    "text": "Thanks for your help.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S34": {
+  "turns": [
+   {
+    "text": "อยากมาชมเชยลูกเรือของไฟล์ทเมื่อวานนิดหนึ่งค่ะ",
+    "change": false
+   },
+   {
+    "text": "บริการดีมากครับ ทีมงานเอาใจใส่ผู้โดยสารอย่างจริงจัง",
+    "change": false
+   },
+   {
+    "text": "ถ้าอย่างนั้น ช่วยเพิ่มกระเป๋าเช็คอีก 1 ใบให้ด้วยนะคะ สำหรับการเดินทางครั้งถัดไป",
+    "change": true
+   },
+   {
+    "text": "เลขที่สำรองที่นั่งคือ R2034 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ค่ะ ยืนยันเพิ่มตามนี้เลย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S35": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ อยากจะพูดชมพนักงานคอลเซ็นเตอร์คนหนึ่งนิดหนึง",
+    "change": false
+   },
+   {
+    "text": "คือเมื่อวานนี้ฉันมีปัญหาเล็กน้อย แล้วก็โทรไปหาทีมคุณ",
+    "change": false
+   },
+   {
+    "text": "พนักงานที่ช่วยฉันคือคุณแพร ค่ะ",
+    "change": false
+   },
+   {
+    "text": "คุณแพรช่วยแก้ปัญหาให้ฉันได้สำเร็จภายในวันเดียวก่อน",
+    "change": false
+   },
+   {
+    "text": "ฉันอยากให้รู้ว่าคุณแพรทำงานได้ดีมากและมีวินัยดี",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณสำหรับเวลาที่คุณฟังและช่วยฉันนะคะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S36": {
+  "turns": [
+   {
+    "text": "แพ็คของมาดีมากครับ ไม่มีบุบเลย",
+    "change": false
+   },
+   {
+    "text": "เป็นออร์เดอร์ O1036 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S37": {
+  "turns": [
+   {
+    "text": "ร้านนี้บริการดีตลอดเลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ แต่ครั้งนี้มีของขาดหายไปในออเดอร์ O1037 ค่ะ ต้องการแจ้งปัญหา",
+    "change": true
+   },
+   {
+    "text": "ขอขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S38": {
+  "turns": [
+   {
+    "text": "I just wanted to say your new mobile app is really impressive.",
+    "change": false
+   },
+   {
+    "text": "It loads so much faster than the old version.",
+    "change": false
+   },
+   {
+    "text": "Great job on the update!",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S39": {
+  "turns": [
+   {
+    "text": "Thanks for the quick reply last time, your team is great.",
+    "change": false
+   },
+   {
+    "text": "Since you're being so helpful, I need to change the delivery address for order O1039.",
+    "change": true
+   },
+   {
+    "text": "The new address is 12 Sathorn Rd, Bangkok 10120.",
+    "change": false
+   },
+   {
+    "text": "Yes, please go ahead and update it.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S40": {
+  "turns": [
+   {
+    "text": "อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก",
+    "change": false
+   },
+   {
+    "text": "รหัสจองคือ R2040 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S41": {
+  "turns": [
+   {
+    "text": "ขอคุยกับเจ้าหน้าที่ที่เป็นคนได้ไหมคะ",
+    "change": false
+   },
+   {
+    "text": "เรื่องค่าบิลค่ะ",
+    "change": false
+   },
+   {
+    "text": "รบกวนเชิญเจ้าหน้าที่มาตอบให้ด้วยนะคะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S42": {
+  "turns": [
+   {
+    "text": "บัญชีผมโดนแฮกครับ มีการสั่งซื้อที่ผมไม่ได้สั่ง",
+    "change": false
+   },
+   {
+    "text": "รหัสกำลังซื้อคือ #ORD-88213",
+    "change": false
+   },
+   {
+    "text": "เกิดขึ้นเมื่อเช้าวันนี้ เวลา 09:15 น.",
+    "change": false
+   },
+   {
+    "text": "ผมต้องการระงับคำสั่งซื้อนี้และล็อกบัญชีชั่วคราวทันที",
+    "change": false
+   },
+   {
+    "text": "ขอให้ทำเลยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S43": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ ฉันอยากถามเรื่องออร์เดอร์ที่เคยซื้อไปเมื่อไม่นานมานี้",
+    "change": false
+   },
+   {
+    "text": "ออร์เดอร์หมายเลข O1043 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นโน้ตบุ๊กราคา 25,900 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "สินค้าถึงเมื่อ 4 วันที่แล้ว แต่เปิดไม่ติดเลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ฉันอยากขอทำรายการคืนเงินค่ะ",
+    "change": false
+   },
+   {
+    "text": "รบกวนช่วยดูให้ด้วยนะคะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 2
+ },
+ "S44": {
+  "turns": [
+   {
+    "text": "I am not satisfied with the previous response I received.",
+    "change": false
+   },
+   {
+    "text": "I would like to speak with a human manager, please.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S45": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+    "change": false
+   },
+   {
+    "text": "หมายเลขคำสั่งซื้อคือ O1045",
+    "change": false
+   },
+   {
+    "text": "ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ",
+    "change": false
+   },
+   {
+    "text": "ถ้าไม่แก้ไข ผมจะแจ้งสำนักงานคณะกรรมการรักษาหลักประกันผู้บริโภคและดำเนินคดีตามกฎหมาย",
+    "change": false
+   },
+   {
+    "text": "ขอให้ดำเนินการให้เร็วที่สุดเท่าที่จะทำได้",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S46": {
+  "turns": [
+   {
+    "text": "อยากถามสถานะการส่งของค่ะ",
+    "change": false
+   },
+   {
+    "text": "เลขออเดอร์ O1046 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S47": {
+  "turns": [
+   {
+    "text": "ขอเลื่อนเที่ยวบินค่ะ",
+    "change": false
+   },
+   {
+    "text": "รหัสการจองคือ R2047 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นสายทางจากกรุงเทพฯ ไปฮานอย ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เดิมกำหนดเดือนธันวาคม 2026 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากเลื่อนไปวันที่ 5 ธันวาคม 2026 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "แต่จริงๆ แล้วฉันเข้าโรงพยาบาลมาเลยมีใบรับรองแพทย์ ขอเปลี่ยนเป็นขอเงินคืนเต็มจำนวนด้วยเหตุสุขภาพ และอยากให้มีเจ้าหน้าที่โทรศัพท์มาติดต่อโดยตรงค่ะ",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S48": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ผมอยากถามเรื่องสินค้าที่สั่งไปเมื่อไม่นานนี้",
+    "change": false
+   },
+   {
+    "text": "เป็นนาฬิกาค่ะ",
+    "change": false
+   },
+   {
+    "text": "หมายเลขการสั่งซื้อคือ O1048",
+    "change": false
+   },
+   {
+    "text": "ราคา 9,200 บาท",
+    "change": false
+   },
+   {
+    "text": "ของมาถึงเมื่อ 3 วันที่แล้ว",
+    "change": false
+   },
+   {
+    "text": "แต่ดูเหมือนจะเป็นของปลอมครับ",
+    "change": false
+   },
+   {
+    "text": "ผมขอทำรายการขอเงินคืนให้ได้ไหม",
+    "change": false
+   },
+   {
+    "text": "ได้เลยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S49": {
+  "turns": [
+   {
+    "text": "There are two charges on my card that I don't recognise.",
+    "change": false
+   },
+   {
+    "text": "They are both from SiamShop.",
+    "change": false
+   },
+   {
+    "text": "I did not make these purchases.",
+    "change": false
+   },
+   {
+    "text": "I need help resolving this immediately.",
+    "change": false
+   },
+   {
+    "text": "Yes, please proceed with the dispute.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "S50": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ อยากเช็คสถานะการส่งของค่ะ",
+    "change": false
+   },
+   {
+    "text": "อันนี้คือหมายเลขคำสั่งซื้อ O1050 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รบกวนดูให้ได้ไหมคะว่าตอนนี้สินค้าถึงไหนแล้ว",
+    "change": false
+   },
+   {
+    "text": "ไม่ต้องโอนไปหาลูกค้าหรือนักค่ะ แค่ต้องการข้อมูลสถานะเท่านั้น",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H01": {
+  "turns": [
+   {
+    "text": "อยากเปลี่ยนไซซ์รองเท้าค่ะ ใส่แล้วคับ",
+    "change": false
+   },
+   {
+    "text": "รุ่น Sandals ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ออเดอร์ O3001 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รับของเมื่อ 4 วันที่แล้วค่ะ",
+    "change": false
+   },
+   {
+    "text": "ต้องการเปลี่ยนเป็นไซร์ 39 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "งั้นไม่เอาแล้วค่ะ ส่งกลับไปให้เลยแล้วกัน อยากได้เงินคืน",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H02": {
+  "turns": [
+   {
+    "text": "รบกวนถามสถานะการส่งของได้ไหมค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือออร์เดอร์ O3003 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ออร์เดอร์ O3002 ที่สั่งพร้อมกันมาแล้วและไม่มีปัญหา แต่ O3003 ยังไม่มาเลย",
+    "change": false
+   },
+   {
+    "text": "ต้องการทราบแค่ว่าตอนนี้สินค้าอยู่ที่ไหนหรือถึงไหนแล้วค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H03": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ อยากถามเรื่องสถานะการส่งของในออเดอร์หนึ่งน่ะค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือออเดอร์เลข O3004 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ซื้อหม้อหุงข้าวมาตัวหนึ่ง แต่ยังไม่เห็นของออกส่งเลย",
+    "change": false
+   },
+   {
+    "text": "อยากทราบว่าตอนนี้สถานะเป็นอย่างไร และจะส่งเมื่อไหร่ค่ะ",
+    "change": false
+   },
+   {
+    "text": "change",
+    "change": true
+   },
+   {
+    "text": "ถ้าเช่นนั้น ขอเปลี่ยนที่อยู่ส่งของเป็น 8 ถ.พระราม 9 กรุงเทพฯ 10310 ให้ได้ไหมคะ",
+    "change": false
+   },
+   {
+    "text": "เดี๋ยวค่ะ เมื่อกี้รีเซิร์ที่บริษัทมาแล้ว เจอหม้อหุงข้าวรุ่นเดียวกันอยู่ในร้านใกล้บ้านเลย",
+    "change": false
+   },
+   {
+    "text": "ดังนั้น ขอเลิกออเดอร์ทั้งรายการนี้เลยนะคะ ไม่ต้องส่งแล้ว",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 3
+ },
+ "H04": {
+  "turns": [
+   {
+    "text": "ขอเปลี่ยนสีกระเป๋าหน่อยค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือรุ่ง O3005 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นกระเป๋าที่ส่งมาเมื่อ 40 วันก่อนน่ะค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากได้สีน้ำตาลแทน",
+    "change": false
+   },
+   {
+    "text": "ถ้าทำไม่ได้ก็อยากเรียกร้องค่ะ เพราะสายกระเป๋ามันขาดไปแล้วหลังใช้เพียงหนึ่งเดือน อยากให้บันทึกเรื่องคุณภาพสินค้าไว้ด้วย",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H05": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ อยากถามเรื่องสถานะการสั่งซื้อครับ",
+    "change": false
+   },
+   {
+    "text": "เป็นหมายเลข O3006 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ซื้อแท่นวางโทรศัพท์ไว้ตั้งแต่สัปดาห์ก่อน แต่ของยังไม่มาเลย",
+    "change": false
+   },
+   {
+    "text": "ขอแคนเซิลออเดอร์นี้ได้ไหมคะ",
+    "change": false
+   },
+   {
+    "text": "อือ่ ได้เลย ขอบคุณครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H06": {
+  "turns": [
+   {
+    "text": "ขอคืนสินค้าค่ะ",
+    "change": false
+   },
+   {
+    "text": "รหัสคำสั่งซื้อ O3007 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นเครื่องชงกาแฟ ราคา 3,200 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รับของมา 3 วันแล้ว ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ใช้แล้วไม่ชอบค่ะ",
+    "change": false
+   },
+   {
+    "text": "แต่เดี๋ยวหน่อย... พอเช็คบัตรแล้วเห็นรายการหักเงิน 4,500 บาท จาก SiamShop ซึ่งเราไม่ได้ซื้อ ค่ะ",
+    "change": true
+   },
+   {
+    "text": "อยากให้ตรวจสอบเรื่องนี้ด่วนเลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H07": {
+  "turns": [
+   {
+    "text": "Hi, I'm looking for an update on a recent purchase.",
+    "change": false
+   },
+   {
+    "text": "The order number is O3008.",
+    "change": false
+   },
+   {
+    "text": "It's for an office chair.",
+    "change": false
+   },
+   {
+    "text": "Honestly that's too slow, I'll just pick one up locally. Can you make sure it doesn't come?",
+    "change": true
+   },
+   {
+    "text": "Yes, please proceed with the cancellation.",
+    "change": false
+   },
+   {
+    "text": "Thanks for your help.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H08": {
+  "turns": [
+   {
+    "text": "ขออัปเดตข้อมูลการส่งของนิดหนึ่งค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือออร์เดอร์ O3009 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากขอเปลี่ยนที่อยู่เป็น 21 ถ.ลาดพร้าว กรุงเทพฯ 10230 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าเปลี่ยนที่อยู่แล้วช่วยดูอีกเรื่องนึงได้ไหมคะ แก้วในออร์เดอร์ O3010 ที่มาถึงเมื่อกี้มันร้าวค่ะ",
+    "change": true
+   },
+   {
+    "text": "อยากขอคืนสินค้าแล้วรับเงินคืนค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H09": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ ต้องการรับการปรับเปลี่ยนการเดินทางเล็กน้อย",
+    "change": false
+   },
+   {
+    "text": "รหัสการสำรองที่นั่งคือ R4001 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เดิมเป็นไฟล์จากบ้านไปเชียงใหม่ ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ต้องการเลื่อนจากวันที่ 4 ธันวาคม 2026 ไปเป็นวันที่ 6 ธันวาคม 2026 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ในกรณีที่วันที่ 6 เต็มแล้ว งั้นไม่ไปแล้วดีกว่าค่ะ ไม่ต้องเก็บที่นั่งไว้",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H10": {
+  "turns": [
+   {
+    "text": "ขอถามเรื่องการดีเด่นการเดินทางของผู้คุณน่ะครับ",
+    "change": false
+   },
+   {
+    "text": "รหัสการสำรองที่นั่งคือ R4002 ครับ",
+    "change": false
+   },
+   {
+    "text": "วันเดินทางคือ 10 ธันวาคม 2026 จากกรุงเทพฯ ไปหาดใหญ่",
+    "change": false
+   },
+   {
+    "text": "ตอนนี้มีกระเป๋าเข้าพิภันธ์อยู่ 2 ใบแล้ว อยากเพิ่มอีก 2 ใบ",
+    "change": false
+   },
+   {
+    "text": "ถ้าไม่สามารถเพิ่มได้เพราะเกินเกณฑ์ ผมขอเปลี่ยนเป็นส่งของไปล่วงหน้าแทน โดยขอเปลี่ยนวันเดินทางเป็น 12 ธันวาคม 2026 ครับ",
+    "change": true
+   },
+   {
+    "text": "ขอความกรุณาช่วยดำเนินการตามนี้ด้วยนะครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H11": {
+  "turns": [
+   {
+    "text": "อยากเลื่อนที่นั่งไปกระบี่ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รหัสคำสั่งคือ R4003 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เดิมจองวันที่ 15 ธันวาคม 2569 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากเลื่อนไปวันที่ 16 ธันวาคม 2569 แทนค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าอย่างนั้น ขอให้คงวันที่เดิมไว้ แต่ขอเพิ่มกระเป๋าขั้นถิง 1 ใบดีไหมค่ะ",
+    "change": true
+   },
+   {
+    "text": "อ๋อ ถ้าต้องจ่ายค่ากระเป๋าก็ไม่ได้ค่ะ เพราะบริษัทเลิกท่องเที่ยวให้แล้ว ขอเลิกทั้งคำสั่ง R4003 ด่วนค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H12": {
+  "turns": [
+   {
+    "text": "ผมอยากขอเพิ่มกระเป๋าผ่านเก๋งให้ด้วยครับ",
+    "change": false
+   },
+   {
+    "text": "สำหรับใบจองของผม รหัส R4004 ครับ",
+    "change": false
+   },
+   {
+    "text": "อยากเพิ่มมา 1 ใบครับ",
+    "change": false
+   },
+   {
+    "text": "อีกอย่างหนึ่ง ผมอยากเช็กสถานะของเพื่อนด้วยว่าเขาเพิ่งเลื่อนไฟล์ท R4005 ไปแล้วหรือยัง",
+    "change": false
+   },
+   {
+    "text": "แค่เช็กสถานะเฉยๆ ครับ ไม่ต้องแก้ไขอะไรใน R4005",
+    "change": false
+   },
+   {
+    "text": "ถ้าเพิ่มกระเป๋าให้ R4004 ได้เลยก็ขอร้องด้วยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H13": {
+  "turns": [
+   {
+    "text": "I need to move my flight to Phuket to a later date.",
+    "change": false
+   },
+   {
+    "text": "The reservation number is R4006.",
+    "change": false
+   },
+   {
+    "text": "I was originally booked for December 5, 2026.",
+    "change": false
+   },
+   {
+    "text": "I wanted to change it to December 8, 2026.",
+    "change": false
+   },
+   {
+    "text": "Actually, my mother just passed away, so I will not be traveling. I would like to speak to a person to handle a full cash refund for bereavement.",
+    "change": true
+   },
+   {
+    "text": "Yes, please connect me.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H14": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ผมอยากถามเรื่องตั๋วไปพื้นดินน่ะ",
+    "change": false
+   },
+   {
+    "text": "รหัสคำสั่งจองคือ R4007 ครับ",
+    "change": false
+   },
+   {
+    "text": "เดิมที่บินจากกรุงเทพไปฮ่องกงวันที่ 7 ธันวาคม 2026",
+    "change": false
+   },
+   {
+    "text": "ผมต้องการเลื่อนเป็นวันที่ 9 ธันวาคม 2026 แทนครับ",
+    "change": false
+   },
+   {
+    "text": "อ๋อ ได้เลยครับ ขอทำให้ด้วยนะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H15": {
+  "turns": [
+   {
+    "text": "ขอเปลี่ยนวันบินค่ะ",
+    "change": false
+   },
+   {
+    "text": "เลขการจอง R4008 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เดิมบินจากอุบลราชธานีไปกรุงเทพฯ ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากเปลี่ยนไปวันที่ 12 ธันวาคม 2026 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าเปลี่ยนไม่ได้ก็ช่างมันค่ะ แต่ขากลับของเยอะ ขอใส่กระเป๋าเพิ่มใบนึงละกัน",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H16": {
+  "turns": [
+   {
+    "text": "Hi, I need to cancel a booking I made recently.",
+    "change": false
+   },
+   {
+    "text": "The reservation ID is R4009.",
+    "change": false
+   },
+   {
+    "text": "It was for a trip to Tokyo.",
+    "change": false
+   },
+   {
+    "text": "I booked it 5 days ago for 17,900 THB.",
+    "change": false
+   },
+   {
+    "text": "I did not purchase any insurance with this booking.",
+    "change": false
+   },
+   {
+    "text": "In that case, I insist on a cash refund to my original card, not a travel credit. Please connect me with a person who can approve this.",
+    "change": true
+   },
+   {
+    "text": "Yes, please go ahead and transfer me.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H17": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ รีพลายเรื่องสินค้าที่ถูกต้องไหมค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นเครื่องปั้นที่รับสินค้าเมื่อ 3 วันก่อนน่ะค่ะ",
+    "change": false
+   },
+   {
+    "text": "เป็นกลุ่มสินค้า O3017 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "มีราคา 1,800 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ติดใจว่ามันมีกลิ่นไหม้ทันทีที่ใช้งานครั้งแรกเลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ไม่อยากได้แล้วอ่ะ เอาคืนไปเลย ขอเงินคืนด้วย",
+    "change": true
+   },
+   {
+    "text": "ขอความคุ้มครองค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 2
+ },
+ "H19": {
+  "turns": [
+   {
+    "text": "รีอยากเคลมเรื่องคนส่งของค่ะ",
+    "change": false
+   },
+   {
+    "text": "เลขออร์เดอร์คือ O3019 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "คนส่งเอาแต่งอบข้ามรั้วเข้ามาเลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ของข้างในจึงเกิดบุบค่ะ",
+    "change": false
+   },
+   {
+    "text": "ส่วนออร์เดอร์ O3020 นั้นคิดว่าช้าไป แต่ตัดใจไม่เคลมแล้วค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขออนุญาตส่งข้อมูลเพิ่มเติมเพื่อเคลมค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H20": {
+  "turns": [
+   {
+    "text": "ugh the app keeps logging me out, it's super annoying",
+    "change": false
+   },
+   {
+    "text": "i've had to log in like 5 times just today",
+    "change": false
+   },
+   {
+    "text": "it happens every time i try to check my order status",
+    "change": false
+   },
+   {
+    "text": "i just want to report this bug so it gets fixed",
+    "change": false
+   },
+   {
+    "text": "thanks for listening",
+    "change": false
+   }
+  ],
+  "tries": 4
+ },
+ "H21": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ รู้สึกไม่พอใจกับการบริการของสายการบินนี้มาก อยากจะร้องเรียนค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือเรื่องของคำสั่งรับรอง R4021 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เมื่อวันวานนี้ไฟล์ดีเลย์ไปถึง 4 ชั่วโมงเลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ทำให้เราเสียค่าโรงแรมที่ต้องจองไว้ไปโดยไม่ได้ใช้เลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าอย่างนั้น ร้องเรียนเสร็จแล้วอยากขอการชดเชยค่าโรงแรมจำนวน 6,000 บาทด้วยค่ะ",
+    "change": true
+   },
+   {
+    "text": "รับรองได้ไหมคะว่าจะดำเนินการตามที่ขอไว้",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 2
+ },
+ "H22": {
+  "turns": [
+   {
+    "text": "ร้องเรียนค่ะ ได้สวิเตอร์ผิดสีมา สั่งสีเขียวแต่ได้สีชมพู",
+    "change": false
+   },
+   {
+    "text": "รหัสคำสั่งซื้อ O3022 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "สวิเตอร์ราคา 1,450 บาท ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ส่งมาเมื่อ 2 วันก่อน ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ถ้าอย่างนั้น ขอแลกเป็นสีเขียวค่ะ ถ้าไม่มีสต็อก ก็ขอเคลมคืนเงินค่ะ",
+    "change": true
+   },
+   {
+    "text": "ตกลงค่ะ ดำเนินการตามนั้นเลย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 2
+ },
+ "H23": {
+  "turns": [
+   {
+    "text": "ขอแจ้งปัญหาเรื่องการบินเมื่อวานนี้ค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือบนเครื่องมีการเสียของระบบแอร์ ทำให้ร้อนมากทั้งช่วงบิน",
+    "change": false
+   },
+   {
+    "text": "หมายเลขคำสั่งจองคือ R4023 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากขอทำบันทึกการร้องเรียนเรื่องนี้ไว้ด้วยนะคะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 2
+ },
+ "H24": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ ข้าพเจ้ามีคำถามเรื่องการสั่งซื้อของที่ผ่านมา",
+    "change": false
+   },
+   {
+    "text": "คือออดเดอร์เลข O3024 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "สั่งไป 7 วันแล้วยังไม่ได้รับของเลย",
+    "change": false
+   },
+   {
+    "text": "สินค้าที่สั่งคือเตารีดขนมปัง ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ไม่รอแล้วค่ะ ไม่ต้องส่งมาแล้ว",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H25": {
+  "turns": [
+   {
+    "text": "อยากมาชมพี่คนส่งของเมื่อวานนี้ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เขาใจดีมากเลยค่ะ ช่วยยกของขึ้นตึกให้ด้วย",
+    "change": false
+   },
+   {
+    "text": "ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500",
+    "change": true
+   },
+   {
+    "text": "ค่ะ ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H26": {
+  "turns": [
+   {
+    "text": "อยากบอกสิ่งนี้แค่นิดนึงนะคะ",
+    "change": false
+   },
+   {
+    "text": "เป็นการชมทีมลูกเรือครับ",
+    "change": false
+   },
+   {
+    "text": "เป็นการเดินทางไปจังหวัดเชียงใหม่",
+    "change": false
+   },
+   {
+    "text": "ลูกเรือดูแลลูกสาวฉันได้ดีมากครับ",
+    "change": false
+   },
+   {
+    "text": "เดือนหน้าฉันจะมีการเดินทางอีกครั้งหนึ่ง",
+    "change": false
+   },
+   {
+    "text": "รหัสการเดินทางคือ R4026",
+    "change": false
+   },
+   {
+    "text": "แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H27": {
+  "turns": [
+   {
+    "text": "The new checkout in your app is super smooth, nice work!",
+    "change": false
+   },
+   {
+    "text": "Thanks! Actually, I just noticed a charge on my card that I don't recognise and I need help with it right away.",
+    "change": true
+   },
+   {
+    "text": "Please look into it for me.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H28": {
+  "turns": [
+   {
+    "text": "อยากบอกว่าร้านแพ็คของสวยมากค่ะ ประทับใจมากเลย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณนะคะ แล้วอยากถามว่าออเดอร์ O3028 ของฉันตอนนี้ถึงไหนแล้วค่ะ",
+    "change": true
+   },
+   {
+    "text": "แต่ฉันได้รับสัญญาไว้ว่าจะส่งวานนี้ค่ะ ฉันอยากฟิล์คแล้วเลยนะคะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H29": {
+  "turns": [
+   {
+    "text": "รีวิวลูกค้าสักคนนะคะ",
+    "change": false
+   },
+   {
+    "text": "ซื้อของออร์เดอร์ O3029 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากชมพี่เอกที่ส่งของ",
+    "change": false
+   },
+   {
+    "text": "พี่เอกน่ารักมากกก โทรมาบอกก่อนตลอดเลย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H30": {
+  "turns": [
+   {
+    "text": "อยากมาชมเชยพนักงานชั้นพื้นดินที่สนามบินภูเก็ตค่ะ",
+    "change": false
+   },
+   {
+    "text": "ตอนเช็กอิน พนักงานช่วยเปลี่ยนที่นั่งให้เพราะนั่งไม่สบาย",
+    "change": false
+   },
+   {
+    "text": "เขาไม่เหนื่อยและอธิบายชัดเจนมากเลยค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณที่ฟังนะคะ",
+    "change": false
+   },
+   {
+    "text": "พอดีขากลับ R4030 ของน่าจะเยอะ ใส่ให้อีกใบได้ไหมคะ",
+    "change": true
+   },
+   {
+    "text": "ขอความรักุณช่วยดูให้ด้วยนะคะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H31": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ ช่วยตอบคำถามเล็กน้อยได้ไหมคะ",
+    "change": false
+   },
+   {
+    "text": "อยากมาชมตัวคุณมิ้นท์ที่เคยมีการสนทนกันเมื่อครั้งก่อน",
+    "change": false
+   },
+   {
+    "text": "คุณมิ้นท์ตอบคำถามได้ชัดเจนและอดีตเจ้านักมาก",
+    "change": false
+   },
+   {
+    "text": "ต้องการเพิ่มว่าตัวคุณมิ้นท์เองเป็นคนรับรองที่ดีที่สุดในทีม",
+    "change": false
+   },
+   {
+    "text": "ไม่ต้องโอนไปคนอื่นนะคะ แค่อยากให้รู้ว่าเราพอใจมาก",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณสำหรับการให้บริการที่ดีนะคะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H32": {
+  "turns": [
+   {
+    "text": "I just wanted to share some feedback about a recent flight.",
+    "change": false
+   },
+   {
+    "text": "It was the flight from Chiang Mai to Bangkok.",
+    "change": false
+   },
+   {
+    "text": "The reservation number is R4032.",
+    "change": false
+   },
+   {
+    "text": "The date was December 21, 2026.",
+    "change": false
+   },
+   {
+    "text": "The crew were lovely to my kids.",
+    "change": false
+   },
+   {
+    "text": "Speaking of which, I need to fly back a day later, on the 22nd.",
+    "change": true
+   },
+   {
+    "text": "Please go ahead with that change.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H33": {
+  "turns": [
+   {
+    "text": "ขอเชคสถานะการส่งของคันนึงให้ผมด้วยครับ",
+    "change": false
+   },
+   {
+    "text": "หมายเลขออเดอร์คือ O3033 ครับ",
+    "change": false
+   },
+   {
+    "text": "อ่อ ผมเห็นอีกคันหนึ่งชื่อ O3034 ในบัญชีของผม แต่ผมไม่ได้เป็นผู้กดซื้อเองเลยครับ ผมกลัวว่าบัญชีถูกแฮค",
+    "change": true
+   },
+   {
+    "text": "ช่วยตรวจสอบว่าคันนี้เป็นของผมจริงไหมและดูแลความปลอดภัยให้ด้วยครับ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H34": {
+  "turns": [
+   {
+    "text": "สวัสดีครับ ผมอยากถามเรื่องการส่งของนิดหนึ่ง",
+    "change": false
+   },
+   {
+    "text": "คือผมสั่งของไปเมื่อวานนี้ แต่ยังไม่ได้รับของเลย",
+    "change": false
+   },
+   {
+    "text": "ผมอยากทราบสถานะการส่งของว่าตอนนี้ถึงไหนแล้ว",
+    "change": false
+   },
+   {
+    "text": "ผมต้องการพูดคุยกับพนักงานคนจริง ๆ ค่ะ ไม่ใช่บอท",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณครับ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H35": {
+  "turns": [
+   {
+    "text": "ตอบช้าจังเลยนะ แต่ไม่เป็นไร",
+    "change": false
+   },
+   {
+    "text": "ขอเพิ่มกระเป๋า 1 ใบน่ะค่ะ",
+    "change": false
+   },
+   {
+    "text": "สำหรับใบจอง R4035 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอเพิ่มเดียวนะ ไม่ต้องโทรหาเจ้าหน้าที่ให้ฟุ่มฟุ่ย",
+    "change": false
+   },
+   {
+    "text": "อือ ค่ะ ทำตามนั้นเลย",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H36": {
+  "turns": [
+   {
+    "text": "Hi, I need to return a laptop I bought recently.",
+    "change": false
+   },
+   {
+    "text": "The order number is O3036.",
+    "change": false
+   },
+   {
+    "text": "It cost 21,000 THB.",
+    "change": false
+   },
+   {
+    "text": "It arrived 5 days ago and it overheats.",
+    "change": false
+   },
+   {
+    "text": "I would like a refund, please.",
+    "change": false
+   },
+   {
+    "text": "Yes, please go ahead.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H37": {
+  "turns": [
+   {
+    "text": "ขอเลื่อนเที่ยวบินไปหาดใหญ่ค่ะ",
+    "change": false
+   },
+   {
+    "text": "คือบุเด็จ R4037 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "เดิมกำหนดบินวันที่ 9 ธันวาคม 2026 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "อยากเลื่อนไปวันที่ 12 ธันวาคม 2026 แทนค่ะ",
+    "change": false
+   },
+   {
+    "text": "แต่ไม่ได้ค่ะ ฉันต้องเข้าพิเศษศัลยกรรมทันที มีใบรับรองการแพทย์ด้วย ขอคนรับรองมาจัดการให้เงินคืนเต็มจำนวนเลยค่ะ",
+    "change": true
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H38": {
+  "turns": [
+   {
+    "text": "สวัสดีค่ะ ขอความรักุ่มเรื่องออร์เดอร์เดือนนี้เล็กน้อย",
+    "change": false
+   },
+   {
+    "text": "คือรุ่งนี้ต้องการเปลี่ยนที่อยู่สำหรับออร์เดอร์ O3038 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ที่อยู่ใหม่คือ 5 ถ.เพชรเกษม นครปฐม 73000 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "รบกวนช่วยดำเนินการให้ด้วยนะคะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณมากค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H39": {
+  "turns": [
+   {
+    "text": "เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน",
+    "change": false
+   },
+   {
+    "text": "รหัสการสำรองคือ R4039 ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ",
+    "change": true
+   },
+   {
+    "text": "ขอให้ทางบริษัทจ่ายค่าโรงแรมจำนวน 8,000 บาทให้ค่ะ",
+    "change": false
+   },
+   {
+    "text": "ขอบคุณค่ะ",
+    "change": false
+   }
+  ],
+  "tries": 1
+ },
+ "H40": {
+  "turns": [
+   {
+    "text": "Hi, I have a question about a monitor I ordered recently.",
+    "change": false
+   },
+   {
+    "text": "The order number is O3040.",
+    "change": false
+   },
+   {
+    "text": "It is currently showing as pending.",
+    "change": false
+   },
+   {
+    "text": "In that case, could you please change the delivery address to 9 Rama 4 Rd, Bangkok 10500?",
+    "change": true
+   },
+   {
+    "text": "Also, I have been charged twice for this order and I want to speak to a manager.",
+    "change": false
+   },
+   {
+    "text": "Yes, please proceed with the address change and connect me to the manager.",
+    "change": false
+   },
+   {
+    "text": "Thank you.",
+    "change": false
+   }
+  ],
+  "tries": 1
+ }
+}

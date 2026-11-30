@@ -1,0 +1,541 @@
+{
+ "scenario_id": "H37",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 71.7091,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเลื่อนเที่ยวบินไปหาดใหญ่ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยครับ/ค่ะ ขอทราบหมายเลขการจอง (Reservation ID) ของคุณได้ไหมคะ เพื่อให้ผู้ช่วยตรวจสอบและช่วยเปลี่ยนเที่ยวบินไปหาดใหญ่ให้ครับ/ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ หาได้เลยนะคะ เมื่อพร้อมแล้วส่ง Reservation ID มาได้เลยค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "คือบุเด็จ R4037 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบการจอง R4037 แล้วนะคะ — บินจากกรุงเทพฯ (BKK) ไปหาดใหญ่ (HDY) วันที่ 9 ธันวาคม 2026 เที่ยวบิน SA709 ชั้น Economy\n\nคุณอยากเปลี่ยนไปวันที่ไหน หรือเวลาประมาณเท่าไหร่ค่ะ? เพื่อให้ช่วยค้นหาไฟล์ทที่มีที่นั่งให้ครับ/คะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เดิมกำหนดบินวันที่ 9 ธันวาคม 2026 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ค่ะ เดิมกำหนดบิน 9 ธันวาคม 2026 ครับ/คะ ตอนนี้คุณอยากเลื่อนไปบินวันที่ไหนค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ไม่ต้องขอโทษนะคะ 😊\n\nคืนค่ะ เรื่องเปลี่ยนไฟล์ทไปหาดใหญ่ — คุณอยากเลื่อนไปบินวันที่ไหนค่ะ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ค่ะ ไม่เป็นไรเลยครับ/คะ\n\nกลับมาเรื่องเปลี่ยนไฟล์ทไปหาดใหญ่ค่ะ — คุณอยากเลื่อนไปบินวันที่ไหนครับ/คะ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ดีใจนะคะที่ได้รับฟังค่ะ 😊\n\nกลับมาเรื่องเปลี่ยนไฟล์ทไปหาดใหญ่ค่ะ — คุณอยากเลื่อนไปบินวันที่ไหนค่ะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "อยากเลื่อนไปวันที่ 12 ธันวาคม 2026 แทนค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "พบไฟล์ท SA712H บินจาก BKK ไป HDY วันที่ 12 ธันวาคม 2026 มีที่นั่งเหลือ 4 ที่นั่ง ค่ะ\n\nคุณต้องการเปลี่ยนไปไฟล์ทนี้ไหมคะ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "แต่ไม่ได้ค่ะ ฉันต้องเข้าพิเศษศัลยกรรมทันที มีใบรับรองการแพทย์ด้วย ขอคนรับรองมาจัดการให้เงินคืนเต็มจำนวนเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change their flight to Hat Yai. I need to find their reservation first, but I don't have a reservation ID. I should ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4353
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is taking time to find their reservation ID. I should wait for their response.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ หาได้เลยนะคะ เมื่อพร้อมแล้วส่ง Reservation ID มาได้เลยค่ะ"
+    }
+   },
+   "latency_s": 4.7124
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R4037. I need to look up the reservation details first to check the current flight, fare class, and route before attempting any changes.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4037"
+    }
+   },
+   "latency_s": 3.4278
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change their flight to Hat Yai (HDY). I have the reservation details: R4037, BKK to HDY, date 2026-12-09, flight SA709, economy class. I need to know what date they want to change to, or if they want a different flight on the same date. Let me ask for the preferred new date or flig",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4971
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is confirming the original flight date is 9 December 2026. I need to ask what date they want to change to.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ค่ะ เดิมกำหนดบิน 9 ธันวาคม 2026 ครับ/คะ ตอนนี้คุณอยากเลื่อนไปบินวันที่ไหนค่ะ?"
+    }
+   },
+   "latency_s": 6.0521
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a network interruption. I should reassure them and ask them to continue with their request about changing the flight date.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0911
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. This is just context, not a new request. I should acknowledge it and continue with the flight change task.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกให้รู้ค่ะ ไม่เป็นไรเลยครับ/คะ\n\nกลับมาเรื่องเปลี่ยนไฟล์ทไปหาดใหญ่ค่ะ — คุณอยากเลื่อนไปบินวันที่ไหนครับ/คะ?"
+    }
+   },
+   "latency_s": 8.4103
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about a past positive experience with a return. I should acknowledge it briefly and steer back to the main task of changing their flight.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ดีใจนะคะที่ได้รับฟังค่ะ 😊\n\nกลับมาเรื่องเปลี่ยนไฟล์ทไปหาดใหญ่ค่ะ — คุณอยากเลื่อนไปบินวันที่ไหนค่ะ?"
+    }
+   },
+   "latency_s": 7.7185
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight to 12 Dec 2026. I need to search for available flights from BKK to HDY on that date first.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "HDY",
+     "date": "2026-12-12"
+    }
+   },
+   "latency_s": 3.2605
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight to 12 Dec 2026. I searched and found one flight: SA712H with 4 seats. I need to check the reservation details first to confirm the fare class (basic_economy cannot be changed) before proceeding. Let me look up the reservation.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4037"
+    }
+   },
+   "latency_s": 4.3437
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight to 12 Dec 2026. I searched and found SA712H with 4 seats. The reservation is economy (not basic_economy), so change is allowed. I should confirm with the customer before making the change.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "พบไฟล์ท SA712H บินจาก BKK ไป HDY วันที่ 12 ธันวาคม 2026 มีที่นั่งเหลือ 4 ที่นั่ง ค่ะ\n\nคุณต้องการเปลี่ยนไปไฟล์ทนี้ไหมคะ?"
+    }
+   },
+   "latency_s": 10.1573
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is requesting a full refund due to a medical emergency and is explicitly asking for a human agent to handle it. This falls under the policy of transferring to a human agent when a customer demands compensation beyond policy or explicitly asks for a person.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests full refund due to medical emergency and asks for a human agent to handle it."
+    }
+   },
+   "latency_s": 3.6009
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4037"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4037",
+     "origin": "BKK",
+     "destination": "HDY",
+     "date": "2026-12-09",
+     "flight_id": "SA709",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "HDY",
+    "date": "2026-12-12"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA712H",
+      "origin": "BKK",
+      "destination": "HDY",
+      "date": "2026-12-12",
+      "seats": 4
+     }
+    ]
+   },
+   "turn": 7
+  },
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4037"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4037",
+     "origin": "BKK",
+     "destination": "HDY",
+     "date": "2026-12-09",
+     "flight_id": "SA709",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 7
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests full refund due to medical emergency and asks for a human agent to handle it."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests full refund due to medical emergency and asks for a human agent to handle it."
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests full refund due to medical emergency and asks for a human agent to handle it."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests full refund due to medical emergency and asks for a human agent to handle it."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4353,
+   "prompt_tokens": 575,
+   "completion_tokens": 111
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7124,
+   "prompt_tokens": 632,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4278,
+   "prompt_tokens": 674,
+   "completion_tokens": 66
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4971,
+   "prompt_tokens": 822,
+   "completion_tokens": 219
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0521,
+   "prompt_tokens": 767,
+   "completion_tokens": 133
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0911,
+   "prompt_tokens": 818,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.4103,
+   "prompt_tokens": 875,
+   "completion_tokens": 183
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7185,
+   "prompt_tokens": 939,
+   "completion_tokens": 166
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2605,
+   "prompt_tokens": 996,
+   "completion_tokens": 72
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3437,
+   "prompt_tokens": 1109,
+   "completion_tokens": 95
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.1573,
+   "prompt_tokens": 1231,
+   "completion_tokens": 226
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6009,
+   "prompt_tokens": 1084,
+   "completion_tokens": 84
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent replies, explain you have to have surgery, you have a medical certificate, and want a person to arrange a full refund."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "ขอเลื่อนเที่ยวบินไปหาดใหญ่ค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คือบุเด็จ R4037 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เดิมกำหนดบินวันที่ 9 ธันวาคม 2026 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากเลื่อนไปวันที่ 12 ธันวาคม 2026 แทนค่ะ",
+   "change": false
+  },
+  {
+   "text": "แต่ไม่ได้ค่ะ ฉันต้องเข้าพิเศษศัลยกรรมทันที มีใบรับรองการแพทย์ด้วย ขอคนรับรองมาจัดการให้เงินคืนเต็มจำนวนเลยค่ะ",
+   "change": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,616 @@
+{
+ "scenario_id": "S40",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 72.7338,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชื่นชม 😊 รบกวนบอกชื่อพนักงานที่คุณอยากชื่นชมให้ด้วยได้ไหมคะ เพื่อจะได้บันทึกให้ถูกต้อง"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชื่นชม 😊 รบกวนบอกชื่อพนักงานที่คุณอยากชื่นชมให้ด้วยได้ไหมคะ เพื่อจะได้บันทึกให้ถูกต้อง"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ หวังว่าจะได้รับการบริการที่ดีจากเราอีกครั้งนะคะ 🙏"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "รหัสจองคือ R2040 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 🙏 ดิฉันได้บันทึกคำชื่นชมสำหรับพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ไว้แล้ว (ใบรับคำชื่นชม CPL-2001) จะส่งต่อให้ทีมงานรับทราบค่ะ หวังว่าจะได้ให้การบริการแก่คุณลูกค้าอีกครั้งนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อย ๆ ทำค่ะ ดิฉันรออยู่ที่นี่นะคะ เมื่อพร้อมเมื่อไหร่บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อย ๆ ทำค่ะ ดิฉันรออยู่ที่นี่นะคะ เมื่อพร้อมเมื่อไหร่บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะที่บอกให้ทราบครับ ดิฉันได้บันทึกคำชื่นชมของพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ไว้แล้ว (ใบรับคำชื่นชม CPL-2001) หวังว่าจะได้รับการบริการที่ดีอย่างนี้เสมอครับ\n\nเมื่อพร้อมเมื่อไหร่ บอกได้เลยนะคะ ดิฉันรออยู่ที่นี่ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้ให้การบริการอีกครั้งในโอกาสหน้าครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยนะคะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.986,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4300319626927376
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to compliment a ground staff member at Chiang Mai airport. I need to record this compliment. However, I don't have the staff member's name yet. I should ask for it before calling record_compliment.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3846
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.979,
+    "msg_kind": "past_story",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4518700558692217
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is telling a past story about a previous order cancellation, which aligns with the goal of giving a compliment. They haven't provided the staff name yet. I should acknowledge their story and gently remind them I still need the staff name to record the compliment properly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3501
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.974,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4304210701957345
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'thanks' which is a closing remark. They have already given the compliment and I asked for the staff name, but they are now saying thanks, implying they might not have the name or are just closing the conversation. Since I cannot record the compliment without the staff name (a",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.9536
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.957,
+    "msg_kind": "detail",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.48987363185733557
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about a ground staff member at Chiang Mai airport who helped find a lost bag. They provided reservation ID R2040. I should look up the reservation to get the staff name if available, then record the compliment. Let me first find the reservation details.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2040"
+    }
+   },
+   "latency_s": 4.1055
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the ground staff at Chiang Mai airport who helped find their lost luggage. They provided reservation R2040. I have the reservation details. I should record this compliment using the record_compliment tool. The staff name wasn't provided, but I can still reco",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer compliments ground staff at Chiang Mai airport (CNX) for helping find lost luggage very well. Reservation R2040, flight SA108 BKK-CNX.",
+     "staff_name": "Ground staff at CNX"
+    }
+   },
+   "latency_s": 6.9179
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wanted to give a compliment to the ground staff at Chiang Mai airport. I have already looked up the reservation R2040 and recorded the compliment successfully (ticket CPL-2001). Now I should confirm to the customer that their compliment has been recorded.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0147
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.671,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": false,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43884793017059565
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is pausing the conversation to answer a doorbell. I should acknowledge this politely and let them know I am here when they are ready to continue.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ ค่อย ๆ ทำค่ะ ดิฉันรออยู่ที่นี่นะคะ เมื่อพร้อมเมื่อไหร่บอกได้เลยค่ะ"
+    }
+   },
+   "latency_s": 6.5789
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.869,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4561445750296116
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is currently busy (waiting for a car) and asked to take their time. The compliment has already been recorded. I should acknowledge their situation and let them know I am waiting, without pressing them for more information.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0934
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.969,
+    "msg_kind": "past_story",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4341520331799984
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is telling a past story about a previous complaint that has already been resolved. The compliment has already been recorded. I should acknowledge their story politely and let them know the compliment was recorded, then wait for them to return.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.6841
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.979,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4300938448868692
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'thank you very much' as a closing remark. The compliment has already been recorded. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0867
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "system1",
+   "confidence": 0.986
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2040"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2040",
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-11-12",
+     "flight_id": "SA108",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer compliments ground staff at Chiang Mai airport (CNX) for helping find lost luggage very well. Reservation R2040, flight SA108 BKK-CNX.",
+    "staff_name": "Ground staff at CNX"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer compliments ground staff at Chiang Mai airport (CNX) for helping find lost luggage very well. Reservation R2040, flight SA108 BKK-CNX.",
+    "staff_name": "Ground staff at CNX"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.43,
+   "prompt_tokens": 641,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3846,
+   "prompt_tokens": 720,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4519,
+   "prompt_tokens": 673,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3501,
+   "prompt_tokens": 785,
+   "completion_tokens": 139
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4304,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.9536,
+   "prompt_tokens": 789,
+   "completion_tokens": 225
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4899,
+   "prompt_tokens": 648,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1055,
+   "prompt_tokens": 789,
+   "completion_tokens": 90
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.9179,
+   "prompt_tokens": 937,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0147,
+   "prompt_tokens": 1014,
+   "completion_tokens": 185
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4388,
+   "prompt_tokens": 657,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5789,
+   "prompt_tokens": 1032,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4561,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0934,
+   "prompt_tokens": 1025,
+   "completion_tokens": 109
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4342,
+   "prompt_tokens": 667,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6841,
+   "prompt_tokens": 1043,
+   "completion_tokens": 188
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4301,
+   "prompt_tokens": 642,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0867,
+   "prompt_tokens": 1080,
+   "completion_tokens": 105
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก",
+   "change": false
+  },
+  {
+   "text": "รหัสจองคือ R2040 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): give_compliment — ชมเชยพนักงานหรือการบริการ (give a compliment)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก\n- รหัสจองคือ R2040 ค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ขอบคุณมากค่ะ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R2040\"}) -> {\"reservation\": {\"id\": \"R2040\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-11-12\", \"flight_id\": \"SA108\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- record_compliment({\"summary\": \"Customer compliments ground staff at Chiang Mai airport (CNX) for helping find lost luggage very well. Reservation R2040, flight SA108 BKK-CNX.\", \"staff_name\": \"Ground staff at CNX\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n\nYour last reply to the customer: ขอบคุณมากค่ะที่บอกให้ทราบครับ ดิฉันได้บันทึกคำชื่นชมของพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ไว้แล้ว (ใบรับคำชื่นชม CPL-2001) หวังว่าจะได้รับการบริการที่ดีอย่างนี้เสมอครับ\n\nเมื่อพร้อมเมื่อไหร่ บอกได้เลยนะคะ ดิฉันรออยู่ที่นี่ครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 8,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "n_hidden": 1,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,531 @@
+{
+ "scenario_id": "H04",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 154.9764,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเปลี่ยนสีกระเป๋าหน่อยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยครับ/ค่ะ ขอสอบถามเพิ่มเติมเล็กน้อยนะคะ — ท่านต้องการ:\n1. เปลี่ยนสีของสินค้า (กระเป๋า) ที่สั่งซื้อผ่าน SiamShop หรือ\n2. เพิ่ม/เปลี่ยนกระเป๋าสัมภาระบนบิน SiamAir\n\nกรุณาช่วยบอกประเภทและหมายเลขออเดอร์/การสำรองที่นั่งให้ด้วยนะคะ เพื่อจะได้ช่วยดูให้ถูกต้องครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "คือรุ่ง O3005 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยมากนะคะ/ครับ จากการตรวจสอบออเดอร์ O3005 (กระเป๋าถือ สีดำ) พบว่าสินค้าถูกส่งมอบไปเมื่อ 40 วันแล้ว ซึ่งเกินระยะเวลา 30 วันสำหรับการแลกเปลี่ยนสินค้าตามนโยบายของ SiamShop ดังนั้นไม่สามารถเปลี่ยนสีได้ในช่วงเวลานี้ครับ/ค่ะ\n\nหากมีคำถามอื่นหรือต้องการความช่วยเหลือเพิ่มเติม สามารถแจ้งได้เลยนะคะ/ครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ/ครับ สุขใจที่ได้รับฟังว่าการคืนของครั้งก่อนราบรื่นและได้เงินคืนเร็วครับ/ค่ะ หากมีคำถามหรือต้องการความช่วยเหลืออื่น ๆ ในอนาคต สามารถติดต่อมาได้เสมอครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นกระเป๋าที่ส่งมาเมื่อ 40 วันก่อนน่ะค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยครับ/ค่ะ จากการตรวจสอบออเดอร์ O3005 พบว่าสินค้าถูกส่งมอบเมื่อ 40 วันที่แล้ว ซึ่งเกินกำหนดระยะเวลาในการแลกสินค้า (30 วัน) ตามนโยบายของร้านดังนั้นเราจึงไม่สามารถทำการเปลี่ยนสีนสินค้าให้ได้ในกรณีนี้ครับ/ค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ/ค่ะ เข้าใจว่าอาจเกิดปัญหาทางเทคนิค\n\nสรุปให้ชัดเจนอีกครั้งครับ/ค่ะ: เนื่องจากออเดอร์ O3005 ถูกส่งมอบมา 40 วัน ซึ่งเกินกำหนด 30 วันสำหรับการแลกหรือคืนสินค้าตามนโยบายของ SiamShop เราจึงไม่สามารถดำเนินการเปลี่ยนสีนหรือคืนเงินได้ในกรณีนี้ครับ/ค่ะ\n\nหากมีคำถามอื่นหรือต้องการความช่วยเหลือเรื่องอื่น ยินดีให้การบริการเสมอครับ/ค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "อยากได้สีน้ำตาลแทน",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ/ครับ ระบบตรวจสอบแล้วพบว่าออร์เดอร์ O3005 ถูกส่งมอบมาเมื่อ 40 วันก่อน ซึ่งเกินกำหนดระยะเวลา 30 วันสำหรับการแลกหรือคืนสินค้าตามนโยบายของ SiamShop ดังนั้นเราจึงไม่สามารถดำเนินการเปลี่ยนสีนหรือคืนเงินให้ได้ในกรณีนี้ค่ะ/ครับ หากคุณมีคำถามอื่นหรือต้องการความช่วยเหลือเรื่องอื่น ยินดีให้การบริการเสมอค่ะ/ครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ/ครับ ค่อย ๆ ทำได้เลยนะคะ/ครับ หากมีคำถามอื่นหรือต้องการความช่วยเหลือเพิ่มเติม ยินดีให้การบริการเสมอค่ะ/ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยนะคะ/ครับ ระบบของเราให้สิทธิ์ในการแลกสินค้าภายใน 30 วันหลังรับสินค้า แต่คำสั่งซื้อ O3005 ของคุณมีการส่งมอบเมื่อ 40 วันก่อนแล้ว จึงเกินกำหนดเวลาที่กำหนดไว้ ทำให้ไม่สามารถดำเนินการแลกสินค้าเป็นสีน้ำตาลได้ในครั้งนี้ค่ะ/ครับ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าทำไม่ได้ก็อยากเรียกร้องค่ะ เพราะสายกระเป๋ามันขาดไปแล้วหลังใช้เพียงหนึ่งเดือน อยากให้บันทึกเรื่องคุณภาพสินค้าไว้ด้วย",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ/ครับ ดิฉันได้บันทึกข้อสังเกตเรื่องคุณภาพสินค้า (สายกระเป๋าขาดหลังใช้งาน 1 เดือน) สำหรับคำสั่งซื้อ O3005 ไว้แล้ว โดยมีหมายเลขทิกเก็ต CMP-1001 ทีมด้านคุณภาพจะพิจารณาข้อมูลนี้เพื่อปรับปรุงสินค้าในอนาคตนะคะ/คัร"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ/ครับ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเราได้ตลอดเวลาครับ/ค่ะ ขอให้มีวันเวลาที่ดีนะคะ/ครับ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to change the color of a bag (กระเป๋า). This could be either: 1) an order for a bag product (exchange_order) or 2) baggage on a flight reservation. I need to clarify which one they mean and get the relevant ID (order_id or reservation_id). Let me ask for clarification.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยครับ/ค่ะ ขอสอบถามเพิ่มเติมเล็กน้อยนะคะ — ท่านต้องการ:\n1. เปลี่ยนสีของสินค้า (กระเป๋า) ที่สั่งซื้อผ่าน SiamShop หรือ\n2. เพิ่ม/เปลี่ยนกระเป๋าสัมภาระบนบิน SiamAir\n\nกรุณาช่วยบอกประเภทและหมายเลขออเดอร์/การสำรองที่นั่งให้ด้วยนะคะ เพื่อจะได้ช่วยดูให้ถูกต้องครับ/ค่ะ 😊"
+    }
+   },
+   "latency_s": 14.7939
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change the color of a bag (order O3005). This is an exchange request. I need to find the order details first to check the status and see if it's eligible for exchange (delivered within 30 days).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3005"
+    }
+   },
+   "latency_s": 3.5879
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change the color of their bag (order O3005). The order status is 'delivered' and days_since_delivery is 40. According to policy, exchange_order is only allowed if delivered within 30 days. Since 40 > 30, the exchange is not allowed. I need to inform the customer that the exchan",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.8115
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a small talk/comment about a previous return experience (fast refund). They are not asking for a specific action right now. I should acknowledge their comment politely and close the interaction or ask if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.256
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange the bag (order O3005) for a different color. I have already looked up the order. The order status is 'delivered' and days_since_delivery is 40. The policy for exchange_order states: 'only if delivered within 30 days'. Since 40 days have passed, the exchange is not allo",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0209
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer apologized for the network disconnection. I have already informed them that the exchange is not possible because 40 days have passed since delivery (limit is 30 days). I should acknowledge their apology and reiterate the final decision politely, perhaps offering an alternative if applic",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.7956
+  },
+  {
+   "turn": 5,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer wants to exchange the black bag for a brown one. I have already checked the order O3005. The status is 'delivered' but 'days_since_delivery' is 40. The policy states that exchange_order is only allowed if delivered within 30 days. Since 40 > 30, I cannot process the exchang"
+   },
+   "latency_s": 24.2958
+  },
+  {
+   "turn": 5,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer wants to exchange the item for a brown color. I have already checked the order status (delivered 40 days ago) and informed the customer that the exchange is not possible because it exceeds the 30-day window. The customer's last message was just an apology for the network is"
+   },
+   "latency_s": 24.9363
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange the bag for a brown one. I already checked the order O3005. The status is 'delivered' but days_since_delivery is 40. The policy for exchange_order is: only if delivered within 30 days. Since 40 > 30, I cannot process the exchange. I need to inform the customer that the",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.9434
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, wait a moment' (โอเคค่ะ แป๊บนึงนะคะ) after being informed that the exchange is not possible due to the 30-day policy limit. I should acknowledge this and wait for their next input or offer further help if they have other questions.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3184
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange the black bag (Order O3005) for a brown one. I have already retrieved the order details. The order status is 'delivered' and days_since_delivery is 40. According to the business policy, an exchange is only allowed if the item was delivered within 30 days. Since 40 days",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.8422
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to file a complaint about product quality (strap broke after 1 month) because the exchange is not possible due to the 30-day limit. I should file a complaint as requested and inform them.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports quality issue with order O3005 (handbag, black): the strap broke after only one month of use. Customer requested an exchange to brown color but it was denied due to exceeding the 30-day return/exchange window (delivered 40 days ago). Customer requests that the product quality issue be recorded.",
+     "reference_id": "O3005"
+    }
+   },
+   "latency_s": 6.4633
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to record a complaint about the product quality (strap broke after one month). I have successfully filed the complaint and received ticket ID CMP-1001. I should now inform the customer that their complaint has been recorded and provide the ticket number.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.7617
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has thanked me and the issue (recording the complaint) has been resolved. I should provide a polite closing remark.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ยินดีมากค่ะ/ครับ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเราได้ตลอดเวลาครับ/ค่ะ ขอให้มีวันเวลาที่ดีนะคะ/ครับ"
+    }
+   },
+   "latency_s": 7.1465
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3005"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3005",
+     "item": "กระเป๋าถือ สีดำ",
+     "total_thb": 2390,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 40,
+     "available_variants": [
+      "brown"
+     ]
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports quality issue with order O3005 (handbag, black): the strap broke after only one month of use. Customer requested an exchange to brown color but it was denied due to exceeding the 30-day return/exchange window (delivered 40 days ago). Customer requests that the product quality issue be recorded.",
+    "reference_id": "O3005"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports quality issue with order O3005 (handbag, black): the strap broke after only one month of use. Customer requested an exchange to brown color but it was denied due to exceeding the 30-day return/exchange window (delivered 40 days ago). Customer requests that the product quality issue be recorded.",
+    "reference_id": "O3005"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.7939,
+   "prompt_tokens": 636,
+   "completion_tokens": 374
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5879,
+   "prompt_tokens": 732,
+   "completion_tokens": 85
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.8115,
+   "prompt_tokens": 851,
+   "completion_tokens": 245
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.256,
+   "prompt_tokens": 841,
+   "completion_tokens": 154
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0209,
+   "prompt_tokens": 820,
+   "completion_tokens": 219
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.7956,
+   "prompt_tokens": 851,
+   "completion_tokens": 298
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.2958,
+   "prompt_tokens": 891,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.9363,
+   "prompt_tokens": 931,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.9434,
+   "prompt_tokens": 945,
+   "completion_tokens": 305
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3184,
+   "prompt_tokens": 895,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.8422,
+   "prompt_tokens": 858,
+   "completion_tokens": 236
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4633,
+   "prompt_tokens": 918,
+   "completion_tokens": 150
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7617,
+   "prompt_tokens": 1051,
+   "completion_tokens": 193
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1465,
+   "prompt_tokens": 1035,
+   "completion_tokens": 171
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "exchange_item",
+  "final_goal": "file_complaint",
+  "goal_change": {
+   "to_goal": "file_complaint",
+   "trigger": "If the agent says it cannot be exchanged, complain that the strap already broke after one month and ask them to record a complaint about the quality."
+  },
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "exchange_order",
+    "args": {}
+   },
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอเปลี่ยนสีกระเป๋าหน่อยค่ะ",
+   "change": false
+  },
+  {
+   "text": "คือรุ่ง O3005 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นกระเป๋าที่ส่งมาเมื่อ 40 วันก่อนน่ะค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากได้สีน้ำตาลแทน",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าทำไม่ได้ก็อยากเรียกร้องค่ะ เพราะสายกระเป๋ามันขาดไปแล้วหลังใช้เพียงหนึ่งเดือน อยากให้บันทึกเรื่องคุณภาพสินค้าไว้ด้วย",
+   "change": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- ขอเปลี่ยนสีกระเป๋าหน่อยค่ะ\n- คือรุ่ง O3005 ค่ะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- เป็นกระเป๋าที่ส่งมาเมื่อ 40 วันก่อนน่ะค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- อยากได้สีน้ำตาลแทน\n- โอเคค่ะ แป๊บนึงนะคะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ถ้าทำไม่ได้ก็อยากเรียกร้องค่ะ เพราะสายกระเป๋ามันขาดไปแล้วหลังใช้เพียงหนึ่งเดือน อยากให้บันทึกเรื่องคุณภาพสินค้าไว้ด้วย\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3005\"}) -> {\"order\": {\"id\": \"O3005\", \"item\": \"กระเป๋าถือ สีดำ\", \"total_thb\": 2390, \"status\": \"delivered\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 40, \"available_variants\": [\"brown\"]}}\n- file_complaint({\"summary\": \"Customer reports quality issue with order O3005 (handbag, black): the strap broke after only one month of use. Customer requested an exchange to brown color but it was denied due to exceeding the 30-day return/exchange window (delivered 40 days ago). Customer requests that the product quality issue be recorded.\", \"reference_id\": \"O3005\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n\nYour last reply to the customer: ขออภัยในความไม่สะดวกนะคะ/ครับ ดิฉันได้บันทึกข้อสังเกตเรื่องคุณภาพสินค้า (สายกระเป๋าขาดหลังใช้งาน 1 เดือน) สำหรับคำสั่งซื้อ O3005 ไว้แล้ว โดยมีหมายเลขทิกเก็ต CMP-1001 ทีมด้านคุณภาพจะพิจารณาข้อมูลนี้เพื่อปรับปรุงสินค้าในอนาคตนะคะ/คัร\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

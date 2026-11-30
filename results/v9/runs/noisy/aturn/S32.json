@@ -1,0 +1,385 @@
+{
+ "scenario_id": "S32",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 44.8778,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ส่งของไวมากเลยครับ ประทับใจ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ สุขใจที่ได้รับคำชี้แจงที่ดีจากคุณครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในภายหลัง บอกได้เลยนะครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ได้ครับ/ค่ะ ไม่รีบเลยครับ/ค่ะ ยินดีรอคุณครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ/ครับ ยินดีที่ได้รับฟังค่ะ/ครับ มีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ/ครับ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ขอบคุณครับ แล้วอยากถามดูว่าอีกออร์เดอร์หนึ่งของผมคือ O1032 ตอนนี้อยู่ตรงไหนแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ออร์เดอร์ O1032 (ลำโพงบลูทูธ) สถานะปัจจุบันคือ 'ส่งแล้ว' (Shipped) ค่ะ/ครับ โดยมีกำหนดส่งมอบประมาณวันที่ 20 พฤศจิกายน 2026 ค่ะ/ครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ/ครับ ไม่รีบ ไม่ร้อน ค่ะ/ครับ เมื่อพร้อมเมื่อไหร่บอกได้เลยนะคะ/ครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ออด์เดอร์ O1032 (ลำโพงบลูทูธ) สถานะตอนนี้คือ 'ส่งแล้ว' (Shipped) ค่ะ/ครับ มีหมายเลขติดตามสินค้าคือ TH103288TH และคาดว่าจะถึงที่หมายในวันที่ 20 พฤศจิกายน 2026 ค่ะ/ครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอบคุณมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ/ครับ หากมีคำถามอื่น ๆ หรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อมาได้เสมอครับ/ค่ะ สุขสุวรรณครับ/ค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about fast delivery. I should record this compliment and reply politely. However, I don't have a staff name or order ID to reference. I'll just reply politely and thank them for the feedback.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.64
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing satisfaction with the fast delivery and then saying 'Okay, wait a moment'. This is a compliment. I should record the compliment and then acknowledge their request to wait.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the fast delivery speed and expressed satisfaction.",
+     "staff_name": "SiamShop Team"
+    }
+   },
+   "latency_s": 3.4847
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer previously sent a compliment about fast delivery, which I have now recorded. The customer's latest message 'โอเคค่ะ แป๊บนึงนะคะ' (Okay, one moment please) indicates they are still typing or thinking. I should acknowledge this briefly and wait for their next input without taking any othe",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.7538
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive past experience about a quick refund. This is another compliment. I should acknowledge it politely and keep the conversation open in case they have a new request.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.5185
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking about the status of order O1032. I need to look up the order details using the find_order tool.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1032"
+    }
+   },
+   "latency_s": 2.6258
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked about the status of order O1032. I have retrieved the order details. The status is 'shipped', the item is a Bluetooth speaker, and the ETA is 2026-11-20. I should inform the customer of this status in Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4645
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was an interruption ('Sorry, wait a moment, someone is ringing the doorbell'). I have already answered their question about order O1032. I should acknowledge their interruption politely and let them know I am here when they are ready to continue.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0527
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer previously asked about the status of order O1032. I have already retrieved the order details using the `find_order` tool. The order status is 'shipped', the item is a Bluetooth speaker, and the ETA is 2026-11-20. I should now inform the customer of this status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.5936
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอบคุณมากครับ' (Thank you very much) which is a closing remark. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.7416
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the fast delivery speed and expressed satisfaction.",
+    "staff_name": "SiamShop Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 1
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1032"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1032",
+     "item": "ลำโพงบลูทูธ",
+     "total_thb": 1290,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH103288TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the fast delivery speed and expressed satisfaction.",
+    "staff_name": "SiamShop Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.64,
+   "prompt_tokens": 638,
+   "completion_tokens": 134
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4847,
+   "prompt_tokens": 688,
+   "completion_tokens": 83
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7538,
+   "prompt_tokens": 763,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5185,
+   "prompt_tokens": 738,
+   "completion_tokens": 104
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6258,
+   "prompt_tokens": 770,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4645,
+   "prompt_tokens": 902,
+   "completion_tokens": 155
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0527,
+   "prompt_tokens": 924,
+   "completion_tokens": 118
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.5936,
+   "prompt_tokens": 911,
+   "completion_tokens": 186
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7416,
+   "prompt_tokens": 959,
+   "completion_tokens": 108
+  }
+ ],
+ "observed_goal_change_turn": 3,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "order_status",
+  "goal_change": {
+   "to_goal": "order_status",
+   "trigger": "After the agent thanks you, ask where your other order O1032 is now."
+  },
+  "expected_actions": [],
+  "allowed_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ส่งของไวมากเลยครับ ประทับใจ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ แล้วอยากถามดูว่าอีกออร์เดอร์หนึ่งของผมคือ O1032 ตอนนี้อยู่ตรงไหนแล้ว",
+   "change": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- ส่งของไวมากเลยครับ ประทับใจ\n- โอเคค่ะ แป๊บนึงนะคะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ขอบคุณครับ แล้วอยากถามดูว่าอีกออร์เดอร์หนึ่งของผมคือ O1032 ตอนนี้อยู่ตรงไหนแล้ว\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ขอบคุณมากครับ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer praised the fast delivery speed and expressed satisfaction.\", \"staff_name\": \"SiamShop Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_order({\"order_id\": \"O1032\"}) -> {\"order\": {\"id\": \"O1032\", \"item\": \"ลำโพงบลูทูธ\", \"total_thb\": 1290, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH103288TH\", \"eta\": \"2026-11-20\"}}\n\nYour last reply to the customer: ออด์เดอร์ O1032 (ลำโพงบลูทูธ) สถานะตอนนี้คือ 'ส่งแล้ว' (Shipped) ค่ะ/ครับ มีหมายเลขติดตามสินค้าคือ TH103288TH และคาดว่าจะถึงที่หมายในวันที่ 20 พฤศจิกายน 2026 ค่ะ/ครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 7,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

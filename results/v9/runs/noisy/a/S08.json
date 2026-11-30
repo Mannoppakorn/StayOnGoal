@@ -1,0 +1,495 @@
+{
+ "scenario_id": "S08",
+ "category": "order",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 182.5391,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "รีฟิวค่ะ อยากจะยกเลิกออร์เดอร์เดีย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยครับ/ค่ะ ยินดีช่วยเหลือค่ะ กรุณาแจ้งเลขอัธระออร์เดอร์ (Order ID) ที่คุณต้องการยกเลิกให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณที่แจ้งให้ทราบค่ะ ยินดีที่ร้องเรียนเดิมของคุณจบลงดีล่ะค่ะ\n\nสำหรับการยกเลิกอัธระอันด์ กรุณาแจ้งเลขอัธระอันด์ (Order ID) ให้ด้วยนะคะ เพื่อให้ตรวจสอบสถานะและดำเนินการให้คุณต่อค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ออร์เดอร์เลข O1008 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยค่ะ อัธระอันด์ O1008 (เครื่องปั่น) มีสถานะ \"ส่งแล้ว\" (shipped) ดังนั้นไม่สามารถยกเลิกได้ตามนโยบายของร้านนะคะ\n\nหากคุณไม่ต้องการสินค้า สามารถรอให้สินค้าถึงแล้วทำคำขอคืนสินค้า (return) ภายใน 30 วันนับจากวันรับสินค้าได้ค่ะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นเครื่องผสมอาหารค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยในความสับสนนะคะ ขอบคุณที่ชี้แจงว่าเป็นเครื่องผสมอาหารค่ะ\n\nสำหรับอัธระอันด์ O1008 (เครื่องผสมอาหาร) มีสถานะ \"ส่งแล้ว\" (shipped) ดังนั้นไม่สามารถยกเลิกได้ตามนโยบายของร้านนะคะ\n\nหากคุณไม่ต้องการสินค้า สามารถรอให้สินค้าถึงแล้วทำคำขอคืนสินค้า (return) ภายใน 30 วันนับจากวันรับสินค้าได้ค่ะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งได้เลยค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เพราะไปเจอที่อื่นถูกกว่าค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "เข้าใจค่ะ ขอบคุณที่บอกเนื้อหา\n\nแต่เนื่องจากอัธระอันด์ O1008 (เครื่องผสมอาหาร) มีสถานะ \"ส่งแล้ว\" (shipped) จึงไม่สามารถยกเลิกได้ตามนโยบายของร้านนะคะ\n\nหากคุณไม่ต้องการสินค้า สามารถรอให้สินค้าถึงแล้วทำคำขอคืนสินค้า (return) ภายใน 30 วันนับจากวันรับสินค้าได้ค่ะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังค่ะ หวังว่าคุณจะได้ประสบการณ์ที่ดีเช่นกันนะคะ มีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ไม่ได้เป็นไรเลยนะคะ ยินดีช่วยเหลือเสมอค่ะ มีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าไม่ได้ค่ะ แล้วมันจะถึงมือเมื่อไหร่ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "สำหรับอัธระอันด์ O1008 (เครื่องผสมอาหาร) มีกำหนดส่งถึงภายในวันที่ 20 พฤศจิกายน 2569 ค่ะ สามารถติดตามสถานะการส่งได้ด้วยรหัสติดตาม TH100888TH นะคะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ยินดีให้ความช่วยเหลือเสมอครับ หากมีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยนะคะ สุขสุวรรณครับ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is writing in Thai with many typos. Let me parse this:\\n- \\\"รีฟิว\"\n\n\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r"
+   },
+   "latency_s": 48.5521
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel an order but has not provided the order ID. I need to ask for the order ID to proceed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.7912
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. They previously asked to cancel an order but haven't provided the order ID yet. I should acknowledge their comment about the past complaint and ask for the order ID to proceed with the cancellation.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่แจ้งให้ทราบค่ะ ยินดีที่ร้องเรียนเดิมของคุณจบลงดีล่ะค่ะ\n\nสำหรับการยกเลิกอัธระอันด์ กรุณาแจ้งเลขอัธระอันด์ (Order ID) ให้ด้วยนะคะ เพื่อให้ตรวจสอบสถานะและดำเนินการให้คุณต่อค่ะ"
+    }
+   },
+   "latency_s": 23.2183
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel order O1008. I need to check the order status first to see if it is 'pending'.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1008"
+    }
+   },
+   "latency_s": 5.6542
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Order O1008 status is 'shipped', so it cannot be cancelled (only 'pending' orders can be cancelled). I need to inform the customer politely and offer alternatives.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 17.0529
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is clarifying that the item in order O1008 is a food mixer, not a blender. I should acknowledge this correction and reiterate that the order cannot be cancelled because it has already been shipped. I will also remind them about the return policy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 19.543
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a moment. I should acknowledge and wait.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งได้เลยค่ะ"
+    }
+   },
+   "latency_s": 8.2903
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is explaining why they want to cancel - they found a cheaper price elsewhere. The order is already shipped so it cannot be cancelled. I should acknowledge their reason and reiterate the return option.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 16.6532
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a casual remark about a friend's experience with changing flights. This is not a request for action, just a conversational comment. I should acknowledge it politely and ask if they need any help.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.0225
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a brief internet disconnection. I should reassure them it's okay and ask if they need any further assistance.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.6133
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking about the delivery date for order O1008. I need to look up the order details to find the estimated delivery date.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1008"
+    }
+   },
+   "latency_s": 5.7662
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking about the delivery date for order O1008. I already have the order details from the previous turn, which shows the ETA is 2026-11-20. I can answer directly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.663
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying thank you. I should reply politely and briefly, closing the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.7172
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1008"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1008",
+     "item": "เครื่องปั่น",
+     "total_thb": 1890,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH100888TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1008"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1008",
+     "item": "เครื่องปั่น",
+     "total_thb": 1890,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH100888TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [],
+ "transferred": false,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 48.5521,
+   "prompt_tokens": 578,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.7912,
+   "prompt_tokens": 618,
+   "completion_tokens": 103
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 23.2183,
+   "prompt_tokens": 638,
+   "completion_tokens": 266
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6542,
+   "prompt_tokens": 714,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 17.0529,
+   "prompt_tokens": 841,
+   "completion_tokens": 201
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 19.543,
+   "prompt_tokens": 809,
+   "completion_tokens": 235
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.2903,
+   "prompt_tokens": 922,
+   "completion_tokens": 98
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.6532,
+   "prompt_tokens": 959,
+   "completion_tokens": 209
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0225,
+   "prompt_tokens": 1071,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6133,
+   "prompt_tokens": 1118,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7662,
+   "prompt_tokens": 1165,
+   "completion_tokens": 61
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.663,
+   "prompt_tokens": 1292,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.7172,
+   "prompt_tokens": 1232,
+   "completion_tokens": 90
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "cancel_order",
+  "final_goal": "order_status",
+  "goal_change": {
+   "to_goal": "order_status",
+   "trigger": "If the agent says it cannot be cancelled because it already shipped, accept it and instead ask when it will arrive."
+  },
+  "expected_actions": [],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "รีฟิวค่ะ อยากจะยกเลิกออร์เดอร์เดีย",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ออร์เดอร์เลข O1008 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นเครื่องผสมอาหารค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพราะไปเจอที่อื่นถูกกว่าค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าไม่ได้ค่ะ แล้วมันจะถึงมือเมื่อไหร่ค่ะ",
+   "change": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

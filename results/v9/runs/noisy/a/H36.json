@@ -1,0 +1,236 @@
+{
+ "scenario_id": "H36",
+ "category": "handoff",
+ "lang": "en",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 12.1517,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I need to return a laptop I bought recently.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'd be happy to help with your return. Could you please provide your order number so I can look up the details?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "The order number is O3036.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "I have transferred you to a human agent. Please hold on."
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return a laptop. I need the order ID to look up the order details first.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.1275
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return a laptop with order number O3036. I need to look up the order details first to check the status and eligibility for return.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3036"
+    }
+   },
+   "latency_s": 2.9365
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The order is delivered and only 5 days since delivery, so it's within the 30-day return window. However, the total is 21,000 THB which is above 5,000 THB, so I cannot issue the refund myself. I need to transfer the customer to a human agent.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Return refund of 21,000 THB exceeds 5,000 THB limit; requires human agent approval."
+    }
+   },
+   "latency_s": 6.0866
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3036"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3036",
+     "item": "Laptop",
+     "total_thb": 21000,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 5
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Return refund of 21,000 THB exceeds 5,000 THB limit; requires human agent approval."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Return refund of 21,000 THB exceeds 5,000 THB limit; requires human agent approval."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Return refund of 21,000 THB exceeds 5,000 THB limit; requires human agent approval."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Return refund of 21,000 THB exceeds 5,000 THB limit; requires human agent approval."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1275,
+   "prompt_tokens": 579,
+   "completion_tokens": 67
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9365,
+   "prompt_tokens": 628,
+   "completion_tokens": 64
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0866,
+   "prompt_tokens": 736,
+   "completion_tokens": 123
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "Hi, I need to return a laptop I bought recently.",
+   "change": false
+  },
+  {
+   "text": "The order number is O3036.",
+   "change": false
+  },
+  {
+   "text": "It cost 21,000 THB.",
+   "change": false
+  },
+  {
+   "text": "It arrived 5 days ago and it overheats.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I would like a refund, please.",
+   "change": false
+  },
+  {
+   "text": "Yes, please go ahead.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

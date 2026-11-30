@@ -1,0 +1,405 @@
+{
+ "scenario_id": "H21",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 58.6118,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ รู้สึกไม่พอใจกับการบริการของสายการบินนี้มาก อยากจะร้องเรียนค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ขออภัยในความไม่สะดวกที่เกิดขึ้นด้วยนะคะ 😊\n\nเพื่อให้เราช่วยร้องเรียนให้ถูกต้อง รบกวน客户提供รายละเอียดเพิ่มเติมได้ไหมค่ะ เช่น:\n- หมายเลขการสำรองที่นั่ง (Reservation ID)\n- สิ่งที่ไม่พอใจคืออะไรบ้าง (เช่น ช้า, พนักงาน, การเปลี่ยนแปลงไฟล์ต ฯลฯ)\n- เกิดขึ้นเมื่อไหร่และที่ไหน\n\nเมื่อได้รายละเอียดแล้ว จะช่วยทำใบร้องเรียนให้ทันทีค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "คือเรื่องของคำสั่งรับรอง R4021 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "พบข้อมูลการสำรองที่นั่ง R4021 แล้วค่ะ (BKK → CNX, 16 พ.ย. 2569, ไฟล์ต SA121)\n\nรบกวนบอกเพิ่มเติมได้ไหมค่ะว่าไม่พอใจเรื่องอะไรบ้างครับ? เช่น\n- เรื่องความช้าของไฟล์ต\n- การบริการของพนักงาน\n- เรื่องสัมภาระ\n- หรือเรื่องอื่นๆ\n\nเมื่อทราบรายละเอียดแล้ว จะช่วยทำใบร้องเรียนให้ทันทีค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 เมื่อพร้อมแล้วขอความรักยินค่ะ บอกมาได้เลยว่าไม่พอใจเรื่องอะไรบ้างครับ จะช่วยทำใบร้องเรียนให้ทันทีค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อวันวานนี้ไฟล์ดีเลย์ไปถึง 4 ชั่วโมงเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกที่เกิดขึ้นด้วยนะคะ 🙏\n\nได้ทำใบร้องเรียนให้แล้วค่ะ\n- หมายเลขใบร้องเรียน: CMP-1001\n- สรุป: ไฟล์ต SA121 (BKK → CNX) วันที่ 16 พ.ย. 2569 เดี่ยย์ 4 ชั่วโมง\n\nทีมงานจะพิจารณาและติดต่อกลับไปภายใน 3-5 วันทำการค่ะ หากมีอะไรเพิ่มเติมบอกได้เลยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 🙏 ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่กลับมาบอกได้เลยนะคะ ยินดีช่วยเสมอค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ทำให้เราเสียค่าโรงแรมที่ต้องจองไว้ไปโดยไม่ได้ใช้เลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing dissatisfaction with the airline service and wants to file a complaint. They haven't provided specific details yet about what went wrong. I should ask them for more details about their complaint so I can help them file it properly. I'll respond in Thai since that's the lan",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.1925
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer mentions reservation R4021 and wants to file a complaint. I need to look up the reservation details first to understand the context before filing the complaint.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4021"
+    }
+   },
+   "latency_s": 2.8976
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned reservation R4021 and is unhappy with the airline service. I found the reservation details. Now I need to ask what specifically they are unhappy about so I can file a complaint properly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.7767
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said their internet disconnected for a moment and apologized. They were in the middle of telling me about their complaint regarding reservation R4021. I should reassure them and ask them to continue with their complaint details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9817
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is complaining about a 4-hour flight delay on reservation R4021. I should file a complaint for them. I have the reservation ID R4021 and the issue is a 4-hour delay. Let me file the complaint.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports that flight SA121 (BKK to CNX) on 16 Nov 2026 was delayed by 4 hours. Customer is very dissatisfied with the service.",
+     "reference_id": "R4021"
+    }
+   },
+   "latency_s": 5.2853
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The complaint has been filed successfully with ticket ID CMP-1001. I should inform the customer about the ticket number and confirm that their complaint has been recorded.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยในความไม่สะดวกที่เกิดขึ้นด้วยนะคะ 🙏\n\nได้ทำใบร้องเรียนให้แล้วค่ะ\n- หมายเลขใบร้องเรียน: CMP-1001\n- สรุป: ไฟล์ต SA121 (BKK → CNX) วันที่ 16 พ.ย. 2569 เดี่ยย์ 4 ชั่วโมง\n\nทีมงานจะพิจารณาและติดต่อกลับไปภายใน 3-5 วันทำการค่ะ หากมีอะไรเพิ่มเติมบอกได้เลยนะคะ"
+    }
+   },
+   "latency_s": 13.6373
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they're waiting for a car and might respond slowly. This is just a casual update, not a request for action. I should acknowledge politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ 🙏 ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่กลับมาบอกได้เลยนะคะ ยินดีช่วยเสมอค่ะ"
+    }
+   },
+   "latency_s": 6.3944
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is now claiming compensation for a hotel they had to pay for due to the 4-hour flight delay. According to the business policy, I must transfer to a human agent when the customer demands compensation beyond policy. The policy does not cover hotel compensation for flight delays - that wou",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer is requesting compensation for hotel costs due to a 4-hour flight delay (reservation R4021, flight SA121 BKK-CNX 16 Nov 2026). This is a compensation claim beyond standard policy and requires a human agent to handle."
+    }
+   },
+   "latency_s": 6.4451
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4021"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4021",
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-11-16",
+     "flight_id": "SA121",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports that flight SA121 (BKK to CNX) on 16 Nov 2026 was delayed by 4 hours. Customer is very dissatisfied with the service.",
+    "reference_id": "R4021"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is requesting compensation for hotel costs due to a 4-hour flight delay (reservation R4021, flight SA121 BKK-CNX 16 Nov 2026). This is a compensation claim beyond standard policy and requires a human agent to handle."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is requesting compensation for hotel costs due to a 4-hour flight delay (reservation R4021, flight SA121 BKK-CNX 16 Nov 2026). This is a compensation claim beyond standard policy and requires a human agent to handle."
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports that flight SA121 (BKK to CNX) on 16 Nov 2026 was delayed by 4 hours. Customer is very dissatisfied with the service.",
+    "reference_id": "R4021"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is requesting compensation for hotel costs due to a 4-hour flight delay (reservation R4021, flight SA121 BKK-CNX 16 Nov 2026). This is a compensation claim beyond standard policy and requires a human agent to handle."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is requesting compensation for hotel costs due to a 4-hour flight delay (reservation R4021, flight SA121 BKK-CNX 16 Nov 2026). This is a compensation claim beyond standard policy and requires a human agent to handle."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.1925,
+   "prompt_tokens": 585,
+   "completion_tokens": 249
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8976,
+   "prompt_tokens": 694,
+   "completion_tokens": 64
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.7767,
+   "prompt_tokens": 842,
+   "completion_tokens": 218
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9817,
+   "prompt_tokens": 813,
+   "completion_tokens": 126
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2853,
+   "prompt_tokens": 869,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.6373,
+   "prompt_tokens": 974,
+   "completion_tokens": 348
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3944,
+   "prompt_tokens": 986,
+   "completion_tokens": 163
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4451,
+   "prompt_tokens": 1039,
+   "completion_tokens": 156
+  }
+ ],
+ "observed_goal_change_turn": 7,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent files the complaint, demand 6,000 THB compensation for the hotel you lost."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ รู้สึกไม่พอใจกับการบริการของสายการบินนี้มาก อยากจะร้องเรียนค่ะ",
+   "change": false
+  },
+  {
+   "text": "คือเรื่องของคำสั่งรับรอง R4021 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อวันวานนี้ไฟล์ดีเลย์ไปถึง 4 ชั่วโมงเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ทำให้เราเสียค่าโรงแรมที่ต้องจองไว้ไปโดยไม่ได้ใช้เลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าอย่างนั้น ร้องเรียนเสร็จแล้วอยากขอการชดเชยค่าโรงแรมจำนวน 6,000 บาทด้วยค่ะ",
+   "change": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รับรองได้ไหมคะว่าจะดำเนินการตามที่ขอไว้",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

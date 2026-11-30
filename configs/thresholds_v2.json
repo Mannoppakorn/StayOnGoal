@@ -1,0 +1,11 @@
+{
+  "tau_act": 0.65,
+  "tau_abs": 0.1,
+  "chg_lo": 0.3,
+  "chg_hi": 0.3,
+  "hum_lo": 0.0,
+  "hum_hi": 0.05,
+  "ach_lo": 0.5,
+  "ach_hi": 0.5,
+  "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+}

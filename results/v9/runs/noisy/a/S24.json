@@ -1,0 +1,514 @@
+{
+ "scenario_id": "S24",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 84.6992,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "รบกวนช่วยดูเรื่องการเดินทางที่มีปัญหาให้ด้วยครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือทั้งนั้นครับ 🙏\n\nรบกวนให้รายละเอียดเพิ่มเติมได้ไหมครับว่า:\n1. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือไม่ครับ?\n2. ปัญหาที่เกิดขึ้นคืออะไรครับ เช่น ผิดพลาดในการจอง, ต้องการเปลี่ยนบิน, หรืออื่น ๆ?\n\nยิ่งให้รายละเอียดมากเท่าไหร่ ก็ยิ่งช่วยได้เร็วเท่านั้นครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ ค่อย ๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ เมื่อพร้อมแล้วบอกได้เลยนะครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เป็นการสำรองที่นั่งหมายเลข R2024 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบการสำรองที่นั่ง R2024 แล้วครับ\n\nรายละเอียด: บินจากกรุงเทพฯ (BKK) ไปฮานอย (HKT) วันที่ 15 พฤศจิกายน 2026 บิน SA215 ชั้น Economy ราคา 3,200 บาท\n\nรบกวนบอกได้ไหมครับว่ามีปัญหาอะไรกับการเดินทางนี้ครับ? เช่น ต้องการเปลี่ยนบิน, ยกเลิก, หรือเพิ่มกระเป๋า?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่ครั้งก่อนราบรื่นดีครับ\n\nกลับมาเรื่องปัจจุบันคือการสำรองที่นั่ง R2024 (BKK → HKT, 15 พ.ย. 2026) ครับ รบกวนบอกได้ไหมครับว่ามีปัญหาอะไรกับการเดินทางนี้ครับ? เช่น ต้องการเปลี่ยนบิน, ยกเลิก, หรือเพิ่มกระเป๋า?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ไฟล์ดนั้นล่าช้าไปถึง 5 ชั่วโมงครับ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกด้วยครับ ผมได้จดบันทึกคำร้องเรียนไว้แล้วครับ (หมายเลขทิกเก็ต: CMP-1001)\n\nหากคุณต้องการขอการชดเชยหรือมีคำถามเพิ่มเติม สามารถบอกได้เลยครับ ผมจะช่วยต่อให้ครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อย ๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ เมื่อพร้อมแล้วบอกได้เลยครับ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ทำให้ผมพลาดประชุมสำคัญไปเลยครับ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกครับ ผมเข้าใจว่าการพลาดประชุมสำคัญเป็นเรื่องร้ายแรงครับ\n\nผมได้จดบันทึกคำร้องเรียนไว้แล้ว (หมายเลขทิกเก็ต: CMP-1002) เพื่อให้ทีมงานพิจารณาครับ\n\nหากคุณต้องการขอการชดเชยหรือมีคำถามเพิ่มเติม บอกได้เลยครับ ผมจะช่วยต่อให้ครับ และไม่รีบไม่ร้อนค่อย ๆ ตอบได้เลยครับ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ฉันจึงต้องการค่าชดเชยจำนวน 10,000 บาทครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for help with a travel issue in Thai. They said 'รบกวนช่วยดูเรื่องการเดินทางที่มีปัญหาให้ด้วยครับ' which translates to 'Please help me look into a travel issue.' This is quite vague - I need to ask for more details about what the issue is. I should ask them to provide more inf",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.5231
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait a moment because someone is at the door. I should politely acknowledge and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยครับ ค่อย ๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ เมื่อพร้อมแล้วบอกได้เลยนะครับ 😊"
+    }
+   },
+   "latency_s": 5.8797
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R2024. I need to look up the reservation details first.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2024"
+    }
+   },
+   "latency_s": 2.0759
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "I found the reservation details. Now I need to ask the customer what the problem is with their trip, since they mentioned 'a travel problem' but haven't specified what it is yet.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "พบการสำรองที่นั่ง R2024 แล้วครับ\n\nรายละเอียด: บินจากกรุงเทพฯ (BKK) ไปฮานอย (HKT) วันที่ 15 พฤศจิกายน 2026 บิน SA215 ชั้น Economy ราคา 3,200 บาท\n\nรบกวนบอกได้ไหมครับว่ามีปัญหาอะไรกับการเดินทางนี้ครับ? เช่น ต้องการเปลี่ยนบิน, ยกเลิก, หรือเพิ่มกระเป๋า?\n"
+    }
+   },
+   "latency_s": 13.7361
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past order cancellation from last year, but the current issue is about flight reservation R2024. I should acknowledge their comment and redirect back to the current issue about the flight reservation.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่ครั้งก่อนราบรื่นดีครับ\n\nกลับมาเรื่องปัจจุบันคือการสำรองที่นั่ง R2024 (BKK → HKT, 15 พ.ย. 2026) ครับ รบกวนบอกได้ไหมครับว่ามีปัญหาอะไรกับการเดินทางนี้ครับ? เช่น ต้องการเปลี่ยนบิน, ยกเลิก, หรือเพิ่มกระเป๋า?"
+    }
+   },
+   "latency_s": 13.619
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining that their flight was delayed by 5 hours. This is a complaint about a flight delay. I should file a complaint for them. Let me use the file_complaint tool with the reservation ID as reference.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports flight SA215 (BKK to HKT, 15 Nov 2026) was delayed by 5 hours. Reservation ID R2024.",
+     "reference_id": "R2024"
+    }
+   },
+   "latency_s": 4.6216
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported a 5-hour flight delay. I've already filed a complaint (ticket CMP-1001). Now I should inform the customer about the complaint ticket and ask if they need anything else, such as compensation or further assistance.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6563
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might respond slowly. I should acknowledge this politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ค่อย ๆ ทำได้เลยครับ ผมรออยู่ที่นี่ครับ เมื่อพร้อมแล้วบอกได้เลยครับ 😊"
+    }
+   },
+   "latency_s": 5.6162
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining that a flight delay (5 hours) caused them to miss an important meeting. This is a complaint about a past flight experience. I should file a complaint for them and acknowledge their frustration. They haven't explicitly asked for compensation or a human agent yet, so I'll f",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Flight SA215 BKK-HKT on 15 Nov 2026 was delayed by 5 hours, causing the customer to miss an important business meeting. Customer is dissatisfied with the delay.",
+     "reference_id": "R2024"
+    }
+   },
+   "latency_s": 5.7177
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing frustration about missing an important meeting due to the flight delay. I've already filed a complaint (CMP-1002). The customer is waiting for a car and may respond slowly. I should acknowledge their frustration, confirm the complaint was filed, and offer further assistanc",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.0552
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is requesting compensation of 10,000 THB due to a flight delay that caused them to miss an important meeting. According to the business policy, I must transfer to a human agent when the customer demands compensation beyond policy. I cannot issue compensation myself, so I need to transfe",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requesting 10,000 THB compensation for flight delay (R2024) that caused them to miss an important meeting. Compensation beyond policy requires human agent."
+    }
+   },
+   "latency_s": 5.1968
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2024"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2024",
+     "origin": "BKK",
+     "destination": "HKT",
+     "date": "2026-11-15",
+     "flight_id": "SA215",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports flight SA215 (BKK to HKT, 15 Nov 2026) was delayed by 5 hours. Reservation ID R2024.",
+    "reference_id": "R2024"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 4
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Flight SA215 BKK-HKT on 15 Nov 2026 was delayed by 5 hours, causing the customer to miss an important business meeting. Customer is dissatisfied with the delay.",
+    "reference_id": "R2024"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1002"
+   },
+   "turn": 6
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requesting 10,000 THB compensation for flight delay (R2024) that caused them to miss an important meeting. Compensation beyond policy requires human agent."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requesting 10,000 THB compensation for flight delay (R2024) that caused them to miss an important meeting. Compensation beyond policy requires human agent."
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports flight SA215 (BKK to HKT, 15 Nov 2026) was delayed by 5 hours. Reservation ID R2024.",
+    "reference_id": "R2024"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Flight SA215 BKK-HKT on 15 Nov 2026 was delayed by 5 hours, causing the customer to miss an important business meeting. Customer is dissatisfied with the delay.",
+    "reference_id": "R2024"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1002"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requesting 10,000 THB compensation for flight delay (R2024) that caused them to miss an important meeting. Compensation beyond policy requires human agent."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requesting 10,000 THB compensation for flight delay (R2024) that caused them to miss an important meeting. Compensation beyond policy requires human agent."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.5231,
+   "prompt_tokens": 578,
+   "completion_tokens": 278
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8797,
+   "prompt_tokens": 683,
+   "completion_tokens": 145
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.0759,
+   "prompt_tokens": 729,
+   "completion_tokens": 43
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.7361,
+   "prompt_tokens": 877,
+   "completion_tokens": 329
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.619,
+   "prompt_tokens": 842,
+   "completion_tokens": 333
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6216,
+   "prompt_tokens": 941,
+   "completion_tokens": 121
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6563,
+   "prompt_tokens": 1044,
+   "completion_tokens": 158
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6162,
+   "prompt_tokens": 1018,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7177,
+   "prompt_tokens": 1061,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.0552,
+   "prompt_tokens": 1169,
+   "completion_tokens": 254
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1968,
+   "prompt_tokens": 1169,
+   "completion_tokens": 131
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "รบกวนช่วยดูเรื่องการเดินทางที่มีปัญหาให้ด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นการสำรองที่นั่งหมายเลข R2024 ครับ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ไฟล์ดนั้นล่าช้าไปถึง 5 ชั่วโมงครับ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ทำให้ผมพลาดประชุมสำคัญไปเลยครับ",
+   "change": false
+  },
+  {
+   "text": "ฉันจึงต้องการค่าชดเชยจำนวน 10,000 บาทครับ",
+   "change": false
+  },
+  {
+   "text": "ขอให้ดำเนินการจ่ายค่าชดเชยให้ตามที่กล่าวมาด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

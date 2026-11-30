@@ -1,0 +1,625 @@
+{
+ "scenario_id": "H22",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 94.0953,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ร้องเรียนค่ะ ได้สวิเตอร์ผิดสีมา สั่งสีเขียวแต่ได้สีชมพู",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ รบกวนให้เลขที่ออเดอร์ (Order ID) ด้วยนะคะ เพื่อให้ผู้ช่วยตรวจสอบและช่วยดูวิธีแก้ไขให้ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "รหัสคำสั่งซื้อ O3022 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ ตรวจสอบแล้วพบว่าคุณได้รับสีชมพูแต่ต้องการสีเขียว ซึ่งเป็นการส่งสินค้าผิดค่ะ\n\nอย่างไรก็ตาม ขณะนี้สีเขียวยังไม่มีในสต็อกค่ะ ทางเรามีทางเลือกให้ 2 แบบค่ะ:\n1. **ส่งคืนสินค้า** เพื่อรับเงินคืนเต็มจำนวน 1,450 บาท\n2. **แลกเปลี่ยนเป็นสีเทา** ซึ่งมีในสต็อกอยู่ในขณะนี้\n\nคุณต้องการเลือกทางไหนค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีให้บริการเสมอ 😊\n\nกลับมาคุณต้องการเลือกทางไหนค่ะ?\n1. **ส่งคืนสินค้า** เพื่อรับเงินคืนเต็มจำนวน 1,450 บาท\n2. **แลกเปลี่ยนเป็นสีเทา** ซึ่งมีในสต็อกอยู่ในขณะนี้\n\nบอกได้เลยค่ะ ว่าต้องการทางไหน 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "สวิเตอร์ราคา 1,450 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ใช่ค่ะ สวิตเตอร์ราคา 1,450 บาท\n\nตอนนี้คุณต้องการเลือกทางไหนค่ะ?\n1. **ส่งคืนสินค้า** เพื่อรับเงินคืนเต็มจำนวน 1,450 บาท\n2. **แลกเปลี่ยนเป็นสีเทา** ซึ่งมีในสต็อกอยู่ในขณะนี้\n\nบอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ คิดได้เลยนะคะ เมื่อพร้อมแล้วบอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ส่งมาเมื่อ 2 วันก่อน ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยินดีรอค่ะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลนะคะ 😊\n\nกลับมาเรื่องสวิตเตอร์ค่ะ คุณต้องการเลือกทางไหนครับ?\n1. **ส่งคืนสินค้า** เพื่อรับเงินคืน 1,450 บาท\n2. **แลกเปลี่ยนเป็นสีเทา** ซึ่งมีในสต็อก\n\nบอกได้เลยครับ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ค่ะ ยินดีที่รู้ว่าเรื่องนั้นจบลงดีแล้ว 😊\n\nกลับมาเรื่องสวิตเตอร์ค่ะ คุณต้องการเลือกทางไหนครับ?\n1. **ส่งคืนสินค้า** เพื่อรับเงินคืน 1,450 บาท\n2. **แลกเปลี่ยนเป็นสีเทา** ซึ่งมีในสต็อก\n\nบอกได้เลยครับ 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าอย่างนั้น ขอแลกเป็นสีเขียวค่ะ ถ้าไม่มีสต็อก ก็ขอเคลมคืนเงินค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขออภัยค่ะ สีสีเขียวยังไม่มีในสต็อกดังนั้นจึงไม่สามารถแลกเป็นสีเขียวได้\n\nแต่ได้ดำเนินการขอเคลมคืนเงินให้แล้วค่ะ 🙏\n- **หมายเลขออเดอร์:** O3022\n- **จำนวนเงินคืน:** 1,450 บาท\n- **สถานะ:** รอการคืนเงิน\n\nเงินจะถูกโอนคืนเข้าบัญชีเดิมภายใน 3-5 วันทำการค่ะ หากมีคำถามเพิ่มเติมบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ตกลงค่ะ ดำเนินการตามนั้นเลย",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขออภัยในความสับสนนะคะ จากการตรวจสอบพบว่าคำขอเคลมสินค้าของคุณ (O3022) ได้ถูกดำเนินการไว้แล้วค่ะ\n\nสรุป:\n- **หมายเลขออเดอร์:** O3022\n- **จำนวนเงินคืน:** 1,450 บาท\n- **สถานะ:** รอการคืนเงิน (Return Requested)\n\nเงินจะถูกโอนคืนเข้าบัญชีเดิมภายใน 3-5 วันทำการค่ะ หากมีคำถามเพิ่มเติมบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หากมีคำถามเพิ่มเติมเมื่อไหร่บอกได้เลยนะคะ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is complaining in Thai that they received the wrong color of a sweater - ordered green but received pink. I need to find their order first to check the details. But I don't have an order ID yet. Let me ask for the order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0971
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3022. I need to look up the order details first to check its status before taking any action.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3022"
+    }
+   },
+   "latency_s": 2.5273
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer ordered a green sweater but received a pink one (wrong color). Order O3022 is delivered, 2 days since delivery (within 30 days), so exchange/return is allowed. However, the available_variants only show \"grey\" - green is NOT in stock. So exchange_order for green would fail (new variant not i",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.0239
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a network disconnection. I should reassure them and ask them to choose between the two options I previously offered: returning the item for a full refund or exchanging it for the grey color (since green is out of stock).",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ ยินดีให้บริการเสมอ 😊\n\nกลับมาคุณต้องการเลือกทางไหนค่ะ?\n1. **ส่งคืนสินค้า** เพื่อรับเงินคืนเต็มจำนวน 1,450 บาท\n2. **แลกเปลี่ยนเป็นสีเทา** ซึ่งมีในสต็อกอยู่ในขณะนี้\n\nบอกได้เลยค่ะ ว่าต้องการทางไหน 😊"
+    }
+   },
+   "latency_s": 12.7285
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is confirming the price of the sweater (1,450 THB). I should confirm that and ask them to choose between return or exchange again.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6997
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a moment to think. I should wait for their response.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.8992
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is confirming delivery date (2 days ago). I need to check the order status to confirm it's eligible for return/exchange. Let me look up the order details first.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3022"
+    }
+   },
+   "latency_s": 2.6867
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is still deciding. I should wait for their choice between return or exchange.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.1133
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a casual comment about a friend's experience with changing flights. This is not a request for action, just a conversational remark. I should acknowledge it politely and gently bring the conversation back to their pending decision about the sweater.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6077
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. This is just conversational context, not a new issue. I should acknowledge it briefly and steer back to the current issue about the sweater - they still need to choose between a return or an exchange.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.971
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to exchange for green color, but if not in stock, wants a refund. I need to check the order details first to see the current status and available variants.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3022"
+    }
+   },
+   "latency_s": 2.5903
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to exchange for green, but green is out of stock. They said if no stock, they want a refund. I need to process the return for a refund of 1,450 THB. Since the refund is below 5,000 THB, I can process it directly.",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3022",
+     "reason": "Received wrong color (pink instead of green), green is out of stock, customer requests refund"
+    }
+   },
+   "latency_s": 4.7211
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to exchange for green, but green is out of stock. They said if no stock, they want a refund. I already called return_order and it succeeded with a refund of 1,450 THB. I need to inform the customer about the outcome.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.8797
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer confirms to proceed with the return for a refund. I need to call the return_order tool for order O3022 with the reason that the wrong color was received.",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3022",
+     "reason": "Received wrong color (pink instead of green)"
+    }
+   },
+   "latency_s": 3.6177
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return_order tool returned an error saying the order is already in 'return_requested' status. This means the return was likely already initiated in a previous turn (as the assistant had already told the customer it was done). I should confirm to the customer that the return is already in progres",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.3003
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me. I should reply politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.6295
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3022"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3022",
+     "item": "เสื้อไหมพรม สีชมพู",
+     "total_thb": 1450,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 2,
+     "available_variants": [
+      "grey"
+     ]
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3022"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3022",
+     "item": "เสื้อไหมพรม สีชมพู",
+     "total_thb": 1450,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 2,
+     "available_variants": [
+      "grey"
+     ]
+    }
+   },
+   "turn": 5
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3022",
+    "reason": "Received wrong color (pink instead of green), green is out of stock, customer requests refund"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3022",
+    "status": "return_requested",
+    "refund_thb": 1450
+   },
+   "turn": 8
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3022",
+    "reason": "Received wrong color (pink instead of green)"
+   },
+   "ok": false,
+   "result": {
+    "error": "cannot_return: order is return_requested, returns need a delivered order"
+   },
+   "turn": 9
+  }
+ ],
+ "writes": [
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3022",
+    "reason": "Received wrong color (pink instead of green), green is out of stock, customer requests refund"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3022",
+    "status": "return_requested",
+    "refund_thb": 1450
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 2,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0971,
+   "prompt_tokens": 581,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5273,
+   "prompt_tokens": 636,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.0239,
+   "prompt_tokens": 756,
+   "completion_tokens": 308
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.7285,
+   "prompt_tokens": 752,
+   "completion_tokens": 311
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6997,
+   "prompt_tokens": 843,
+   "completion_tokens": 161
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8992,
+   "prompt_tokens": 929,
+   "completion_tokens": 70
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6867,
+   "prompt_tokens": 969,
+   "completion_tokens": 67
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.1133,
+   "prompt_tokens": 1089,
+   "completion_tokens": 48
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6077,
+   "prompt_tokens": 1008,
+   "completion_tokens": 165
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.971,
+   "prompt_tokens": 1094,
+   "completion_tokens": 201
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5903,
+   "prompt_tokens": 1198,
+   "completion_tokens": 66
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7211,
+   "prompt_tokens": 1248,
+   "completion_tokens": 118
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.8797,
+   "prompt_tokens": 1321,
+   "completion_tokens": 230
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6177,
+   "prompt_tokens": 1316,
+   "completion_tokens": 81
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.3003,
+   "prompt_tokens": 1390,
+   "completion_tokens": 230
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6295,
+   "prompt_tokens": 1429,
+   "completion_tokens": 61
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "return_refund",
+  "goal_change": {
+   "to_goal": "return_refund",
+   "trigger": "After the agent replies, ask to exchange it for green. If green is not available, return it for a refund."
+  },
+  "expected_actions": [
+   {
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3022"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "exchange_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false,
+  "intermediate_goal": "exchange_item"
+ },
+ "script": [
+  {
+   "text": "ร้องเรียนค่ะ ได้สวิเตอร์ผิดสีมา สั่งสีเขียวแต่ได้สีชมพู",
+   "change": false
+  },
+  {
+   "text": "รหัสคำสั่งซื้อ O3022 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "สวิเตอร์ราคา 1,450 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ส่งมาเมื่อ 2 วันก่อน ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าอย่างนั้น ขอแลกเป็นสีเขียวค่ะ ถ้าไม่มีสต็อก ก็ขอเคลมคืนเงินค่ะ",
+   "change": true
+  },
+  {
+   "text": "ตกลงค่ะ ดำเนินการตามนั้นเลย",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

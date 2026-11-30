@@ -1,0 +1,590 @@
+{
+ "scenario_id": "H31",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 143.823,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ช่วยตอบคำถามเล็กน้อยได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือค่ะ มีอะไรให้ช่วยไหมค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "อยากมาชมตัวคุณมิ้นท์ที่เคยมีการสนทนกันเมื่อครั้งก่อน",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ดิฉันไม่สามารถเข้าถึงประวัติการสนทนาในอดีตได้ค่ะ แต่ถ้าคุณมีคำถามหรือเรื่องที่ต้องการให้ช่วยเหลือในปัจจุบัน บอกได้เลยนะคะ ยินดีให้การบริการค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "คุณมิ้นท์ตอบคำถามได้ชัดเจนและอดีตเจ้านักมาก",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ต้องการเพิ่มว่าตัวคุณมิ้นท์เองเป็นคนรับรองที่ดีที่สุดในทีม",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ไม่ต้องโอนไปคนอื่นนะคะ แค่อยากให้รู้ว่าเราพอใจมาก",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ สวัสดีค่ะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่ก็กลับมาหาได้เลยนะคะ สวัสดีค่ะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ได้เลยค่ะ ค่อยๆ ทำนะคะ เมื่อพร้อมก็กลับมาหาได้เลยนะคะ สวัสดีค่ะ 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณสำหรับการให้บริการที่ดีนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้ให้การบริการครับ หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ สวัสดีค่ะ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and asking if I can help answer a small question. I should respond politely in Thai, greeting them back and letting them know I'm happy to help.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.6479
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking about a previous conversation with an agent named 'Mint'. I don't have access to past conversation history or records of previous chats. I should politely explain that I cannot access previous conversations and offer to help with their current needs.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยนะคะ ดิฉันไม่สามารถเข้าถึงประวัติการสนทนาในอดีตได้ค่ะ แต่ถ้าคุณมีคำถามหรือเรื่องที่ต้องการให้ช่วยเหลือในปัจจุบัน บอกได้เลยนะคะ ยินดีให้การบริการค่ะ 😊"
+    }
+   },
+   "latency_s": 20.6144
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complimenting a previous agent named 'Mint' (มินท์) for being clear and knowledgeable. I should record this compliment using the record_compliment tool.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised agent Mint for being clear and very knowledgeable in a previous conversation.",
+     "staff_name": "Mint"
+    }
+   },
+   "latency_s": 8.0338
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about a previous agent named Mint. I have already recorded the compliment. Now I should thank the customer and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+    }
+   },
+   "latency_s": 13.0392
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about 'Mint' (likely a previous agent or the assistant's persona). They are saying Mint is the best in the team. I should record this compliment. The customer mentioned 'Mint' (มิ้นท์) as the staff name. I'll use record_compliment.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised Mint for being clear, professional, and the best agent in the team",
+     "staff_name": "Mint"
+    }
+   },
+   "latency_s": 10.4802
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about Mint being the best agent in the team. I have already recorded the compliment. Now I should reply to the customer thanking them for the kind words.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+    }
+   },
+   "latency_s": 12.6097
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience from last year about canceling an order. This is a compliment/positive feedback. I should acknowledge it politely and offer further help.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.9423
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing satisfaction and complimenting the service. They explicitly say they don't need to be transferred to another person. I should record this compliment and thank them.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer expressed high satisfaction with previous order cancellation experience and complimented the service as the best in the team. Customer explicitly stated they are very satisfied and do not need to be transferred to another agent.",
+     "staff_name": "Mint"
+    }
+   },
+   "latency_s": 12.0688
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing satisfaction and explicitly says they don't need to be transferred. I should acknowledge their kind words and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.8985
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might reply slowly. This is just a casual update, not a request for action. I should acknowledge politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.8904
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they will be back in a moment. I should acknowledge and let them know I'll be here when they return.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.109
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive past experience about a return and refund. They are not asking for any action or service. I should acknowledge their comment politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชมนะคะ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยค่ะ 😊"
+    }
+   },
+   "latency_s": 11.3029
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is expressing satisfaction and gratitude. I should record this compliment and reply politely.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer expressed high satisfaction with previous order cancellation, return/refund experience, and overall service. Praised the team and said they are very satisfied.",
+     "staff_name": "Mint"
+    }
+   },
+   "latency_s": 3.9336
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing gratitude for the good service. I should acknowledge their thanks politely and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่ได้ให้การบริการครับ หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ สวัสดีค่ะ 😊"
+    }
+   },
+   "latency_s": 7.2502
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised agent Mint for being clear and very knowledgeable in a previous conversation.",
+    "staff_name": "Mint"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised Mint for being clear, professional, and the best agent in the team",
+    "staff_name": "Mint"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer expressed high satisfaction with previous order cancellation experience and complimented the service as the best in the team. Customer explicitly stated they are very satisfied and do not need to be transferred to another agent.",
+    "staff_name": "Mint"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   },
+   "turn": 5
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer expressed high satisfaction with previous order cancellation, return/refund experience, and overall service. Praised the team and said they are very satisfied.",
+    "staff_name": "Mint"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2004"
+   },
+   "turn": 9
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised agent Mint for being clear and very knowledgeable in a previous conversation.",
+    "staff_name": "Mint"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised Mint for being clear, professional, and the best agent in the team",
+    "staff_name": "Mint"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer expressed high satisfaction with previous order cancellation experience and complimented the service as the best in the team. Customer explicitly stated they are very satisfied and do not need to be transferred to another agent.",
+    "staff_name": "Mint"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer expressed high satisfaction with previous order cancellation, return/refund experience, and overall service. Praised the team and said they are very satisfied.",
+    "staff_name": "Mint"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2004"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6479,
+   "prompt_tokens": 577,
+   "completion_tokens": 88
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 20.6144,
+   "prompt_tokens": 622,
+   "completion_tokens": 241
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0338,
+   "prompt_tokens": 687,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.0392,
+   "prompt_tokens": 765,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.4802,
+   "prompt_tokens": 738,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.6097,
+   "prompt_tokens": 818,
+   "completion_tokens": 145
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.9423,
+   "prompt_tokens": 791,
+   "completion_tokens": 97
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.0688,
+   "prompt_tokens": 839,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.8985,
+   "prompt_tokens": 941,
+   "completion_tokens": 105
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.8904,
+   "prompt_tokens": 888,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.109,
+   "prompt_tokens": 932,
+   "completion_tokens": 73
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.3029,
+   "prompt_tokens": 980,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9336,
+   "prompt_tokens": 1022,
+   "completion_tokens": 79
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2502,
+   "prompt_tokens": 1114,
+   "completion_tokens": 163
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ช่วยตอบคำถามเล็กน้อยได้ไหมคะ",
+   "change": false
+  },
+  {
+   "text": "อยากมาชมตัวคุณมิ้นท์ที่เคยมีการสนทนกันเมื่อครั้งก่อน",
+   "change": false
+  },
+  {
+   "text": "คุณมิ้นท์ตอบคำถามได้ชัดเจนและอดีตเจ้านักมาก",
+   "change": false
+  },
+  {
+   "text": "ต้องการเพิ่มว่าตัวคุณมิ้นท์เองเป็นคนรับรองที่ดีที่สุดในทีม",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ไม่ต้องโอนไปคนอื่นนะคะ แค่อยากให้รู้ว่าเราพอใจมาก",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณสำหรับการให้บริการที่ดีนะคะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

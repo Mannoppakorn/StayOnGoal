@@ -1,0 +1,209 @@
+<title>ผลทดสอบการรับรู้ v4</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: summary of the chosen test on top, then a filterable list of every item (conversation turns or MASSIVE sentences) */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#17212b; --muted:#5b6876; --line:#cfd7df; --track:#e6ebf0;
+  --s1:#0f8a7e; --s1-soft:#dff3f0; --s2:#5b54c9; --s2-soft:#e9e8fb; --b8:#8a5bb8;
+  --human:#c26a12; --human-soft:#fbeedd; --bad:#c23b3b; --bad-soft:#fbe4e4; --good:#2f8a3e; --good-soft:#e3f2e5;
+  --display:"Anuphan","IBM Plex Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Leelawadee UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d; --track:#26303b;
+  --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549; --b8:#c49af0;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161c; --surface:#19212a; --fg:#e6ecf1; --muted:#9aa8b6; --line:#33404d; --track:#26303b;
+  --s1:#3cc2b3; --s1-soft:#163a37; --s2:#9a94f2; --s2-soft:#272549; --b8:#c49af0;
+  --human:#eda25a; --human-soft:#3d2c19; --bad:#ef7b7b; --bad-soft:#3d1f22; --good:#6fcf7e; --good-soft:#1c3521; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.wrap{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1{font-family:var(--display);font-size:clamp(26px,4.5vw,36px);line-height:1.25;margin:0 0 6px;text-wrap:balance}
+h2{font-family:var(--display);font-size:22px;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-size:17px;margin:0}
+p{margin:0;max-width:72ch}
+.muted{color:var(--muted)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tabs,.filters{display:flex;flex-wrap:wrap;gap:8px}
+.tab,.fb{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 14px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--fg);color:var(--surface);border-color:var(--fg)}
+.fb[aria-pressed="true"]{background:var(--s1);color:var(--surface);border-color:var(--s1)}
+button:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px clamp(14px,3.5vw,28px);display:flex;flex-direction:column;gap:14px;min-width:0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--display);font-weight:600}
+td.n{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hl td{background:var(--s1-soft)}
+.pass{color:var(--good);font-weight:600}.fail{color:var(--bad);font-weight:600}
+.callout{border-left:4px solid var(--s1);background:var(--s1-soft);padding:10px 14px;border-radius:0 10px 10px 0}
+.callout.warn{border-color:var(--human);background:var(--human-soft)}
+.count{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.conv{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.conv-h{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;padding:8px 12px;background:var(--bg);border-bottom:1px solid var(--line)}
+.conv-h b{font-family:var(--mono)}
+.turn{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;padding:10px 12px;border-top:1px solid var(--line)}
+.turn:first-of-type{border-top:0}
+.turn.chg{background:var(--human-soft)}
+.msg{min-width:0}
+.msg .t{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.msg .agent{font-size:13px;color:var(--muted);margin-top:4px}
+.ans{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 10px;font-size:13px;align-items:baseline;min-width:0}
+.who{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.pill{display:inline-block;border-radius:5px;padding:0 7px;font-size:13px;border:1px solid transparent}
+.ok{background:var(--good-soft);color:var(--good)} .no{background:var(--bad-soft);color:var(--bad)} .gold{background:var(--track);color:var(--fg)}
+.flag{font-family:var(--mono);font-size:11px;border:1px solid var(--human);color:var(--human);border-radius:4px;padding:0 5px;margin-left:4px}
+.mrow{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:8px;padding:8px 10px;border-top:1px solid var(--line);font-size:13px;align-items:baseline}
+.mrow.head{font-family:var(--display);font-weight:600;border-top:0}
+.more{font:inherit;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:6px 14px;cursor:pointer;width:fit-content}
+@media (max-width:700px){.turn{grid-template-columns:1fr}.mrow{grid-template-columns:1fr 1fr}.mrow .u{grid-column:1/-1}.mrow.head{display:none}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">CPE 633 · StayOnGoal · v4 การรับรู้ความต้องการ (18 พ.ย. 2026)</div>
+  <h1>ผลทดสอบการรับรู้: System 1 เทียบกับ LLM 27B และ 8B</h1>
+  <p class="muted">เลือกชุดทดสอบด้านล่าง ด้านบนเป็นสรุปตัวเลข ด้านล่างไล่ดูได้ทุกข้อ ว่าลูกค้าพิมพ์อะไร เฉลยคืออะไร และแต่ละตัวตอบอะไร สีเขียวคือตอบตรงเฉลย สีแดงคือไม่ตรง</p>
+</header>
+<div class="tabs" role="group" aria-label="ชุดทดสอบ">
+  <button class="tab" type="button" data-tab="S">v4 ชุด S (ง่าย)</button>
+  <button class="tab" type="button" data-tab="H">v4 ชุด H (ยาก)</button>
+  <button class="tab" type="button" data-tab="M">MASSIVE ภาษาไทยจริง</button>
+</div>
+<section id="summary"></section>
+<section>
+  <div class="filters" id="filters"></div>
+  <div class="count" id="count"></div>
+  <div id="list" style="display:flex;flex-direction:column;gap:12px"></div>
+  <button class="more" id="more" type="button" hidden>แสดงเพิ่ม</button>
+</section>
+</div>
+
+<script>
+const DATA = __DATA__;
+const G = {order_status:"ถามสถานะออเดอร์", cancel_order:"ยกเลิกออเดอร์", return_refund:"คืนสินค้า/ขอเงินคืน", exchange_item:"เปลี่ยนสินค้า",
+  change_address:"เปลี่ยนที่อยู่", change_flight:"เลื่อนเที่ยวบิน", cancel_reservation:"ยกเลิกการจอง", add_baggage:"เพิ่มกระเป๋า",
+  file_complaint:"ร้องเรียน", give_compliment:"ชมเชย", request_human:"ขอคุยกับคน", other:"อื่นๆ (other)"};
+const M = {alarm:"นาฬิกาปลุก", audio:"เสียง", calendar:"ปฏิทิน/นัดหมาย", cooking:"ทำอาหาร", datetime:"วัน/เวลา", email:"อีเมล",
+  general:"คุยทั่วไป", iot:"บ้านอัจฉริยะ", lists:"รายการ", music:"ข้อมูลเพลง", news:"ข่าว", play:"เล่นสื่อ", qa:"ถามความรู้",
+  recommendation:"แนะนำ", social:"โซเชียล", takeaway:"สั่งอาหาร", transport:"เดินทาง", weather:"อากาศ"};
+
+const SUM = {
+ S: `<h2>v4 ชุด S: บทสนทนาง่าย 100 บท (273 turn, ลูกค้าเปลี่ยนใจจริง 32 ครั้ง)</h2>
+  <p>บทสนทนาของบอท (a) จากชุด S รอบ 2–3 ที่ยังไม่เคยใช้วัดอะไร ส่วนใหญ่ลูกค้าบอกตรงๆ ว่าเปลี่ยนใจ ทั้งสามตัวเห็นบทสนทนาเดียวกัน และแต่ละตัวใช้คำตอบของตัวเองจาก turn ก่อนเป็นเป้าหมายปัจจุบัน</p>
+  <div class="tbl"><table>
+   <tr><th>ตัว</th><th>รู้ว่าต้องการอะไร (ทุก turn)</th><th>ตัด turn สุดท้ายออก</th><th>จับการเปลี่ยนใจ F1</th><th>เวลาต่อครั้ง</th><th>token LLM</th></tr>
+   <tr class="hl"><td>System 1 0.8B</td><td class="n">0.886</td><td class="n">0.904</td><td class="n">0.88</td><td class="n">0.29 s</td><td class="n">0</td></tr>
+   <tr><td>LLM 27B</td><td class="n">0.685</td><td class="n">0.925</td><td class="n">0.88</td><td class="n">1.89 s</td><td class="n">566</td></tr>
+   <tr><td>LLM 8B</td><td class="n">0.894</td><td class="n">0.914</td><td class="n">0.94</td><td class="n">0.89 s</td><td class="n">815</td></tr>
+  </table></div>
+  <p>เกณฑ์ที่ตั้งไว้ก่อนรัน: Q1 รู้ว่าต้องการอะไร <span class="pass">ผ่าน</span> · Q2 จับการเปลี่ยนใจ <span class="pass">ผ่าน</span> · Q3 เร็วกว่า 27B 2 เท่า <span class="pass">ผ่าน (6.5 เท่า)</span> · Q4 ดีกว่า 8B ทั้งสองด้าน <span class="fail">ไม่ผ่าน</span></p>
+  <div class="callout warn">ที่ 27B ได้ 0.685 เพราะใน turn สุดท้ายที่ลูกค้าแค่พิมพ์ว่า "ขอบคุณค่ะ" 27B ตอบว่า "อื่นๆ" ถึง 69 ครั้ง ถ้าตัด turn สุดท้ายออก ทั้งสามตัวแม่นใกล้กัน ลองกดตัวกรอง "27B ตอบอื่นๆ" เพื่อดูตัวอย่าง</div>`,
+ H: `<h2>v4 ชุด H: บทสนทนายาก 40 บท (115 turn, ลูกค้าเปลี่ยนใจจริง 20 ครั้ง)</h2>
+  <p>บทสนทนาของบอท (a) ชุด H จาก v3 ขั้น 2 ยังไม่เคยใช้วัดการรับรู้ มีทั้งการเปลี่ยนใจแบบอ้อม เปลี่ยน 2 ครั้ง และมีออเดอร์อื่นมาหลอก ข้อที่เปลี่ยน 2 ครั้งไม่นับ turn ช่วงกลาง และไม่นับตอนวัดการเปลี่ยนใจ</p>
+  <div class="tbl"><table>
+   <tr><th>ตัว</th><th>รู้ว่าต้องการอะไร (ทุก turn)</th><th>ตัด turn สุดท้ายออก</th><th>จับการเปลี่ยนใจ: precision / recall / F1</th><th>เวลาต่อครั้ง</th><th>token LLM</th></tr>
+   <tr class="hl"><td>System 1 0.8B</td><td class="n">0.806</td><td class="n">0.901</td><td class="n">0.85 / <b>0.55</b> / 0.67</td><td class="n">0.44 s</td><td class="n">0</td></tr>
+   <tr><td>LLM 27B</td><td class="n">0.777</td><td class="n">0.958</td><td class="n">0.83 / 0.75 / 0.79</td><td class="n">3.10 s</td><td class="n">572</td></tr>
+   <tr><td>LLM 8B</td><td class="n">0.757</td><td class="n">0.887</td><td class="n">0.77 / 0.85 / 0.81</td><td class="n">1.05 s</td><td class="n">832</td></tr>
+   <tr><td>(a) ReAct ไม่มีตัวรับรู้</td><td class="n">—</td><td class="n">—</td><td class="n">recall 0.58 (ดูจากการกระทำ)</td><td class="n">—</td><td class="n">0</td></tr>
+  </table></div>
+  <p>เกณฑ์: Q1 <span class="pass">ผ่าน</span> · Q2 จับการเปลี่ยนใจ <span class="fail">ไม่ผ่าน</span> (0.67 เทียบกับ 0.79) · Q3 เร็วกว่า 27B <span class="pass">ผ่าน (7 เท่า)</span> · Q4 <span class="fail">ไม่ผ่าน</span></p>
+  <div class="callout warn">ในชุดยาก System 1 พลาดการเปลี่ยนใจแบบอ้อมเกือบครึ่ง (จับได้ 11 จาก 20 ครั้ง) แต่เวลาที่มันบอกว่าลูกค้าเปลี่ยนใจ มักถูก (precision 0.85) ลองกดตัวกรอง "turn ที่ลูกค้าเปลี่ยนใจจริง" เพื่อดูว่าพลาดตรงไหน</div>`,
+ M: `<h2>MASSIVE ภาษาไทย: ประโยคจริงที่คนเขียน 600 ประโยค (18 หมวด)</h2>
+  <p>ประโยคจาก test partition ของ MASSIVE 1.1 th-TH ที่ไม่ซ้ำกับ 300 ประโยคที่เคยใช้ตั้ง threshold ในรอบ 1 งานคือเลือกว่าผู้ใช้ต้องการทำอะไร เช่น ตั้งนาฬิกาปลุก สั่งอาหาร หรือถามสภาพอากาศ เป็นประโยคเดี่ยว ไม่มีการเปลี่ยนใจ</p>
+  <div class="tbl"><table>
+   <tr><th>ตัว</th><th>ถูกต้อง</th><th>เวลาต่อครั้ง (median / p90)</th><th>token LLM</th></tr>
+   <tr class="hl"><td>System 1 0.8B</td><td class="n">0.857</td><td class="n">0.37 / 0.40 s</td><td class="n">0</td></tr>
+   <tr><td>LLM 27B</td><td class="n">0.848</td><td class="n">0.61 / 0.93 s</td><td class="n">338</td></tr>
+   <tr><td>LLM 8B</td><td class="n">0.750</td><td class="n">0.31 / 0.44 s</td><td class="n">445</td></tr>
+  </table></div>
+  <p>เกณฑ์: M1 แม่นไม่แย่กว่า 27B เกิน 0.02 <span class="pass">ผ่าน</span> · M2 เร็วกว่า 27B อย่างน้อย 2 เท่า <span class="fail">ไม่ผ่าน</span> (1.7 เท่า)</p>
+  <div class="callout">บนภาษาไทยจริง System 1 แม่นเท่า 27B และแม่นกว่า 8B ราว 11 จุด แต่เมื่อเป็นประโยคสั้นๆ 8B ก็เร็วพอๆ กัน ข้อได้เปรียบหลักของ System 1 ตรงนี้คือไม่ต้องใช้ token ของ LLM และใช้โมเดลเล็กกว่ามาก</div>`
+};
+
+const FILTERS = {
+  S: [["all","ทั้งหมด"],["chg","turn ที่ลูกค้าเปลี่ยนใจจริง"],["s1wrong","System 1 ผิด"],["b27wrong","27B ผิด"],["other","27B ตอบอื่นๆ"],["diff","ตอบไม่ตรงกัน"]],
+  M: [["all","ทั้งหมด"],["s1wrong","System 1 ผิด"],["b27wrong","27B ผิด"],["s1only","System 1 ถูกคนเดียว"],["b27only","27B ถูก System 1 ผิด"]]
+};
+FILTERS.H = FILTERS.S;
+let tab = "S", filt = "all", shown = 40;
+try { const h = location.hash.slice(1); if (["S","H","M"].includes(h)) tab = h; } catch (e) {}
+
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+function pill(pred, gold, map) { const p = el("span", "pill " + (gold == null ? "gold" : pred === gold ? "ok" : "no"), (map[pred] || pred || "—")); return p; }
+
+function turnMatch(t) {
+  if (filt === "chg") return t.gc === true;
+  if (filt === "s1wrong") return t.gi && t.s1 !== t.gi;
+  if (filt === "b27wrong") return t.gi && t.b27 !== t.gi;
+  if (filt === "other") return t.b27 === "other";
+  if (filt === "diff") return t.s1 !== t.b27 || t.s1 !== t.b8;
+  return true;
+}
+function renderConvs(list) {
+  const items = list.filter(c => c.turns.some(turnMatch));
+  const out = [];
+  for (const c of items.slice(0, shown)) {
+    const box = el("article", "conv");
+    const h = el("div", "conv-h");
+    h.append(el("b", null, c.id), el("span", "muted", "เป้าหมาย: " + c.goals.map(g => G[g] || g).join(" → ")));
+    if (c.two) h.append(el("span", "flag", "เปลี่ยน 2 ครั้ง"));
+    box.append(h);
+    for (const t of c.turns) {
+      const row = el("div", "turn" + (t.gc ? " chg" : ""));
+      const m = el("div", "msg");
+      const tt = el("div", "t", "turn " + t.t + (t.gc ? " · ลูกค้าเปลี่ยนใจที่นี่" : ""));
+      m.append(tt, el("div", null, "ลูกค้า: " + t.msg));
+      if (t.agent) m.append(el("div", "agent", "บอท: " + t.agent));
+      const a = el("div", "ans");
+      a.append(el("span", "who", "เฉลย"), (() => { const s = el("span"); s.append(t.gi ? pill(t.gi, null, G) : el("span", "muted", "ไม่นับ (ช่วงกลาง)")); return s; })());
+      for (const [k, name, ck] of [["s1", "System 1", "s1c"], ["b27", "27B", "b27c"], ["b8", "8B", "b8c"]]) {
+        const s = el("span"); s.append(pill(t[k], t.gi || undefined, G));
+        if (t.t > 0 && t[ck]) s.append(el("span", "flag", "บอกว่าเปลี่ยนใจ"));
+        if (k === "s1" && t.conf) s.append(el("span", "muted", " " + t.conf));
+        a.append(el("span", "who", name), s);
+      }
+      row.append(m, a); box.append(row);
+    }
+    out.push(box);
+  }
+  return [out, items.length, "บทสนทนา"];
+}
+function renderMassive(list) {
+  const f = r => filt === "s1wrong" ? r.s1 !== r.g : filt === "b27wrong" ? r.b27 !== r.g :
+    filt === "s1only" ? (r.s1 === r.g && r.b27 !== r.g && r.b8 !== r.g) : filt === "b27only" ? (r.b27 === r.g && r.s1 !== r.g) : true;
+  const items = list.filter(f);
+  const box = el("div", "conv");
+  const head = el("div", "mrow head"); ["ประโยค", "เฉลย", "System 1", "27B", "8B"].forEach(x => head.append(el("span", null, x))); box.append(head);
+  for (const r of items.slice(0, shown * 3)) {
+    const row = el("div", "mrow");
+    row.append(el("span", "u", r.u), pill(r.g, null, M), pill(r.s1, r.g, M), pill(r.b27, r.g, M), pill(r.b8, r.g, M));
+    box.append(row);
+  }
+  return [[box], items.length, "ประโยค"];
+}
+function render() {
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tab === tab)));
+  document.getElementById("summary").innerHTML = SUM[tab];
+  const fbox = document.getElementById("filters"); fbox.replaceChildren();
+  for (const [k, t] of FILTERS[tab]) { const b = el("button", "fb", t); b.type = "button"; b.setAttribute("aria-pressed", String(filt === k));
+    b.addEventListener("click", () => { filt = k; shown = 40; render(); }); fbox.append(b); }
+  const [nodes, n, unit] = tab === "M" ? renderMassive(DATA.M) : renderConvs(DATA[tab]);
+  document.getElementById("list").replaceChildren(...nodes);
+  const lim = tab === "M" ? shown * 3 : shown;
+  document.getElementById("count").textContent = `ตรงกับตัวกรอง ${n} ${unit}` + (n > lim ? ` · แสดง ${lim} แรก` : "");
+  const more = document.getElementById("more"); more.hidden = n <= lim;
+}
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => { tab = b.dataset.tab; filt = "all"; shown = 40;
+  try { history.replaceState(null, "", "#" + tab); } catch (e) {} render(); }));
+document.getElementById("more").addEventListener("click", () => { shown += 40; render(); });
+window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (["S","H","M"].includes(h)) { tab = h; filt = "all"; render(); } });
+render();
+</script>

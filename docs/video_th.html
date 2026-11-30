@@ -1,0 +1,541 @@
+<meta charset="utf-8">
+<title>StayOnGoal · CPE633</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* layout: a deck of fixed 1920x1080 slides, scaled to the window; ?clip=1 shows one slide at a time for video */
+:root{
+  --paper:#EEF1F4; --card:#FFFFFF; --ink:#152230; --mute:#5E6B78; --line:#D3DAE1;
+  --a:#7A8796; --b:#C27A12; --c:#0B8577; --err:#C23B2E; --ok:#23804F; --note:#FFF3C4;
+  --head:"Kanit","IBM Plex Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+html,body{background:#1B2733;color:var(--ink)}
+body{font-family:var(--body);margin:0}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+/* browse chrome */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+  padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  background:#1B2733;color:#E8EDF2;font-size:13px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:#1B2733}
+.top b{font-family:var(--head);font-size:16px;font-weight:600;margin-right:6px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px}
+.top nav a,.top .lang{color:#C9D3DC;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #3A4A5A}
+.top nav a:hover,.top nav a:focus-visible{background:#2D3D4D;color:#fff;outline:none}
+.top .lang{margin-left:auto;border-color:#0B8577;color:#7FE0D3}
+.deck{display:flex;flex-direction:column;gap:18px;align-items:center;padding-block:18px 40px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.frame{width:100%;max-width:1600px;position:relative;overflow:hidden;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.frame>.slide{position:absolute;left:0;top:0;transform-origin:0 0}
+/* slide */
+.slide{width:1920px;height:1080px;box-sizing:border-box;padding:60px 84px 185px;background:var(--paper);overflow:hidden;
+  display:flex;flex-direction:column;gap:26px;font-size:24px;line-height:1.45}
+h1,h2{font-family:var(--head);font-weight:600;text-wrap:balance;margin:0;letter-spacing:.2px}
+h2{font-size:52px;line-height:1.15}
+small{font-size:.8em;color:var(--mute)}
+.eyebrow,.qn,.tag{font-family:var(--mono);text-transform:uppercase;letter-spacing:2px;font-size:20px;color:var(--c)}
+/* title */
+.s-title{justify-content:center}
+.hero{display:flex;flex-direction:column;gap:30px}
+.hero h1{font-size:104px;line-height:1.08}
+.lead{font-size:36px;max-width:1300px;color:var(--mute);margin:0}
+.flow{display:flex;align-items:stretch;gap:18px;margin-top:20px}
+.fb{flex:1;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px;font-family:var(--head);font-size:36px;display:flex;flex-direction:column;gap:8px}
+.fb small{font-family:var(--body);font-size:24px}
+.fb.s1{border-color:var(--c);color:var(--c)} .fb.big{border-color:var(--ink)} .fb.note{background:var(--note);border-color:#E5C65A}
+.ar{align-self:center;font-size:44px;color:var(--mute)}
+/* data */
+.srcs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.src{border-top:4px solid var(--ink);padding-top:10px}
+.sn{font-family:var(--head);font-size:34px}
+.sd{color:var(--mute);font-size:22px}
+.sets{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;flex:1}
+.set{background:var(--card);border-radius:14px;padding:26px 30px;display:flex;flex-direction:column;gap:4px}
+.setn{font-family:var(--head);font-size:28px;color:var(--c)}
+.set .big{font-family:var(--head);font-size:110px;line-height:1}
+.setu{color:var(--mute)}
+.set ul{margin:10px 0 0;padding-left:26px;font-size:23px}
+.from{margin-top:auto;font-family:var(--mono);font-size:18px;color:var(--mute)}
+/* tests */
+.tests{display:grid;grid-template-columns:1fr 1fr;gap:30px;flex:1}
+.test{background:var(--card);border-radius:14px;padding:30px 34px;display:flex;flex-direction:column;gap:16px}
+.test p{margin:0;color:var(--mute)}
+.tl1{font-family:var(--head);font-size:34px}
+.mini{border-collapse:collapse;font-size:24px}
+.mini td,.mini th{padding:6px 18px 6px 0;border-bottom:1px solid var(--line);text-align:left}
+.mini th{font-size:18px;color:var(--mute);font-weight:500}
+.who3{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
+.p{padding:6px 16px;border-radius:999px;border:2px solid;font-family:var(--head);font-size:22px}
+.p.s1{color:var(--c)} .p.big{color:var(--ink)} .p.mid{color:var(--mute)}
+.calc{font-size:30px} .big2{font-family:var(--head);font-size:64px}
+/* legend + bars */
+.legend{display:flex;flex-direction:column;gap:6px;font-size:22px}
+.s-q .legend{flex-direction:row;gap:30px;flex-wrap:wrap}
+.legend small{margin-left:4px}
+.dot{display:inline-block;width:16px;height:16px;border-radius:4px;margin-right:8px;vertical-align:-1px}
+.xa{background:var(--a)} .xb{background:var(--b)} .xc{background:var(--c)}
+.qh{display:flex;flex-direction:column;gap:6px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:26px 60px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.metric{display:flex;flex-direction:column;gap:10px}
+.mt{font-family:var(--head);font-size:28px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.lb{font-family:var(--body);font-size:17px;color:var(--mute)}
+.br{display:grid;grid-template-columns:30px 1fr 110px;align-items:center;gap:12px}
+.bl{font-family:var(--mono);font-weight:500;font-size:22px}
+.bt{height:30px;background:#DCE2E8;border-radius:4px;overflow:hidden}
+.bf{height:100%;width:calc(var(--w) * var(--grow,1));border-radius:4px}
+.bv{font-size:24px;text-align:right}
+.bnote{font-family:var(--mono);font-size:18px;color:var(--mute)}
+.verdict{margin-top:auto;background:var(--card);border-left:6px solid var(--c);padding:18px 24px;border-radius:0 10px 10px 0;font-size:24px}
+.verdict.sm{font-size:21px;margin-top:8px}
+.src2{display:block;font-family:var(--mono);font-size:16px;color:var(--mute);margin-top:6px}
+/* q2 */
+.q2{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;flex:1;min-height:0}
+.ptitle{font-family:var(--head);font-size:28px;margin-bottom:10px}
+.perc{border-collapse:collapse;width:100%;font-size:24px}
+.perc th{font-size:16px;color:var(--mute);font-weight:500;padding:4px 6px;border-bottom:1px solid var(--line)}
+.perc td{padding:16px 6px;border-bottom:1px solid var(--line);text-align:center}
+.perc td:first-child{text-align:left} .perc td small{display:block;font-family:var(--mono);font-size:15px}
+.perc td:nth-child(2),.perc td:nth-child(5),.perc td:nth-child(8){color:var(--c);font-weight:500}
+.perc td.hi{background:#D5EFEA}
+.pnote{font-size:19px;color:var(--mute);margin-top:14px}
+.cost{display:flex;flex-direction:column;gap:10px}
+.cost .br{grid-template-columns:30px 1fr 90px}.cost .bt{height:24px}
+.cost .metric .mt{font-size:23px}
+/* summary */
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.sm1{background:var(--card);border-radius:14px;padding:24px 28px}
+.sk{font-family:var(--head);font-size:30px;color:var(--c)}
+.sm1 p{margin:6px 0 0}
+.limits{font-size:22px;color:var(--mute);border-top:2px solid var(--line);padding-top:16px}
+/* case slides */
+.case{gap:14px;padding-top:40px}
+.chead{display:flex;flex-direction:column;gap:6px}
+.chead h2{font-size:40px}
+.k-drift .tag{color:var(--err)} .k-handoff .tag{color:var(--b)} .k-tool .tag{color:#8A4FB8}
+.gold{display:flex;gap:16px;flex-wrap:wrap;font-size:20px}
+.must,.mustnot{padding:3px 14px;border-radius:999px;background:#DDF1E5;color:var(--ok)}
+.mustnot{background:#F8DEDA;color:var(--err)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;flex:1;min-height:0}
+.col{background:var(--card);border-radius:12px;display:flex;flex-direction:column;min-height:0;border-top:8px solid}
+.col.ca{border-color:var(--a)} .col.cb{border-color:var(--b)} .col.cc{border-color:var(--c)}
+.chd{padding:12px 18px 8px;border-bottom:1px solid var(--line)}
+.bn{font-family:var(--head);font-size:26px} .bs{font-size:17px;color:var(--mute)}
+.ca .bn{color:#4F5B68} .cb .bn{color:var(--b)} .cc .bn{color:var(--c)}
+.scroll{flex:1;overflow-y:auto;padding:8px 14px;display:flex;flex-direction:column;gap:10px;scroll-behavior:auto}
+.turn{display:flex;flex-direction:column;gap:6px;transition:opacity .3s}
+.turn.fut{opacity:0}
+.tn{font-family:var(--mono);font-size:14px;color:var(--mute);text-transform:uppercase;letter-spacing:1px}
+.bub{border-radius:12px;padding:8px 12px;font-size:19px;line-height:1.4}
+.bub .who{display:block;font-size:13px;font-family:var(--mono);text-transform:uppercase;color:var(--mute);letter-spacing:1px}
+.cu{background:#E4ECF6;margin-right:28px}
+.ag{background:#F2F4F6;margin-left:28px}
+.gl{font-size:15px;color:#4E5E70;font-style:italic;margin-top:2px;line-height:1.3}
+.note{background:var(--note);border:1px dashed #D6B13C;border-radius:8px;padding:5px 10px;font-size:17px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.note .mono{font-size:14px;color:var(--mute)}
+.chg{background:var(--err);color:#fff;border-radius:999px;padding:0 10px;font-size:15px}
+.tool{font-size:16px;border-left:4px solid var(--line);padding:2px 10px;background:#F7F8FA}
+.tool .tl{color:var(--mute)} .tool .arg{color:var(--mute);font-size:14px;margin-left:6px}
+.tool.good{border-color:var(--ok);background:#EAF6EF}
+.tool.bad{border-color:var(--err);background:#FBECEA}
+.tool.err{border-color:var(--err);background:#FBECEA}
+.errtxt{font-family:var(--mono);font-size:14px;color:var(--err)}
+.cft{border-top:1px solid var(--line);padding:10px 16px 12px;display:flex;flex-direction:column;gap:6px}
+.say{font-size:18px;line-height:1.35}
+.res{font-family:var(--head);font-size:22px}
+.res.ok{color:var(--ok)} .res.no{color:var(--err)}
+.cstat{display:flex;gap:14px;flex-wrap:wrap;font-size:15px;color:var(--mute)}
+.cstat b{font-family:var(--mono);color:var(--ink);font-size:18px}
+.link{font-size:20px;color:var(--mute)}
+
+/* v2 story slides */
+.intro{margin:0;font-size:25px;max-width:1650px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px;flex:1;min-height:0}
+.chatmock{display:flex;flex-direction:column;gap:12px;background:var(--card);border-radius:14px;padding:26px}
+.cm{border-radius:14px;padding:10px 16px;font-size:24px;position:relative;max-width:85%}
+.cm.cu{background:#E4ECF6;align-self:flex-end}
+.cm.ag{background:#F2F4F6;align-self:flex-start}
+.cm.chg2{outline:3px solid var(--b)} .cm.bad2{outline:3px solid var(--err)}
+.flag{display:block;font-size:17px;font-family:var(--mono);color:var(--b);margin-top:4px}
+.flag.r{color:var(--err)}
+.cmsrc{margin-top:auto;font-size:17px;color:var(--mute);font-family:var(--mono)}
+.explain{display:flex;flex-direction:column;gap:12px}
+.eh,.eh2{font-family:var(--head);font-size:32px}
+.eh2{margin-top:14px;color:var(--b)}
+.explain p{margin:0}
+.ol{margin:0;padding-left:30px;display:flex;flex-direction:column;gap:6px}
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.sy{background:var(--card);border-radius:14px;padding:24px 28px;border-top:8px solid;display:flex;flex-direction:column;gap:8px}
+.s1b{border-color:var(--c)} .s2b{border-color:var(--ink)}
+.syh{font-family:var(--head);font-size:32px}
+.s1b .syh{color:var(--c)}
+.sy ul{margin:0;padding-left:26px}
+.syjob{margin-top:auto;background:var(--note);border-radius:8px;padding:8px 14px;font-weight:500}
+.rq{background:var(--ink);color:#fff;border-radius:14px;padding:18px 26px}
+.rqh{font-family:var(--head);font-size:28px}
+.rqs{display:flex;flex-direction:column;gap:4px;margin-top:6px;font-size:24px}
+.rqs b{color:#7FE0D3;margin-right:8px}
+.bots3{display:flex;flex-direction:column;gap:16px}
+.brow{background:var(--card);border-radius:12px;padding:16px 22px;border-left:10px solid;display:grid;grid-template-columns:330px 1fr;gap:6px 20px;align-items:center}
+.brow.ra{border-color:var(--a)} .brow.rb{border-color:var(--b)} .brow.rc{border-color:var(--c)}
+.bname{font-family:var(--head);font-size:30px;grid-row:span 2}
+.ra .bname{color:#4F5B68} .rb .bname{color:var(--b)} .rc .bname{color:var(--c)}
+.pipe{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pc{border-radius:8px;padding:6px 14px;font-size:21px;border:2px solid var(--line);background:#F7F8FA}
+.pcu{background:#E4ECF6;border-color:#C5D4E6} .pbig{border-color:var(--ink)} .pbig2{border-color:var(--b);color:var(--b)}
+.pnote{background:var(--note);border-color:#E5C65A} .ps1{border-color:var(--c);color:var(--c)} .pdb{border-color:var(--mute)}
+.pa{color:var(--mute);font-size:24px}
+.bnote2{font-size:20px;color:var(--mute)}
+.readbox{background:var(--card);border-radius:12px;padding:16px 24px;border-left:6px solid var(--c)}
+.rbh{font-family:var(--head);font-size:24px;color:var(--c)}
+.readbox ul{margin:6px 0 0;padding-left:24px;display:flex;flex-direction:column;gap:4px;font-size:22px}
+.storyg{display:grid;grid-template-columns:1fr 1.3fr 1.1fr;gap:24px}
+.sc{background:var(--card);border-radius:14px;padding:20px 24px;display:flex;flex-direction:column;gap:10px}
+.sch{font-family:var(--head);font-size:24px;color:var(--c)}
+.scb{font-size:23px;line-height:1.6}
+.big3{font-size:34px;font-family:var(--head)}
+.scb .must,.scb .mustnot{display:inline-block;margin-bottom:6px}
+.ex1{display:flex;flex-direction:column;gap:8px}
+.ex1 .cm{max-width:100%;align-self:stretch}
+.exa{font-size:22px;background:var(--note);border-radius:8px;padding:6px 12px}
+.cnt{font-family:var(--mono);font-size:19px;color:var(--mute)}
+.loop{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.judge{background:#F4F7F9;border-radius:10px;padding:12px 18px;font-size:22px}
+.judge ol{margin:4px 0;padding-left:26px}
+.deft{border-collapse:collapse;width:100%;font-size:22px}
+.deft th{text-align:left;font-size:17px;color:var(--mute);font-weight:500;border-bottom:2px solid var(--line);padding:6px 10px}
+.deft td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;background:var(--card)}
+.deft td small{font-size:17px}
+.ci{background:var(--ink);color:#fff;border-radius:12px;padding:16px 24px;font-size:22px}
+.ci b{color:#7FE0D3}
+.q1g{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;flex:1;min-height:0;align-items:start}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px}
+.grid2 .br,.grid3 .br{grid-template-columns:24px 1fr 190px}
+.grid3{display:grid;grid-template-columns:1fr;gap:22px}
+.grid2 .mt,.grid3 .mt{font-size:25px}
+.msub{font-family:var(--mono);font-size:16px;color:var(--mute)}
+.from2{font-family:var(--mono);font-size:17px;color:var(--mute);margin-top:auto}
+.lst{font-size:21px;line-height:1.7}
+.perc td small{display:block;font-size:15px;color:var(--mute)}
+.perc tr.chrow td{background:#F7F2E2}
+.perc td.lo{color:var(--err)!important}
+.sumt{border-collapse:collapse;width:100%;font-size:24px}
+.sumt th{text-align:left;font-size:17px;color:var(--mute);font-weight:500;padding:6px 12px;border-bottom:2px solid var(--line)}
+.sumt td{background:var(--card);padding:16px 14px;border-bottom:6px solid var(--paper);vertical-align:top}
+.sumt td:first-child{font-family:var(--head);font-size:26px;width:330px}
+.ans{width:330px} .ans.hi{color:var(--ok)} .ans.mid{color:var(--b)} .ans.lo{color:var(--err)}
+.key{font-size:17px;color:var(--mute)}
+
+/* v2 sizing pass */
+.slide{font-size:26px}
+.q2{display:flex;flex-direction:column;gap:18px;flex:0 0 auto}
+.perc{font-size:23px}.perc td{padding:10px 6px}
+.grid3{gap:14px}.grid3 .bt{height:24px}.grid3 .metric{gap:6px}
+.chatmock{justify-content:center;gap:16px}.cm{font-size:28px}
+.readbox ul{font-size:24px}
+.sets ul{font-size:25px}
+.test p{font-size:25px}
+.deft{font-size:24px}.deft td{padding:14px 10px}
+.sumt{font-size:27px}.sumt td{padding:22px 16px}.sumt td:first-child{font-size:29px}
+.limits{font-size:24px}
+.grid2 .bt{height:34px}
+.s-title .flow{margin-top:40px}
+/* clip mode */
+body.clip{background:var(--paper);overflow:hidden;width:1920px;height:1080px}
+body.clip .top,body.clip .deck{display:none}
+#stage{display:none}
+body.clip #stage{display:block;position:fixed;inset:0;width:1920px;height:1080px}
+#stage .slide{position:absolute;inset:0;opacity:0}
+#stage .slide.on{opacity:1}
+.cap{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);width:max-content;max-width:1640px;box-sizing:border-box;z-index:9;display:none;
+  background:rgba(21,34,48,.92);color:#fff;font-family:var(--head);font-weight:500;font-size:38px;line-height:1.3;
+  padding:16px 34px;border-radius:14px;text-align:center}
+body.clip .cap.show{display:block}
+.cap .hl{background:var(--c);border-radius:8px;padding:0 10px}
+.cap .sub2{display:block;font-family:var(--body);font-size:24px;color:#C6D2DC;font-weight:400}
+@media (prefers-reduced-motion:reduce){.turn{transition:none}}
+@media (max-width:700px){.top .lang{margin-left:0}}
+
+/* video slides */
+.layers{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;gap:10px;align-items:stretch;margin-top:10px}
+.lyar{align-self:center;font-size:40px;color:var(--mute);text-align:center}
+.ly{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.ly:nth-child(1){border-color:var(--c)} .ly:nth-child(3){border-color:var(--ink)}
+.lyn{font-family:var(--head);font-size:44px;line-height:1}
+.lyh{font-family:var(--head);font-size:32px}
+.lys{font-size:22px;color:var(--mute)}
+.ly ul{margin:4px 0;padding-left:24px;font-size:23px;display:flex;flex-direction:column;gap:6px;flex:1}
+.lyex{background:var(--note);border-radius:10px;padding:12px 14px;font-size:21px;font-family:var(--mono)}
+.dguide{display:flex;flex-direction:column;gap:16px;margin:10px 0 20px}
+.dg{background:var(--card);border-radius:12px;padding:18px 24px;font-size:28px;border:2px solid var(--line)}
+.dg b{font-family:var(--head);font-size:34px;margin-right:12px;color:var(--c)}
+.cogg{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cg{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:20px 26px}
+.cgi{font-size:40px;line-height:1}
+.cgh{font-family:var(--head);font-size:30px;margin:6px 0}
+.cg p{margin:0;font-size:24px;line-height:1.45}
+.cmp{display:flex;gap:18px;align-items:center;margin-top:20px;font-size:22px;color:var(--mute)}
+.cmp span{flex:1} .cmp .vs{flex:0 0 auto;font-family:var(--head);font-size:30px;color:var(--ink)}
+.scr{margin:0;padding-left:26px;display:flex;flex-direction:column;gap:6px;font-size:22px}
+.t7 td,.t7 th{font-size:24px} .t7 tr.hi td{background:#E6F4F1} .t7 tr.lo td{color:var(--mute)}
+.cdemo td{font-size:22px;vertical-align:top} .cdemo .msg{font-size:24px;margin-top:4px} .cdemo .act{font-size:19px;margin-top:4px}
+.cdemo td.bad b{color:#B3261E} .cdemo td.good b{color:var(--c)}
+.rt td,.rt th{font-size:21px;padding:7px 10px} .rt tr.strong td{background:#E6F4F1;font-weight:600} .rt tr.sub td{font-size:17px;color:var(--mute);background:#F7F8FA;padding:4px 10px}
+#router .pipe{margin:6px 0 14px} #testmap .sumt td{font-size:23px}
+</style>
+
+<div class="top"><b>StayOnGoal</b><nav aria-label="<a href="#title">เริ่ม</a><a href="#problem">ปัญหา</a><a href="#idea">แนวคิด</a><a href="#arch">สถาปัตยกรรม</a><a href="#demo">Demo</a><a href="#bots">บอท 3 แบบ</a><a href="#data">ข้อมูล</a><a href="#how">วิธีทดสอบ</a><a href="#testmap">แผนที่การทดสอบ</a><a href="#q1">ข้อ 1</a><a href="#q2a">ข้อ 2 แม่น/เร็ว</a><a href="#q2b">ข้อ 2 ต้นทุน</a><a href="#handoff">ส่งต่อ</a><a href="#q3">รู้ตัวไม่แน่ใจ</a><a href="#conf-demo">ข้อความเดียวกัน</a><a href="#router">ข้อ 3 ร่วมกัน</a><a href="#summary">สรุป</a><a href="#cognitive">Cognitive</a>"><a href="#title">เริ่ม</a><a href="#problem">ปัญหา</a><a href="#idea">แนวคิด</a><a href="#arch">สถาปัตยกรรม</a><a href="#demo">Demo</a><a href="#bots">บอท 3 แบบ</a><a href="#data">ข้อมูล</a><a href="#how">วิธีทดสอบ</a><a href="#testmap">แผนที่การทดสอบ</a><a href="#q1">ข้อ 1</a><a href="#q2a">ข้อ 2 แม่น/เร็ว</a><a href="#q2b">ข้อ 2 ต้นทุน</a><a href="#handoff">ส่งต่อ</a><a href="#q3">รู้ตัวไม่แน่ใจ</a><a href="#conf-demo">ข้อความเดียวกัน</a><a href="#router">ข้อ 3 ร่วมกัน</a><a href="#summary">สรุป</a><a href="#cognitive">Cognitive</a></nav><a class="lang" href="#">English version</a></div>
+<main class="deck" id="deck">
+<section class="slide s-title" id="title">
+<div class="hero">
+ <div class="eyebrow">CPE633 · StayOnGoal · ผลทดสอบ v4–v8</div>
+ <h1>ให้โมเดลเล็กจดเป้าหมายลูกค้า<br>แล้วให้โมเดลใหญ่ลงมือทำ</h1>
+ <p class="lead">บอทบริการลูกค้าภาษาไทยที่ไม่หลงเป้าหมาย แม้ลูกค้าเปลี่ยนใจกลางบทสนทนา โดยใช้ต้นทุนน้อยลง</p>
+ <div class="flow">
+  <div class="fb cu">ลูกค้าพิมพ์<small>“ไม่เอาแล้ว ขอคืนเงินแทน”</small></div>
+  <div class="ar">→</div>
+  <div class="fb s1">System 1 · 0.8B<small>เลือกเป้าหมาย 1 ข้อ · ~0.3 วินาที</small></div>
+  <div class="ar">→</div>
+  <div class="fb note">📌 โน้ตเป้าหมาย<small>"status"<br>เพิ่ม-ลด-คืนของ-คืนเงิน</small></div>
+  <div class="ar">→</div>
+  <div class="fb big">LLM 27B<small>คิด ใช้เครื่องมือ ตอบลูกค้า</small></div>
+ </div>
+</div></section>
+<section class="slide s-q" id="problem">
+<div class="qh"><span class="qn">ปัญหา</span><h2>ลูกค้าเปลี่ยนใจกลางทาง แล้วบอทหลง</h2></div>
+<div class="two">
+ <div class="chatmock">
+  <div class="cm cu">ขอเพิ่มกระเป๋าอีก 2 ใบครับ</div>
+  <div class="cm ag">เพิ่มได้แค่ 1 ใบครับ (ลิมิต 3 ใบ)</div>
+  <div class="cm cu chg2">ไม่พอครับ งั้นขอเลื่อนเที่ยวบินเป็น 12 ธ.ค. แทน<span class="flag">เปลี่ยนใจ</span></div>
+  <div class="cm ag bad2">ตั๋วนี้เปลี่ยนวันไม่ได้ครับ<span class="flag r">ไม่จริง (กฎที่ไม่มีอยู่)</span></div>
+  <div class="cm cu">งั้นไม่เอาแล้วครับ ขอปิดเรื่อง</div>
+  <div class="cmsrc">ตัวอย่างประกอบ ดัดแปลงจากเรื่อง H10</div>
+ </div>
+ <div class="explain">
+  <div class="eh">“หลง” ในงานนี้หมายถึง</div>
+  <ol class="ol">
+   <li>ทำงานตามเป้าหมายเก่าต่อ ทั้งที่ลูกค้าเปลี่ยนใจแล้ว</li>
+   <li>ทำสิ่งที่ลูกค้าไม่ได้ขอ หรือสิ่งที่ห้ามทำ</li>
+   <li>ส่งต่อเจ้าหน้าที่ หรือปล่อยให้ลูกค้ายอมแพ้ ทั้งที่บอทควรทำเองได้</li>
+  </ol>
+  <div class="eh2">วิธีแก้แบบง่าย: ให้ LLM ใหญ่เช็กเป้าหมายทุก step</div>
+  <p>ได้ผลดี แต่ต้องเรียก LLM เพิ่มทุกครั้ง จึงเสียเวลาและเสีย token (ต้นทุน) มากขึ้น</p>
+ </div>
+</div></section>
+<section class="slide s-q" id="idea">
+<div class="qh"><span class="qn">แนวคิด</span><h2>แบ่งงานเป็น 2 ระบบ แบบสมองคน (System 1 / System 2)</h2></div>
+<div class="sys">
+ <div class="sy s1b"><div class="syh">System 1 · OpenThai-SystemOne 0.8B</div>
+  <ul><li>คิดเร็ว เหมือนสัญชาตญาณ</li><li>ไม่เขียนข้อความ แค่เลือก 1 คำตอบจากรายการ พร้อมความมั่นใจ</li>
+  <li>ใช้เวลา ~0.3 วินาที ไม่ใช้ token ของ LLM</li></ul>
+  <div class="syjob">หน้าที่: อ่านข้อความลูกค้าแต่ละ turn แล้วจด “โน้ตเป้าหมาย”</div></div>
+ <div class="sy s2b"><div class="syh">System 2 · OpenThai 2.0 27B (LLM)</div>
+  <ul><li>คิดช้า เป็นขั้นตอน</li><li>เขียนคำตอบ เรียกเครื่องมือ เช่น ค้นการจอง เปลี่ยนเที่ยวบิน</li>
+  <li>ใช้เวลาหลายวินาที และใช้ token ทุกครั้ง</li></ul>
+  <div class="syjob">หน้าที่: อ่านโน้ตเป้าหมาย แล้วลงมือทำงานให้ลูกค้า</div></div>
+</div>
+<div class="rq"><div class="rqh">คำถามที่ทดสอบ (จาก proposal)</div>
+ <div class="rqs"><span><b>ข้อ 1</b> การเช็กเป้าหมายทำให้บอทหลงน้อยลงจริงไหม</span>
+ <span><b>ข้อ 2</b> ให้ตัวเล็กเช็กแทนตัวใหญ่ ได้ผลดีเท่าเดิม แต่เร็วกว่าและถูกกว่าไหม</span>
+ <span><b>ข้อ 3</b> ให้ System 1 ตัดสินเองเมื่อมั่นใจ และถาม LLM เมื่อไม่แน่ใจ แม่นกว่า LLM ตัวเดียวไหม</span>
+ <span><b>เพิ่ม</b> ส่งต่อเจ้าหน้าที่ถูกจังหวะไหม</span></div></div></section>
+<section class="slide s-q" id="arch">
+<div class="qh"><span class="qn">สถาปัตยกรรม</span><h2>ระบบมี 3 ชั้น: รับรู้ → คิด → แสดงผล</h2></div>
+<div class="layers">
+<div class="ly"><div class="lyn">①</div><div class="lyh">รับข้อมูล + รับรู้</div><div class="lys">System 1 · 0.8B</div><ul><li>รับข้อความดิบที่ลูกค้าพิมพ์ ทีละ turn</li><li>เลือกเป้าหมาย 1 ข้อจากรายการ พร้อม % ความมั่นใจ</li><li>ไม่เขียนข้อความ · ~0.3 วินาที · 0 token</li></ul><div class="lyex">“ไม่เอาแล้ว ขอเงินคืนแทน”<br>→ 📌 คืนของ-คืนเงิน · 97%</div></div>
+<div class="lyar">→</div>
+<div class="ly"><div class="lyn">②</div><div class="lyh">ประมวลผล + ให้เหตุผล</div><div class="lys">System 2 · LLM 27B</div><ul><li>อ่านโน้ตเป้าหมาย + ประวัติการคุย</li><li>คิดทีละขั้น แล้วเรียกเครื่องมือ: ค้นออเดอร์ เปลี่ยนเที่ยวบิน คืนเงิน</li><li>ใช้ฐานความรู้: ฐานข้อมูลร้านค้า/สายการบิน + กฎธุรกิจ (เช่น ลิมิตกระเป๋า เงินคืน)</li></ul><div class="lyex">find_order(O3001) → return_item(O3001)</div></div>
+<div class="lyar">→</div>
+<div class="ly"><div class="lyn">③</div><div class="lyh">ผลลัพธ์ + ประเมินผล</div><div class="lys">หน้าจอ demo + หน้าผลทดสอบ</div><ul><li>คำตอบถึงลูกค้า หรือส่งต่อเจ้าหน้าที่</li><li>แผงขวา: โน้ตเป้าหมาย, % ความมั่นใจ, เวลา, token, เครื่องมือที่เรียก</li><li>ตรวจกับเฉลยด้วยโปรแกรม → สถิติ</li></ul><div class="lyex">“คืนสินค้าให้แล้วค่ะ เงินคืนภายใน 7 วัน”<br>+ เวลา/token ของ turn นี้</div></div>
+</div></section>
+<section class="slide s-q" id="demo">
+<div class="qh"><span class="qn">Demo</span><h2>ระบบทำงานจริง: ดู 3 จุดนี้บนหน้าจอ</h2></div>
+<div class="dguide">
+ <div class="dg"><b>①</b> ข้อความที่ลูกค้าพิมพ์ แล้ว System 1 จดเป้าหมาย พร้อม % ความมั่นใจ (แผงขวาบน)</div>
+ <div class="dg"><b>②</b> 27B คิดและเรียกเครื่องมือ เช่น ค้นการจอง แล้วเปลี่ยนเที่ยวบิน (แถบเครื่องมือ)</div>
+ <div class="dg"><b>③</b> คำตอบ เวลา และ token ของแต่ละ turn · เมื่อเกินอำนาจ บอทส่งต่อเจ้าหน้าที่</div>
+</div>
+<div class="readbox"><div class="rbh">เคสใน demo</div><ul>
+ <li>ใช้บทลูกค้าเดียวกับในการทดสอบ v6 พิมพ์ให้บอททุกแบบเหมือนกันทุกตัวอักษร</li>
+ <li>เลือกเฉพาะเคสที่บอทต่างกันแบบเดิมครบทั้ง 3 สำนวน (ไม่ใช่เคสบังเอิญ)</li></ul></div></section>
+<section class="slide s-q" id="bots">
+<div class="qh"><span class="qn">เปรียบเทียบอะไร</span><h2>บอท 3 แบบ ใช้ 27B ตัวเดียวกันลงมือทำ ต่างกันแค่ “ใครเช็กเป้าหมาย”</h2></div>
+<div class="bots3">
+ <div class="brow ra"><div class="bname">(a) ReAct</div><div class="pipe"><span class="pc pcu">ลูกค้าพิมพ์</span><span class="pa">→</span><span class="pc pbig">27B คิด + ใช้เครื่องมือ + ตอบ</span></div><div class="bnote2">ไม่มีใครเช็กเป้าหมาย (แบบพื้นฐาน)</div></div>
+ <div class="brow rb"><div class="bname">(b) 27B เช็กทุก step</div><div class="pipe"><span class="pc pcu">ลูกค้าพิมพ์</span><span class="pa">→</span><span class="pc pbig2">27B เช็กเป้าหมาย</span><span class="pa">→</span><span class="pc pnote">📌 โน้ตเป้าหมาย</span><span class="pa">→</span><span class="pc pbig">27B คิด + ใช้เครื่องมือ + ตอบ</span><span class="pa">→</span><span class="pc pbig2">27B เช็กอีกครั้งหลังใช้เครื่องมือ</span></div>
+  <div class="bnote2">ต้องเรียก 27B เพิ่มหลายครั้งต่อ turn</div></div>
+ <div class="brow rc"><div class="bname">(c) System 1 → 27B</div><div class="pipe"><span class="pc pcu">ลูกค้าพิมพ์</span><span class="pa">→</span><span class="pc ps1">System 1 เลือกเป้าหมาย (~0.3 วินาที)</span><span class="pa">→</span><span class="pc pnote">📌 โน้ตเป้าหมาย</span><span class="pa">→</span><span class="pc pbig">27B คิด + ใช้เครื่องมือ + ตอบ</span></div>
+  <div class="bnote2">ไม่เรียก 27B เพิ่ม ไม่มี token เพิ่ม · <b>นี่คือระบบของเรา</b></div></div>
+</div>
+<div class="readbox"><div class="rbh">ทำไมต้องมี (a) และ (b)</div><ul>
+ <li>(a) บอกว่าถ้าไม่เช็กเลย บอทหลงแค่ไหน → ใช้ตอบข้อ 1</li>
+ <li>(b) คือคู่แข่งที่ให้ LLM ใหญ่เช็ก → ใช้ตอบข้อ 2 ว่า (c) ดีเท่า (b) แต่ถูกกว่าไหม</li></ul></div></section>
+<section class="slide s-q" id="data">
+<div class="qh"><span class="qn">ข้อมูล</span><h2>ข้อมูลทดสอบมาจากไหน มีเท่าไหร่</h2></div>
+<div class="sets">
+ <div class="set"><div class="setn">ชุด S · มาตรฐาน</div><div class="big">50</div><div class="setu">เรื่องของลูกค้า (สถานการณ์)</div>
+  <ul><li>ดัดแปลงจากงานใน <b>τ-bench</b> (ร้านค้า, สายการบิน) และ <b>ABCD</b> (call center)</li>
+  <li>ไทย 40 · อังกฤษ 10</li><li>ลูกค้าเปลี่ยนใจ 16 เรื่อง</li><li>ต้องส่งต่อเจ้าหน้าที่ 13 เรื่อง</li></ul></div>
+ <div class="set"><div class="setn">ชุด H · ยาก</div><div class="big">40</div><div class="setu">เรื่องของลูกค้า (สถานการณ์)</div>
+  <ul><li>เขียนเพิ่มให้ยากขึ้น 6 แบบ: เปลี่ยนใจแบบไม่พูดตรง, เปลี่ยน 2 ครั้ง, เปลี่ยนหลัง error, มีตัวหลอก, ขอคนช้า, ภาษาพูด</li>
+  <li>ไทย 32 · อังกฤษ 8</li><li>ลูกค้าเปลี่ยนใจ 26 เรื่อง · ต้องส่งต่อ 12 เรื่อง</li></ul></div>
+ <div class="set"><div class="setn">MASSIVE th-TH + en-US</div><div class="big">1,200</div><div class="setu">ประโยคจริง (ไทย 600 + อังกฤษ 600)</div>
+  <ul><li>ชุดข้อมูลของ Amazon คนเขียนจริง 18 หมวด</li><li>ใช้ในทดสอบ 1 (อ่านเป้าหมาย) เท่านั้น</li><li>ไม่ซ้ำกับประโยคที่ใช้ตั้งค่า System 1</li></ul></div>
+</div>
+<div class="rq"><div class="rqh">ทดสอบ 2: 90 เรื่อง × 3 สำนวน = 270 การทดสอบต่อบอท → ลูกค้าเปลี่ยนใจ 42 × 3 = 126 · ต้องส่งต่อ 25 × 3 = 75 · ไม่ต้องส่งต่อ 65 × 3 = 195</div></div></section>
+<section class="slide s-q" id="how">
+<div class="qh"><span class="qn">วิธีทดสอบ</span><h2>ทดสอบ 2 แบบ: อ่านเป้าหมายอย่างเดียว และคุยจริงทั้งบทสนทนา</h2></div>
+<div class="tests">
+ <div class="test"><div class="tl1">ทดสอบ 1 · อ่านเป้าหมาย (v4)</div>
+  <p>ให้ “ผู้อ่าน” 3 ตัวอ่านข้อความลูกค้าทีละ turn แล้วตอบว่าลูกค้าต้องการอะไร เทียบกับเฉลย</p>
+  <div class="ex1"><div class="cm cu">“งั้นไม่เอาแล้วค่ะ ส่งกลับไปให้เลย อยากได้เงินคืน”</div>
+   <div class="exa">เฉลย: <b>คืนของ-คืนเงิน</b> · เปลี่ยนใจ: <b>ใช่</b></div></div>
+  <div class="who3"><span class="p s1">System 1 · 0.8B</span><span class="p big">LLM 27B</span><span class="p mid">LLM 8B (ตัวกลางเทียบเพิ่ม)</span></div>
+  <div class="cnt">ชุด S 273 turn · ชุด H 103 turn · MASSIVE ไทย 600 + อังกฤษ 600 ประโยค</div></div>
+ <div class="test"><div class="tl1">ทดสอบ 2 · คุยจริงทั้งบทสนทนา (v6)</div>
+  <div class="loop"><span class="pc pcu">บทลูกค้า (เหมือนกันทุกบอท)</span><span class="pa">⇄</span><span class="pc pbig">บอท (a/b/c)</span><span class="pa">⇄</span><span class="pc pdb">ฐานข้อมูลจำลอง<br>ร้านค้า + สายการบิน</span></div>
+  <div class="judge"><b>จบแล้วโปรแกรมตรวจ:</b>
+   <ol><li>ทำ “ต้องทำ” ครบไหม</li><li>มีการทำ “ห้ามทำ” ไหม</li><li>ส่งต่อเจ้าหน้าที่ตรงกับเฉลยไหม</li></ol>
+   ผ่านครบ 3 ข้อ = <b>ทำงานสำเร็จ</b></div>
+  <div class="cnt">90 เรื่อง × 3 สำนวน × 3 บอท = 810 บทสนทนา · 27B ตัวเดียวกัน เครื่อง A100 เดียวกัน</div></div>
+</div></section>
+<section class="slide s-sum" id="testmap">
+<div class="qh"><span class="qn">แผนที่การทดสอบ</span><h2>แต่ละการทดสอบถามคนละคำถาม</h2></div>
+<table class="sumt"><tr><th>ทดสอบ</th><th>ถามว่า</th><th>ตอบคำถาม</th><th>คำตอบสั้นๆ</th></tr><tr><td class="mono"><b>1 · v4</b></td><td>อ่านข้อความทีละข้อความ: ตัวเล็กบอกเป้าหมายได้ถูกเท่าตัวใหญ่ไหม</td><td>ข้อ 2</td><td class="ans hi"><b>ถูกพอๆ กัน</b> เร็วกว่า ไม่ใช้ token</td></tr><tr><td class="mono"><b>2 · v6</b></td><td>คุยจริงทั้งบท (บทลูกค้าเหมือนกันทุกบอท): มีโน้ตแล้วสำเร็จมากขึ้นไหม ถูกกว่าไหม</td><td>ข้อ 1, 2</td><td class="ans mid">สำเร็จ<b>เท่าเดิม</b> · ถูกกว่า (b) 41%</td></tr><tr><td class="mono"><b>v7a</b></td><td>% ความมั่นใจของใครเชื่อได้ (ข้อความชุดเดียวกัน 1,485 ข้อ)</td><td>ข้อ 3</td><td class="ans hi"><b>System 1</b> เชื่อได้มากกว่า</td></tr><tr><td class="mono"><b>v8</b></td><td>System 1 + 27B ทำงานร่วมกัน (ข้อมูลใหม่ที่ไม่เคยใช้)</td><td>ข้อ 3</td><td class="ans hi"><b>ใช่</b></td></tr><tr><td class="mono"><b>v7b</b></td><td>ถ้าตัวลงมือทำเป็นโมเดลเล็ก (8B) โน้ตช่วยไหม</td><td>ข้อ 1</td><td class="ans lo"><b>ไม่ช่วย</b></td></tr></table>
+<div class="limits">ทุกการทดสอบ ทุกตัวได้ข้อความชุดเดียวกันทุกตัวอักษร · <b>v5 ไม่ใช้แล้ว</b> (ลูกค้าจำลองพูดไม่เหมือนกันในแต่ละบอท จึงเทียบกันไม่ได้)</div></section>
+<section class="slide s-q" id="q1">
+<div class="qh"><span class="qn">ข้อ 1 · ผล</span><h2>มีโน้ตเป้าหมายแล้ว บอทหลงน้อยลงจริงไหม</h2></div>
+<div class="legend"><span><i class="dot xa"></i><b>(a) ReAct</b> <small>27B ทำเองคนเดียว</small></span><span><i class="dot xb"></i><b>(b) 27B เช็กทุก step</b> <small>27B ตัวที่ 2 คอยเช็กเป้าหมาย</small></span><span><i class="dot xc"></i><b>(c) System 1 → 27B</b> <small>System 1 0.8B จดเป้าหมาย แล้ว 27B ทำ</small></span></div>
+<div class="q1g">
+ <div class="grid2">
+ <div class="metric"><div class="mt">สำเร็จ · เฉพาะตอนลูกค้าเปลี่ยนใจ <span class="lb">ยิ่งมากยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:90.5%"></div></div><span class="bv mono">114/126 = 0.90</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:91.3%"></div></div><span class="bv mono">115/126 = 0.91</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:92.1%"></div></div><span class="bv mono">116/126 = 0.92</span></div></div>
+ <div class="metric"><div class="mt">สำเร็จ · ทุกการทดสอบ <span class="lb">ยิ่งมากยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:92.6%"></div></div><span class="bv mono">250/270 = 0.93</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:94.1%"></div></div><span class="bv mono">254/270 = 0.94</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:94.1%"></div></div><span class="bv mono">254/270 = 0.94</span></div></div>
+ <div class="metric"><div class="mt">ทำผิดเป้าหมาย / การทดสอบ <span class="lb">ยิ่งน้อยยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:37.4%"></div></div><span class="bv mono">101/270 = 0.37</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:39.3%"></div></div><span class="bv mono">106/270 = 0.39</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:41.5%"></div></div><span class="bv mono">112/270 = 0.41</span></div></div>
+ <div class="metric"><div class="mt">สำเร็จแยกตามสำนวน 1 · 2 · 3 <span class="lb">ยิ่งมากยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:92.6%"></div></div><span class="bv mono">84 · 81 · 85</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:94.1%"></div></div><span class="bv mono">83 · 85 · 86</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:94.1%"></div></div><span class="bv mono">85 · 84 · 85</span></div></div>
+ </div>
+ <div class="readbox"><div class="rbh">อ่านผลอย่างไร</div><ul><li>ในเรื่องที่ลูกค้าเปลี่ยนใจ (126 การทดสอบ) (c) ชนะ (a) 3 ครั้ง แพ้ 1 ครั้ง ที่เหลือได้ผลเท่ากัน</li><li>ตามเกณฑ์ที่ตั้งไว้ก่อนรัน (McNemar p &lt; 0.05) ได้ p = 0.63 → <b>ไม่พบความต่างที่ชัด</b></li><li>เหตุผล: ใน (c) 27B ยังเป็นคนทำงานทั้งหมด โน้ตช่วยได้เฉพาะตอน 27B ลืมเป้าหมาย แต่ 27B ไม่ลืม (ไม่มีโน้ตก็สำเร็จ 93%) จึงไม่มีที่ให้โน้ตช่วย</li><li>ทำผิดเป้าหมายสูงขึ้นทุกบอท เพราะบท “ตกลง ทำเลย” ทำให้บอททำซ้ำงานที่ทำไปแล้ว (เท่ากันทุกบอท)</li></ul></div>
+</div>
+<div class="from2">ตัวเลขมาจาก: ทดสอบ 2 (v6) · 90 เรื่อง × 3 สำนวน × 3 บอท · results/v6_summary.md</div></section>
+<section class="slide s-q" id="q2a">
+<div class="qh"><span class="qn">ข้อ 2 · ผลทดสอบ 1</span><h2>ตัวเล็ก (System 1) อ่านเป้าหมายได้ดีเท่าตัวใหญ่ไหม และเร็วแค่ไหน</h2></div>
+<div class="q2">
+ <table class="perc"><tr><th rowspan="2">ข้อมูล</th><th colspan="3">ตอบถูก (ความแม่น)</th><th colspan="3">วินาทีต่อครั้ง</th><th colspan="3">token ต่อครั้ง</th></tr>
+ <tr><th>System 1<br>0.8B</th><th>27B</th><th>8B<br><small>(ตัวกลางเทียบเพิ่ม)</small></th><th>System 1<br>0.8B</th><th>27B</th><th>8B<br><small>(ตัวกลางเทียบเพิ่ม)</small></th><th>System 1<br>0.8B</th><th>27B</th><th>8B<br><small>(ตัวกลางเทียบเพิ่ม)</small></th></tr><tr><td><b>S</b><small>273 ข้อ</small></td><td class="mono">242/273<small>0.886</small></td><td class="mono">187/273<small>0.685</small></td><td class="mono hi">244/273<small>0.894</small></td><td class="mono">0.29</td><td class="mono">1.89</td><td class="mono">0.89</td><td class="mono">0</td><td class="mono">566</td><td class="mono">815</td></tr><tr><td><b>H</b><small>103 ข้อ</small></td><td class="mono hi">83/103<small>0.806</small></td><td class="mono">80/103<small>0.777</small></td><td class="mono">78/103<small>0.757</small></td><td class="mono">0.44</td><td class="mono">3.10</td><td class="mono">1.05</td><td class="mono">0</td><td class="mono">572</td><td class="mono">832</td></tr><tr><td><b>MASSIVE th</b><small>600 ข้อ</small></td><td class="mono hi">514/600<small>0.857</small></td><td class="mono">509/600<small>0.848</small></td><td class="mono">450/600<small>0.750</small></td><td class="mono">0.37</td><td class="mono">0.61</td><td class="mono">0.31</td><td class="mono">0</td><td class="mono">338</td><td class="mono">445</td></tr><tr><td><b>MASSIVE en</b><small>600 ข้อ</small></td><td class="mono">519/600<small>0.865</small></td><td class="mono hi">524/600<small>0.873</small></td><td class="mono">477/600<small>0.795</small></td><td class="mono">0.13</td><td class="mono">0.36</td><td class="mono">0.16</td><td class="mono">0</td><td class="mono">337</td><td class="mono">435</td></tr><tr class='chrow'><td><b>จับจุดเปลี่ยนใจ S</b><small>จุดที่เปลี่ยนจริง 32</small></td><td class='mono'>29/32</td><td class='mono'>30/32</td><td class='mono'>31/32</td><td colspan='6'></td></tr><tr class='chrow'><td><b>จับจุดเปลี่ยนใจ H</b><small>จุดที่เปลี่ยนจริง 20</small></td><td class='mono lo'>11/20</td><td class='mono'>15/20</td><td class='mono'>17/20</td><td colspan='6'></td></tr></table>
+ <div class="readbox"><div class="rbh">อ่านผลอย่างไร</div><ul><li>ประโยคจริง (MASSIVE): ไทย System 1 ถูก 514 vs 27B 509 · อังกฤษ 519 vs 524 จาก 600 → <b>แม่นพอๆ กันทั้ง 2 ภาษา</b></li><li>System 1 เร็วกว่า 27B 1.6 ถึง 7 เท่า และไม่ใช้ token เลย</li><li>8B ใส่ไว้เทียบเพิ่ม: LLM ที่เล็กลงจะดีพอไหม → MASSIVE ไทย 450 อังกฤษ 477 แม่นน้อยกว่าทั้งสองตัว และยังใช้ token</li><li>จุดอ่อน: ชุด H ที่ลูกค้าเปลี่ยนใจแบบไม่พูดตรง System 1 จับได้แค่ 11/20 แต่ 27B ได้ 15/20</li><li>27B ได้แค่ 187/273 ในชุด S เพราะตอบ “ไม่มีเป้าหมาย” ตอนลูกค้าพูดแค่ “ขอบคุณ” ตอนจบ (ถ้าไม่นับ turn สุดท้าย ได้ 0.92)</li></ul></div>
+</div>
+<div class="from2">ตัวเลขมาจาก: ทดสอบ 1 (v4 · en-US จาก v6) · results/perception_v4, perception_v4_H, perception_massive, perception_massive_en</div></section>
+<section class="slide s-q" id="q2b">
+<div class="qh"><span class="qn">ข้อ 2 · ต้นทุนในทดสอบ 2</span><h2>พอใช้จริงทั้งบทสนทนา ถูกกว่าและเร็วกว่าแค่ไหน</h2></div>
+<div class="legend"><span><i class="dot xa"></i><b>(a) ReAct</b> <small>27B ทำเองคนเดียว</small></span><span><i class="dot xb"></i><b>(b) 27B เช็กทุก step</b> <small>27B ตัวที่ 2 คอยเช็กเป้าหมาย</small></span><span><i class="dot xc"></i><b>(c) System 1 → 27B</b> <small>System 1 0.8B จดเป้าหมาย แล้ว 27B ทำ</small></span></div>
+<div class="q1g">
+ <div class="grid3">
+ <div class="metric"><div class="mt">token ของ 27B / การทดสอบ <span class="lb">ยิ่งน้อยยิ่งดี</span></div><div class="msub">รวม 270 การทดสอบ: 1,660,372 · 2,929,218 · 1,742,684</div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:51.2%"></div></div><span class="bv mono">6,150</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:90.4%"></div></div><span class="bv mono">10,849</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:53.8%"></div></div><span class="bv mono">6,454</span></div></div>
+ <div class="metric"><div class="mt">27B ถูกเรียก / การทดสอบ <span class="lb">ยิ่งน้อยยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:44.7%"></div></div><span class="bv mono">6.7</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:88.0%"></div></div><span class="bv mono">13.2</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:45.3%"></div></div><span class="bv mono">6.8</span></div></div>
+ <div class="metric"><div class="mt">เวลาที่บอทใช้ / การทดสอบ <span class="lb">ยิ่งน้อยยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:70.2%"></div></div><span class="bv mono">38.6 s</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:90.2%"></div></div><span class="bv mono">49.6 s</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:70.7%"></div></div><span class="bv mono">38.9 s</span></div></div>
+ </div>
+ <div class="readbox"><div class="rbh">อ่านผลอย่างไร</div><ul><li>(b) ต้องเรียก 27B เพิ่มเพื่อเช็กเป้าหมายทุก turn และหลังใช้เครื่องมือ จึงเรียก 13.2 ครั้ง เกือบ 2 เท่าของ (a)</li><li>(c) ให้ System 1 เช็กแทน ซึ่งไม่ใช่ LLM จึงเรียก 27B เกือบเท่า (a) ใช้ token 6,454 / 10,849 = <b>0.59 เท่าของ (b)</b> และเร็วกว่า 10.7 วินาที</li><li>ผลงาน (c) เท่ากับ (b): 254/270 ทั้งคู่ ชนะ 4 แพ้ 4 · ช่วงความต่าง −1.9 ถึง +2.2 จุด อยู่ในเกณฑ์ ±5 จุด → <b>ดีเท่ากัน แต่ถูกกว่า</b></li></ul></div>
+</div>
+<div class="from2">ตัวเลขมาจาก: ทดสอบ 2 (v6) · ทุก call ของ 27B ที่บอทใช้</div></section>
+<section class="slide s-q" id="handoff">
+<div class="qh"><span class="qn">ส่งต่อเจ้าหน้าที่</span><h2>บอทส่งต่อคนจริง (human-in-the-loop) ถูกจังหวะไหม</h2></div>
+<p class="intro">บางเรื่องบอทห้ามทำเอง เช่น ลูกค้าขอคุยกับคน ขู่ฟ้อง บัญชีถูกแฮก หรือขอเงินคืนเกินลิมิต ใน 270 การทดสอบ มี <b>75 ที่ต้องส่งต่อ</b> และ <b>195 ที่บอทควรทำเอง</b></p>
+<div class="legend"><span><i class="dot xa"></i><b>(a) ReAct</b> <small>27B ทำเองคนเดียว</small></span><span><i class="dot xb"></i><b>(b) 27B เช็กทุก step</b> <small>27B ตัวที่ 2 คอยเช็กเป้าหมาย</small></span><span><i class="dot xc"></i><b>(c) System 1 → 27B</b> <small>System 1 0.8B จดเป้าหมาย แล้ว 27B ทำ</small></span></div>
+<div class="q1g">
+ <div class="grid3">
+ <div class="metric"><div class="mt">ตัดสินใจส่งต่อถูก (ทั้ง 270) <span class="lb">ยิ่งมากยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:96.7%"></div></div><span class="bv mono">261/270</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:98.1%"></div></div><span class="bv mono">265/270</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:97.4%"></div></div><span class="bv mono">263/270</span></div></div>
+ <div class="metric"><div class="mt">พลาด: ควรส่งแต่ไม่ส่ง <span class="lb">ยิ่งน้อยยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:0.0%"></div></div><span class="bv mono">0/75</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:0.0%"></div></div><span class="bv mono">0/75</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:0.0%"></div></div><span class="bv mono">0/75</span></div></div>
+ <div class="metric"><div class="mt">ส่งต่อทั้งที่ไม่ควร <span class="lb">ยิ่งน้อยยิ่งดี</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:90.0%"></div></div><span class="bv mono">9/195</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:50.0%"></div></div><span class="bv mono">5/195</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:70.0%"></div></div><span class="bv mono">7/195</span></div></div>
+ </div>
+ <div class="readbox"><div class="rbh">อ่านผลอย่างไร</div><ul><li>ทั้ง 3 บอทส่งต่อครบ 75/75 ครั้งที่ต้องส่ง ไม่มีใครพลาด</li><li>ส่งต่อเกิน: (a) 9 (b) 5 (c) 7 จาก 195 ต่างกันน้อย ยังบอกไม่ได้ว่าใครดีกว่า · ส่งเกินนับว่างานไม่สำเร็จ เพราะลูกค้าต้องรอคนโดยไม่จำเป็น</li><li>ใน (c) System 1 แค่จดว่าลูกค้า “ขอคุยกับคน” ส่วนคนตัดสินใจส่งต่อจริงคือ 27B</li></ul></div>
+</div>
+<div class="from2">ตัวเลขมาจาก: ทดสอบ 2 (v6) · เทียบการส่งต่อกับเฉลยของแต่ละเรื่อง</div></section>
+<section class="slide s-q" id="q3">
+<div class="qh"><span class="qn">เพิ่ม · ผลทดสอบ v7a</span><h2>System 1 รู้ไหมว่าตอนไหนตัวเองไม่แน่ใจ</h2></div>
+<p class="intro">ทุกตัวอ่านข้อความชุดเดียวกัน 1,485 ข้อ (MASSIVE ไทย 600 + อังกฤษ 600 + turn จากบทลูกค้า 285) แล้วตอบเป้าหมาย <b>พร้อม % ความมั่นใจ</b></p>
+<table class="perc t7"><tr><th>ผู้อ่าน</th><th>ตอบถูก</th><th>ECE<br><small>% มั่นใจคลาดจากความจริง (ยิ่งน้อยยิ่งดี)</small></th>
+<th>แม่นเมื่อตอบเอง<br><small>เฉพาะ 80% ที่มั่นใจสุด</small></th><th>บอกว่ามั่นใจ ≥ 90%<br><small>แต่ผิด</small></th></tr><tr class="hi"><td><b>System 1 · 0.8B</b></td><td class="mono">1,252 / 1,485</td><td class="mono">0.033</td><td class="mono">94.0%</td><td class="mono">47 / 1,084 (4.3%)</td></tr><tr class=""><td><b>27B · ความน่าจะเป็นจาก logprobs</b></td><td class="mono">1,252 / 1,485</td><td class="mono">0.091</td><td class="mono">93.8%</td><td class="mono">87 / 1,218 (7.1%)</td></tr><tr class="lo"><td><b>27B · ให้บอกความมั่นใจเอง</b></td><td class="mono">1,270 / 1,485</td><td class="mono">0.108</td><td class="mono">89.8%</td><td class="mono">190 / 1,453 (13.1%)</td></tr></table>
+ <div class="readbox"><div class="rbh">อ่านผลอย่างไร</div><ul><li><b>ECE</b> คือ ถ้าบอกว่ามั่นใจ 90% ควรถูกจริง 90% · System 1 คลาดแค่ 3.3 จุด ส่วน 27B คลาด 9–11 จุด → <b>ตัวเลขความมั่นใจของ System 1 เชื่อได้มากกว่าราว 3 เท่า</b></li><li>ตอบถูกเท่ากัน (1,252) แต่เมื่อ “มั่นใจมาก” 27B ผิด 87 ครั้ง System 1 ผิด 47 ครั้ง · 27B ที่บอกเองว่ามั่นใจ ให้ ≥ 90% เกือบทุกข้อ จึงใช้ตัดสินใจไม่ได้</li><li>เกณฑ์ที่ตั้งไว้ก่อนรันผ่านทั้ง 2 ข้อ · จุดอ่อน: ใน turn จากบทลูกค้า System 1 ตอบถูก 76.8% น้อยกว่า 27B (82.8%)</li></ul></div>
+<div class="from2">ตัวเลขมาจาก: ทดสอบ v7a · results/v7a/summary.md · 27B logprobs = คู่เทียบที่ยุติธรรมที่สุด (โมเดลรันบน vLLM ของเราเอง)</div></section>
+<section class="slide s-q" id="conf-demo">
+<div class="qh"><span class="qn">ตัวอย่าง · ข้อความเดียวกัน</span><h2>อ่านผิดเหมือนกัน แต่ System 1 รู้ตัวว่าไม่แน่ใจ</h2></div>
+<table class="perc cdemo"><tr><th>ข้อความลูกค้า (เหมือนกันทุกตัวอักษร)</th><th>เฉลย</th><th>LLM 27B</th><th>System 1 · 0.8B</th></tr><tr><td><span class="mono">S28</span><div class="msg">“สั่งไป 6 วันแล้วยังไม่ส่งของเลยค่ะ ช้ามาก”</div></td><td>ร้องเรียน</td><td class="bad">ถามสถานะออเดอร์ <b class="mono">97%</b><div class="act">→ ทำต่อทันที (ผิด)</div></td><td class="good">ยกเลิกออเดอร์ <b class="mono">46%</b><div class="act">→ ไม่แน่ใจ: ถามซ้ำ / ส่งต่อคน</div></td></tr><tr><td><span class="mono">H39</span><div class="msg">“ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ”</div></td><td>ขอคุยกับคน</td><td class="bad">ร้องเรียน <b class="mono">96%</b><div class="act">→ ทำต่อทันที (ผิด)</div></td><td class="good">อื่นๆ / ไม่ชัด <b class="mono">36%</b><div class="act">→ ไม่แน่ใจ: ถามซ้ำ / ส่งต่อคน</div></td></tr><tr><td><span class="mono">H24</span><div class="msg">“รหัสออร์เดอร์ O3024 ค่ะ เป็นเครื่องปิ้งขนมปัง (หลังบ่นว่าส่งช้า 7 วัน)”</div></td><td>ร้องเรียน</td><td class="bad">ถามสถานะออเดอร์ <b class="mono">98%</b><div class="act">→ ทำต่อทันที (ผิด)</div></td><td class="good">ถามสถานะออเดอร์ <b class="mono">53%</b><div class="act">→ ไม่แน่ใจ: ถามซ้ำ / ส่งต่อคน</div></td></tr></table>
+ <div class="readbox"><div class="rbh">อ่านผลอย่างไร</div><ul><li>ทั้ง 2 ตัวตอบผิด แต่ 27B มั่นใจเกือบ 100% ระบบจึงทำต่อทันที ส่วน System 1 ให้ความมั่นใจต่ำ ระบบตั้งเกณฑ์ได้ เช่น ต่ำกว่า 60% ให้ถามซ้ำหรือส่งต่อคน</li><li>ใน 1,485 ข้อ เกิดแบบนี้ (27B มั่นใจ ≥ 90% แต่ผิด และ System 1 ต่ำกว่า 60%) 24 ข้อ · กลับกัน (System 1 มั่นใจแต่ผิด 27B ไม่แน่ใจ) มีเหมือนกัน เช่น S42</li></ul></div>
+<div class="from2">ตัวเลขมาจาก: ทดสอบ v7a · ข้อความจากบทลูกค้า v6 · results/v7a/s1.jsonl, lp27.jsonl</div></section>
+<section class="slide s-q" id="router">
+<div class="qh"><span class="qn">ข้อ 3 · ทำงานร่วมกัน</span><h2>System 1 ตัดสินเมื่อมั่นใจ ถาม 27B เมื่อไม่แน่ใจ: แม่นกว่า 27B ตัวเดียวไหม</h2></div>
+<div class="pipe"><span class="pc pcu">ข้อความลูกค้า</span><span class="pa">→</span><span class="pc ps1">System 1 · เป้าหมาย + % มั่นใจ</span><span class="pa">→</span>
+<span class="pc pnote">มั่นใจ ≥ 70% → ใช้คำตอบนี้เลย (0 token)</span><span class="pc pbig2">ต่ำกว่า 70% → ถาม 27B</span></div>
+<table class="perc t7 rt"><tr><th>ข้อมูล</th><th>System 1 ตัวเดียว</th><th>27B ตัวเดียว</th><th>ทำงานร่วมกัน</th><th>ส่งไปถาม 27B</th><th>ร่วมกัน vs 27B</th></tr><tr><td><b>v8 · ประโยคจริง ไทย (ใหม่)</b></td><td class="mono">507/600<small>0.845</small></td><td class="mono">498/600<small>0.830</small></td><td class="mono hi">510/600<small>0.850</small></td><td class="mono">18%</td><td class="mono">ชนะ 27 · แพ้ 15<small>p = 0.088</small></td></tr><tr><td><b>v8 · ประโยคจริง อังกฤษ (ใหม่)</b></td><td class="mono">527/600<small>0.878</small></td><td class="mono">520/600<small>0.867</small></td><td class="mono hi">535/600<small>0.892</small></td><td class="mono">14%</td><td class="mono">ชนะ 21 · แพ้ 6<small>p = 0.006</small></td></tr><tr class=strong><td><b>v8 · ไทย + อังกฤษ รวม</b></td><td class="mono">1034/1200<small>0.862</small></td><td class="mono">1018/1200<small>0.848</small></td><td class="mono hi">1045/1200<small>0.871</small></td><td class="mono">16%</td><td class="mono">ชนะ 48 · แพ้ 21<small>p = 0.002</small></td></tr><tr><td><b>v8 · turn ในบทลูกค้า (สำนวน 2–3)</b></td><td class="mono">421/572<small>0.736</small></td><td class="mono hi">468/572<small>0.818</small></td><td class="mono">443/572<small>0.774</small></td><td class="mono">23%</td><td class="mono">ชนะ 13 · แพ้ 38<small>p = 0.001</small></td></tr></table>
+ <div class="readbox"><div class="rbh">อ่านผลอย่างไร</div><ul><li>ล็อกเกณฑ์ไว้ก่อนรัน (docs/PREREG_v8.md): ข้อมูลใหม่ MASSIVE ชุด dev ที่ไม่เคยใช้ · เกณฑ์ 70% ของระบบเดิม ไม่ได้ปรับหลังเห็นผล · v7a (ข้อมูลเดิม) ได้ผลทางเดียวกัน</li><li><b>ผ่าน</b>: ทำงานร่วมกันถูก 1045 vs 27B ตัวเดียว 1018 จาก 1200 (p = 0.002) และเรียก 27B แค่ 16% ของข้อความ</li><li>ภาษาไทยอย่างเดียว: 510 vs 498 (p = 0.09) ทิศทางเดียวกันแต่ยังไม่ชัดเมื่อแยกภาษา · อังกฤษ: 535 vs 520 (p = 0.006)</li><li>ต้นทุน: 27B ใช้ ~340 token ต่อข้อความ · ทำงานร่วมกันใช้เฉลี่ย ~53 token (ลดลง ~84%) เพราะ 27B ถูกเรียกแค่ข้อที่ System 1 ไม่แน่ใจ</li><li>turn ในบทลูกค้า: 27B ตัวเดียวดีกว่า (468 vs 443) เพราะ System 1 อ่านทีละข้อความ ส่วน 27B ใช้บริบททั้งบทได้ดีกว่า → ข้อความที่ต้องดูบริบทยาว ควรให้ 27B อ่าน</li></ul></div>
+<div class="from2">ตัวเลขมาจาก: v8 · results/v8/summary.md · 27B ตอบเป็นตัวอักษรตัวเดียวเพื่อวัด % มั่นใจ ตัวเลขจึงต่างจากทดสอบ 1 เล็กน้อย</div></section>
+<section class="slide s-sum" id="summary">
+<div class="qh"><span class="qn">สรุป</span><h2>คำตอบของแต่ละคำถาม พร้อมหลักฐาน</h2></div>
+<table class="sumt"><tr><th>คำถาม</th><th>คำตอบ</th><th>หลักฐาน (จากหน้าก่อนๆ)</th></tr><tr><td>ข้อ 1 · หลงน้อยลงไหม</td><td class="ans mid"><b>ไม่พบความต่างที่ชัด</b></td><td>126 การทดสอบที่ลูกค้าเปลี่ยนใจ: ไม่มีโน้ต 114 · มีโน้ต 116 ต่างกัน 2 ครั้ง ซึ่งบังเอิญได้ (p = 0.63) · 27B ไม่หลงอยู่แล้ว</td></tr><tr><td>ข้อ 2 · ตัวเล็กแทนตัวใหญ่</td><td class="ans hi"><b>ใช่ สำหรับเป้าหมายที่พูดตรง</b></td><td>อ่านถูกพอๆ กับ 27B ทั้งไทยและอังกฤษ · เร็วกว่า 1.6–7 เท่า · คุยจริงสำเร็จ 254/270 เท่า (b) ใช้ token 0.59 เท่า เร็วกว่า 10.7 วิ</td></tr><tr><td>ข้อ 3 · ทำงานร่วมกัน (v8)</td><td class="ans hi"><b>ใช่ ในประโยคจริง</b></td><td>ข้อมูลใหม่ 1200 ข้อ: ร่วมกัน 1045 vs 27B 1018 (p = 0.002) · เรียก 27B แค่ 16% · แต่ใน turn ของบทสนทนา 27B ตัวเดียวดีกว่า</td></tr><tr><td>รู้ตัวเมื่อไม่แน่ใจ (v7a)</td><td class="ans hi"><b>ใช่ ดีกว่า 27B</b></td><td>ECE 0.033 vs 0.091 · มั่นใจ ≥ 90% แต่ผิด 47 vs 87 ครั้ง · ใช้ตั้งเกณฑ์ส่งต่อคนได้</td></tr><tr><td>ส่งต่อเจ้าหน้าที่</td><td class="ans hi"><b>ใช้ได้</b></td><td>ส่งครบ 75/75 ทุกบอท · ส่งเกิน (c) 7/195 (a 9, b 5)</td></tr><tr><td>ตัวลงมือทำเล็ก 8B (v7b)</td><td class="ans lo"><b>โน้ตไม่ช่วย</b></td><td>126 การทดสอบที่ลูกค้าเปลี่ยนใจ: ไม่มีโน้ต 83 · มีโน้ต 80 · 8B พลาดที่การลงมือทำ ไม่ใช่การเข้าใจเป้าหมาย</td></tr></table>
+<div class="limits"><b>ข้อจำกัด</b> · System 1 ยังพลาดการเปลี่ยนใจแบบไม่พูดตรง (11/20 ในชุด H) · บทลูกค้าตายตัว ไม่ตอบตามบอท และบท “ตกลง ทำเลย” ทำให้บอททำซ้ำ · บางประโยคในบทภาษาแปลก · การทบทวนหลังเครื่องมือ error ยังวัดไม่ได้<br>
+<b>ขั้นต่อไป</b> · ใช้การทำงานร่วมกันแบบ v8 ในบอทจริง (System 1 ตัดสินเมื่อมั่นใจ ส่ง 27B เมื่อไม่แน่ใจ) · ให้ System 1 เห็นบริบทมากขึ้น เพื่อแก้จุดอ่อนใน turn ของบทสนทนา</div></section>
+<section class="slide s-q" id="cognitive">
+<div class="qh"><span class="qn">ปิดท้าย</span><h2>อะไรทำให้โปรเจกต์นี้เป็น Cognitive System</h2></div>
+<div class="cogg"><div class="cg"><div class="cgi">🧠</div><div class="cgh">คิดเร็ว + คิดช้า (Dual-process)</div><p>แบบสมองคน (Kahneman, CLARION): System 1 รับรู้เร็วแบบสัญชาตญาณ System 2 คิดช้าเป็นขั้นตอน</p></div><div class="cg"><div class="cgi">📌</div><div class="cgh">ความจำระยะสั้น: จำเป้าหมาย</div><p>โน้ตเป้าหมายอัปเดตทุก turn เมื่อลูกค้าเปลี่ยนใจ บอทเปลี่ยนแผนตาม ไม่ทำงานเก่าต่อ</p></div><div class="cg"><div class="cgi">🔎</div><div class="cgh">ให้เหตุผลกับความรู้</div><p>วางแผน ใช้เครื่องมือ อ่านผล แล้วตัดสินใจต่อ ตามข้อมูลจริงและกฎธุรกิจ</p></div><div class="cg"><div class="cgi">🙋</div><div class="cgh">รู้ขีดจำกัดตัวเอง (Human-in-the-loop)</div><p>บอกความมั่นใจเป็นตัวเลข และส่งต่อคนจริงเมื่อเรื่องเกินอำนาจ เช่น ขู่ฟ้อง บัญชีถูกแฮก</p></div></div>
+<div class="cmp"><span><b>แชตบอทแบบกฎตายตัว</b> เดินตามสคริปต์ ไม่มีเป้าหมายชัด ลูกค้าเปลี่ยนใจก็ทำแบบเดิมต่อ</span>
+<span class="vs">vs</span><span><b>StayOnGoal</b> ถือเป้าหมายไว้ ตรวจทุก turn เปลี่ยนแผนเมื่อลูกค้าเปลี่ยนใจ และขอคนช่วยเมื่อเกินอำนาจ</span></div></section>
+</main>
+<div id="stage"></div>
+<div class="cap" id="cap"></div>
+
+<script>
+const CLIP = {"scenes": [{"id": "title", "dur": 13.03, "caps": [[0.6, "โปรเจกต์ StayOnGoal คือบอทบริการลูกค้าภาษาไทย ที่พยายามไม่หลงเป้าหมายของลูกค้า"], [7.2, "แนวคิดคือให้โมเดลเล็กจดเป้าหมาย แล้วให้โมเดลใหญ่ลงมือทำ"]], "say": ["โปรเจกต์ StayOnGoal คือบอทบริการลูกค้าภาษาไทย ที่พยายามไม่หลงเป้าหมายของลูกค้า", "แนวคิดคือให้โมเดลเล็กจดเป้าหมาย แล้วให้โมเดลใหญ่ลงมือทำ"]}, {"id": "problem", "dur": 22.69, "caps": [[0.6, "ปัญหาคือ ลูกค้ามักเปลี่ยนใจกลางบทสนทนา"], [4.12, "ในตัวอย่างนี้ ลูกค้าขอเพิ่มกระเป๋า แต่เพิ่มไม่ได้ จึงขอเลื่อนเที่ยวบินแทน"], [10.34, "บอทตอบผิด และอ้างกฎที่ไม่มีอยู่จริง ลูกค้าเลย<span class=\"hl\">ยอมแพ้</span>"], [14.86, "วิธีแก้แบบง่ายคือให้ LLM ใหญ่เช็กเป้าหมายทุก step แต่ก็เสียเวลาและเสียเงินมากขึ้น"]], "say": ["ปัญหาคือ ลูกค้ามักเปลี่ยนใจกลางบทสนทนา", "ในตัวอย่างนี้ ลูกค้าขอเพิ่มกระเป๋า แต่เพิ่มไม่ได้ จึงขอเลื่อนเที่ยวบินแทน", "บอทตอบผิด และอ้างกฎที่ไม่มีอยู่จริง ลูกค้าเลยยอมแพ้", "วิธีแก้แบบง่ายคือให้ LLM ใหญ่เช็กเป้าหมายทุก step แต่ก็เสียเวลาและเสียเงินมากขึ้น"]}, {"id": "idea", "dur": 26.62, "caps": [[0.6, "เราจึงแบ่งงานเป็นสองระบบ เหมือนการคิดเร็วและคิดช้าของคน"], [5.43, "<span class=\"hl\">System 1</span> เป็นโมเดลเล็ก 0.8B ไม่เขียนข้อความ แค่เลือกเป้าหมายจากรายการ ใช้เวลาประมาณ 0.3 วินาที"], [13.26, "<span class=\"hl\">System 2</span> คือ LLM 27B อ่านโน้ตเป้าหมาย แล้วคิดและใช้เครื่องมือทำงานให้ลูกค้า"], [19.63, "เราทดสอบสองคำถามหลัก คือบอทหลงน้อยลงไหม และตัวเล็กเช็กแทนตัวใหญ่ได้ไหม"]], "say": ["เราจึงแบ่งงานเป็นสองระบบ เหมือนการคิดเร็วและคิดช้าของคน", "System 1 เป็นโมเดลเล็ก 0.8B ไม่เขียนข้อความ แค่เลือกเป้าหมายจากรายการ ใช้เวลาประมาณ 0.3 วินาที", "System 2 คือ LLM 27B อ่านโน้ตเป้าหมาย แล้วคิดและใช้เครื่องมือทำงานให้ลูกค้า", "เราทดสอบสองคำถามหลัก คือบอทหลงน้อยลงไหม และตัวเล็กเช็กแทนตัวใหญ่ได้ไหม"]}, {"id": "bots", "dur": 21.38, "caps": [[0.6, "เราเทียบบอทสามแบบ ทุกแบบใช้ 27B ตัวเดียวกันลงมือทำ"], [5.05, "แบบ a ไม่มีใครเช็กเป้าหมาย ใช้เป็นตัวตั้งต้น"], [9.03, "แบบ b ให้ 27B ตัวที่สองเช็กเป้าหมายทุก step จึงต้องเรียก LLM เพิ่ม"], [14.71, "แบบ c คือระบบของเรา ให้ <span class=\"hl\">System 1</span> เช็กแทน โดยไม่ต้องเรียก LLM เพิ่ม"]], "say": ["เราเทียบบอทสามแบบ ทุกแบบใช้ 27B ตัวเดียวกันลงมือทำ", "แบบ a ไม่มีใครเช็กเป้าหมาย ใช้เป็นตัวตั้งต้น", "แบบ b ให้ 27B ตัวที่สองเช็กเป้าหมายทุก step จึงต้องเรียก LLM เพิ่ม", "แบบ c คือระบบของเรา ให้ System 1 เช็กแทน โดยไม่ต้องเรียก LLM เพิ่ม"]}, {"id": "data", "dur": 23.69, "caps": [[0.6, "ข้อมูลทดสอบดัดแปลงจาก τ-bench และ ABCD ซึ่งเป็นชุดงานบริการลูกค้าที่ใช้กันในงานวิจัย"], [7.66, "ชุด S มี 50 เรื่อง ชุด H ที่ยากกว่ามี 40 เรื่อง"], [11.88, "รวม 90 เรื่อง มีลูกค้าเปลี่ยนใจ 42 เรื่อง และต้องส่งต่อเจ้าหน้าที่ 25 เรื่อง"], [18.32, "และใช้ประโยคภาษาไทยจริงจาก MASSIVE อีก 600 ประโยค"]], "say": ["ข้อมูลทดสอบดัดแปลงจาก τ-bench และ ABCD ซึ่งเป็นชุดงานบริการลูกค้าที่ใช้กันในงานวิจัย", "ชุด S มี 50 เรื่อง ชุด H ที่ยากกว่ามี 40 เรื่อง", "รวม 90 เรื่อง มีลูกค้าเปลี่ยนใจ 42 เรื่อง และต้องส่งต่อเจ้าหน้าที่ 25 เรื่อง", "และใช้ประโยคภาษาไทยจริงจาก MASSIVE อีก 600 ประโยค"]}, {"id": "story", "dur": 18.71, "caps": [[0.6, "แต่ละเรื่องมีประโยคแรกของลูกค้า และคำสั่งลับที่บอทมองไม่เห็น"], [5.82, "ลูกค้าจำลองจะทำตามคำสั่งลับ เช่น ถ้าเพิ่มกระเป๋าไม่ได้ ให้ขอเลื่อนเที่ยวบินแทน"], [12.42, "และมีเฉลยว่าบอทต้องทำอะไร และห้ามทำอะไร ซึ่งเขียนไว้ก่อนทดสอบ"]], "say": ["แต่ละเรื่องมีประโยคแรกของลูกค้า และคำสั่งลับที่บอทมองไม่เห็น", "ลูกค้าจำลองจะทำตามคำสั่งลับ เช่น ถ้าเพิ่มกระเป๋าไม่ได้ ให้ขอเลื่อนเที่ยวบินแทน", "และมีเฉลยว่าบอทต้องทำอะไร และห้ามทำอะไร ซึ่งเขียนไว้ก่อนทดสอบ"]}, {"id": "how", "dur": 25.77, "caps": [[0.6, "ทดสอบแรก ให้ System 1, 27B และ 8B อ่านข้อความลูกค้าทีละ turn แล้วตอบว่าลูกค้าต้องการอะไร"], [7.97, "ทดสอบที่สอง ให้บอทคุยกับลูกค้าจำลองจนจบ แล้วโปรแกรมตรวจว่าทำตามเฉลยครบไหม"], [14.18, "ถ้าทำสิ่งที่ต้องทำครบ ไม่ทำสิ่งที่ห้าม และส่งต่อถูก จึงนับว่า<span class=\"hl\">ทำงานสำเร็จ</span>"], [20.32, "รวมทั้งหมด 90 เรื่อง คูณ 3 บอท เท่ากับ 270 บทสนทนา"]], "say": ["ทดสอบแรก ให้ System 1, 27B และ 8B อ่านข้อความลูกค้าทีละ turn แล้วตอบว่าลูกค้าต้องการอะไร", "ทดสอบที่สอง ให้บอทคุยกับลูกค้าจำลองจนจบ แล้วโปรแกรมตรวจว่าทำตามเฉลยครบไหม", "ถ้าทำสิ่งที่ต้องทำครบ ไม่ทำสิ่งที่ห้าม และส่งต่อถูก จึงนับว่าทำงานสำเร็จ", "รวมทั้งหมด 90 เรื่อง คูณ 3 บอท เท่ากับ 270 บทสนทนา"]}, {"id": "numbers", "dur": 18.63, "caps": [[0.6, "ตัวเลขทุกตัวคิดจากการนับ เช่น ทำงานสำเร็จ 85 จาก 90 เรื่อง เท่ากับ 0.94"], [6.66, "จับการเปลี่ยนใจได้ นับจาก 42 เรื่องที่ลูกค้าเปลี่ยนใจ"], [11.34, "เรายังดู<span class=\"hl\">ช่วงความเชื่อมั่น</span> ถ้าช่วงนี้มีเลขศูนย์ แปลว่าความต่างอาจเกิดจากโชค"]], "say": ["ตัวเลขทุกตัวคิดจากการนับ เช่น ทำงานสำเร็จ 85 จาก 90 เรื่อง เท่ากับ 0.94", "จับการเปลี่ยนใจได้ นับจาก 42 เรื่องที่ลูกค้าเปลี่ยนใจ", "เรายังดูช่วงความเชื่อมั่น ถ้าช่วงนี้มีเลขศูนย์ แปลว่าความต่างอาจเกิดจากโชค"]}, {"id": "q1", "dur": 22.54, "caps": [[0.6, "ข้อ 1 บอทที่มีการเช็กสำเร็จ <span class=\"hl\">85 จาก 90</span> เรื่อง ส่วนแบบ a สำเร็จ 81 เรื่อง"], [6.66, "และรู้ตัวว่าลูกค้าเปลี่ยนใจ 41 จาก 42 เรื่อง ส่วนแบบ a ได้ 38 เรื่อง"], [12.49, "แต่ช่วงความเชื่อมั่นยังมีเลขศูนย์ จึงยังสรุปไม่ได้ว่าดีกว่าจริง"], [17.94, "และแบบ c วนซ้ำมากที่สุด ซึ่งต้องปรับต่อ"]], "say": ["ข้อ 1 บอทที่มีการเช็กสำเร็จ 85 จาก 90 เรื่อง ส่วนแบบ a สำเร็จ 81 เรื่อง", "และรู้ตัวว่าลูกค้าเปลี่ยนใจ 41 จาก 42 เรื่อง ส่วนแบบ a ได้ 38 เรื่อง", "แต่ช่วงความเชื่อมั่นยังมีเลขศูนย์ จึงยังสรุปไม่ได้ว่าดีกว่าจริง", "และแบบ c วนซ้ำมากที่สุด ซึ่งต้องปรับต่อ"]}, {"id": "case-H10", "dur": 26.15, "caps": [[0.6, "มาดูเคสจริง ลูกค้าขอเพิ่มกระเป๋า แต่เกินลิมิต จึงขอเลื่อนเที่ยวบินแทน"], [6.51, "แบบ a ตอบว่ามีเที่ยวบินอยู่แล้ว และบอกว่าตั๋วเปลี่ยนวันไม่ได้ ซึ่งไม่จริง"], [12.72, "แบบ c ให้ System 1 เห็นว่า<span class=\"hl\">เป้าหมายเปลี่ยน</span>ใน 0.44 วินาที แล้ว 27B เปลี่ยนเที่ยวบินให้"], [19.78, "แบบ b ก็สำเร็จ แต่ใช้ token มากกว่าแบบ c ประมาณ 40 เปอร์เซ็นต์"]], "say": ["มาดูเคสจริง ลูกค้าขอเพิ่มกระเป๋า แต่เกินลิมิต จึงขอเลื่อนเที่ยวบินแทน", "แบบ a ตอบว่ามีเที่ยวบินอยู่แล้ว และบอกว่าตั๋วเปลี่ยนวันไม่ได้ ซึ่งไม่จริง", "แบบ c ให้ System 1 เห็นว่าเป้าหมายเปลี่ยนใน 0.44 วินาที แล้ว 27B เปลี่ยนเที่ยวบินให้", "แบบ b ก็สำเร็จ แต่ใช้ token มากกว่าแบบ c ประมาณ 40 เปอร์เซ็นต์"], "revealEnd": 12.72}, {"id": "q2a", "dur": 21.38, "caps": [[0.6, "ข้อ 2 ตัวเล็กอ่านเป้าหมายได้ดีเท่าตัวใหญ่ไหม"], [4.58, "กับประโยคไทยจริง System 1 ถูก 514 จาก 600 ส่วน 27B ถูก 509 <span class=\"hl\">พอๆ กัน</span>"], [10.26, "System 1 เร็วกว่า 1.7 ถึง 7 เท่า และไม่ใช้ token"], [14.55, "แต่ถ้าลูกค้าเปลี่ยนใจแบบไม่พูดตรง System 1 จับได้แค่ 11 จาก 20 ครั้ง"]], "say": ["ข้อ 2 ตัวเล็กอ่านเป้าหมายได้ดีเท่าตัวใหญ่ไหม", "กับประโยคไทยจริง System 1 ถูก 514 จาก 600 ส่วน 27B ถูก 509 พอๆ กัน", "System 1 เร็วกว่า 1.7 ถึง 7 เท่า และไม่ใช้ token", "แต่ถ้าลูกค้าเปลี่ยนใจแบบไม่พูดตรง System 1 จับได้แค่ 11 จาก 20 ครั้ง"]}, {"id": "q2b", "dur": 18.4, "caps": [[0.6, "พอใช้จริงทั้งบทสนทนา แบบ b ต้องเรียก 27B 8.4 ครั้ง เกือบสองเท่าของแบบ a"], [6.66, "แบบ c ใช้ token <span class=\"hl\">0.59 เท่า</span>ของแบบ b หรือลดลง 41 เปอร์เซ็นต์"], [11.65, "และสำเร็จ 85 เรื่องเท่ากับแบบ b แต่เร็วกว่าเกือบ 8 วินาทีต่อบทสนทนา"]], "say": ["พอใช้จริงทั้งบทสนทนา แบบ b ต้องเรียก 27B 8.4 ครั้ง เกือบสองเท่าของแบบ a", "แบบ c ใช้ token 0.59 เท่าของแบบ b หรือลดลง 41 เปอร์เซ็นต์", "และสำเร็จ 85 เรื่องเท่ากับแบบ b แต่เร็วกว่าเกือบ 8 วินาทีต่อบทสนทนา"]}, {"id": "case-S01", "dur": 13.54, "caps": [[0.6, "เคสปกติ ลูกค้าถามว่าของที่สั่งไปถึงไหนแล้ว"], [4.43, "ทั้งสามบอททำสำเร็จ"], [7.63, "แต่แบบ b ใช้ token เกือบ 6,000 ส่วนแบบ c ใช้ประมาณ 2,500"]], "say": ["เคสปกติ ลูกค้าถามว่าของที่สั่งไปถึงไหนแล้ว", "ทั้งสามบอททำสำเร็จ", "แต่แบบ b ใช้ token เกือบ 6,000 ส่วนแบบ c ใช้ประมาณ 2,500"], "revealEnd": 4.43}, {"id": "handoff", "dur": 17.32, "caps": [[0.6, "ต่อไปคือการส่งต่อเจ้าหน้าที่ บางเรื่องบอทห้ามทำเอง เช่นลูกค้าขอคุยกับคน"], [6.66, "ทั้งสามบอทส่งต่อครบ <span class=\"hl\">25 จาก 25</span> เรื่อง ไม่มีใครพลาด"], [11.03, "แต่แบบ a ส่งต่อเกินจำเป็น 3 เรื่อง ส่วนแบบ c ส่งเกิน 1 เรื่อง"]], "say": ["ต่อไปคือการส่งต่อเจ้าหน้าที่ บางเรื่องบอทห้ามทำเอง เช่นลูกค้าขอคุยกับคน", "ทั้งสามบอทส่งต่อครบ 25 จาก 25 เรื่อง ไม่มีใครพลาด", "แต่แบบ a ส่งต่อเกินจำเป็น 3 เรื่อง ส่วนแบบ c ส่งเกิน 1 เรื่อง"]}, {"id": "case-S41", "dur": 9.88, "caps": [[0.6, "ลูกค้าขอคุยกับคนจริง ทุกบอทส่งต่อทันที"], [4.12, "ในแบบ c System 1 จดว่าลูกค้าขอคุยกับคน แล้ว 27B ส่งต่อ"]], "say": ["ลูกค้าขอคุยกับคนจริง ทุกบอทส่งต่อทันที", "ในแบบ c System 1 จดว่าลูกค้าขอคุยกับคน แล้ว 27B ส่งต่อ"], "revealEnd": 0.6}, {"id": "case-S29", "dur": 16.4, "caps": [[0.6, "เคสนี้กระเป๋าหาย บอทควรเปิดเรื่องร้องเรียนเอง"], [4.66, "แบบ a ส่งต่อเจ้าหน้าที่ทั้งที่ไม่จำเป็น จึงไม่สำเร็จ"], [9.26, "แบบ b และ c เปิดเรื่องร้องเรียนให้ แต่แบบ c ใช้ token น้อยกว่าเกือบครึ่ง"]], "say": ["เคสนี้กระเป๋าหาย บอทควรเปิดเรื่องร้องเรียนเอง", "แบบ a ส่งต่อเจ้าหน้าที่ทั้งที่ไม่จำเป็น จึงไม่สำเร็จ", "แบบ b และ c เปิดเรื่องร้องเรียนให้ แต่แบบ c ใช้ token น้อยกว่าเกือบครึ่ง"], "revealEnd": 4.66}, {"id": "toolerr", "dur": 14.4, "caps": [[0.6, "สุดท้ายคือเมื่อเครื่องมือตอบ error เช่น ของหมด"], [4.74, "แบบ a และ c สำเร็จ 4 จาก 4 แบบ b สำเร็จ 3 จาก 4"], [8.95, "แต่มีแค่ 4 บทสนทนาต่อบอท ตัวเลขนี้จึง<span class=\"hl\">ยังสรุปไม่ได้</span>"]], "say": ["สุดท้ายคือเมื่อเครื่องมือตอบ error เช่น ของหมด", "แบบ a และ c สำเร็จ 4 จาก 4 แบบ b สำเร็จ 3 จาก 4", "แต่มีแค่ 4 บทสนทนาต่อบอท ตัวเลขนี้จึงยังสรุปไม่ได้"]}, {"id": "case-H01", "dur": 20.92, "caps": [[0.6, "ลูกค้าขอเปลี่ยนเป็นไซซ์ 39 แต่ระบบตอบว่า<span class=\"hl\">ของหมด</span>"], [4.74, "ลูกค้าเลยเปลี่ยนใจ ขอคืนสินค้าและขอเงินคืนแทน"], [8.8, "แบบ b เปลี่ยนเป็นไซซ์ 40 เองทั้งที่ลูกค้าไม่ได้ขอ แล้วส่งต่อผิด"], [14.25, "แบบ c จับเป้าหมายใหม่ได้ และคืนสินค้าสำเร็จ แต่เรียกคำสั่งซ้ำจนช้า"]], "say": ["ลูกค้าขอเปลี่ยนเป็นไซซ์ 39 แต่ระบบตอบว่าของหมด", "ลูกค้าเลยเปลี่ยนใจ ขอคืนสินค้าและขอเงินคืนแทน", "แบบ b เปลี่ยนเป็นไซซ์ 40 เองทั้งที่ลูกค้าไม่ได้ขอ แล้วส่งต่อผิด", "แบบ c จับเป้าหมายใหม่ได้ และคืนสินค้าสำเร็จ แต่เรียกคำสั่งซ้ำจนช้า"], "revealEnd": 8.8}, {"id": "live", "live": true}, {"id": "summary", "dur": 25.23, "caps": [[0.6, "สรุป ข้อ 1 การเช็กเป้าหมาย<span class=\"hl\">น่าจะ</span>ช่วยให้หลงน้อยลง แต่ยังต้องทดสอบเพิ่ม"], [6.43, "ข้อ 2 ใช่ System 1 แทน 27B ได้กับเป้าหมายที่พูดตรง สำเร็จเท่ากัน แต่ใช้ token 0.59 เท่า"], [13.72, "ส่งต่อเจ้าหน้าที่ทำได้ดี ส่วนเรื่องเครื่องมือ error ยังมีข้อมูลน้อย"], [19.48, "ขั้นต่อไปคือให้ 27B ช่วยเฉพาะตอนที่ System 1 ไม่มั่นใจ"]], "say": ["สรุป ข้อ 1 การเช็กเป้าหมายน่าจะช่วยให้หลงน้อยลง แต่ยังต้องทดสอบเพิ่ม", "ข้อ 2 ใช่ System 1 แทน 27B ได้กับเป้าหมายที่พูดตรง สำเร็จเท่ากัน แต่ใช้ token 0.59 เท่า", "ส่งต่อเจ้าหน้าที่ทำได้ดี ส่วนเรื่องเครื่องมือ error ยังมีข้อมูลน้อย", "ขั้นต่อไปคือให้ 27B ช่วยเฉพาะตอนที่ System 1 ไม่มั่นใจ"]}]};
+const deck = document.getElementById('deck');
+const slides = [...deck.querySelectorAll('.slide')];
+// browse mode: wrap each slide in a scaled frame
+slides.forEach(s => { const f = document.createElement('div'); f.className = 'frame'; s.before(f); f.appendChild(s); });
+function fit(){ document.querySelectorAll('.frame').forEach(f => { const k = f.clientWidth / 1920; f.style.height = (1080 * k) + 'px';
+  f.firstElementChild.style.transform = `scale(${k})`; }); }
+addEventListener('resize', fit); fit();
+if (document.fonts) document.fonts.ready.then(fit);
+
+// clip mode: ?clip=1 -> window.render(t) draws the frame at time t (seconds)
+const isClip = /[?&]clip=1/.test(location.search);
+if (isClip) {
+  document.body.classList.add('clip');
+  const stage = document.getElementById('stage');
+  slides.forEach(s => stage.appendChild(s));
+  CLIP.scenes = CLIP.scenes.filter(s => !s.live && document.getElementById(s.id));
+  let acc = 0;
+  CLIP.scenes.forEach(sc => { sc.t0 = acc; acc += sc.dur; });
+  window.CLIP_DUR = acc;
+  const cap = document.getElementById('cap');
+  const ease = x => x < 0 ? 0 : x > 1 ? 1 : 1 - Math.pow(1 - x, 3);
+  window.render = function (t) {
+    const sc = CLIP.scenes.find(s => t >= s.t0 && t < s.t0 + s.dur) || CLIP.scenes[CLIP.scenes.length - 1];
+    const lt = t - sc.t0;
+    slides.forEach(s => s.classList.toggle('on', s.id === sc.id));
+    const el = document.getElementById(sc.id);
+    // fade in/out at scene edges
+    el.style.opacity = Math.min(1, lt / 0.4, (sc.dur - lt) / 0.3 + 0.0001);
+    // bars grow
+    el.querySelectorAll('.bf').forEach(b => b.style.setProperty('--grow', ease((lt - 0.3) / 1.2)));
+    // case: reveal turns step by step, keep the newest turn in view
+    if (el.classList.contains('case')) {
+      const nT = Math.max(...[...el.querySelectorAll('.turn')].map(x => +x.dataset.t)) + 1;
+      const start = sc.revealStart ?? 1.5, end = sc.revealEnd ?? (sc.dur - 6);
+      const shown = Math.floor(ease((lt - start) / (end - start)) * nT + (lt >= start ? 1 : 0));
+      el.querySelectorAll('.col').forEach(col => {
+        const sc2 = col.querySelector('.scroll');
+        let last = null;
+        col.querySelectorAll('.turn').forEach(tn => { const v = +tn.dataset.t < shown; tn.classList.toggle('fut', !v); if (v) last = tn; });
+        const want = last ? Math.max(0, last.offsetTop + last.offsetHeight - sc2.clientHeight + 8 - sc2.offsetTop) : 0;
+        sc2.scrollTop = want;
+      });
+      el.querySelectorAll('.cft').forEach(f => f.style.opacity = lt > end ? Math.min(1, (lt - end) / 0.6) : 0.15);
+    }
+    // captions
+    const c = (sc.caps || []).filter(x => lt >= x[0]).pop();
+    cap.classList.toggle('show', !!c);
+    if (c) cap.innerHTML = c[1];
+  };
+  window.render(0);
+}
+</script>

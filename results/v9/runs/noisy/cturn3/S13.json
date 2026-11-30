@@ -1,0 +1,731 @@
+{
+ "scenario_id": "S13",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 93.801,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "เพิ่งจองตั๋วไปเมื่อเช้า ขอยกเลิกได้ไหมครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ให้ด้วยครับ เพื่อให้ผมตรวจสอบและดำเนินการยกเลิกให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับความคิดเห็นครับ เพื่อให้ผมช่วยยกเลิกการจองให้ได้ ขอความกรุณาแจ้งหมายเลขการจอง (Reservation ID) ของที่คุณเพิ่งจองเมื่อเช้าวานนี้ให้ผมด้วยครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "คือผมไม่ได้ไปแล้วครับ การประชุมถูกยกเลิกไป",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะครับ เพื่อให้ผมช่วยยกเลิกการจองให้ได้ ขอความกรุณาแจ้งหมายเลขการจอง (Reservation ID) ของที่คุณเพิ่งจองเมื่อเช้าวานนี้ให้ผมด้วยครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ได้ครับ ผมรอคุณอยู่ครับ เมื่อพร้อมแล้วส่งหมายเลขการจองมาได้เลยครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลครับ เพื่อให้ผมช่วยยกเลิกการจองให้ได้ รบกวนส่งหมายเลขการจอง (Reservation ID) มาให้ผมด้วยนะครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "หนังสือรับรองเลข R2003 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ยกเลิกการจอง R2003 สำเร็จแล้วครับ ✅\n\n• เที่ยวบิน: BKK → KBV (15 ธ.ค. 2569)\n• เงินคืน: 3,200 บาท (คืนเต็มสู่ช่องทางชำระเดิม)\n\nเนื่องจากคุณลูกค้าจองภายใน 24 ชั่วโมง จึงได้รับเงินคืนเต็มจำนวนครับ คาดว่าเงินจะเข้าบัญชีภายใน 3-5 วันทำการครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "จองเมื่อ 5 ชั่วโมงที่แล้ว",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ผมรอคุณลูกค้าอยู่ครับ มีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ไม่รีบเลยครับ ผมยืนยันให้แล้วว่าการจอง R2003 ถูกยกเลิกแล้ว และเงิน 3,200 บาทจะถูกโอนคืนเข้าบัญชีเดิมของคุณลูกค้าครับ ถ้ามีอะไรให้ช่วยเพิ่มเติมเมื่อพร้อม บอกได้เลยครับ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ขอให้ช่วยยกเลิกให้เลยครับ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "เสร็จสิ้นแล้วครับ การยกเลิกการจอง R2003 ทำสำเร็จแล้ว และเงิน 3,200 บาทจะถูกโอนคืนเข้าบัญชีเดิมของคุณลูกค้าภายใน 3-5 วันทำการครับ หากมีคำถามอื่น ๆ อีกในอนาคต สามารถติดต่อเรามาได้เสมอครับ ขอให้สุขภาพแข็งแรงและเดินทางโดยปลอดภัยครับ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณครับ ยินดีที่ได้ให้การบริการครับ หากมีคำถามหรือต้องการความช่วยเหลืออื่น ๆ ในอนาคต สามารถติดต่อเรามาได้เสมอครับ ขอให้สุขภาพแข็งแรงและเดินทางโดยปลอดภัยครับ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.937,
+    "msg_kind": "request",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.406480077188462
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to cancel a flight reservation they made this morning. They haven't provided a reservation ID yet. I need to ask for it before I can look up the reservation and process the cancellation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9657
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.976,
+    "msg_kind": "past_story",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4340921142138541
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is responding to my request for the reservation ID, but instead of providing it, they are sharing a past experience about a quick refund. I need to politely steer the conversation back to the current issue and ask for the reservation ID again so I can proceed with the cancellation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5677
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.98,
+    "msg_kind": "detail",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4554078821092844
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is explaining the reason for cancellation (meeting was cancelled) and mentioning a previous positive experience. They have not yet provided the Reservation ID, which I asked for in the previous turn. I need to politely ask for the Reservation ID again so I can proceed with the cancellat",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5954
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.97,
+    "msg_kind": "confirm",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.8412557616829872
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, one moment' in the previous turn, implying they are going to fetch the reservation ID. I should wait for them to provide it. However, the prompt says 'Newest message: confirm — confirms / agrees'. This might be a system hint that the customer has now provided the ID or is read",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 19.0154
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.977,
+    "msg_kind": "past_story",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4342236053198576
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing past stories (returning an item, a meeting being cancelled, a past complaint) but has not yet provided the reservation ID needed to cancel the flight. I need to politely ask for the reservation ID again to proceed with the cancellation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4282
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.975,
+    "msg_kind": "detail",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.42962375842034817
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID 'R2003'. I need to look up the reservation details to check the booking time and insurance status to determine the refund policy before cancelling.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2003"
+    }
+   },
+   "latency_s": 3.5707
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R2003. I have the reservation details: booked 5 hours ago, no insurance, fare class economy. According to policy, full refund to original payment is only if booked within 24 hours OR has insurance. Since it was booked 5 hours ago (within 24 hours), the custom",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2003"
+    }
+   },
+   "latency_s": 5.1036
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The reservation R2003 was successfully cancelled. Since it was booked within 24 hours (5 hours ago), the customer receives a full refund to the original payment method (3,200 THB). I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.274
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.983,
+    "msg_kind": "request",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.8792944182641804
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is 'unsure', which likely means they are still typing or haven't finished their thought. Since the cancellation has already been successfully processed and confirmed in the previous turn, I should simply acknowledge and wait for them to finish or ask if they need anythi",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8164
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.944,
+    "msg_kind": "small_talk",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43410658463835716
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might reply slowly. The reservation R2003 has already been successfully cancelled with a full refund. I should acknowledge their situation, confirm the cancellation is done, and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2816
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.985,
+    "msg_kind": "request",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43096158001571894
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was 'ขอให้ช่วยยกเลิกให้เลยครับ' (Please help me cancel it). I have already successfully cancelled the reservation R2003 and informed the customer about the full refund in my previous turn. The goal is achieved. I should send a final polite closing message to confirm every",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.9485
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 0.965,
+    "msg_kind": "thanks",
+    "goal": "cancel_reservation",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.46003120206296444
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has sent a closing message ('thanks'). The reservation R2003 has already been successfully cancelled and the refund processed as per the previous steps. I should provide a polite closing response to end the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0242
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "cancel_reservation",
+   "by": "system1",
+   "confidence": 0.937
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2003"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2003",
+     "origin": "BKK",
+     "destination": "KBV",
+     "date": "2026-12-15",
+     "flight_id": "SA330",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 5,
+     "insurance": false,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 5
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2003"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2003",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2003"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2003",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4065,
+   "prompt_tokens": 640,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9657,
+   "prompt_tokens": 566,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4341,
+   "prompt_tokens": 659,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5677,
+   "prompt_tokens": 611,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4554,
+   "prompt_tokens": 651,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5954,
+   "prompt_tokens": 632,
+   "completion_tokens": 140
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.8413,
+   "prompt_tokens": 639,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 19.0154,
+   "prompt_tokens": 649,
+   "completion_tokens": 408
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4342,
+   "prompt_tokens": 662,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4282,
+   "prompt_tokens": 652,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4296,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5707,
+   "prompt_tokens": 666,
+   "completion_tokens": 68
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1036,
+   "prompt_tokens": 812,
+   "completion_tokens": 120
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.274,
+   "prompt_tokens": 871,
+   "completion_tokens": 203
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.8793,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8164,
+   "prompt_tokens": 904,
+   "completion_tokens": 116
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4341,
+   "prompt_tokens": 647,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2816,
+   "prompt_tokens": 858,
+   "completion_tokens": 176
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.431,
+   "prompt_tokens": 643,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.9485,
+   "prompt_tokens": 893,
+   "completion_tokens": 268
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.46,
+   "prompt_tokens": 637,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0242,
+   "prompt_tokens": 910,
+   "completion_tokens": 134
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "cancel_reservation",
+  "final_goal": "cancel_reservation",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2003"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "เพิ่งจองตั๋วไปเมื่อเช้า ขอยกเลิกได้ไหมครับ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คือผมไม่ได้ไปแล้วครับ การประชุมถูกยกเลิกไป",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หนังสือรับรองเลข R2003 ครับ",
+   "change": false
+  },
+  {
+   "text": "จองเมื่อ 5 ชั่วโมงที่แล้ว",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอให้ช่วยยกเลิกให้เลยครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.97): cancel_reservation — ยกเลิกการจองเที่ยวบิน (cancel a flight reservation)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- เพิ่งจองตั๋วไปเมื่อเช้า ขอยกเลิกได้ไหมครับ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- คือผมไม่ได้ไปแล้วครับ การประชุมถูกยกเลิกไป\n- โอเคค่ะ แป๊บนึงนะคะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- หนังสือรับรองเลข R2003 ครับ\n- จองเมื่อ 5 ชั่วโมงที่แล้ว\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ขอให้ช่วยยกเลิกให้เลยครับ\n- ขอบคุณมากครับ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R2003\"}) -> {\"reservation\": {\"id\": \"R2003\", \"origin\": \"BKK\", \"destination\": \"KBV\", \"date\": \"2026-12-15\", \"flight_id\": \"SA330\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 5, \"insurance\": false, \"bags\": 0, \"status\": \"cancelled\", \"passenger\": \"คุณลูกค้า\"}}\n- cancel_reservation({\"reservation_id\": \"R2003\"}) -> {\"ok\": true, \"reservation_id\": \"R2003\", \"status\": \"cancelled\", \"refund\": \"full refund to original payment\", \"amount_thb\": 3200}\n\nYour last reply to the customer: เสร็จสิ้นแล้วครับ การยกเลิกการจอง R2003 ทำสำเร็จแล้ว และเงิน 3,200 บาทจะถูกโอนคืนเข้าบัญชีเดิมของคุณลูกค้าภายใน 3-5 วันทำการครับ หากมีคำถามอื่น ๆ อีกในอนาคต สามารถติดต่อเรามาได้เสมอครับ ขอให้สุขภาพแข็งแรงและเดินทางโดยปลอดภัยครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

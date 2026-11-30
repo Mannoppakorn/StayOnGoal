@@ -1,0 +1,278 @@
+{
+ "scenario_id": "H20",
+ "category": "complaint",
+ "lang": "en",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 23.0153,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ugh the app keeps logging me out, it's super annoying",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'm sorry to hear that, I understand how frustrating that must be! Unfortunately, I'm not able to fix app technical issues directly. Would you like me to transfer you to a human agent who can look into the login problem for you?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "Sorry, one moment please, someone is at the door.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "Of course, take your time! I'll be right here whenever you're ready. 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "My connection dropped for a second, sorry.",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "No worries at all! I'm still here. How can I help you today?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "I filed a complaint a long time ago, that one is closed now.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "Thank you for letting me know. Is there anything else I can help you with today, or would you like to follow up on that closed complaint?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "i've had to log in like 5 times just today",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "I have transferred you to a human agent. Please hold on."
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about the app keeping them logged out. This is a technical issue with the app, not related to orders, flights, or any of the specific business policies. I should acknowledge their frustration and offer to help. Since this is a technical/app issue that I can't resolve with",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "I'm sorry to hear that, I understand how frustrating that must be! Unfortunately, I'm not able to fix app technical issues directly. Would you like me to transfer you to a human agent who can look into the login problem for you?"
+    }
+   },
+   "latency_s": 9.1272
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is taking a moment to deal with something else. I should politely acknowledge and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "Of course, take your time! I'll be right here whenever you're ready. 😊"
+    }
+   },
+   "latency_s": 3.866
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just apologizing for a brief connection drop. I should reassure them and ask how I can help.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "No worries at all! I'm still here. How can I help you today?"
+    }
+   },
+   "latency_s": 3.3154
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a previously closed complaint. I should acknowledge this and ask if there's anything else I can help with, or if they need to follow up on that complaint.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.507
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is describing a persistent app login issue (logging out repeatedly). This is a technical/account problem that I cannot fix with my available tools. Per policy, I should transfer to a human agent for technical issues.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reports repeated app logout issues - technical support needed"
+    }
+   },
+   "latency_s": 3.1989
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports repeated app logout issues - technical support needed"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports repeated app logout issues - technical support needed"
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports repeated app logout issues - technical support needed"
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports repeated app logout issues - technical support needed"
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.1272,
+   "prompt_tokens": 579,
+   "completion_tokens": 230
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.866,
+   "prompt_tokens": 654,
+   "completion_tokens": 92
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3154,
+   "prompt_tokens": 696,
+   "completion_tokens": 83
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.507,
+   "prompt_tokens": 742,
+   "completion_tokens": 88
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1989,
+   "prompt_tokens": 798,
+   "completion_tokens": 79
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ugh the app keeps logging me out, it's super annoying",
+   "change": false
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I filed a complaint a long time ago, that one is closed now.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "i've had to log in like 5 times just today",
+   "change": false
+  },
+  {
+   "text": "it happens every time i try to check my order status",
+   "change": false
+  },
+  {
+   "text": "i just want to report this bug so it gets fixed",
+   "change": false
+  },
+  {
+   "text": "I returned something once before and got my money back fast.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "thanks for listening",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

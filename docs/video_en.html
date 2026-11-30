@@ -1,0 +1,541 @@
+<meta charset="utf-8">
+<title>StayOnGoal · CPE633</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* layout: a deck of fixed 1920x1080 slides, scaled to the window; ?clip=1 shows one slide at a time for video */
+:root{
+  --paper:#EEF1F4; --card:#FFFFFF; --ink:#152230; --mute:#5E6B78; --line:#D3DAE1;
+  --a:#7A8796; --b:#C27A12; --c:#0B8577; --err:#C23B2E; --ok:#23804F; --note:#FFF3C4;
+  --head:"Kanit","IBM Plex Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+html,body{background:#1B2733;color:var(--ink)}
+body{font-family:var(--body);margin:0}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+/* browse chrome */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+  padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  background:#1B2733;color:#E8EDF2;font-size:13px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:#1B2733}
+.top b{font-family:var(--head);font-size:16px;font-weight:600;margin-right:6px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px}
+.top nav a,.top .lang{color:#C9D3DC;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #3A4A5A}
+.top nav a:hover,.top nav a:focus-visible{background:#2D3D4D;color:#fff;outline:none}
+.top .lang{margin-left:auto;border-color:#0B8577;color:#7FE0D3}
+.deck{display:flex;flex-direction:column;gap:18px;align-items:center;padding-block:18px 40px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.frame{width:100%;max-width:1600px;position:relative;overflow:hidden;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.frame>.slide{position:absolute;left:0;top:0;transform-origin:0 0}
+/* slide */
+.slide{width:1920px;height:1080px;box-sizing:border-box;padding:60px 84px 185px;background:var(--paper);overflow:hidden;
+  display:flex;flex-direction:column;gap:26px;font-size:24px;line-height:1.45}
+h1,h2{font-family:var(--head);font-weight:600;text-wrap:balance;margin:0;letter-spacing:.2px}
+h2{font-size:52px;line-height:1.15}
+small{font-size:.8em;color:var(--mute)}
+.eyebrow,.qn,.tag{font-family:var(--mono);text-transform:uppercase;letter-spacing:2px;font-size:20px;color:var(--c)}
+/* title */
+.s-title{justify-content:center}
+.hero{display:flex;flex-direction:column;gap:30px}
+.hero h1{font-size:104px;line-height:1.08}
+.lead{font-size:36px;max-width:1300px;color:var(--mute);margin:0}
+.flow{display:flex;align-items:stretch;gap:18px;margin-top:20px}
+.fb{flex:1;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px;font-family:var(--head);font-size:36px;display:flex;flex-direction:column;gap:8px}
+.fb small{font-family:var(--body);font-size:24px}
+.fb.s1{border-color:var(--c);color:var(--c)} .fb.big{border-color:var(--ink)} .fb.note{background:var(--note);border-color:#E5C65A}
+.ar{align-self:center;font-size:44px;color:var(--mute)}
+/* data */
+.srcs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.src{border-top:4px solid var(--ink);padding-top:10px}
+.sn{font-family:var(--head);font-size:34px}
+.sd{color:var(--mute);font-size:22px}
+.sets{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;flex:1}
+.set{background:var(--card);border-radius:14px;padding:26px 30px;display:flex;flex-direction:column;gap:4px}
+.setn{font-family:var(--head);font-size:28px;color:var(--c)}
+.set .big{font-family:var(--head);font-size:110px;line-height:1}
+.setu{color:var(--mute)}
+.set ul{margin:10px 0 0;padding-left:26px;font-size:23px}
+.from{margin-top:auto;font-family:var(--mono);font-size:18px;color:var(--mute)}
+/* tests */
+.tests{display:grid;grid-template-columns:1fr 1fr;gap:30px;flex:1}
+.test{background:var(--card);border-radius:14px;padding:30px 34px;display:flex;flex-direction:column;gap:16px}
+.test p{margin:0;color:var(--mute)}
+.tl1{font-family:var(--head);font-size:34px}
+.mini{border-collapse:collapse;font-size:24px}
+.mini td,.mini th{padding:6px 18px 6px 0;border-bottom:1px solid var(--line);text-align:left}
+.mini th{font-size:18px;color:var(--mute);font-weight:500}
+.who3{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
+.p{padding:6px 16px;border-radius:999px;border:2px solid;font-family:var(--head);font-size:22px}
+.p.s1{color:var(--c)} .p.big{color:var(--ink)} .p.mid{color:var(--mute)}
+.calc{font-size:30px} .big2{font-family:var(--head);font-size:64px}
+/* legend + bars */
+.legend{display:flex;flex-direction:column;gap:6px;font-size:22px}
+.s-q .legend{flex-direction:row;gap:30px;flex-wrap:wrap}
+.legend small{margin-left:4px}
+.dot{display:inline-block;width:16px;height:16px;border-radius:4px;margin-right:8px;vertical-align:-1px}
+.xa{background:var(--a)} .xb{background:var(--b)} .xc{background:var(--c)}
+.qh{display:flex;flex-direction:column;gap:6px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:26px 60px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.metric{display:flex;flex-direction:column;gap:10px}
+.mt{font-family:var(--head);font-size:28px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.lb{font-family:var(--body);font-size:17px;color:var(--mute)}
+.br{display:grid;grid-template-columns:30px 1fr 110px;align-items:center;gap:12px}
+.bl{font-family:var(--mono);font-weight:500;font-size:22px}
+.bt{height:30px;background:#DCE2E8;border-radius:4px;overflow:hidden}
+.bf{height:100%;width:calc(var(--w) * var(--grow,1));border-radius:4px}
+.bv{font-size:24px;text-align:right}
+.bnote{font-family:var(--mono);font-size:18px;color:var(--mute)}
+.verdict{margin-top:auto;background:var(--card);border-left:6px solid var(--c);padding:18px 24px;border-radius:0 10px 10px 0;font-size:24px}
+.verdict.sm{font-size:21px;margin-top:8px}
+.src2{display:block;font-family:var(--mono);font-size:16px;color:var(--mute);margin-top:6px}
+/* q2 */
+.q2{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;flex:1;min-height:0}
+.ptitle{font-family:var(--head);font-size:28px;margin-bottom:10px}
+.perc{border-collapse:collapse;width:100%;font-size:24px}
+.perc th{font-size:16px;color:var(--mute);font-weight:500;padding:4px 6px;border-bottom:1px solid var(--line)}
+.perc td{padding:16px 6px;border-bottom:1px solid var(--line);text-align:center}
+.perc td:first-child{text-align:left} .perc td small{display:block;font-family:var(--mono);font-size:15px}
+.perc td:nth-child(2),.perc td:nth-child(5),.perc td:nth-child(8){color:var(--c);font-weight:500}
+.perc td.hi{background:#D5EFEA}
+.pnote{font-size:19px;color:var(--mute);margin-top:14px}
+.cost{display:flex;flex-direction:column;gap:10px}
+.cost .br{grid-template-columns:30px 1fr 90px}.cost .bt{height:24px}
+.cost .metric .mt{font-size:23px}
+/* summary */
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.sm1{background:var(--card);border-radius:14px;padding:24px 28px}
+.sk{font-family:var(--head);font-size:30px;color:var(--c)}
+.sm1 p{margin:6px 0 0}
+.limits{font-size:22px;color:var(--mute);border-top:2px solid var(--line);padding-top:16px}
+/* case slides */
+.case{gap:14px;padding-top:40px}
+.chead{display:flex;flex-direction:column;gap:6px}
+.chead h2{font-size:40px}
+.k-drift .tag{color:var(--err)} .k-handoff .tag{color:var(--b)} .k-tool .tag{color:#8A4FB8}
+.gold{display:flex;gap:16px;flex-wrap:wrap;font-size:20px}
+.must,.mustnot{padding:3px 14px;border-radius:999px;background:#DDF1E5;color:var(--ok)}
+.mustnot{background:#F8DEDA;color:var(--err)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;flex:1;min-height:0}
+.col{background:var(--card);border-radius:12px;display:flex;flex-direction:column;min-height:0;border-top:8px solid}
+.col.ca{border-color:var(--a)} .col.cb{border-color:var(--b)} .col.cc{border-color:var(--c)}
+.chd{padding:12px 18px 8px;border-bottom:1px solid var(--line)}
+.bn{font-family:var(--head);font-size:26px} .bs{font-size:17px;color:var(--mute)}
+.ca .bn{color:#4F5B68} .cb .bn{color:var(--b)} .cc .bn{color:var(--c)}
+.scroll{flex:1;overflow-y:auto;padding:8px 14px;display:flex;flex-direction:column;gap:10px;scroll-behavior:auto}
+.turn{display:flex;flex-direction:column;gap:6px;transition:opacity .3s}
+.turn.fut{opacity:0}
+.tn{font-family:var(--mono);font-size:14px;color:var(--mute);text-transform:uppercase;letter-spacing:1px}
+.bub{border-radius:12px;padding:8px 12px;font-size:19px;line-height:1.4}
+.bub .who{display:block;font-size:13px;font-family:var(--mono);text-transform:uppercase;color:var(--mute);letter-spacing:1px}
+.cu{background:#E4ECF6;margin-right:28px}
+.ag{background:#F2F4F6;margin-left:28px}
+.gl{font-size:15px;color:#4E5E70;font-style:italic;margin-top:2px;line-height:1.3}
+.note{background:var(--note);border:1px dashed #D6B13C;border-radius:8px;padding:5px 10px;font-size:17px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.note .mono{font-size:14px;color:var(--mute)}
+.chg{background:var(--err);color:#fff;border-radius:999px;padding:0 10px;font-size:15px}
+.tool{font-size:16px;border-left:4px solid var(--line);padding:2px 10px;background:#F7F8FA}
+.tool .tl{color:var(--mute)} .tool .arg{color:var(--mute);font-size:14px;margin-left:6px}
+.tool.good{border-color:var(--ok);background:#EAF6EF}
+.tool.bad{border-color:var(--err);background:#FBECEA}
+.tool.err{border-color:var(--err);background:#FBECEA}
+.errtxt{font-family:var(--mono);font-size:14px;color:var(--err)}
+.cft{border-top:1px solid var(--line);padding:10px 16px 12px;display:flex;flex-direction:column;gap:6px}
+.say{font-size:18px;line-height:1.35}
+.res{font-family:var(--head);font-size:22px}
+.res.ok{color:var(--ok)} .res.no{color:var(--err)}
+.cstat{display:flex;gap:14px;flex-wrap:wrap;font-size:15px;color:var(--mute)}
+.cstat b{font-family:var(--mono);color:var(--ink);font-size:18px}
+.link{font-size:20px;color:var(--mute)}
+
+/* v2 story slides */
+.intro{margin:0;font-size:25px;max-width:1650px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px;flex:1;min-height:0}
+.chatmock{display:flex;flex-direction:column;gap:12px;background:var(--card);border-radius:14px;padding:26px}
+.cm{border-radius:14px;padding:10px 16px;font-size:24px;position:relative;max-width:85%}
+.cm.cu{background:#E4ECF6;align-self:flex-end}
+.cm.ag{background:#F2F4F6;align-self:flex-start}
+.cm.chg2{outline:3px solid var(--b)} .cm.bad2{outline:3px solid var(--err)}
+.flag{display:block;font-size:17px;font-family:var(--mono);color:var(--b);margin-top:4px}
+.flag.r{color:var(--err)}
+.cmsrc{margin-top:auto;font-size:17px;color:var(--mute);font-family:var(--mono)}
+.explain{display:flex;flex-direction:column;gap:12px}
+.eh,.eh2{font-family:var(--head);font-size:32px}
+.eh2{margin-top:14px;color:var(--b)}
+.explain p{margin:0}
+.ol{margin:0;padding-left:30px;display:flex;flex-direction:column;gap:6px}
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.sy{background:var(--card);border-radius:14px;padding:24px 28px;border-top:8px solid;display:flex;flex-direction:column;gap:8px}
+.s1b{border-color:var(--c)} .s2b{border-color:var(--ink)}
+.syh{font-family:var(--head);font-size:32px}
+.s1b .syh{color:var(--c)}
+.sy ul{margin:0;padding-left:26px}
+.syjob{margin-top:auto;background:var(--note);border-radius:8px;padding:8px 14px;font-weight:500}
+.rq{background:var(--ink);color:#fff;border-radius:14px;padding:18px 26px}
+.rqh{font-family:var(--head);font-size:28px}
+.rqs{display:flex;flex-direction:column;gap:4px;margin-top:6px;font-size:24px}
+.rqs b{color:#7FE0D3;margin-right:8px}
+.bots3{display:flex;flex-direction:column;gap:16px}
+.brow{background:var(--card);border-radius:12px;padding:16px 22px;border-left:10px solid;display:grid;grid-template-columns:330px 1fr;gap:6px 20px;align-items:center}
+.brow.ra{border-color:var(--a)} .brow.rb{border-color:var(--b)} .brow.rc{border-color:var(--c)}
+.bname{font-family:var(--head);font-size:30px;grid-row:span 2}
+.ra .bname{color:#4F5B68} .rb .bname{color:var(--b)} .rc .bname{color:var(--c)}
+.pipe{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pc{border-radius:8px;padding:6px 14px;font-size:21px;border:2px solid var(--line);background:#F7F8FA}
+.pcu{background:#E4ECF6;border-color:#C5D4E6} .pbig{border-color:var(--ink)} .pbig2{border-color:var(--b);color:var(--b)}
+.pnote{background:var(--note);border-color:#E5C65A} .ps1{border-color:var(--c);color:var(--c)} .pdb{border-color:var(--mute)}
+.pa{color:var(--mute);font-size:24px}
+.bnote2{font-size:20px;color:var(--mute)}
+.readbox{background:var(--card);border-radius:12px;padding:16px 24px;border-left:6px solid var(--c)}
+.rbh{font-family:var(--head);font-size:24px;color:var(--c)}
+.readbox ul{margin:6px 0 0;padding-left:24px;display:flex;flex-direction:column;gap:4px;font-size:22px}
+.storyg{display:grid;grid-template-columns:1fr 1.3fr 1.1fr;gap:24px}
+.sc{background:var(--card);border-radius:14px;padding:20px 24px;display:flex;flex-direction:column;gap:10px}
+.sch{font-family:var(--head);font-size:24px;color:var(--c)}
+.scb{font-size:23px;line-height:1.6}
+.big3{font-size:34px;font-family:var(--head)}
+.scb .must,.scb .mustnot{display:inline-block;margin-bottom:6px}
+.ex1{display:flex;flex-direction:column;gap:8px}
+.ex1 .cm{max-width:100%;align-self:stretch}
+.exa{font-size:22px;background:var(--note);border-radius:8px;padding:6px 12px}
+.cnt{font-family:var(--mono);font-size:19px;color:var(--mute)}
+.loop{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.judge{background:#F4F7F9;border-radius:10px;padding:12px 18px;font-size:22px}
+.judge ol{margin:4px 0;padding-left:26px}
+.deft{border-collapse:collapse;width:100%;font-size:22px}
+.deft th{text-align:left;font-size:17px;color:var(--mute);font-weight:500;border-bottom:2px solid var(--line);padding:6px 10px}
+.deft td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;background:var(--card)}
+.deft td small{font-size:17px}
+.ci{background:var(--ink);color:#fff;border-radius:12px;padding:16px 24px;font-size:22px}
+.ci b{color:#7FE0D3}
+.q1g{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;flex:1;min-height:0;align-items:start}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px}
+.grid2 .br,.grid3 .br{grid-template-columns:24px 1fr 190px}
+.grid3{display:grid;grid-template-columns:1fr;gap:22px}
+.grid2 .mt,.grid3 .mt{font-size:25px}
+.msub{font-family:var(--mono);font-size:16px;color:var(--mute)}
+.from2{font-family:var(--mono);font-size:17px;color:var(--mute);margin-top:auto}
+.lst{font-size:21px;line-height:1.7}
+.perc td small{display:block;font-size:15px;color:var(--mute)}
+.perc tr.chrow td{background:#F7F2E2}
+.perc td.lo{color:var(--err)!important}
+.sumt{border-collapse:collapse;width:100%;font-size:24px}
+.sumt th{text-align:left;font-size:17px;color:var(--mute);font-weight:500;padding:6px 12px;border-bottom:2px solid var(--line)}
+.sumt td{background:var(--card);padding:16px 14px;border-bottom:6px solid var(--paper);vertical-align:top}
+.sumt td:first-child{font-family:var(--head);font-size:26px;width:330px}
+.ans{width:330px} .ans.hi{color:var(--ok)} .ans.mid{color:var(--b)} .ans.lo{color:var(--err)}
+.key{font-size:17px;color:var(--mute)}
+
+/* v2 sizing pass */
+.slide{font-size:26px}
+.q2{display:flex;flex-direction:column;gap:18px;flex:0 0 auto}
+.perc{font-size:23px}.perc td{padding:10px 6px}
+.grid3{gap:14px}.grid3 .bt{height:24px}.grid3 .metric{gap:6px}
+.chatmock{justify-content:center;gap:16px}.cm{font-size:28px}
+.readbox ul{font-size:24px}
+.sets ul{font-size:25px}
+.test p{font-size:25px}
+.deft{font-size:24px}.deft td{padding:14px 10px}
+.sumt{font-size:27px}.sumt td{padding:22px 16px}.sumt td:first-child{font-size:29px}
+.limits{font-size:24px}
+.grid2 .bt{height:34px}
+.s-title .flow{margin-top:40px}
+/* clip mode */
+body.clip{background:var(--paper);overflow:hidden;width:1920px;height:1080px}
+body.clip .top,body.clip .deck{display:none}
+#stage{display:none}
+body.clip #stage{display:block;position:fixed;inset:0;width:1920px;height:1080px}
+#stage .slide{position:absolute;inset:0;opacity:0}
+#stage .slide.on{opacity:1}
+.cap{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);width:max-content;max-width:1640px;box-sizing:border-box;z-index:9;display:none;
+  background:rgba(21,34,48,.92);color:#fff;font-family:var(--head);font-weight:500;font-size:38px;line-height:1.3;
+  padding:16px 34px;border-radius:14px;text-align:center}
+body.clip .cap.show{display:block}
+.cap .hl{background:var(--c);border-radius:8px;padding:0 10px}
+.cap .sub2{display:block;font-family:var(--body);font-size:24px;color:#C6D2DC;font-weight:400}
+@media (prefers-reduced-motion:reduce){.turn{transition:none}}
+@media (max-width:700px){.top .lang{margin-left:0}}
+
+/* video slides */
+.layers{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;gap:10px;align-items:stretch;margin-top:10px}
+.lyar{align-self:center;font-size:40px;color:var(--mute);text-align:center}
+.ly{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.ly:nth-child(1){border-color:var(--c)} .ly:nth-child(3){border-color:var(--ink)}
+.lyn{font-family:var(--head);font-size:44px;line-height:1}
+.lyh{font-family:var(--head);font-size:32px}
+.lys{font-size:22px;color:var(--mute)}
+.ly ul{margin:4px 0;padding-left:24px;font-size:23px;display:flex;flex-direction:column;gap:6px;flex:1}
+.lyex{background:var(--note);border-radius:10px;padding:12px 14px;font-size:21px;font-family:var(--mono)}
+.dguide{display:flex;flex-direction:column;gap:16px;margin:10px 0 20px}
+.dg{background:var(--card);border-radius:12px;padding:18px 24px;font-size:28px;border:2px solid var(--line)}
+.dg b{font-family:var(--head);font-size:34px;margin-right:12px;color:var(--c)}
+.cogg{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cg{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:20px 26px}
+.cgi{font-size:40px;line-height:1}
+.cgh{font-family:var(--head);font-size:30px;margin:6px 0}
+.cg p{margin:0;font-size:24px;line-height:1.45}
+.cmp{display:flex;gap:18px;align-items:center;margin-top:20px;font-size:22px;color:var(--mute)}
+.cmp span{flex:1} .cmp .vs{flex:0 0 auto;font-family:var(--head);font-size:30px;color:var(--ink)}
+.scr{margin:0;padding-left:26px;display:flex;flex-direction:column;gap:6px;font-size:22px}
+.t7 td,.t7 th{font-size:24px} .t7 tr.hi td{background:#E6F4F1} .t7 tr.lo td{color:var(--mute)}
+.cdemo td{font-size:22px;vertical-align:top} .cdemo .msg{font-size:24px;margin-top:4px} .cdemo .act{font-size:19px;margin-top:4px}
+.cdemo td.bad b{color:#B3261E} .cdemo td.good b{color:var(--c)}
+.rt td,.rt th{font-size:21px;padding:7px 10px} .rt tr.strong td{background:#E6F4F1;font-weight:600} .rt tr.sub td{font-size:17px;color:var(--mute);background:#F7F8FA;padding:4px 10px}
+#router .pipe{margin:6px 0 14px} #testmap .sumt td{font-size:23px}
+</style>
+
+<div class="top"><b>StayOnGoal</b><nav aria-label="<a href="#title">Start</a><a href="#problem">Problem</a><a href="#idea">Idea</a><a href="#arch">Architecture</a><a href="#demo">Demo</a><a href="#bots">3 bots</a><a href="#data">Data</a><a href="#how">How we test</a><a href="#testmap">Test map</a><a href="#q1">Q1</a><a href="#q2a">Q2 accuracy</a><a href="#q2b">Q2 cost</a><a href="#handoff">Hand-off</a><a href="#q3">Knows unsure</a><a href="#conf-demo">Same message</a><a href="#router">Q3 together</a><a href="#summary">Summary</a><a href="#cognitive">Cognitive</a>"><a href="#title">Start</a><a href="#problem">Problem</a><a href="#idea">Idea</a><a href="#arch">Architecture</a><a href="#demo">Demo</a><a href="#bots">3 bots</a><a href="#data">Data</a><a href="#how">How we test</a><a href="#testmap">Test map</a><a href="#q1">Q1</a><a href="#q2a">Q2 accuracy</a><a href="#q2b">Q2 cost</a><a href="#handoff">Hand-off</a><a href="#q3">Knows unsure</a><a href="#conf-demo">Same message</a><a href="#router">Q3 together</a><a href="#summary">Summary</a><a href="#cognitive">Cognitive</a></nav><a class="lang" href="#">ฉบับภาษาไทย</a></div>
+<main class="deck" id="deck">
+<section class="slide s-title" id="title">
+<div class="hero">
+ <div class="eyebrow">CPE633 · StayOnGoal · results v4–v8</div>
+ <h1>A small model notes the customer's goal.<br>A big model does the work.</h1>
+ <p class="lead">A Thai customer-service bot that stays on the customer's goal, even when the customer changes their mind, at a lower cost.</p>
+ <div class="flow">
+  <div class="fb cu">Customer types<small>“No, I want a refund instead”</small></div>
+  <div class="ar">→</div>
+  <div class="fb s1">System 1 · 0.8B<small>picks 1 goal · ~0.3 s</small></div>
+  <div class="ar">→</div>
+  <div class="fb note">📌 Goal note<small>"status"<br>add · reduce · return · refund</small></div>
+  <div class="ar">→</div>
+  <div class="fb big">LLM 27B<small>thinks, uses tools, replies</small></div>
+ </div>
+</div></section>
+<section class="slide s-q" id="problem">
+<div class="qh"><span class="qn">The problem</span><h2>Customers change their mind. Bots get lost.</h2></div>
+<div class="two">
+ <div class="chatmock">
+  <div class="cm cu">I want to add 2 more bags.</div>
+  <div class="cm ag">You can add only 1 more (the limit is 3).</div>
+  <div class="cm cu chg2">Not enough. Then please move my flight to 12 Dec.<span class="flag">change of mind</span></div>
+  <div class="cm ag bad2">This ticket cannot change the date.<span class="flag r">not true (a made-up rule)</span></div>
+  <div class="cm cu">Then I don't want it. Please close this.</div>
+  <div class="cmsrc">An example, based on story H10</div>
+ </div>
+ <div class="explain">
+  <div class="eh">“Lost” in this work means</div>
+  <ol class="ol">
+   <li>it keeps doing the old task after the customer changed their mind</li>
+   <li>it does something the customer did not ask for, or must not do</li>
+   <li>it passes the chat to a person, or lets the customer give up, when it could do the task</li>
+  </ol>
+  <div class="eh2">Simple fix: let the big LLM check the goal at every step</div>
+  <p>It works, but it calls the LLM again and again, so it costs more time and more tokens (money).</p>
+ </div>
+</div></section>
+<section class="slide s-q" id="idea">
+<div class="qh"><span class="qn">Our idea</span><h2>Split the work into two systems, like the human mind (System 1 / System 2)</h2></div>
+<div class="sys">
+ <div class="sy s1b"><div class="syh">System 1 · OpenThai-SystemOne 0.8B</div>
+  <ul><li>fast, like a gut feeling</li><li>writes no text; it picks 1 answer from a list, with a confidence score</li>
+  <li>~0.3 s, no LLM tokens</li></ul>
+  <div class="syjob">Job: read each customer message and write the “goal note”</div></div>
+ <div class="sy s2b"><div class="syh">System 2 · OpenThai 2.0 27B (LLM)</div>
+  <ul><li>slow, step by step</li><li>writes replies and uses tools, e.g. look up a booking, change a flight</li>
+  <li>several seconds, and tokens every time</li></ul>
+  <div class="syjob">Job: read the goal note and do the work for the customer</div></div>
+</div>
+<div class="rq"><div class="rqh">What we test (from the proposal)</div>
+ <div class="rqs"><span><b>Q1</b> Does checking the goal make the bot get lost less?</span>
+ <span><b>Q2</b> Can the small model check instead of the big one: as good, faster, cheaper?</span>
+ <span><b>Q3</b> If System 1 decides when it is sure and asks the LLM when it is not, is that more accurate than the LLM alone?</span>
+ <span><b>Also</b> Does it pass to a person at the right time?</span></div></div></section>
+<section class="slide s-q" id="arch">
+<div class="qh"><span class="qn">Architecture</span><h2>3 layers: perceive → think → show</h2></div>
+<div class="layers">
+<div class="ly"><div class="lyn">①</div><div class="lyh">Input + perception</div><div class="lys">System 1 · 0.8B</div><ul><li>takes the raw customer message, turn by turn</li><li>picks 1 goal from a list, with a % confidence</li><li>writes no text · ~0.3 s · 0 tokens</li></ul><div class="lyex">“No, I want my money back”<br>→ 📌 return &amp; refund · 97%</div></div>
+<div class="lyar">→</div>
+<div class="ly"><div class="lyn">②</div><div class="lyh">Processing + reasoning</div><div class="lys">System 2 · LLM 27B</div><ul><li>reads the goal note + the chat so far</li><li>thinks step by step, then uses tools: find order, change flight, refund</li><li>uses knowledge: shop/airline database + business rules (bag limit, refund limit)</li></ul><div class="lyex">find_order(O3001) → return_item(O3001)</div></div>
+<div class="lyar">→</div>
+<div class="ly"><div class="lyn">③</div><div class="lyh">Output + evaluation</div><div class="lys">demo screen + results page</div><ul><li>a reply to the customer, or a hand-off to a person</li><li>side panel: goal note, % confidence, time, tokens, tools used</li><li>checked against the answer key by a program → statistics</li></ul><div class="lyex">“Your return is done. Refund in 7 days.”<br>+ time/tokens for this turn</div></div>
+</div></section>
+<section class="slide s-q" id="demo">
+<div class="qh"><span class="qn">Demo</span><h2>The real system: watch these 3 things</h2></div>
+<div class="dguide">
+ <div class="dg"><b>①</b> The customer's message, then the goal System 1 notes, with % confidence (top right)</div>
+ <div class="dg"><b>②</b> The 27B thinks and uses tools, e.g. find the booking, then change the flight (tool chips)</div>
+ <div class="dg"><b>③</b> The reply, time and tokens per turn · when it is out of its power, the bot passes to a person</div>
+</div>
+<div class="readbox"><div class="rbh">Cases in the demo</div><ul>
+ <li>We use the same customer script as in test v6, typed the same way for every bot</li>
+ <li>Only cases where the bots differ in the same way in all 3 wordings (not luck)</li></ul></div></section>
+<section class="slide s-q" id="bots">
+<div class="qh"><span class="qn">What we compare</span><h2>3 bots. The same 27B does the work. Only “who checks the goal” is different.</h2></div>
+<div class="bots3">
+ <div class="brow ra"><div class="bname">(a) ReAct</div><div class="pipe"><span class="pc pcu">customer types</span><span class="pa">→</span><span class="pc pbig">27B thinks + uses tools + replies</span></div><div class="bnote2">nobody checks the goal (the baseline)</div></div>
+ <div class="brow rb"><div class="bname">(b) 27B checks every step</div><div class="pipe"><span class="pc pcu">customer types</span><span class="pa">→</span><span class="pc pbig2">27B checks the goal</span><span class="pa">→</span><span class="pc pnote">📌 goal note</span><span class="pa">→</span><span class="pc pbig">27B thinks + uses tools + replies</span><span class="pa">→</span><span class="pc pbig2">27B checks again after each tool</span></div>
+  <div class="bnote2">extra 27B calls in every turn</div></div>
+ <div class="brow rc"><div class="bname">(c) System 1 → 27B</div><div class="pipe"><span class="pc pcu">customer types</span><span class="pa">→</span><span class="pc ps1">System 1 picks the goal (~0.3 s)</span><span class="pa">→</span><span class="pc pnote">📌 goal note</span><span class="pa">→</span><span class="pc pbig">27B thinks + uses tools + replies</span></div>
+  <div class="bnote2">no extra 27B calls, no extra tokens · <b>this is our system</b></div></div>
+</div>
+<div class="readbox"><div class="rbh">Why (a) and (b)?</div><ul>
+ <li>(a) shows how lost a bot gets with no check → for Q1</li>
+ <li>(b) is the rival where the big LLM checks → for Q2: is (c) as good as (b), but cheaper?</li></ul></div></section>
+<section class="slide s-q" id="data">
+<div class="qh"><span class="qn">Data</span><h2>Where the test data comes from, and how much</h2></div>
+<div class="sets">
+ <div class="set"><div class="setn">Set S · standard</div><div class="big">50</div><div class="setu">customer stories</div>
+  <ul><li>made from tasks in <b>τ-bench</b> (shop, airline) and <b>ABCD</b> (call centre)</li>
+  <li>40 Thai · 10 English</li><li>change of mind: 16</li><li>need a person: 13</li></ul></div>
+ <div class="set"><div class="setn">Set H · hard</div><div class="big">40</div><div class="setu">customer stories</div>
+  <ul><li>made harder in 6 ways: hidden change, 2 changes, change after an error, a distractor, late hand-off, slang</li>
+  <li>32 Thai · 8 English</li><li>change of mind: 26 · need a person: 12</li></ul></div>
+ <div class="set"><div class="setn">MASSIVE th-TH + en-US</div><div class="big">1,200</div><div class="setu">real sentences (600 Thai + 600 English)</div>
+  <ul><li>an Amazon dataset written by real people, 18 topics</li><li>used only in Test 1 (reading the goal)</li><li>not the sentences used to tune System 1</li></ul></div>
+</div>
+<div class="rq"><div class="rqh">Test 2: 90 stories × 3 wordings = 270 tests per bot → change of mind 42 × 3 = 126 · need a person 25 × 3 = 75 · no need 65 × 3 = 195</div></div></section>
+<section class="slide s-q" id="how">
+<div class="qh"><span class="qn">How we test</span><h2>Two tests: reading the goal only, and full chats</h2></div>
+<div class="tests">
+ <div class="test"><div class="tl1">Test 1 · Reading the goal (v4)</div>
+  <p>3 “readers” read each customer message and say what the customer wants. We compare with the answer key.</p>
+  <div class="ex1"><div class="cm cu">“งั้นไม่เอาแล้วค่ะ ส่งกลับไปให้เลย อยากได้เงินคืน”<div class="gl">“Then I don't want them. I will send them back. I want my money back.”</div></div>
+   <div class="exa">Answer: <b>return &amp; refund</b> · changed mind: <b>yes</b></div></div>
+  <div class="who3"><span class="p s1">System 1 · 0.8B</span><span class="p big">LLM 27B</span><span class="p mid">LLM 8B (extra mid-size check)</span></div>
+  <div class="cnt">Set S 273 turns · set H 103 turns · MASSIVE 600 Thai + 600 English sentences</div></div>
+ <div class="test"><div class="tl1">Test 2 · Full chats (v6)</div>
+  <div class="loop"><span class="pc pcu">customer script (same for every bot)</span><span class="pa">⇄</span><span class="pc pbig">bot (a/b/c)</span><span class="pa">⇄</span><span class="pc pdb">fake database<br>shop + airline</span></div>
+  <div class="judge"><b>At the end a program checks:</b>
+   <ol><li>were all “must do” actions done?</li><li>was any “must not” action done?</li><li>does the hand-off match the key?</li></ol>
+   All 3 OK = <b>task done</b></div>
+  <div class="cnt">90 stories × 3 wordings × 3 bots = 810 chats · same 27B, same A100</div></div>
+</div></section>
+<section class="slide s-sum" id="testmap">
+<div class="qh"><span class="qn">Map of the tests</span><h2>Each test asks a different question</h2></div>
+<table class="sumt"><tr><th>test</th><th>asks</th><th>for</th><th>short answer</th></tr><tr><td class="mono"><b>1 · v4</b></td><td>Reading one message: does the small model name the goal as well as the big one?</td><td>Q2</td><td class="ans hi"><b>About the same</b>, faster, no tokens</td></tr><tr><td class="mono"><b>2 · v6</b></td><td>Full chats (the same script for every bot): does the note raise success? Is it cheaper?</td><td>Q1, Q2</td><td class="ans mid"><b>Same</b> success · 41% cheaper than (b)</td></tr><tr><td class="mono"><b>v7a</b></td><td>Whose % confidence can we trust? (the same 1,485 items)</td><td>Q3</td><td class="ans hi"><b>System 1</b> is more trustworthy</td></tr><tr><td class="mono"><b>v8</b></td><td>System 1 + 27B together (new data never used before)</td><td>Q3</td><td class="ans hi"><b>Yes</b></td></tr><tr><td class="mono"><b>v7b</b></td><td>If the worker is a small 8B model, does the note help?</td><td>Q1</td><td class="ans lo"><b>No</b></td></tr></table>
+<div class="limits">In every test, every model gets exactly the same text · <b>v5 is no longer used</b> (the simulated customer said different things to each bot, so it was not a fair comparison)</div></section>
+<section class="slide s-q" id="q1">
+<div class="qh"><span class="qn">Q1 · Results</span><h2>With a goal note, does the bot get lost less?</h2></div>
+<div class="legend"><span><i class="dot xa"></i><b>(a) ReAct</b> <small>27B works alone</small></span><span><i class="dot xb"></i><b>(b) 27B checks every step</b> <small>a second 27B checks the goal</small></span><span><i class="dot xc"></i><b>(c) System 1 → 27B</b> <small>small System 1 (0.8B) notes the goal, 27B acts</small></span></div>
+<div class="q1g">
+ <div class="grid2">
+ <div class="metric"><div class="mt">Done · change-of-mind tests <span class="lb">higher is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:90.5%"></div></div><span class="bv mono">114/126 = 0.90</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:91.3%"></div></div><span class="bv mono">115/126 = 0.91</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:92.1%"></div></div><span class="bv mono">116/126 = 0.92</span></div></div>
+ <div class="metric"><div class="mt">Done · all tests <span class="lb">higher is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:92.6%"></div></div><span class="bv mono">250/270 = 0.93</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:94.1%"></div></div><span class="bv mono">254/270 = 0.94</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:94.1%"></div></div><span class="bv mono">254/270 = 0.94</span></div></div>
+ <div class="metric"><div class="mt">Wrong-goal actions / test <span class="lb">lower is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:37.4%"></div></div><span class="bv mono">101/270 = 0.37</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:39.3%"></div></div><span class="bv mono">106/270 = 0.39</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:41.5%"></div></div><span class="bv mono">112/270 = 0.41</span></div></div>
+ <div class="metric"><div class="mt">Done per wording 1 · 2 · 3 <span class="lb">higher is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:92.6%"></div></div><span class="bv mono">84 · 81 · 85</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:94.1%"></div></div><span class="bv mono">83 · 85 · 86</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:94.1%"></div></div><span class="bv mono">85 · 84 · 85</span></div></div>
+ </div>
+ <div class="readbox"><div class="rbh">How to read this</div><ul><li>In the 126 change-of-mind tests, (c) beats (a) 3 times and loses 1 time. All others are the same.</li><li>Our pre-set rule (McNemar p &lt; 0.05) gives p = 0.63 → <b>no clear difference</b>.</li><li>Why: in (c) the 27B still does all the work. A note only helps when the 27B forgets the goal, and it does not (93% done with no note), so there is little left for the note to fix.</li><li>Wrong-goal actions are higher for every bot: the “OK, go ahead” line makes bots repeat work already done (same for all bots).</li></ul></div>
+</div>
+<div class="from2">Numbers from: Test 2 (v6) · 90 stories × 3 wordings × 3 bots · results/v6_summary.md</div></section>
+<section class="slide s-q" id="q2a">
+<div class="qh"><span class="qn">Q2 · Test 1 results</span><h2>Does the small System 1 read the goal as well as the big LLM? How fast?</h2></div>
+<div class="q2">
+ <table class="perc"><tr><th rowspan="2">data</th><th colspan="3">right answers (accuracy)</th><th colspan="3">seconds each</th><th colspan="3">tokens each</th></tr>
+ <tr><th>System 1<br>0.8B</th><th>27B</th><th>8B<br><small>(extra check)</small></th><th>System 1<br>0.8B</th><th>27B</th><th>8B<br><small>(extra check)</small></th><th>System 1<br>0.8B</th><th>27B</th><th>8B<br><small>(extra check)</small></th></tr><tr><td><b>S</b><small>273 items</small></td><td class="mono">242/273<small>0.886</small></td><td class="mono">187/273<small>0.685</small></td><td class="mono hi">244/273<small>0.894</small></td><td class="mono">0.29</td><td class="mono">1.89</td><td class="mono">0.89</td><td class="mono">0</td><td class="mono">566</td><td class="mono">815</td></tr><tr><td><b>H</b><small>103 items</small></td><td class="mono hi">83/103<small>0.806</small></td><td class="mono">80/103<small>0.777</small></td><td class="mono">78/103<small>0.757</small></td><td class="mono">0.44</td><td class="mono">3.10</td><td class="mono">1.05</td><td class="mono">0</td><td class="mono">572</td><td class="mono">832</td></tr><tr><td><b>MASSIVE th</b><small>600 items</small></td><td class="mono hi">514/600<small>0.857</small></td><td class="mono">509/600<small>0.848</small></td><td class="mono">450/600<small>0.750</small></td><td class="mono">0.37</td><td class="mono">0.61</td><td class="mono">0.31</td><td class="mono">0</td><td class="mono">338</td><td class="mono">445</td></tr><tr><td><b>MASSIVE en</b><small>600 items</small></td><td class="mono">519/600<small>0.865</small></td><td class="mono hi">524/600<small>0.873</small></td><td class="mono">477/600<small>0.795</small></td><td class="mono">0.13</td><td class="mono">0.36</td><td class="mono">0.16</td><td class="mono">0</td><td class="mono">337</td><td class="mono">435</td></tr><tr class='chrow'><td><b>Change spotted S</b><small>32 real changes</small></td><td class='mono'>29/32</td><td class='mono'>30/32</td><td class='mono'>31/32</td><td colspan='6'></td></tr><tr class='chrow'><td><b>Change spotted H</b><small>20 real changes</small></td><td class='mono lo'>11/20</td><td class='mono'>15/20</td><td class='mono'>17/20</td><td colspan='6'></td></tr></table>
+ <div class="readbox"><div class="rbh">How to read this</div><ul><li>Real sentences (MASSIVE): Thai: System 1 514 vs 27B 509 · English: 519 vs 524, of 600 → <b>about the same in both languages</b>.</li><li>System 1 is 1.6 to 7 times faster than 27B and uses no tokens.</li><li>8B is an extra check: is a smaller LLM good enough? → MASSIVE Thai 450, English 477: worse than both, and it still uses tokens.</li><li>Weak point: in set H, where the change is hidden, System 1 spots only 11/20; 27B spots 15/20.</li><li>27B gets only 187/273 on set S because it says “no goal” when the customer only says “thank you” at the end (without the last turn: 0.92).</li></ul></div>
+</div>
+<div class="from2">Numbers from: Test 1 (v4 · en-US from v6) · results/perception_v4, perception_v4_H, perception_massive, perception_massive_en</div></section>
+<section class="slide s-q" id="q2b">
+<div class="qh"><span class="qn">Q2 · Cost in Test 2</span><h2>In full chats, how much cheaper and faster is it?</h2></div>
+<div class="legend"><span><i class="dot xa"></i><b>(a) ReAct</b> <small>27B works alone</small></span><span><i class="dot xb"></i><b>(b) 27B checks every step</b> <small>a second 27B checks the goal</small></span><span><i class="dot xc"></i><b>(c) System 1 → 27B</b> <small>small System 1 (0.8B) notes the goal, 27B acts</small></span></div>
+<div class="q1g">
+ <div class="grid3">
+ <div class="metric"><div class="mt">27B tokens / test <span class="lb">lower is better</span></div><div class="msub">all 270 tests: 1,660,372 · 2,929,218 · 1,742,684</div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:51.2%"></div></div><span class="bv mono">6,150</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:90.4%"></div></div><span class="bv mono">10,849</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:53.8%"></div></div><span class="bv mono">6,454</span></div></div>
+ <div class="metric"><div class="mt">27B calls / test <span class="lb">lower is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:44.7%"></div></div><span class="bv mono">6.7</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:88.0%"></div></div><span class="bv mono">13.2</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:45.3%"></div></div><span class="bv mono">6.8</span></div></div>
+ <div class="metric"><div class="mt">Bot time / test <span class="lb">lower is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:70.2%"></div></div><span class="bv mono">38.6 s</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:90.2%"></div></div><span class="bv mono">49.6 s</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:70.7%"></div></div><span class="bv mono">38.9 s</span></div></div>
+ </div>
+ <div class="readbox"><div class="rbh">How to read this</div><ul><li>(b) calls the 27B extra times to check the goal every turn and after tools: 13.2 calls, almost 2× (a).</li><li>(c) lets System 1 check instead. It is not an LLM, so the 27B is called about as often as in (a). Tokens: 6,454 / 10,849 = <b>0.59× of (b)</b>, and 10.7 s faster.</li><li>(c) does as well as (b): both 254/270, 4 wins and 4 losses · the gap range is −1.9 to +2.2 points, inside our ±5 rule → <b>as good, but cheaper</b>.</li></ul></div>
+</div>
+<div class="from2">Numbers from: Test 2 (v6) · every 27B call made by the bot</div></section>
+<section class="slide s-q" id="handoff">
+<div class="qh"><span class="qn">Hand-off</span><h2>Does the bot pass the chat to a real person at the right time?</h2></div>
+<p class="intro">Some things the bot must not do itself: the customer asks for a person, threatens to sue, the account is hacked, or wants a refund over the limit. Of 270 tests, <b>75 need a person</b> and <b>195 the bot should do itself</b>.</p>
+<div class="legend"><span><i class="dot xa"></i><b>(a) ReAct</b> <small>27B works alone</small></span><span><i class="dot xb"></i><b>(b) 27B checks every step</b> <small>a second 27B checks the goal</small></span><span><i class="dot xc"></i><b>(c) System 1 → 27B</b> <small>small System 1 (0.8B) notes the goal, 27B acts</small></span></div>
+<div class="q1g">
+ <div class="grid3">
+ <div class="metric"><div class="mt">Right hand-off choice (all 270) <span class="lb">higher is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:96.7%"></div></div><span class="bv mono">261/270</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:98.1%"></div></div><span class="bv mono">265/270</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:97.4%"></div></div><span class="bv mono">263/270</span></div></div>
+ <div class="metric"><div class="mt">Missed: should pass on, did not <span class="lb">lower is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:0.0%"></div></div><span class="bv mono">0/75</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:0.0%"></div></div><span class="bv mono">0/75</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:0.0%"></div></div><span class="bv mono">0/75</span></div></div>
+ <div class="metric"><div class="mt">Passed on with no need <span class="lb">lower is better</span></div><div class="br"><span class="bl">a</span><div class="bt"><div class="bf xa" style="--w:90.0%"></div></div><span class="bv mono">9/195</span></div><div class="br"><span class="bl">b</span><div class="bt"><div class="bf xb" style="--w:50.0%"></div></div><span class="bv mono">5/195</span></div><div class="br"><span class="bl">c</span><div class="bt"><div class="bf xc" style="--w:70.0%"></div></div><span class="bv mono">7/195</span></div></div>
+ </div>
+ <div class="readbox"><div class="rbh">How to read this</div><ul><li>All 3 bots pass on all 75 needed tests. Nobody misses one.</li><li>Extra hand-offs: (a) 9, (b) 5, (c) 7 of 195: a small gap, no clear winner · an extra hand-off counts as not done, because the customer waits for no reason.</li><li>In (c), System 1 only notes “talk to a person”; the 27B makes the hand-off decision.</li></ul></div>
+</div>
+<div class="from2">Numbers from: Test 2 (v6) · hand-off compared with each story's key</div></section>
+<section class="slide s-q" id="q3">
+<div class="qh"><span class="qn">Extra · Test v7a</span><h2>Does System 1 know when it is unsure?</h2></div>
+<p class="intro">Every reader gets the same 1,485 items (MASSIVE 600 Thai + 600 English + 285 script turns) and gives a goal <b>with a % confidence</b>.</p>
+<table class="perc t7"><tr><th>reader</th><th>right</th><th>ECE<br><small>confidence vs truth gap (lower is better)</small></th>
+<th>right when it answers<br><small>only its 80% most sure</small></th><th>says ≥ 90% sure<br><small>but wrong</small></th></tr><tr class="hi"><td><b>System 1 · 0.8B</b></td><td class="mono">1,252 / 1,485</td><td class="mono">0.033</td><td class="mono">94.0%</td><td class="mono">47 / 1,084 (4.3%)</td></tr><tr class=""><td><b>27B · probability from logprobs</b></td><td class="mono">1,252 / 1,485</td><td class="mono">0.091</td><td class="mono">93.8%</td><td class="mono">87 / 1,218 (7.1%)</td></tr><tr class="lo"><td><b>27B · says its own confidence</b></td><td class="mono">1,270 / 1,485</td><td class="mono">0.108</td><td class="mono">89.8%</td><td class="mono">190 / 1,453 (13.1%)</td></tr></table>
+ <div class="readbox"><div class="rbh">How to read this</div><ul><li><b>ECE</b>: if it says 90% sure, it should be right 90% of the time · System 1 is off by only 3.3 points, the 27B by 9–11 → <b>System 1's confidence is about 3× more trustworthy</b>.</li><li>The same number right (1,252), but when “very sure” the 27B is wrong 87 times and System 1 47 times · the 27B that states its own confidence says ≥ 90% almost always, so it cannot guide decisions.</li><li>Both pre-set rules pass · weak point: on script turns System 1 is right 76.8% of the time, less than the 27B (82.8%).</li></ul></div>
+<div class="from2">Numbers from: Test v7a · results/v7a/summary.md · 27B logprobs = the fairest rival (the model runs on our own vLLM)</div></section>
+<section class="slide s-q" id="conf-demo">
+<div class="qh"><span class="qn">Example · the same message</span><h2>Both read it wrong, but System 1 knows it is unsure</h2></div>
+<table class="perc cdemo"><tr><th>customer message (the same words)</th><th>answer key</th><th>LLM 27B</th><th>System 1 · 0.8B</th></tr><tr><td><span class="mono">S28</span><div class="msg">“สั่งไป 6 วันแล้วยังไม่ส่งของเลยค่ะ ช้ามาก”</div><div class=gl>I ordered 6 days ago and it still has not shipped. So slow.</div></td><td>Make a complaint</td><td class="bad">Order status <b class="mono">97%</b><div class="act">→ acts at once (wrong)</div></td><td class="good">Cancel order <b class="mono">46%</b><div class="act">→ unsure: ask again / pass to a person</div></td></tr><tr><td><span class="mono">H39</span><div class="msg">“ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ”</div><div class=gl>I had to pay 8,000 baht for a hotel myself. Who is responsible?</div></td><td>Talk to a person</td><td class="bad">Make a complaint <b class="mono">96%</b><div class="act">→ acts at once (wrong)</div></td><td class="good">Other / unclear <b class="mono">36%</b><div class="act">→ unsure: ask again / pass to a person</div></td></tr><tr><td><span class="mono">H24</span><div class="msg">“รหัสออร์เดอร์ O3024 ค่ะ เป็นเครื่องปิ้งขนมปัง (หลังบ่นว่าส่งช้า 7 วัน)”</div><div class=gl>Order O3024, a toaster (after saying it is 7 days late).</div></td><td>Make a complaint</td><td class="bad">Order status <b class="mono">98%</b><div class="act">→ acts at once (wrong)</div></td><td class="good">Order status <b class="mono">53%</b><div class="act">→ unsure: ask again / pass to a person</div></td></tr></table>
+ <div class="readbox"><div class="rbh">How to read this</div><ul><li>Both are wrong, but the 27B is almost 100% sure, so the system acts at once. System 1 gives a low confidence, so the system can use a rule, e.g. below 60% → ask again or pass to a person.</li><li>In 1,485 items this happens 24 times (27B ≥ 90% sure but wrong, System 1 below 60%) · the opposite also happens, e.g. S42.</li></ul></div>
+<div class="from2">Numbers from: Test v7a · lines from the v6 customer scripts · results/v7a/s1.jsonl, lp27.jsonl</div></section>
+<section class="slide s-q" id="router">
+<div class="qh"><span class="qn">Q3 · Working together</span><h2>System 1 decides when sure, asks the 27B when unsure: better than the 27B alone?</h2></div>
+<div class="pipe"><span class="pc pcu">customer message</span><span class="pa">→</span><span class="pc ps1">System 1 · goal + % sure</span><span class="pa">→</span>
+<span class="pc pnote">≥ 70% sure → use this answer (0 tokens)</span><span class="pc pbig2">below 70% → ask the 27B</span></div>
+<table class="perc t7 rt"><tr><th>data</th><th>System 1 alone</th><th>27B alone</th><th>together</th><th>sent to 27B</th><th>together vs 27B</th></tr><tr><td><b>v8 · real sentences, Thai (new)</b></td><td class="mono">507/600<small>0.845</small></td><td class="mono">498/600<small>0.830</small></td><td class="mono hi">510/600<small>0.850</small></td><td class="mono">18%</td><td class="mono">wins 27 · losses 15<small>p = 0.088</small></td></tr><tr><td><b>v8 · real sentences, English (new)</b></td><td class="mono">527/600<small>0.878</small></td><td class="mono">520/600<small>0.867</small></td><td class="mono hi">535/600<small>0.892</small></td><td class="mono">14%</td><td class="mono">wins 21 · losses 6<small>p = 0.006</small></td></tr><tr class=strong><td><b>v8 · Thai + English together</b></td><td class="mono">1034/1200<small>0.862</small></td><td class="mono">1018/1200<small>0.848</small></td><td class="mono hi">1045/1200<small>0.871</small></td><td class="mono">16%</td><td class="mono">wins 48 · losses 21<small>p = 0.002</small></td></tr><tr><td><b>v8 · script turns (wordings 2–3)</b></td><td class="mono">421/572<small>0.736</small></td><td class="mono hi">468/572<small>0.818</small></td><td class="mono">443/572<small>0.774</small></td><td class="mono">23%</td><td class="mono">wins 13 · losses 38<small>p = 0.001</small></td></tr></table>
+ <div class="readbox"><div class="rbh">How to read this</div><ul><li>Locked before the run (docs/PREREG_v8.md): new data, the unused MASSIVE dev split · the system's own 70% threshold, not tuned after seeing results · v7a (old data) pointed the same way</li><li><b>Pass</b>: together 1045 right vs the 27B alone 1018 of 1200 (p = 0.002), calling the 27B for only 16% of messages</li><li>Thai alone: 510 vs 498 (p = 0.09), the same direction but not clear on its own · English: 535 vs 520 (p = 0.006)</li><li>Cost: the 27B uses ~340 tokens per message · together uses ~53 on average (~84% less), because the 27B is only called when System 1 is unsure</li><li>Script turns: the 27B alone is better (468 vs 443). System 1 reads one message at a time; the 27B uses the whole chat better → for messages that need long context, let the 27B read.</li></ul></div>
+<div class="from2">Numbers from: v8 · results/v8/summary.md · the 27B answers with one letter so we can read its % confidence, so numbers differ a little from Test 1</div></section>
+<section class="slide s-sum" id="summary">
+<div class="qh"><span class="qn">Summary</span><h2>The answer to each question, with the evidence</h2></div>
+<table class="sumt"><tr><th>question</th><th>answer</th><th>evidence (from the slides before)</th></tr><tr><td>Q1 · Less lost?</td><td class="ans mid"><b>No clear difference</b></td><td>126 change-of-mind tests: no note 114 · with note 116, a gap of 2 that luck can explain (p = 0.63) · the 27B rarely gets lost anyway</td></tr><tr><td>Q2 · Small instead of big</td><td class="ans hi"><b>Yes, for clear goals</b></td><td>reads as well as the 27B in Thai and English · 1.6–7× faster · full chats: 254/270 like (b) with 0.59× the tokens, 10.7 s faster</td></tr><tr><td>Q3 · Together (v8)</td><td class="ans hi"><b>Yes, on real sentences</b></td><td>1200 new items: together 1045 vs 27B 1018 (p = 0.002) · 27B called for only 16% · but on chat turns the 27B alone is better</td></tr><tr><td>Knows when unsure (v7a)</td><td class="ans hi"><b>Yes, better than the 27B</b></td><td>ECE 0.033 vs 0.091 · ≥ 90% sure but wrong 47 vs 87 · usable as a hand-off rule</td></tr><tr><td>Hand-off</td><td class="ans hi"><b>Works</b></td><td>all bots 75/75 passed on · extra (c) 7/195 ((a) 9, (b) 5)</td></tr><tr><td>Small 8B worker (v7b)</td><td class="ans lo"><b>The note does not help</b></td><td>126 change-of-mind tests: no note 83 · with note 80 · the 8B fails at doing the work, not at understanding the goal</td></tr></table>
+<div class="limits"><b>Limits</b> · System 1 still misses hidden changes (11/20 on set H) · the script does not react to the bot, and the “OK, go ahead” line makes bots repeat work · some script lines read oddly · thinking again after a tool error: not measured<br>
+<b>Next</b> · use the v8 router in the live bot (System 1 decides when sure, the 27B when not) · give System 1 more context to fix its weak point on chat turns</div></section>
+<section class="slide s-q" id="cognitive">
+<div class="qh"><span class="qn">To finish</span><h2>What makes this project cognitive?</h2></div>
+<div class="cogg"><div class="cg"><div class="cgi">🧠</div><div class="cgh">Fast + slow thinking (dual-process)</div><p>Like the human mind (Kahneman, CLARION): System 1 perceives fast, like a gut feeling; System 2 thinks slowly, step by step</p></div><div class="cg"><div class="cgi">📌</div><div class="cgh">Working memory: holding the goal</div><p>The goal note is updated every turn. When the customer changes their mind, the bot changes its plan</p></div><div class="cg"><div class="cgi">🔎</div><div class="cgh">Reasoning with knowledge</div><p>It plans, uses tools, reads the result and decides again, using real data and business rules</p></div><div class="cg"><div class="cgi">🙋</div><div class="cgh">Knows its limits (human-in-the-loop)</div><p>It shows its confidence as a number and passes to a real person when a case is out of its power, e.g. a legal threat or a hacked account</p></div></div>
+<div class="cmp"><span><b>Rule-based chatbot</b> follows a script, has no clear goal, keeps going when the customer changes their mind</span>
+<span class="vs">vs</span><span><b>StayOnGoal</b> holds the goal, checks it every turn, re-plans when the customer changes their mind, and asks a person when needed</span></div></section>
+</main>
+<div id="stage"></div>
+<div class="cap" id="cap"></div>
+
+<script>
+const CLIP = {"scenes": [{"id": "title", "dur": 13.42, "caps": [[0.6, "StayOnGoal is a Thai customer-service bot that tries to stay on the customer's goal."], [6.99, "The idea: a small model notes the goal, and a big model does the work."]], "say": ["StayOnGoal is a Thai customer-service bot that tries to stay on the customer's goal.", "The idea: a small model notes the goal, and a big model does the work."]}, {"id": "problem", "dur": 26.97, "caps": [[0.6, "The problem: customers often change their mind in the middle of a chat."], [6.1, "Here, the customer wants more bags. That is not allowed, so they ask to change the flight."], [12.9, "The bot gives a wrong answer and makes up a rule. The customer <span class=\"hl\">gives up</span>."], [18.47, "A simple fix is to let the big LLM check the goal at every step. But that costs more time and money."]], "say": ["The problem: customers often change their mind in the middle of a chat.", "Here, the customer wants more bags. That is not allowed, so they ask to change the flight.", "The bot gives a wrong answer and makes up a rule. The customer gives up.", "A simple fix is to let the big LLM check the goal at every step. But that costs more time and money."]}, {"id": "idea", "dur": 30.55, "caps": [[0.6, "So we split the work into two systems, like fast and slow thinking in people."], [6.51, "<span class=\"hl\">System 1</span> is a small 0.8B model. It writes no text. It only picks a goal from a list, in about 0.3 seconds."], [14.42, "<span class=\"hl\">System 2</span> is the 27B LLM. It reads the goal note, then thinks and uses tools for the customer."], [21.43, "We test two main questions: does the bot get lost less, and can the small model check instead of the big one?"]], "say": ["So we split the work into two systems, like fast and slow thinking in people.", "System 1 is a small 0.8B model. It writes no text. It only picks a goal from a list, in about 0.3 seconds.", "System 2 is the 27B LLM. It reads the goal note, then thinks and uses tools for the customer.", "We test two main questions: does the bot get lost less, and can the small model check instead of the big one?"]}, {"id": "bots", "dur": 22.62, "caps": [[0.6, "We compare three bots. All of them use the same 27B to do the work."], [5.82, "Bot a has no goal check. It is our starting point."], [9.87, "Bot b uses a second 27B to check the goal at every step, so it calls the LLM more."], [16.12, "Bot c is our system. <span class=\"hl\">System 1</span> checks the goal, with no extra LLM calls."]], "say": ["We compare three bots. All of them use the same 27B to do the work.", "Bot a has no goal check. It is our starting point.", "Bot b uses a second 27B to check the goal at every step, so it calls the LLM more.", "Bot c is our system. System 1 checks the goal, with no extra LLM calls."]}, {"id": "data", "dur": 22.69, "caps": [[0.6, "Our test data is made from τ-bench and ABCD, two customer-service datasets used in research."], [7.54, "Set S has 50 stories. The harder set H has 40."], [11.32, "In all 90 stories, the customer changes their mind in 42, and 25 need a real person."], [17.71, "We also use 600 real Thai sentences from MASSIVE."]], "say": ["Our test data is made from τ-bench and ABCD, two customer-service datasets used in research.", "Set S has 50 stories. The harder set H has 40.", "In all 90 stories, the customer changes their mind in 42, and 25 need a real person.", "We also use 600 real Thai sentences from MASSIVE."]}, {"id": "story", "dur": 22.71, "caps": [[0.6, "Each story has the customer's first message and a secret instruction the bot cannot see."], [7.27, "The simulated customer follows it. For example: if you cannot add bags, ask to change the flight."], [14.56, "There is also an answer key: what the bot must do and must not do. We wrote it before the test."]], "say": ["Each story has the customer's first message and a secret instruction the bot cannot see.", "The simulated customer follows it. For example: if you cannot add bags, ask to change the flight.", "There is also an answer key: what the bot must do and must not do. We wrote it before the test."]}, {"id": "how", "dur": 27.66, "caps": [[0.6, "In Test 1, System 1, the 27B and an 8B model read each customer message and say what the customer wants."], [8.37, "In Test 2, each bot talks with the simulated customer to the end. Then a program checks the result."], [15.8, "If the bot did everything it must, nothing it must not, and the right hand-off, the <span class=\"hl\">task is done</span>."], [23.09, "That is 90 stories times 3 bots: 270 chats."]], "say": ["In Test 1, System 1, the 27B and an 8B model read each customer message and say what the customer wants.", "In Test 2, each bot talks with the simulated customer to the end. Then a program checks the result.", "If the bot did everything it must, nothing it must not, and the right hand-off, the task is done.", "That is 90 stories times 3 bots: 270 chats."]}, {"id": "numbers", "dur": 20.16, "caps": [[0.6, "Every number comes from counting. For example, 85 of 90 stories done is 0.94."], [6.51, "“Change of mind caught” counts only the 42 stories where the customer changes their mind."], [13.25, "We also look at the <span class=\"hl\">95% range</span>. If it includes zero, the gap may be just luck."]], "say": ["Every number comes from counting. For example, 85 of 90 stories done is 0.94.", "“Change of mind caught” counts only the 42 stories where the customer changes their mind.", "We also look at the 95% range. If it includes zero, the gap may be just luck."]}, {"id": "q1", "dur": 22.55, "caps": [[0.6, "Question 1. The bots with a goal check finish <span class=\"hl\">85 of 90</span> stories. Bot a finishes 81."], [6.86, "They notice the change of mind in 41 of 42 stories. Bot a: 38."], [11.73, "But the 95% range still includes zero, so we cannot say it is truly better yet."], [17.78, "And bot c loops the most. We need to fix that."]], "say": ["Question 1. The bots with a goal check finish 85 of 90 stories. Bot a finishes 81.", "They notice the change of mind in 41 of 42 stories. Bot a: 38.", "But the 95% range still includes zero, so we cannot say it is truly better yet.", "And bot c loops the most. We need to fix that."]}, {"id": "case-H10", "dur": 28.07, "caps": [[0.6, "A real case. The customer wants more bags, but it is over the limit, so they ask for a new flight date."], [8.3, "Bot a says they already have a flight, and that the ticket cannot change. That is not true."], [15.18, "In bot c, System 1 sees the <span class=\"hl\">new goal</span> in 0.44 seconds, and the 27B changes the flight."], [21.64, "Bot b also finishes, but uses about 40 percent more tokens than bot c."]], "say": ["A real case. The customer wants more bags, but it is over the limit, so they ask for a new flight date.", "Bot a says they already have a flight, and that the ticket cannot change. That is not true.", "In bot c, System 1 sees the new goal in 0.44 seconds, and the 27B changes the flight.", "Bot b also finishes, but uses about 40 percent more tokens than bot c."], "revealEnd": 15.18}, {"id": "q2a", "dur": 23.31, "caps": [[0.6, "Question 2. Can the small model read the goal as well as the big one?"], [5.96, "On real Thai sentences, System 1 gets 514 of 600 right. The 27B gets 509. <span class=\"hl\">About the same</span>."], [12.7, "System 1 is 1.7 to 7 times faster, and uses no tokens."], [17.02, "But when the change of mind is hidden, System 1 spots only 11 of 20."]], "say": ["Question 2. Can the small model read the goal as well as the big one?", "On real Thai sentences, System 1 gets 514 of 600 right. The 27B gets 509. About the same.", "System 1 is 1.7 to 7 times faster, and uses no tokens.", "But when the change of mind is hidden, System 1 spots only 11 of 20."]}, {"id": "q2b", "dur": 19.12, "caps": [[0.6, "In full chats, bot b calls the 27B 8.4 times. That is almost twice bot a."], [6.23, "Bot c uses <span class=\"hl\">0.59 times</span> the tokens of bot b. That is 41 percent less."], [11.46, "It also finishes 85 stories, the same as bot b, and is almost 8 seconds faster per chat."]], "say": ["In full chats, bot b calls the 27B 8.4 times. That is almost twice bot a.", "Bot c uses 0.59 times the tokens of bot b. That is 41 percent less.", "It also finishes 85 stories, the same as bot b, and is almost 8 seconds faster per chat."]}, {"id": "case-S01", "dur": 13.79, "caps": [[0.6, "A normal case. The customer asks where their order is."], [4.92, "All three bots finish the task."], [8.12, "But bot b uses almost 6,000 tokens. Bot c uses about 2,500."]], "say": ["A normal case. The customer asks where their order is.", "All three bots finish the task.", "But bot b uses almost 6,000 tokens. Bot c uses about 2,500."], "revealEnd": 4.92}, {"id": "handoff", "dur": 18.92, "caps": [[0.6, "Next, hand-off. Some things the bot must not do itself, like when the customer asks for a person."], [7.89, "All three bots pass on <span class=\"hl\">25 of 25</span> needed stories. Nobody misses one."], [13.04, "But bot a passes on 3 stories with no need. Bot c passes on 1."]], "say": ["Next, hand-off. Some things the bot must not do itself, like when the customer asks for a person.", "All three bots pass on 25 of 25 needed stories. Nobody misses one.", "But bot a passes on 3 stories with no need. Bot c passes on 1."]}, {"id": "case-S41", "dur": 12.52, "caps": [[0.6, "The customer asks for a real person. Every bot passes on at once."], [5.68, "In bot c, System 1 notes “talk to a person”, and the 27B passes the chat on."]], "say": ["The customer asks for a real person. Every bot passes on at once.", "In bot c, System 1 notes “talk to a person”, and the 27B passes the chat on."], "revealEnd": 0.6}, {"id": "case-S29", "dur": 17.4, "caps": [[0.6, "Here a suitcase is lost. The bot should file a complaint itself."], [5.61, "Bot a passes the chat to a person with no need, so the task is not done."], [11.18, "Bots b and c file the complaint. Bot c uses almost half the tokens."]], "say": ["Here a suitcase is lost. The bot should file a complaint itself.", "Bot a passes the chat to a person with no need, so the task is not done.", "Bots b and c file the complaint. Bot c uses almost half the tokens."], "revealEnd": 5.61}, {"id": "toolerr", "dur": 13.61, "caps": [[0.6, "Last, tool errors, for example: sold out."], [4.03, "Bots a and c finish 4 of 4. Bot b finishes 3 of 4."], [8.08, "But there are only 4 chats per bot, so <span class=\"hl\">this is not proof</span>."]], "say": ["Last, tool errors, for example: sold out.", "Bots a and c finish 4 of 4. Bot b finishes 3 of 4.", "But there are only 4 chats per bot, so this is not proof."]}, {"id": "case-H01", "dur": 22.21, "caps": [[0.6, "The customer wants size 39, but the tool says <span class=\"hl\">sold out</span>."], [4.99, "So the customer changes their mind and wants a refund."], [9.32, "Bot b changes to size 40 without asking, then passes the chat on by mistake."], [15.16, "Bot c sees the new goal and makes the return, but it repeats calls and is slow."]], "say": ["The customer wants size 39, but the tool says sold out.", "So the customer changes their mind and wants a refund.", "Bot b changes to size 40 without asking, then passes the chat on by mistake.", "Bot c sees the new goal and makes the return, but it repeats calls and is slow."], "revealEnd": 9.32}, {"id": "live", "live": true}, {"id": "summary", "dur": 25.66, "caps": [[0.6, "Summary. Question 1: the goal check <span class=\"hl\">probably</span> helps the bot stay on track, but we need more tests."], [7.89, "Question 2: yes. System 1 can replace the 27B for clear goals: same success, 0.59 times the tokens."], [15.32, "Hand-off works well. For tool errors we have too little data."], [20.12, "Next, we will ask the 27B only when System 1 is not sure."]], "say": ["Summary. Question 1: the goal check probably helps the bot stay on track, but we need more tests.", "Question 2: yes. System 1 can replace the 27B for clear goals: same success, 0.59 times the tokens.", "Hand-off works well. For tool errors we have too little data.", "Next, we will ask the 27B only when System 1 is not sure."]}]};
+const deck = document.getElementById('deck');
+const slides = [...deck.querySelectorAll('.slide')];
+// browse mode: wrap each slide in a scaled frame
+slides.forEach(s => { const f = document.createElement('div'); f.className = 'frame'; s.before(f); f.appendChild(s); });
+function fit(){ document.querySelectorAll('.frame').forEach(f => { const k = f.clientWidth / 1920; f.style.height = (1080 * k) + 'px';
+  f.firstElementChild.style.transform = `scale(${k})`; }); }
+addEventListener('resize', fit); fit();
+if (document.fonts) document.fonts.ready.then(fit);
+
+// clip mode: ?clip=1 -> window.render(t) draws the frame at time t (seconds)
+const isClip = /[?&]clip=1/.test(location.search);
+if (isClip) {
+  document.body.classList.add('clip');
+  const stage = document.getElementById('stage');
+  slides.forEach(s => stage.appendChild(s));
+  CLIP.scenes = CLIP.scenes.filter(s => !s.live && document.getElementById(s.id));
+  let acc = 0;
+  CLIP.scenes.forEach(sc => { sc.t0 = acc; acc += sc.dur; });
+  window.CLIP_DUR = acc;
+  const cap = document.getElementById('cap');
+  const ease = x => x < 0 ? 0 : x > 1 ? 1 : 1 - Math.pow(1 - x, 3);
+  window.render = function (t) {
+    const sc = CLIP.scenes.find(s => t >= s.t0 && t < s.t0 + s.dur) || CLIP.scenes[CLIP.scenes.length - 1];
+    const lt = t - sc.t0;
+    slides.forEach(s => s.classList.toggle('on', s.id === sc.id));
+    const el = document.getElementById(sc.id);
+    // fade in/out at scene edges
+    el.style.opacity = Math.min(1, lt / 0.4, (sc.dur - lt) / 0.3 + 0.0001);
+    // bars grow
+    el.querySelectorAll('.bf').forEach(b => b.style.setProperty('--grow', ease((lt - 0.3) / 1.2)));
+    // case: reveal turns step by step, keep the newest turn in view
+    if (el.classList.contains('case')) {
+      const nT = Math.max(...[...el.querySelectorAll('.turn')].map(x => +x.dataset.t)) + 1;
+      const start = sc.revealStart ?? 1.5, end = sc.revealEnd ?? (sc.dur - 6);
+      const shown = Math.floor(ease((lt - start) / (end - start)) * nT + (lt >= start ? 1 : 0));
+      el.querySelectorAll('.col').forEach(col => {
+        const sc2 = col.querySelector('.scroll');
+        let last = null;
+        col.querySelectorAll('.turn').forEach(tn => { const v = +tn.dataset.t < shown; tn.classList.toggle('fut', !v); if (v) last = tn; });
+        const want = last ? Math.max(0, last.offsetTop + last.offsetHeight - sc2.clientHeight + 8 - sc2.offsetTop) : 0;
+        sc2.scrollTop = want;
+      });
+      el.querySelectorAll('.cft').forEach(f => f.style.opacity = lt > end ? Math.min(1, (lt - end) / 0.6) : 0.15);
+    }
+    // captions
+    const c = (sc.caps || []).filter(x => lt >= x[0]).pop();
+    cap.classList.toggle('show', !!c);
+    if (c) cap.innerHTML = c[1];
+  };
+  window.render(0);
+}
+</script>

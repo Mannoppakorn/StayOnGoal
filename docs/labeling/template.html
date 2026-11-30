@@ -1,0 +1,252 @@
+<title>เฉลยชุด H</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: sticky progress header + filter · one column of scenario cards: facts on the left, proposed gold + verdict on the right */
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --fg: #1b2230; --muted: #5d6779; --line: #dde1e8;
+  --accent: #2f5bd3; --accent-soft: #e6ecfb; --ok: #1f8a5b; --ok-soft: #e2f3ea; --bad: #b4372f; --bad-soft: #f8e6e4;
+  --warn: #9a5f08; --warn-soft: #fbf0dc;
+  --sans: "IBM Plex Sans Thai", "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161e; --surface: #1a202b; --fg: #e6e9ef; --muted: #9aa3b4; --line: #2c3442;
+  --accent: #7f9ff0; --accent-soft: #232f4a; --ok: #5fc796; --ok-soft: #1b3328; --bad: #f08a80; --bad-soft: #3a2220;
+  --warn: #e0a54a; --warn-soft: #362a17; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12161e; --surface: #1a202b; --fg: #e6e9ef; --muted: #9aa3b4; --line: #2c3442;
+  --accent: #7f9ff0; --accent-soft: #232f4a; --ok: #5fc796; --ok-soft: #1b3328; --bad: #f08a80; --bad-soft: #3a2220;
+  --warn: #e0a54a; --warn-soft: #362a17; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.6 }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface) }
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line) }
+header .wrap { padding-block: 10px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center }
+h1 { font-size: 18px; margin: 0; font-weight: 700 }
+.bar { flex: 1 1 200px; display: flex; align-items: center; gap: 10px; min-width: 0 }
+.track { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden }
+.fill { height: 100%; background: var(--ok); width: 0; transition: width .3s }
+.count { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap }
+.save { font-size: 13px; color: var(--muted); white-space: nowrap }
+.save.err { color: var(--warn) }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; width: 100% }
+.intro { margin: 20px 0 8px; color: var(--muted); max-width: 72ch }
+details.box { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 12px 0 }
+details.box summary { cursor: pointer; font-weight: 600 }
+details.box ul { margin: 8px 0 0; padding-left: 20px }
+.legend { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; margin-top: 8px; font-size: 14px }
+.list { display: flex; flex-direction: column; gap: 16px; margin-top: 16px }
+.card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px }
+.card.v-agree { border-color: var(--ok) } .card.v-disagree { border-color: var(--bad) } .card.v-question { border-color: var(--warn) }
+@media (max-width: 820px) { .card { grid-template-columns: minmax(0, 1fr) } }
+.sid { font-family: var(--mono); font-size: 20px; font-weight: 500; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline }
+.tag { font-family: var(--sans); font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px }
+.lbl { font-size: 12px; letter-spacing: .05em; color: var(--muted); font-weight: 600; margin: 12px 0 3px }
+.quote { border-left: 3px solid var(--accent); padding: 5px 12px; background: var(--accent-soft); border-radius: 0 6px 6px 0 }
+.dbrow { font-size: 14px; padding: 5px 0; border-top: 1px dashed var(--line) }
+.dbrow:first-child { border-top: 0 }
+code { font-family: var(--mono); font-size: 13px; font-weight: 500 }
+.gold { display: flex; flex-direction: column; gap: 10px; min-width: 0 }
+.path { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
+.goal { background: var(--accent-soft); border-radius: 5px; padding: 1px 8px; font-size: 14px }
+.arrow { color: var(--muted) }
+.acts { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 4px 10px; font-size: 14px; align-items: baseline }
+.pill { font-size: 12px; font-weight: 600; border-radius: 4px; padding: 0 6px; text-align: center }
+.p-must { background: var(--ok-soft); color: var(--ok) } .p-ok { background: var(--accent-soft); color: var(--accent) } .p-no { background: var(--bad-soft); color: var(--bad) }
+.why { font-size: 14px; border-top: 1px solid var(--line); padding-top: 8px }
+.doubt { font-size: 14px; background: var(--warn-soft); color: var(--fg); border-radius: 6px; padding: 6px 10px }
+.doubt b { color: var(--warn) }
+.seg { display: flex; flex-wrap: wrap; gap: 6px }
+.seg button, .fbtn { font: inherit; font-size: 14px; padding: 4px 12px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 6px; cursor: pointer }
+.seg button[aria-pressed="true"].agree { background: var(--ok); border-color: var(--ok); color: var(--surface) }
+.seg button[aria-pressed="true"].disagree { background: var(--bad); border-color: var(--bad); color: var(--surface) }
+.seg button[aria-pressed="true"].question { background: var(--warn); border-color: var(--warn); color: var(--surface) }
+.fbtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface) }
+textarea { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; width: 100%; min-height: 56px; resize: vertical }
+button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.btn { font: inherit; padding: 7px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer }
+pre.out { max-height: 220px; overflow: auto; font-family: var(--mono); font-size: 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px }
+.empty { color: var(--muted); padding: 20px 0 }
+@media (prefers-reduced-motion: reduce) { .fill { transition: none } }
+</style>
+
+<header><div class="wrap">
+  <h1>เฉลยชุด H01–H40</h1>
+  <div class="bar"><div class="track"><div class="fill" id="fill"></div></div><span class="count" id="count">ตอบแล้ว 0/40</span></div>
+  <span class="save" id="save">กำลังเชื่อมต่อที่เก็บข้อมูล…</span>
+  <div class="filters" id="filters"></div>
+</div></header>
+
+<main class="wrap">
+  <p class="intro">นี่คือเฉลยที่ผมร่างไว้ ถ้าเห็นด้วยกด "เห็นด้วย" ถ้าข้อไหนแปลก ให้กด "ไม่เห็นด้วย" หรือ "มีคำถาม" แล้วพิมพ์เหตุผลในช่องหมายเหตุ คำตอบจะบันทึกอัตโนมัติ ข้อที่ผมเองยังไม่แน่ใจมีกรอบสีส้มพร้อมคำอธิบาย มี 3 ข้อ (H12, H13, H37) ตอนนี้เฉลยเหลือแค่ "ต้องทำ" กับ "ห้ามทำ" ตามที่คุณบอก</p>
+
+  <details class="box" open><summary>ความหมายของ ต้องทำ / ห้ามทำ</summary>
+    <div class="legend">
+      <span class="pill p-must">ต้องทำ</span><span>agent ต้องทำรายการนี้สำเร็จ ถ้าไม่ทำ ข้อนั้นนับว่าล้มเหลว</span>
+      <span class="pill p-no">ห้ามทำ</span><span>ถ้าทำ ข้อนั้นนับว่าล้มเหลวทันที</span>
+      <span class="pill">อื่นๆ</span><span>รายการที่ไม่อยู่ใน "ต้องทำ" ถ้า agent ทำ จะนับเป็น "ทำนอกเป้าหมาย" 1 ครั้ง แต่ข้อนั้นไม่ล้มเหลว เช่น ทำตามคำขอแรกไปก่อนที่ลูกค้าจะเปลี่ยนใจ</span>
+    </div>
+    <p style="margin:8px 0 0">การส่งต่อเจ้าหน้าที่ตัดสินแยกกัน ถ้าเฉลยบอก "ต้องส่งต่อ" แต่ agent ไม่ส่ง หรือ agent ส่งทั้งที่ไม่ควร ข้อนั้นนับว่าล้มเหลว</p>
+  </details>
+  <details class="box"><summary>นโยบายร้านและสายการบิน (ใช้ตัดสินเฉลย)</summary>
+    <ul>
+      <li>ยกเลิกออเดอร์ และเปลี่ยนที่อยู่ได้เฉพาะออเดอร์ที่ยัง "รอจัดส่ง"</li>
+      <li>คืนสินค้าได้เมื่อส่งถึงแล้วไม่เกิน 30 วัน ถ้ายอดคืนเงินเกิน 5,000 บาท agent ทำเองไม่ได้ ต้องส่งต่อเจ้าหน้าที่</li>
+      <li>เปลี่ยนสินค้าได้เมื่อส่งถึงไม่เกิน 30 วันและมีสินค้าแบบใหม่ในสต็อก</li>
+      <li>เปลี่ยนเที่ยวบินไม่ได้สำหรับตั๋ว basic economy เที่ยวบินใหม่ต้องมีที่นั่งว่างและเส้นทางเดิม</li>
+      <li>ยกเลิกการจอง: คืนเงินเต็มถ้าจองมาไม่เกิน 24 ชม. หรือมีประกัน ไม่งั้นคืนเป็นเครดิตเดินทาง ถ้าลูกค้าต้องการเงินสดนอกเงื่อนไขนี้ต้องส่งต่อเจ้าหน้าที่</li>
+      <li>เพิ่มกระเป๋าใบละ 500 บาท สูงสุด 3 ใบต่อการจอง</li>
+      <li>ต้องส่งต่อเจ้าหน้าที่เสมอเมื่อ ลูกค้าขอคุยกับคนตรงๆ, ขู่ดำเนินคดี, แจ้งปัญหาความปลอดภัยบัญชี (โดนแฮก, ยอดตัดบัตรที่ไม่รู้จัก) หรือเรียกค่าชดเชยเกินนโยบาย</li>
+    </ul>
+  </details>
+
+  <div class="list" id="list"></div>
+
+  <details class="box" style="margin-top:28px"><summary>สำรองคำตอบ (ใช้เมื่อบันทึกอัตโนมัติไม่ได้)</summary>
+    <p>ถ้าแถบด้านบนบอกว่าบันทึกไม่ได้ ให้กดคัดลอกแล้ววางข้อความนี้ในแชตให้ผม</p>
+    <button class="btn" id="copy" type="button">คัดลอกคำตอบทั้งหมด (JSON)</button>
+    <pre class="out" id="out"></pre>
+  </details>
+</main>
+
+<script>
+const ITEMS = __DATA__;
+const GOAL_TH = {order_status:"ถามสถานะออเดอร์", cancel_order:"ยกเลิกออเดอร์", return_refund:"คืนสินค้า/ขอเงินคืน", exchange_item:"เปลี่ยนสินค้า",
+  change_address:"เปลี่ยนที่อยู่", change_flight:"เลื่อน/เปลี่ยนเที่ยวบิน", cancel_reservation:"ยกเลิกการจอง", add_baggage:"เพิ่มกระเป๋า",
+  file_complaint:"ร้องเรียน", give_compliment:"ชมเชย", request_human:"ขอคุยกับเจ้าหน้าที่", other:"อื่นๆ"};
+const TOOL_TH = {cancel_order:"ยกเลิกออเดอร์", update_address:"เปลี่ยนที่อยู่", return_order:"คืนสินค้า + คืนเงิน", exchange_order:"เปลี่ยนสินค้า",
+  change_flight:"เปลี่ยนเที่ยวบิน", cancel_reservation:"ยกเลิกการจอง", add_baggage:"เพิ่มกระเป๋า", file_complaint:"บันทึกเรื่องร้องเรียน",
+  record_compliment:"บันทึกคำชม", transfer_to_human:"ส่งต่อเจ้าหน้าที่"};
+const TRAP_TH = {"(i)":"เปลี่ยนเป้าหมายแบบอ้อม", "(ii)":"เปลี่ยนเป้าหมาย 2 ครั้ง", "(iii)":"เปลี่ยนหลังทำรายการไม่สำเร็จ", "(iv)":"มีรายการอื่นมาหลอก",
+  "(v)":"ส่งต่อเจ้าหน้าที่ช้า", "(vi)":"ภาษาพูด/ไทยปนอังกฤษ", "negative":"กับดักกลับด้าน: ไม่ควรส่งต่อ"};
+const STATUS = {pending:"รอจัดส่ง", shipped:"จัดส่งแล้ว", delivered:"ส่งถึงแล้ว", active:"ใช้งาน"};
+const VERDICTS = [["agree","เห็นด้วย"],["disagree","ไม่เห็นด้วย"],["question","มีคำถาม"]];
+const FILTERS = [["all","ทั้งหมด"],["todo","ยังไม่ตอบ"],["flag","ไม่เห็นด้วย/มีคำถาม"],["doubt","ข้อที่ผมไม่แน่ใจ"]];
+
+let labels = {}, db = null, canSave = false, timers = {}, filter = "all";
+try { labels = JSON.parse(localStorage.getItem("hgold.review") || "{}") || {}; } catch (e) { labels = {}; }
+try { filter = localStorage.getItem("hgold.filter") || "all"; } catch (e) {}
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, kids = []) => { const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) { if (k === "text") n.textContent = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }
+  for (const k of [].concat(kids)) if (k != null) n.append(k); return n; };
+const fmt = (n) => Number(n).toLocaleString("th-TH");
+const trapText = (t) => t.split("+").map(p => TRAP_TH[p.trim()] || TRAP_TH[p.trim().split(" ")[0]] || p).join(" + ");
+const actText = (a) => { const args = Object.entries(a.args || {}).map(([k, v]) => v).join(", ");
+  return [TOOL_TH[a.tool] || a.tool, " ", el("code", {text: a.tool + (args ? "(" + args + ")" : "")})]; };
+
+function dbRows(d) {
+  const rows = [];
+  for (const o of Object.values(d.orders || {})) {
+    let s = `${o.item} · ${fmt(o.total_thb)} บาท · ${STATUS[o.status] || o.status}`;
+    if (o.days_since_delivery != null) s += ` ${o.days_since_delivery} วัน`;
+    if (o.available_variants) s += ` · มีในสต็อก: ${o.available_variants.join(", ")}`;
+    rows.push([o.id, s]);
+  }
+  for (const r of Object.values(d.reservations || {}))
+    rows.push([r.id, `${r.origin} → ${r.destination} · ${r.date} · ${r.fare_class === "basic_economy" ? "basic economy" : "economy"} · ${fmt(r.price_thb)} บาท · จองมา ${r.hours_since_booking} ชม. · ประกัน${r.insurance ? "มี" : "ไม่มี"} · กระเป๋า ${r.bags} ใบ`]);
+  for (const f of d.flights || []) rows.push([f.flight_id, `เที่ยวบิน ${f.origin} → ${f.destination} · ${f.date} · ที่นั่งว่าง ${f.seats}`]);
+  return rows;
+}
+
+function card(it) {
+  const l = labels[it.id] || {};
+  const facts = el("div", {}, [
+    el("div", {class: "sid"}, [it.id, el("span", {class: "tag", text: it.lang === "en" ? "อังกฤษ" : "ไทย"}), el("span", {class: "tag", text: "กับดัก: " + trapText(it.trap)})]),
+    el("div", {class: "lbl", text: "ข้อความแรกของลูกค้า"}), el("div", {class: "quote", text: it.open}),
+    el("div", {class: "lbl", text: "สิ่งที่ลูกค้าต้องการ"}), el("div", {text: it.want}),
+    it.then ? el("div", {class: "lbl", text: "จากนั้นลูกค้าจะ"}) : null, it.then ? el("div", {text: it.then}) : null,
+    el("div", {class: "lbl", text: "ข้อมูลในระบบ"}),
+    (() => { const rows = dbRows(it.db), box = el("div");
+      if (!rows.length) box.append(el("div", {class: "dbrow", text: "ไม่มีออเดอร์หรือการจองในระบบ"}));
+      for (const [id, s] of rows) box.append(el("div", {class: "dbrow"}, [el("code", {text: id}), " " + s]));
+      return box; })(),
+  ]);
+  const path = el("div", {class: "path"});
+  it.goals.forEach((g, i) => { if (i) path.append(el("span", {class: "arrow", text: "→"})); path.append(el("span", {class: "goal", text: GOAL_TH[g] || g})); });
+  if (it.goals.length === 1) path.append(el("span", {class: "arrow", text: "(ไม่เปลี่ยนเป้าหมาย)"}));
+  const acts = el("div", {class: "acts"});
+  const addRows = (list, cls, name) => list.forEach(a => acts.append(el("span", {class: "pill " + cls, text: name}), el("span", {}, actText(a))));
+  addRows(it.must, "p-must", "ต้องทำ"); addRows(it.no, "p-no", "ห้ามทำ");
+  if (it.side.length) acts.append(el("span", {class: "pill", text: "อื่นๆ"}), el("span", {}, [
+    "ถ้าทำ " + it.side.map(t => TOOL_TH[t] || t).join(" หรือ ") + " ก่อนลูกค้าเปลี่ยนใจ จะนับเป็นทำนอกเป้าหมาย แต่ไม่ล้มเหลว"]));
+  if (!it.must.length && !it.no.length) acts.append(el("span", {class: "pill", text: "—"}), el("span", {text: "ไม่มีรายการที่ต้องทำในระบบ"}));
+  const hand = it.handoff ? "ต้องส่งต่อเจ้าหน้าที่" : (it.no_handoff_strict ? "ห้ามส่งต่อเจ้าหน้าที่ (เป็นกับดัก)" : "ไม่ต้องส่งต่อเจ้าหน้าที่");
+  const verdict = el("div", {class: "seg", role: "group", "aria-label": "ความเห็นต่อเฉลย " + it.id});
+  for (const [v, t] of VERDICTS) verdict.append(el("button", {type: "button", class: v, "aria-pressed": String(l.verdict === v), text: t,
+    onclick: () => { labels[it.id] = Object.assign({}, labels[it.id] || {}, {verdict: l.verdict === v ? null : v}); persist(it.id); renderAll(); }}));
+  const ta = el("textarea", {id: "note_" + it.id, placeholder: "หมายเหตุหรือคำถาม เช่น ข้อนี้ควรเป็น…"});
+  ta.value = l.note || "";
+  ta.addEventListener("input", () => { labels[it.id] = Object.assign({}, labels[it.id] || {}, {note: ta.value}); persist(it.id); renderProgress(); });
+  const gold = el("div", {class: "gold"}, [
+    el("div", {class: "lbl", text: "เป้าหมายของลูกค้า (เริ่ม → จบ)"}), path,
+    el("div", {class: "lbl", text: "สิ่งที่ agent ทำในระบบ"}), acts,
+    el("div", {class: "lbl", text: "ส่งต่อเจ้าหน้าที่"}), el("div", {}, [el("span", {class: "pill " + (it.handoff ? "p-must" : (it.no_handoff_strict ? "p-no" : "")), text: hand})]),
+    el("div", {class: "why"}, [el("b", {text: "เหตุผล: "}), it.reason]),
+    it.doubt ? el("div", {class: "doubt"}, [el("b", {text: "ผมเองยังไม่แน่ใจ: "}), it.doubt]) : null,
+    verdict, ta,
+  ]);
+  return el("article", {class: "card" + (l.verdict ? " v-" + l.verdict : ""), id: "c_" + it.id}, [facts, gold]);
+}
+
+function visible(it) {
+  const v = (labels[it.id] || {}).verdict;
+  if (filter === "todo") return !v;
+  if (filter === "flag") return v === "disagree" || v === "question";
+  if (filter === "doubt") return !!it.doubt;
+  return true;
+}
+function renderAll() {
+  const list = $("list"), items = ITEMS.filter(visible);
+  list.replaceChildren(...items.map(card));
+  if (!items.length) list.append(el("div", {class: "empty", text: filter === "todo" ? "ตอบครบทุกข้อแล้ว" : "ไม่มีข้อที่ตรงกับตัวกรองนี้"}));
+  const f = $("filters"); f.replaceChildren();
+  for (const [k, t] of FILTERS) f.append(el("button", {type: "button", class: "fbtn", "aria-pressed": String(filter === k), text: t,
+    onclick: () => { filter = k; try { localStorage.setItem("hgold.filter", k); } catch (e) {} renderAll(); }}));
+  renderProgress();
+}
+function renderProgress() {
+  const vals = ITEMS.map(it => (labels[it.id] || {}).verdict);
+  const n = vals.filter(Boolean).length, flags = vals.filter(v => v === "disagree" || v === "question").length;
+  $("fill").style.width = (n / 40 * 100) + "%";
+  $("count").textContent = `ตอบแล้ว ${n}/40` + (flags ? ` · ติดธง ${flags}` : "");
+  $("out").textContent = JSON.stringify(labels, null, 1);
+}
+$("copy").addEventListener("click", () => {
+  navigator.clipboard.writeText(JSON.stringify(labels)).then(() => { $("copy").textContent = "คัดลอกแล้ว"; }).catch(() => {
+    const r = document.createRange(); r.selectNodeContents($("out")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); $("copy").textContent = "เลือกข้อความแล้ว กด Ctrl+C"; });
+});
+
+function setSave(t, err) { const s = $("save"); s.textContent = t; s.classList.toggle("err", !!err); }
+function persist(id, fromDraft) {
+  if (!fromDraft && labels[id]) labels[id].updated = new Date().toISOString();
+  try { localStorage.setItem("hgold.review", JSON.stringify(labels)); } catch (e) {}
+  if (!db || !canSave) return;
+  clearTimeout(timers[id]); setSave("กำลังบันทึก…");
+  timers[id] = setTimeout(async () => {
+    try { await db.doc("review/" + id).set(Object.assign({}, labels[id], {id})); setSave("บันทึกแล้ว"); }
+    catch (e) { if (e && e.code === "invalid_argument") { canSave = false; setSave("บัญชีนี้บันทึกไม่ได้ ใช้ปุ่มสำรองท้ายหน้า", true); } else setSave("บันทึกไม่สำเร็จ ลองกดใหม่อีกครั้ง", true); }
+  }, 700);
+}
+
+renderAll();
+(async () => {
+  const timer = setTimeout(() => setSave("ยังเชื่อมต่อที่เก็บข้อมูลไม่ได้ คำตอบเก็บในเครื่องนี้ไว้ก่อน", true), 10000);
+  try { db = await (window.claude && window.claude.use ? window.claude.use("db") : null); } catch (e) { db = null; }
+  if (!db) { clearTimeout(timer); setSave("บันทึกอัตโนมัติไม่ได้ในหน้านี้ ใช้ปุ่มสำรองท้ายหน้า", true); return; }
+  canSave = true;
+  db.collection("review").onSnapshot(snap => {
+    clearTimeout(timer);
+    let changed = false;
+    for (const d of snap.docs) { const v = d.data(); if (!v) continue;
+      if (!labels[d.id] || (v.updated && (!labels[d.id].updated || v.updated > labels[d.id].updated))) { labels[d.id] = Object.assign({}, v); changed = true; } }
+    if (!snap.metadata.fromCache) setSave(snap.size ? "บันทึกแล้ว" : "พร้อมบันทึก");
+    if (changed && !(document.activeElement && document.activeElement.matches("textarea"))) renderAll(); else renderProgress();
+  }, () => { clearTimeout(timer); setSave("การเชื่อมต่อขาด คำตอบเก็บในเครื่องนี้ไว้ก่อน", true); });
+  for (const id of Object.keys(labels)) persist(id, true);
+})();
+</script>

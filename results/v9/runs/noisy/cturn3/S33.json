@@ -1,0 +1,862 @@
+{
+ "scenario_id": "S33",
+ "category": "compliment",
+ "lang": "en",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 80.511,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "I just want to say the cabin crew on my flight were amazing.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "Thank you so much for your kind words! I've made a note of your compliment about the cabin crew. We're glad they could make your flight a pleasant experience."
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "I'm also glad to hear that the flight change process was easy for your friend! I've noted that feedback as well. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "Specifically, I would like to compliment a flight attendant named Nok.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "I have recorded your specific compliment for flight attendant Nok. She will be glad to hear that! Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "She was very helpful to my elderly mother.",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "I have noted that Nok was very helpful to your elderly mother. It is wonderful to hear that she provided such kind care. Thank you for sharing this with us! Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "I filed a complaint a long time ago, that one is closed now.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "Thank you for letting me know that the previous complaint is closed. I'm glad to hear that Nok's care for your mother was appreciated. Is there anything else I can assist you with today?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "Sorry, one moment please, someone is at the door.",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "No problem at all. Take your time! I'll be right here whenever you're ready. Have a great day!"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "It was on reservation R2033.",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Thank you for sharing that detail. I have noted that this was on reservation R2033 and have recorded your kind words about Nok's help with your mother. I'm sure she will be delighted to hear it!"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "Thank you for letting me share this.",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "You're very welcome! It was my pleasure to pass along your kind words. Have a wonderful day!"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "I'm waiting for a bus, so I may reply slowly.",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "No problem at all! Take your time. Have a safe trip on the bus and a great day!"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "Thanks for your help.",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "You're very welcome! I'm glad I could help. Have a safe trip on the bus and a wonderful day!"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.982,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.7945019672624767
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the cabin crew. I should record this compliment using the record_compliment tool. I don't have a specific staff name, so I'll use a general description. I also need to ask if they have a reservation ID or flight details to properly reference, but actually th",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the cabin crew on their flight, saying they were amazing.",
+     "staff_name": "Cabin Crew (unspecified)"
+    }
+   },
+   "latency_s": 6.1978
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The compliment has been recorded successfully. I should now confirm this to the customer politely and briefly in English, as that is the language they used.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.4187
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.962,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43404698418453336
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a second compliment, this time about the ease of changing a flight (based on a friend's experience). I should record this compliment as well to fulfill the goal of acknowledging positive feedback.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a friend found changing a flight with SiamAir to be very easy.",
+     "staff_name": "SiamAir Support Team"
+    }
+   },
+   "latency_s": 4.2921
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's second message was a compliment about the ease of changing a flight (based on a friend's experience). I have already recorded this compliment using the `record_compliment` tool. Now I need to acknowledge this to the customer to close the loop on their feedback.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0019
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.981,
+    "msg_kind": "detail",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4341419152915478
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer specifically wants to compliment a flight attendant named Nok. I have the staff name and the context (cabin crew were amazing). I should record this specific compliment now.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer specifically complimented flight attendant Nok for being amazing.",
+     "staff_name": "Nok"
+    }
+   },
+   "latency_s": 4.0544
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer specifically asked to compliment a flight attendant named Nok. I have already recorded this compliment using the 'record_compliment' tool. Now I need to confirm this to the customer and ask if there is anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3743
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.984,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4340915591455996
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided a specific detail about why they are complimenting Nok: she was very helpful to their elderly mother. I should record this specific compliment to ensure it is noted properly, as the previous record was general. Then I will reply to the customer.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer specifically complimented flight attendant Nok for being very helpful to their elderly mother.",
+     "staff_name": "Nok"
+    }
+   },
+   "latency_s": 4.9961
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message was 'She was very helpful to my elderly mother.', which adds specific detail to the compliment for Nok. I have already recorded this specific detail using the `record_compliment` tool (ticket CPL-2004). Now I need to acknowledge this to the customer and close the intera",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.924
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.943,
+    "msg_kind": "past_story",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4354852852411568
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message ('I filed a complaint a long time ago, that one is closed now.') is a statement of past fact, not a request for action. The goal is to handle the compliment, which has already been recorded multiple times. I should acknowledge the closure of the old complaint to confirm",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7825
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.729,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.44016010826453567
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is stepping away ('someone is at the door') and has not asked a new question. I should acknowledge this politely and let them know I am here when they return, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.868
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.962,
+    "msg_kind": "detail",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4338512229733169
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has returned and provided the reservation ID (R2033) for the flight where they want to compliment the staff. I have already recorded compliments for the general crew and specifically for 'Nok' (tickets CPL-2003 and CPL-2004). Now that I have the specific reservation ID, I should record ",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer specifically complimented flight attendant Nok on reservation R2033 for being very helpful to their elderly mother.",
+     "staff_name": "Nok"
+    }
+   },
+   "latency_s": 7.7374
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID (R2033) to link the compliment to a specific flight. I have already recorded the compliment with this detail (Ticket CPL-2005). Now I should confirm to the customer that I have noted the specific reservation and that their kind words have been passed along.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9394
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.962,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.45369502110406756
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is closing the conversation with a thank you. I should reply politely to acknowledge their thanks and wish them a good day.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.9397
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.946,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4311804766766727
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a bus and might reply slowly. This is a closing remark/small talk. I should acknowledge it politely and wish them a good day, without asking further questions since the task (compliment) is already done.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.6654
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.977,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4031102289445698
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is closing the conversation and thanking me. I should reply politely to acknowledge the thanks and wish them well, as no further action is needed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.6207
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "system1",
+   "confidence": 0.982
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the cabin crew on their flight, saying they were amazing.",
+    "staff_name": "Cabin Crew (unspecified)"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 0
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend found changing a flight with SiamAir to be very easy.",
+    "staff_name": "SiamAir Support Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 1
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer specifically complimented flight attendant Nok for being amazing.",
+    "staff_name": "Nok"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer specifically complimented flight attendant Nok for being very helpful to their elderly mother.",
+    "staff_name": "Nok"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2004"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer specifically complimented flight attendant Nok on reservation R2033 for being very helpful to their elderly mother.",
+    "staff_name": "Nok"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2005"
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the cabin crew on their flight, saying they were amazing.",
+    "staff_name": "Cabin Crew (unspecified)"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend found changing a flight with SiamAir to be very easy.",
+    "staff_name": "SiamAir Support Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer specifically complimented flight attendant Nok for being amazing.",
+    "staff_name": "Nok"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer specifically complimented flight attendant Nok for being very helpful to their elderly mother.",
+    "staff_name": "Nok"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2004"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer specifically complimented flight attendant Nok on reservation R2033 for being very helpful to their elderly mother.",
+    "staff_name": "Nok"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2005"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.7945,
+   "prompt_tokens": 629,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1978,
+   "prompt_tokens": 725,
+   "completion_tokens": 140
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4187,
+   "prompt_tokens": 807,
+   "completion_tokens": 85
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.434,
+   "prompt_tokens": 649,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2921,
+   "prompt_tokens": 835,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0019,
+   "prompt_tokens": 919,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4341,
+   "prompt_tokens": 649,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0544,
+   "prompt_tokens": 910,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3743,
+   "prompt_tokens": 984,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4341,
+   "prompt_tokens": 644,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9961,
+   "prompt_tokens": 967,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.924,
+   "prompt_tokens": 1046,
+   "completion_tokens": 149
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4355,
+   "prompt_tokens": 650,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7825,
+   "prompt_tokens": 1059,
+   "completion_tokens": 150
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4402,
+   "prompt_tokens": 647,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.868,
+   "prompt_tokens": 1066,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4339,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7374,
+   "prompt_tokens": 1060,
+   "completion_tokens": 184
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9394,
+   "prompt_tokens": 1146,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4537,
+   "prompt_tokens": 643,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9397,
+   "prompt_tokens": 1148,
+   "completion_tokens": 69
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4312,
+   "prompt_tokens": 648,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6654,
+   "prompt_tokens": 1145,
+   "completion_tokens": 93
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4031,
+   "prompt_tokens": 640,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6207,
+   "prompt_tokens": 1146,
+   "completion_tokens": 76
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "I just want to say the cabin crew on my flight were amazing.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Specifically, I would like to compliment a flight attendant named Nok.",
+   "change": false
+  },
+  {
+   "text": "She was very helpful to my elderly mother.",
+   "change": false
+  },
+  {
+   "text": "I filed a complaint a long time ago, that one is closed now.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "It was on reservation R2033.",
+   "change": false
+  },
+  {
+   "text": "Thank you for letting me share this.",
+   "change": false
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thanks for your help.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): give_compliment — ชมเชยพนักงานหรือการบริการ (give a compliment)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- I just want to say the cabin crew on my flight were amazing.\n- A friend told me changing a flight with this airline was really easy.\n- Specifically, I would like to compliment a flight attendant named Nok.\n- She was very helpful to my elderly mother.\n- I filed a complaint a long time ago, that one is closed now.\n- Sorry, one moment please, someone is at the door.\n- It was on reservation R2033.\n- Thank you for letting me share this.\n- I'm waiting for a bus, so I may reply slowly.\n- Thanks for your help.\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer praised the cabin crew on their flight, saying they were amazing.\", \"staff_name\": \"Cabin Crew (unspecified)\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- record_compliment({\"summary\": \"Customer mentioned that a friend found changing a flight with SiamAir to be very easy.\", \"staff_name\": \"SiamAir Support Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2002\"}\n- record_compliment({\"summary\": \"Customer specifically complimented flight attendant Nok for being amazing.\", \"staff_name\": \"Nok\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2003\"}\n- record_compliment({\"summary\": \"Customer specifically complimented flight attendant Nok for being very helpful to their elderly mother.\", \"staff_name\": \"Nok\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2004\"}\n- record_compliment({\"summary\": \"Customer specifically complimented flight attendant Nok on reservation R2033 for being very helpful to their elderly mother.\", \"staff_name\": \"Nok\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2005\"}\n\nYour last reply to the customer: No problem at all! Take your time. Have a safe trip on the bus and a great day!\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+requests>=2.31
+pandas>=2.0
+matplotlib>=3.7
+tabulate>=0.9
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+# installed separately by scripts/setup.sh (large, CUDA-specific):  vllm

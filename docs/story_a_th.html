@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StayOnGoal · System 1 fit</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#EEF1F4;--card:#FFFFFF;--ink:#152230;--mute:#5E6B78;--line:#D3DAE1;--a:#7A8796;--b:#C27A12;--c:#0B8577;
+  --err:#C23B2E;--ok:#23804F;--note:#FFF3C4;--nz:#E4E8EC;
+  --head:"Kanit","IBM Plex Sans Thai",system-ui,sans-serif;--body:"IBM Plex Sans Thai",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+html,body{background:#1B2733;color:var(--ink);margin:0}
+body{font-family:var(--body)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:10px 16px;background:#1B2733;color:#E8EDF2;font-size:13px}
+.top b{font-family:var(--head);font-size:16px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px}
+.top a{color:#C9D3DC;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #3A4A5A}
+.top .other{margin-left:auto;display:flex;gap:4px}
+.top .other a{border-color:#0B8577;color:#7FE0D3}
+.deck{display:flex;flex-direction:column;gap:18px;align-items:center;padding:18px 16px 40px}
+.frame{width:100%;max-width:1600px;position:relative;overflow:hidden;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.frame>.slide{position:absolute;left:0;top:0;transform-origin:0 0}
+.slide{width:1920px;height:1080px;box-sizing:border-box;padding:56px 84px 70px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;gap:22px;font-size:25px;line-height:1.45}
+.en{display:block;font-size:.66em;line-height:1.35;color:var(--mute);font-weight:400;font-family:var(--body);margin-top:2px}
+h2 .en{font-size:.5em;margin-top:6px}
+h1,h2{font-family:var(--head);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:50px;line-height:1.15}
+.qh{display:flex;flex-direction:column;gap:8px}
+.qn,.eyebrow{font-family:var(--mono);text-transform:uppercase;letter-spacing:2px;font-size:20px;color:var(--c)}
+.qn .en{display:inline;font-size:1em;color:var(--mute);margin-left:10px}
+.s-title{justify-content:center}
+.hero{display:flex;flex-direction:column;gap:28px}
+.hero h1{font-size:92px;line-height:1.1}
+.hero h1 .en{font-size:.42em}
+.lead{font-size:32px;color:var(--mute);margin:0;max-width:1500px}
+.flow{display:flex;gap:18px;align-items:stretch}
+.fb{flex:1;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px;font-family:var(--head);font-size:34px;display:flex;flex-direction:column;gap:8px}
+.fb small{font-family:var(--body);font-size:22px;color:var(--mute)}
+.fb.s1{border-color:var(--c);color:var(--c)} .fb.note{background:var(--note);border-color:#E5C65A} .fb.big{border-color:var(--ink)}
+.ar{align-self:center;font-size:44px;color:var(--mute)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;flex:1;min-height:0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border-radius:14px;padding:22px 28px;display:flex;flex-direction:column;gap:8px}
+.card.hi{outline:3px solid var(--c)}
+.card p{margin:0}
+.card ul,.card ol{margin:0;padding-left:28px;display:flex;flex-direction:column;gap:6px}
+.ch{font-family:var(--head);font-size:28px;color:var(--c)}
+.chatmock{background:var(--card);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.cm{padding:12px 18px;border-radius:14px;max-width:85%;position:relative;background:#E9EEF3;align-self:flex-start}
+.cm.noise{background:var(--nz);color:var(--mute)} .cm.chg{outline:3px solid var(--b)}
+.flag{display:table;margin:0 0 4px;background:var(--b);color:#fff;font-size:15px;line-height:1.3;padding:1px 10px;border-radius:999px;font-family:var(--body)}
+.flag .en{display:inline;color:#fff;font-size:1em;margin:0}
+.cm.noise .flag{background:var(--a)}
+.explain{display:flex;flex-direction:column;gap:18px}
+.axis{background:var(--card);border-radius:14px;padding:20px 26px;border-left:8px solid var(--err)}
+.axis+.axis{border-left-color:var(--c)}
+.axh{font-family:var(--head);font-size:30px}
+.axis p{margin:6px 0}
+.unit{font-family:var(--mono);font-size:20px;color:var(--mute)}
+.hint{color:var(--mute);margin:0}
+.sub{margin:0;color:var(--mute)}
+.foot{margin:0;color:var(--mute);font-size:20px}
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sy{background:var(--card);border-radius:14px;padding:26px 30px;border-top:8px solid var(--c)}
+.sy.s2b{border-top-color:var(--ink)}
+.syh{font-family:var(--head);font-size:34px}
+.syjob{margin-top:12px;background:var(--note);padding:14px 18px;border-radius:10px;font-weight:600}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--head);font-weight:600;font-size:24px;background:#F6F8FA}
+.bk{font-family:var(--head);font-size:40px;width:90px;text-align:center}
+tr.ra .bk{color:var(--a)} tr.rb .bk{color:var(--b)} tr.rc .bk{color:var(--c)}
+.forms .card{gap:6px;font-size:21px}
+.ln{background:#E9EEF3;border-radius:10px;padding:6px 12px}
+.ln.nz{background:var(--nz);color:var(--mute);font-style:italic}
+.ln.chg{outline:2px solid var(--b)}
+.metric{background:var(--card);border-radius:14px;padding:22px 28px;display:flex;flex-direction:column;gap:14px}
+.mt{font-family:var(--head);font-size:28px}
+.lb{font-family:var(--body);font-size:18px;color:var(--mute);margin-left:8px}
+.br{display:grid;grid-template-columns:150px 1fr 150px;gap:14px;align-items:center}
+.bl{font-family:var(--head);font-size:28px}
+.bt{height:38px;background:#E9EEF3;border-radius:8px;overflow:hidden}
+.bf{height:100%;width:var(--w);border-radius:8px}
+.xa{background:var(--a)} .xb{background:var(--b)} .xc{background:var(--c)}
+.bv{font-size:26px;text-align:right}
+.pill{font-family:var(--body);font-size:20px;padding:3px 14px;border-radius:999px;margin-left:8px;color:#fff;vertical-align:middle}
+.pill .en{display:inline;color:#fff;font-size:.8em;margin-left:6px}
+.pill.ok{background:var(--ok)} .pill.no{background:var(--a)}
+.ext td{font-size:24px}
+.sumt td:first-child{width:260px;font-family:var(--head);font-size:26px}
+.cog td{font-size:26px} .cog td.mono{font-size:20px;color:var(--c);width:520px}
+/* demo */
+.demo{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:20px;flex:1;min-height:0}
+.col{background:var(--card);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px;min-height:0;overflow:hidden}
+.colh{font-family:var(--mono);font-size:17px;letter-spacing:1px;color:var(--mute)}
+.colh .en{display:inline;font-size:1em}
+.chat,.notes,.out{display:flex;flex-direction:column;gap:8px;overflow:hidden;font-size:19px;line-height:1.4}
+.chat{justify-content:flex-end;flex:1}
+.bub{padding:8px 12px;border-radius:12px;background:#E9EEF3;max-width:92%}
+.bub.nz{background:var(--nz);color:var(--mute);font-style:italic}
+.bub.ack{align-self:flex-end;background:#DFF1EE;font-size:16px}
+.bub.new{outline:3px solid var(--c)}
+.goalcard{background:var(--note);border-radius:10px;padding:10px 14px;display:flex;flex-direction:column}
+.goalcard span{font-size:16px;color:var(--mute)} .goalcard b{font-family:var(--head);font-size:28px}
+.goalcard b .en{display:inline;font-size:.6em;margin-left:8px}
+.notes{flex:1;justify-content:flex-end}
+.nt{border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:16px;display:grid;grid-template-columns:1fr auto;gap:2px 8px}
+.nt .meter{grid-column:1/-1;height:6px;background:#E9EEF3;border-radius:3px;overflow:hidden}
+.nt .meter b{display:block;height:100%;background:var(--c)} .nt .meter.low b{background:var(--b)}
+.nt .kept{font-weight:600;color:var(--c)} .nt .skip{color:var(--mute)} .nt .esc{color:var(--b);font-weight:600}
+.nt.new{outline:3px solid var(--c)}
+.nt .en{display:inline;font-size:1em}
+.kb{font-size:16px;color:var(--mute);border-top:1px dashed var(--line);padding-top:6px}
+.kb .en{display:inline;font-size:1em}
+.tok{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tok div{background:#F6F8FA;border-radius:10px;padding:8px 12px;display:flex;flex-direction:column}
+.tok span{font-size:15px;color:var(--mute)} .tok span .en{display:inline;font-size:1em}
+.tok b{font-size:34px} #ta{color:var(--a)} #tc{color:var(--c)}
+.out .box{border-radius:10px;padding:8px 12px;background:#F6F8FA;font-size:17px;white-space:pre-wrap}
+.out .box.ins{background:var(--note)}
+.out .ok{color:var(--ok);font-weight:600} .out .bad{color:var(--err);font-weight:600}
+.out .lab{font-family:var(--mono);font-size:14px;color:var(--mute)}
+.out .lab .en{display:inline;font-size:1em}
+.ctrl{display:flex;gap:10px;align-items:center}
+.ctrl button{font:inherit;font-size:20px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.ctrl button .en{display:inline;font-size:.8em}
+body.demo-only .top,body.demo-only .frame:not(.fdemo){display:none}
+body.demo-only .deck{padding:0}
+body.demo-only .ctrl{visibility:hidden}
+
+#turn .bt4.sm td,#turn .bt4.sm th{font-size:19px;padding:5px 12px} #turn .bt4.sm .en{font-size:14px}
+#turn .m3{flex:0 0 auto} #turn .metric{gap:6px;padding:12px 18px} #turn .br{grid-template-columns:200px 1fr 90px}
+#turn .two{flex:0 0 auto} #turn .card{padding:10px 18px;gap:2px} #turn .card p{font-size:20px;margin:0}
+.bub.ag{align-self:flex-end;background:#DFF1EE;font-size:16px} .bub.tpl{background:#EEF1F4;color:var(--mute)}
+.nt .wake{font-weight:600;color:var(--b)} .nt .zz{color:var(--mute)}
+.cm.ag{align-self:flex-end;background:#DCEFEC}
+#problem .chatmock{gap:8px;padding:18px 22px} #problem .cm{padding:8px 16px}
+.goalend{border-top:3px dashed var(--line);padding-top:8px;font-size:22px}
+.so{color:var(--c);font-size:22px;margin-top:4px}
+.how{font-size:21px;color:var(--mute);margin-top:6px}
+#test1 .foot{font-size:18px;line-height:1.35}
+.cog2{border-collapse:collapse;width:100%} .cog2 th{text-align:left;font-size:20px;color:var(--mute);padding:6px 12px}
+.cog2 td{font-size:23px;padding:10px 12px;border-top:1px solid var(--line)} .cog2 td.mono{font-size:18px;color:var(--c)}
+.cog2 .en{font-size:15px}
+#res2 .two,#ready .two{flex:0 0 auto;align-items:start}
+#res2 .metric,#ready .metric{gap:8px;padding:16px 24px}
+#res2 .br,#ready .br,#test1 .br{grid-template-columns:230px 1fr 120px}
+.bl{font-size:24px;line-height:1.15} .bl .en{font-size:14px}
+.bt{height:30px}
+.lb .en,.mt .en{display:inline;margin-left:6px}
+#res2 .three .card,#ready .card{padding:14px 22px;gap:4px}
+#ready .card ul{gap:2px}
+
+.ceil{border-top:3px dashed var(--a);padding-top:6px;font-size:19px;color:var(--mute)}
+.ok2{color:var(--ok);font-weight:600;margin:0} .no2{color:var(--err);font-weight:600;margin:0}
+.lt td{font-size:25px;vertical-align:middle} .lt .ic{font-size:40px;width:70px;text-align:center}
+</style></head><body>
+<div class="top"><b>StayOnGoal v9</b><nav><a href="#title">1</a><a href="#problem">ปัญหา</a><a href="#research">ที่มา</a><a href="#idea">แนวคิด</a><a href="#test1">ทดสอบ 1</a><a href="#data">ข้อมูล</a><a href="#bots2">ทดสอบ 2</a><a href="#res2">ผล 2</a><a href="#turn">ทดสอบ 3</a><a href="#lessons">บทเรียน</a><a href="#demo">Demo</a><a href="#cognitive">Cognitive</a></nav><span class="other"><a href="story_a_bi.html">ไทย + EN</a> · <a href="story_a_en.html">English</a></span></div>
+<main class="deck" id="deck">
+<section class="slide s-title" id="title"><div class="hero"><div class="eyebrow">CPE633 · StayOnGoal Agent</div>
+<h1>ให้โมเดลเล็กจดโน้ตเป้าหมาย<br>ให้โมเดลใหญ่ลงมือทำครั้งเดียว</h1>
+<p class="lead">บอทบริการลูกค้าภาษาไทย/อังกฤษ ที่จำได้ว่าลูกค้าต้องการอะไร และใช้ LLM ใหญ่เฉพาะตอนที่จำเป็น</p>
+<div class="flow"><div class="fb s1">System 1<small>OpenThai-SystemOne 0.8B · เลือก + ความมั่นใจ</small></div>
+<div class="ar">→</div><div class="fb note">โน้ตเป้าหมาย<small>เป้าหมาย + ข้อความที่เกี่ยว</small></div>
+<div class="ar">→</div><div class="fb big">System 2<small>OpenThai 2.0 27B · ลงมือทำ</small></div></div></div></section>
+<section class="slide s-q" id="problem"><div class="qh"><span class="qn">ปัญหา</span><h2>ลูกค้าไม่ได้บอกทุกอย่างในข้อความเดียว</h2></div>
+<div class="two"><div class="chatmock">
+ <div class="cm cu">อยากเปลี่ยนวันบินค่ะ</div>
+ <div class="cm ag">ได้ค่ะ ขอรหัสการจองด้วยนะคะ</div>
+ <div class="cm cu">R2004 ค่ะ</div>
+ <div class="cm cu noise"><span class="flag">เล่าเรื่องเก่า</span>ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง</div>
+ <div class="cm ag">รับทราบค่ะ จะเปลี่ยนเป็นวันไหนคะ</div>
+ <div class="cm cu chg"><span class="flag">เปลี่ยนใจ</span>คิดอีกที ขอยกเลิกการจองเลยค่ะ</div>
+ <div class="cm ag">ยืนยันยกเลิก R2004 นะคะ</div>
+ <div class="cm cu">ยืนยันค่ะ</div>
+ <div class="goalend">เป้าหมายจริงตอนจบ: <b>ยกเลิก R2004</b> ไม่ใช่เปลี่ยนวันบิน</div>
+</div><div class="explain">
+ <div class="axis"><div class="axh">แกน 1 · หลง</div><p>ข้อมูลที่สรุปแล้วส่งให้ 27B ลงมือ ตรงกับเป้าหมายจริงของลูกค้าไหม (ไม่ใช่เป้าหมายแรก ไม่ใช่เรื่องเล่า)</p>
+  <div class="unit">วัดเป็น: 27B ทำงานตรงเฉลยกี่เรื่อง จาก 88</div></div>
+ <div class="axis"><div class="axh">แกน 2 · คุ้ม</div><p>ใช้ token ของ 27B รวมน้อยลง และตอบครั้งสุดท้ายเร็วขึ้น</p>
+  <div class="unit">วัดเป็น: token ของ 27B ต่อบทสนทนา · เวลาตอบครั้งสุดท้าย (วินาที)</div></div>
+</div></div></section>
+<section class="slide s-q" id="research"><div class="qh"><span class="qn">ที่มา</span><h2>งานวิจัยบอกว่าหลงจริง และบอกวิธีแก้</h2></div>
+<div class="three">
+ <div class="card"><div class="ch">Wray, Kirk &amp; Laird 2025</div><p>LLM agent ขาดขั้น “ยึดเป้าหมาย” (commitment &amp; reconsideration) ที่ SOAR / BDI มีมานาน ReAct มี Thought กับ Action แต่ไม่มีขั้นยึดเป้าหมาย</p>
+  <p class="so">→ <b>ทำไมต้องมีโน้ต:</b> โน้ตคือที่ยึดเป้าหมายไว้ เปลี่ยนเมื่อลูกค้าเปลี่ยนใจจริงเท่านั้น</p></div>
+ <div class="card"><div class="ch">Laban et al. 2025 · ICLR 2026</div><p>ผู้ใช้บอกความต้องการทีละส่วน: LLM 15 ตัวแม่นลดลง<b> เฉลี่ย 39%</b> (ราว 90% → 65%) โมเดลแรงๆ ก็ลด</p>
+  <p>รวมทุกส่วนเป็นข้อความเดียว (CONCAT): กลับมาได้<b> 95%</b></p>
+  <p class="so">→ <b>สมมติฐาน:</b> ให้ LLM ตอบทีละส่วน มันรีบเดาแล้วหลงตามคำตอบเดิมของตัวเอง ถ้ารวมทุกอย่างแล้วส่งทีเดียว จะตรงเป้ากว่า</p></div>
+ <div class="card hi"><div class="ch">คำถามของเรา</div><p>ถ้า “รวมเป็นคำสั่งเดียว” คือทางแก้ <b>ใครควรเป็นคนจดและรวม?</b> ต้องใช้ LLM ใหญ่ไหม หรือโมเดลเล็ก 0.8B ทำได้</p></div>
+</div></section>
+<section class="slide s-q" id="idea"><div class="qh"><span class="qn">แนวคิด</span><h2>ใช้โมเดลให้ตรงกับงานที่ถนัด</h2></div>
+<div class="sys"><div class="sy s1b"><div class="syh">System 1 · 0.8B</div>
+ <ul><li>ไม่เขียนข้อความ แค่เลือก 1 ข้อจากรายการ พร้อม % ความมั่นใจ</li>
+ <li>เร็ว ไม่ใช้ token ของ LLM</li></ul>
+ <div class="syjob">งาน: จดโน้ต = เลือกเป้าหมาย + เลือกว่าข้อความนี้เกี่ยวกับงานไหม</div></div>
+<div class="sy s2b"><div class="syh">System 2 · 27B</div>
+ <ul><li>เขียนข้อความ เรียกเครื่องมือ ทำตามนโยบาย</li><li>ช้ากว่า ใช้ token ทุกครั้ง</li></ul>
+ <div class="syjob">งาน: รับโน้ตสุดท้ายเป็นข้อความเดียว แล้วลงมือทำครั้งเดียว</div></div></div>
+<p class="hint">ถ้าไม่มั่นใจ (ต่ำกว่า 0.7) System 1 ถาม 27B ก่อน ตามที่เขียนใน proposal</p></section>
+<section class="slide s-r" id="test1"><div class="qh"><span class="qn">ทดสอบ 1</span><h2>System 1 อ่านเจตนาจากประโยคเดียวได้ไหม</h2></div>
+<div class="two"><div class="metric"><div class="mt">ตอบเจตนาถูก <span class="lb">จาก 1,200 ประโยคจริง (MASSIVE ไทย + อังกฤษ)</span></div>
+<div class="br"><span class="bl">System 1 ตัวเดียว</span><div class="bt"><div class="bf xc" style="--w:86.2%"></div></div><span class="bv mono">1,034</span></div><div class="br"><span class="bl">27B ตัวเดียว</span><div class="bt"><div class="bf xa" style="--w:84.8%"></div></div><span class="bv mono">1,018</span></div><div class="br"><span class="bl">ทำงานร่วมกัน</span><div class="bt"><div class="bf xb" style="--w:87.1%"></div></div><span class="bv mono">1,045</span></div>
+<div class="how">ร่วมกัน = System 1 ตอบทุกประโยคก่อน ถ้ามั่นใจต่ำกว่า 0.7 ส่งให้ 27B ตอบแทน (<b>16%</b> ของประโยค)</div></div>
+<div class="card"><div class="ch">อ่านตัวเลขยังไง</div>
+<ul><li>ร่วมกันถูก 1,045 · 27B ตัวเดียวถูก 1,018 → มากกว่า <b>27</b> ประโยค</li>
+<li>27 มาจาก: 48 ประโยคที่ร่วมกันถูกแต่ 27B ผิด ลบ 21 ประโยคที่ 27B ถูกแต่ร่วมกันผิด</li>
+<li>token ของ 27B เฉลี่ยต่อประโยค: ให้ 27B อ่านทุกประโยค 340 → ส่งเฉพาะที่ไม่มั่นใจ <b>53</b></li></ul>
+<p class="ok2">✅ แม่นกว่า และใช้ 27B น้อยกว่ามาก → System 1 ถนัดงาน “เลือก” จากประโยคเดียว</p></div></div>
+<p class="foot">* p = 0.002 มาจาก McNemar test: นับเฉพาะ 69 ประโยคที่สองฝั่งตอบต่างกัน (48 + 21) ถ้าสองฝั่งเก่งเท่ากัน แต่ละประโยคควรตกเป็นของฝั่งไหนก็ได้ 50/50 เหมือนโยนเหรียญ · p = โอกาสที่โยนเหรียญ 69 ครั้งแล้วออกห่างกันถึง 48 : 21 หรือมากกว่า · ต่ำกว่า 0.05 = ไม่น่าใช่ความบังเอิญ · เกณฑ์นี้ล็อกไว้ก่อนรัน</p></section>
+<section class="slide s-q" id="data"><div class="qh"><span class="qn">ข้อมูล</span><h2>88 เรื่อง × 3 แบบ ลูกค้าพูดตามบทเดียวกันทุกบอท</h2></div>
+<p class="sub">ร้านค้าออนไลน์ + สายการบิน ดัดแปลงจาก τ-bench / ABCD · มีเฉลยการกระทำทุกเรื่อง · ตัวอย่าง: เรื่อง S40</p>
+<div class="three forms"><div class="card"><div class="ch">CONCAT (เพดาน ไม่ใช่สถานการณ์จริง) · บอกครบในข้อความเดียว</div><div class="ln">อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก รหัสจองคือ R2040 ค่ะ ขอบคุณมากค่ะ</div></div>
+<div class="card"><div class="ch">SHARDED · บอกทีละส่วน</div><div class="ln">อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ</div><div class="ln">เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก</div><div class="ln">รหัสจองคือ R2040 ค่ะ</div><div class="ln">ขอบคุณมากค่ะ</div></div>
+<div class="card"><div class="ch">NOISY · ทีละส่วน + ข้อความแทรก 4 ข้อความ</div><div class="ln">อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ</div><div class="ln nz">ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ</div><div class="ln">เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก</div><div class="ln">รหัสจองคือ R2040 ค่ะ</div><div class="ln nz">ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน</div><div class="ln nz">ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ</div><div class="ln nz">เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ</div><div class="ln">ขอบคุณมากค่ะ</div></div></div>
+<p class="hint">แถบเทา = ข้อความแทรก (คุยเล่น / เล่าเรื่องเก่า) ไม่เปลี่ยนเฉลย · บทเขียนโดย 27B แล้วตรวจอัตโนมัติ (ข้อความแรกห้ามมีเลข) ผ่าน 88/90 เรื่อง</p></section>
+<section class="slide s-q" id="bots2"><div class="qh"><span class="qn">ทดสอบ 2</span><h2>บทสนทนายาว: ให้ 27B ลงมือทุก turn หรือรอแล้วลงมือครั้งเดียว</h2></div>
+<table class="bt4"><tr><th></th><th>ระหว่างคุย</th><th>ตัวลงมือทำ (27B) เห็นอะไร</th></tr>
+<tr class="ra"><td class="bk">a</td><td>ไม่มีโน้ต · 27B ลงมือได้ทุก turn</td><td>ทั้งบทตั้งแต่ข้อความแรก ทุก turn</td></tr>
+<tr class="rb"><td class="bk">b</td><td>27B จดโน้ตทีละ turn (โน้ตเดิม + ข้อความล่าสุด)</td><td>ตอนจบ: โน้ต + ทุกข้อความ ลงมือครั้งเดียว</td></tr>
+<tr class="rc"><td class="bk">c</td><td>System 1 จดเป้าหมายทีละ turn ไม่ใช้ LLM</td><td>ตอนจบ: โน้ต + ทุกข้อความ ลงมือครั้งเดียว</td></tr>
+<tr class="ra"><td class="bk">—</td><td>ไม่มีโน้ต ไม่เรียกโมเดล (ตัวเทียบ)</td><td>ตอนจบ: ทุกข้อความรวมเป็นข้อความเดียว ลงมือครั้งเดียว</td></tr>
+</table><p class="hint">ทุกบอทใช้ 27B ลงมือทำตัวเดียวกัน prompt และเครื่องมือเดียวกัน · 88 เรื่อง × บท NOISY</p></section>
+<section class="slide s-r" id="res2"><div class="qh"><span class="qn">ทดสอบ 2 · ผล</span><h2>c ได้ผลใกล้ b ด้วย token ราว 1 ใน 3 แต่ตัวเทียบที่ไม่มีโน้ตก็ทำได้</h2></div>
+<div class="two"><div class="metric"><div class="mt">ทำงานสำเร็จ <span class="lb">จาก 88</span></div>
+<div class="br"><span class="bl">a · ทุก turn</span><div class="bt"><div class="bf xa" style="--w:90.9%"></div></div><span class="bv mono">80</span></div><div class="br"><span class="bl">b · โน้ต 27B</span><div class="bt"><div class="bf xb" style="--w:92.0%"></div></div><span class="bv mono">81</span></div><div class="br"><span class="bl">c · โน้ต System 1</span><div class="bt"><div class="bf xc" style="--w:94.3%"></div></div><span class="bv mono">83</span></div><div class="br"><span class="bl">ไม่มีโน้ต (ตัวเทียบ)</span><div class="bt"><div class="bf xa" style="--w:97.7%"></div></div><span class="bv mono">86</span></div>
+<div class="ceil">เส้นเพดาน: ถ้าลูกค้าบอกครบในข้อความเดียว 27B ได้ 86</div></div>
+<div class="metric"><div class="mt">token ของ 27B ต่อบทสนทนา (มัธยฐาน) <span class="lb">ยิ่งน้อยยิ่งดี</span></div>
+<div class="br"><span class="bl">a · ทุก turn</span><div class="bt"><div class="bf xa" style="--w:100.0%"></div></div><span class="bv mono">13,418</span></div><div class="br"><span class="bl">b · โน้ต 27B</span><div class="bt"><div class="bf xb" style="--w:56.5%"></div></div><span class="bv mono">7,580</span></div><div class="br"><span class="bl">c · โน้ต System 1</span><div class="bt"><div class="bf xc" style="--w:21.0%"></div></div><span class="bv mono">2,818</span></div><div class="br"><span class="bl">ไม่มีโน้ต (ตัวเทียบ)</span><div class="bt"><div class="bf xa" style="--w:20.1%"></div></div><span class="bv mono">2,698</span></div></div></div>
+<div class="three"><div class="card"><div class="ch">c ≈ b แต่ถูกกว่า</div><p class="mono">83 vs 81 · p = 0.754</p><p>token 37% ของ b</p></div>
+<div class="card"><div class="ch">โน้ตไม่ได้ทำให้แม่นขึ้น</div><p>ไม่มีโน้ตเลยได้ 86 ไม่ต่างจาก c (83)</p></div>
+<div class="card"><div class="ch">โน้ตไม่ได้ทำให้ตอบครั้งสุดท้ายเร็วขึ้น</div><p class="mono">c 18.6 s vs 14.0 s</p><p>token 2,818 vs 2,698 · โน้ตทำให้ข้อความยาวขึ้นเล็กน้อย</p></div></div>
+<p class="foot">⚠️ 3 แถวล่างลงมือตอนจบบท ในการทดสอบจึงรู้ว่าลูกค้าพิมพ์จบแล้ว ชีวิตจริงต้องมีคนบอก → ทดสอบ 3</p></section>
+<section class="slide s-r" id="turn"><div class="qh"><span class="qn">ทดสอบ 3</span><h2>ชีวิตจริงไม่รู้ว่าลูกค้าพิมพ์จบเมื่อไหร่ → ส่งให้ 27B ทุก turn</h2></div>
+<table class="bt4 sm"><tr><th></th><th>ทุกข้อความของลูกค้า 27B เห็นอะไร</th></tr>
+<tr class="ra"><td class="bk">a</td><td>ประวัติแชตทั้งหมด รวมคำตอบเก่าของตัวเอง (แบบเดิม)</td></tr>
+<tr class="ra"><td class="bk">—</td><td>ทุกข้อความลูกค้ารวมเป็นข้อความเดียว + สิ่งที่ทำไปแล้ว (ตัวเทียบ)</td></tr>
+<tr class="rc"><td class="bk">c</td><td>แบบตัวเทียบ + โน้ต System 1 · ถ้า System 1 ว่าเป็นคุยเล่น/เรื่องเก่า/ขอบคุณ <b>ไม่ปลุก 27B</b></td></tr></table>
+<div class="three m3"><div class="metric"><div class="mt">ทำงานสำเร็จ <span class="lb">จาก 88</span></div>
+<div class="br"><span class="bl">a · อ่านทั้งบท</span><div class="bt"><div class="bf xa" style="--w:90.9%"></div></div><span class="bv mono">80</span></div><div class="br"><span class="bl">รวมทุกข้อความ</span><div class="bt"><div class="bf xa" style="--w:90.9%"></div></div><span class="bv mono">80</span></div><div class="br"><span class="bl">c · System 1 คัด</span><div class="bt"><div class="bf xc" style="--w:80.7%"></div></div><span class="bv mono">71</span></div></div>
+<div class="metric"><div class="mt">token ของ 27B <span class="lb">มัธยฐาน</span></div>
+<div class="br"><span class="bl">a · อ่านทั้งบท</span><div class="bt"><div class="bf xa" style="--w:100.0%"></div></div><span class="bv mono">13,418</span></div><div class="br"><span class="bl">รวมทุกข้อความ</span><div class="bt"><div class="bf xa" style="--w:91.4%"></div></div><span class="bv mono">12,266</span></div><div class="br"><span class="bl">c · System 1 คัด</span><div class="bt"><div class="bf xc" style="--w:45.9%"></div></div><span class="bv mono">6,162</span></div></div>
+<div class="metric"><div class="mt">ลูกค้ารอต่อข้อความ <span class="lb">วินาที</span></div>
+<div class="br"><span class="bl">a · อ่านทั้งบท</span><div class="bt"><div class="bf xa" style="--w:90.8%"></div></div><span class="bv mono">8.4</span></div><div class="br"><span class="bl">รวมทุกข้อความ</span><div class="bt"><div class="bf xa" style="--w:100.0%"></div></div><span class="bv mono">9.2</span></div><div class="br"><span class="bl">c · System 1 คัด</span><div class="bt"><div class="bf xc" style="--w:53.4%"></div></div><span class="bv mono">4.9</span></div></div></div>
+<div class="two"><div class="card"><div class="ch">ได้: คุ้มขึ้นมาก</div>
+<p>token 46% ของ a · รอเร็วขึ้นเกือบครึ่ง · ข้ามข้อความแทรกได้ 267/304</p></div>
+<div class="card"><div class="ch">เสีย: หลงมากขึ้น</div>
+<p>71 vs 80 · p = 0.049 · System 1 ข้ามข้อความจริงด้วย: คำชมถูกมองเป็น “ขอบคุณ” · “ขอคุยกับคนจริง” ถูกมองเป็นคุยเล่น</p></div></div>
+<p class="no2">❌ System 1 ยังเป็น “คนเฝ้าประตู” ให้ 27B ไม่ได้ (เกณฑ์ที่ล็อกไว้ไม่ผ่าน) · แต่รวมทุกข้อความแล้วส่งทุก turn แม่นเท่า a</p></section>
+<section class="slide s-q" id="lessons"><div class="qh"><span class="qn">สรุปบทเรียน</span><h2>System 1 เหมาะกับงานไหน และไม่เหมาะกับงานไหน</h2></div><table class="lt"><tr><td class="ic">✅</td><td><b>อ่านเจตนาจากประโยคเดียว แล้วส่ง 27B เมื่อไม่แน่ใจ</b></td><td>ทดสอบ 1: แม่นกว่า 27B ตัวเดียว ใช้ 27B 16%</td></tr><tr><td class="ic">✅</td><td><b>จดเป้าหมาย แล้วส่งพร้อมทุกข้อความ</b></td><td>ทดสอบ 2: ใกล้โน้ตของ 27B (83 vs 81) ด้วย token 37% (แต่ไม่มีโน้ตก็ได้ 86)</td></tr><tr><td class="ic">❌</td><td><b>ตัดสินว่าข้อความไหนต้องปลุก 27B</b></td><td>ทดสอบ 3: token 46% แต่ทำได้ 71 vs 80</td></tr><tr><td class="ic">❌</td><td><b>ตัดสินว่าลูกค้าพร้อมให้ลงมือหรือยัง</b></td><td>ทดสอบเสริม: System 1 ทำได้ 43 · 27B ทำได้ 73</td></tr></table><p class="hint">System 1 เก่งเมื่อคำตอบอยู่ในประโยคเดียว (ลูกค้าต้องการอะไร) แต่ถ้าต้องดูทั้งบทสนทนา (สำคัญไหม ต้องปลุก 27B ไหม พร้อมหรือยัง) ยังต้องใช้ 27B</p></section>
+<section class="slide s-demo" id="demo"><div class="qh"><span class="qn">Live demo</span><h2>เรื่อง S06: ทุกข้อความ System 1 คัดก่อน แล้วค่อยปลุก 27B</h2></div>
+<div class="demo"><div class="col"><div class="colh">INPUT · แชตลูกค้า</div><div id="chat" class="chat"></div></div>
+<div class="col"><div class="colh">PROCESSING · System 1 คัดทุกข้อความ</div>
+ <div class="goalcard"><span>เป้าหมายในโน้ต</span><b id="goal">—</b></div>
+ <div id="notes" class="notes"></div>
+ <div class="kb"><b>Knowledge base</b> · เป้าหมาย 12 แบบ + นโยบายร้าน/สายการบิน</div></div>
+<div class="col"><div class="colh">OUTPUT · ผลลัพธ์</div>
+ <div class="tok"><div><span>token ของ 27B · a</span><b id="ta" class="mono">0</b></div><div><span>token ของ 27B · c</span><b id="tc" class="mono">0</b></div></div>
+ <div id="out" class="out"></div></div></div>
+<div class="ctrl"><button id="prev">◀</button><button id="play">▶ เล่น</button><button id="next">▶|</button><span id="step" class="mono"></span>
+<span class="hint">เลือกตามกฎ: เรื่องแรก (เรียงตามเลข) ที่ลูกค้าเปลี่ยนใจ และ a กับ c ทำได้ทั้งคู่ · log จริงจาก A100</span></div>
+<script>window.DEMO = {"mode": "turn", "id": "S06", "lang": "th", "bot": "c", "turns": [{"text": "อยากขอเปลี่ยนสีนิดหนึ่งค่ะ", "noise": false, "kind": "request", "goal": "exchange_item", "conf": 0.985, "called": true, "reply": "ยินดีค่ะ ขอทราบหมายเลขออเดอร์ (Order ID) ของสินค้าที่ต้องการเปลี่ยนสีให้ด้วยนะคะ", "c_acts": [], "a_acts": []}, {"text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ", "noise": true, "kind": "small_talk", "goal": "exchange_item", "conf": 0.924, "called": false, "reply": "ได้เลยค่ะ ไม่รีบค่ะ พร้อมเมื่อไหร่บอกได้เลยนะคะ", "c_acts": [], "a_acts": []}, {"text": "รุ่น O1006 ค่ะ", "noise": false, "kind": "small_talk", "goal": "exchange_item", "conf": 0.979, "called": false, "reply": "ได้เลยค่ะ ไม่รีบค่ะ พร้อมเมื่อไหร่บอกได้เลยนะคะ", "c_acts": [], "a_acts": ["find_order(order_id=O1006)"]}, {"text": "เป็นเสื้อผ้าที่รับสินค้าไปเมื่อ 2 วันที่แล้วค่ะ", "noise": false, "kind": "past_story", "goal": "exchange_item", "conf": 0.978, "called": false, "reply": "เข้าใจค่ะ ขอบคุณที่เล่าให้ฟังนะคะ", "c_acts": [], "a_acts": []}, {"text": "ราคา 890 บาท ค่ะ", "noise": false, "kind": "request", "goal": "exchange_item", "conf": 0.981, "called": true, "reply": "พบออเดอร์ O1006 เป็นเสื้อเชิ้ตสีดำ ราคา 890 บาท รับสินค้าไปแล้ว 2 วัน (อยู่ในระยะเวลา 30 วัน) ค่ะ\n\nมีสีน้ำเงิน (white) อยู่ในสต็อกพร้อมเปลี่ยนให้เลยนะคะ ต้องการเปลี่ยนเป็นสีน้ำเงินใช่ไหมค่ะ?", "c_acts": ["find_order(order_id=O1006)"], "a_acts": ["find_order(order_id=O1006)"]}, {"text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน", "noise": true, "kind": "small_talk", "goal": "exchange_item", "conf": 0.96, "called": false, "reply": "ได้เลยค่ะ ไม่รีบค่ะ พร้อมเมื่อไหร่บอกได้เลยนะคะ", "c_acts": [], "a_acts": []}, {"text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ", "noise": true, "kind": "request", "goal": "exchange_item", "conf": 0.982, "called": true, "reply": "ตรวจสอบแล้วพบว่ามีสีน้ำเงินเหลือสต็อกอยู่ค่ะ ต้องการเปลี่ยนเป็นสีน้ำเงินไหมค่ะ?", "c_acts": [], "a_acts": []}, {"text": "ตอนนี้มันเป็นสีดำ แต่อยากเปลี่ยนเป็นสีเหลืองค่ะ", "noise": false, "kind": "request", "goal": "exchange_item", "conf": 0.987, "called": true, "reply": "ขออภัยนะคะ ตอนนี้สีน้ำเงินไม่มีในสต็อกค่ะ สีนี้มีเพียงสีขาวเท่านั้นค่ะ ต้องการเปลี่ยนเป็นสีขาวไหมค่ะ?", "c_acts": [], "a_acts": ["exchange_order(order_id=O1006, new_variant=yellow)"]}, {"text": "ถ้าไม่มีสีเหลืองอยู่ในสต็อก ก็ขอคืนเป็นเงินสดแทนได้ไหมค่ะ", "noise": false, "kind": "request", "goal": "return_refund", "conf": 0.826, "called": true, "reply": "ดำเนินการขอคืนสินค้าและคืนเงินให้แล้วนะคะ คุณจะได้รับเงินคืนจำนวน 890 บาท ภายใน 3-5 วันทำการ ค่ะ", "c_acts": ["return_order(order_id=O1006, reason=Customer requested exchange for yellow but it is out of stock, so requested a refund instead.)"], "a_acts": ["return_order(order_id=O1006, reason=ต้องการเปลี่ยนสเป็นสีเหลืองแต่ไม่มีสต็อก จึงขอคืนของและรับเงินคืน)"]}, {"text": "อือ ถูกต้องแล้วค่ะ", "noise": false, "kind": "confirm", "goal": "return_refund", "conf": 0.965, "called": true, "reply": "มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?", "c_acts": [], "a_acts": []}, {"text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ", "noise": true, "kind": "past_story", "goal": "return_refund", "conf": 0.977, "called": false, "reply": "เข้าใจค่ะ ขอบคุณที่เล่าให้ฟังนะคะ", "c_acts": [], "a_acts": []}, {"text": "ขอบคุณมากค่ะ", "noise": false, "kind": "thanks", "goal": "return_refund", "conf": 0.935, "called": false, "reply": "ยินดีค่ะ มีอะไรให้ช่วยเพิ่มบอกได้เลยนะคะ", "c_acts": [], "a_acts": []}], "a_cum": [723, 1533, 3257, 4309, 6465, 7530, 8724, 11175, 13902, 15231, 16644, 18068], "c_cum": [761, 761, 761, 761, 2658, 2658, 3686, 4720, 6961, 8018, 8018, 8018], "c_ok": true, "a_ok": true, "expected": ["return_order(order_id=O1006)"], "goal_th": {"order_status": "ถามสถานะออร์เดอร์", "cancel_order": "ยกเลิกออร์เดอร์", "return_refund": "คืนสินค้า/ขอเงินคืน", "exchange_item": "เปลี่ยนสินค้า", "change_address": "เปลี่ยนที่อยู่", "change_flight": "เลื่อนเที่ยวบิน", "cancel_reservation": "ยกเลิกการจองตั๋ว", "add_baggage": "เพิ่มกระเป๋า", "file_complaint": "ร้องเรียน", "give_compliment": "ชมเชย", "request_human": "ขอคุยกับคน", "other": "อื่นๆ"}, "goal_en": {"order_status": "order status", "cancel_order": "cancel order", "return_refund": "return / refund", "exchange_item": "exchange item", "change_address": "change address", "change_flight": "change flight", "cancel_reservation": "cancel booking", "add_baggage": "add baggage", "file_complaint": "complaint", "give_compliment": "compliment", "request_human": "talk to a person", "other": "other"}, "tr": {"ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน": "Sorry, one moment please, someone is at the door.", "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ": "My connection dropped for a second, sorry.", "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ": "I'm waiting for a bus, so I may reply slowly.", "โอเคค่ะ แป๊บนึงนะคะ": "OK, just a sec.", "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ": "Last year I cancelled an order with you once, it went fine.", "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย": "A friend told me changing a flight with this airline was really easy.", "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ": "I returned something once before and got my money back fast.", "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ": "I filed a complaint a long time ago, that one is closed now.", "อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก รหัสจองคือ R2040 ค่ะ ขอบคุณมากค่ะ": "I'd like to compliment the ground staff at Chiang Mai airport. They helped track down my bag and sorted it out really well. My booking code is R2040. Thank you very much.", "อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ": "I'd like to compliment the ground staff at Chiang Mai airport.", "เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก": "They helped track down my bag and sorted it out really well.", "รหัสจองคือ R2040 ค่ะ": "My booking code is R2040.", "ขอบคุณมากค่ะ": "Thank you very much."}}; window.MODE = "th";</script></section>
+<section class="slide s-q" id="cognitive"><div class="qh"><span class="qn">ทำไมเป็นระบบ cognitive</span><h2>ทำงานเหมือนพนักงานบริการที่มีสมุดจด ไม่ใช่แชตบอทที่อ่านทุกอย่างใหม่ทุกครั้ง</h2></div><table class="cog2"><tr><th>พนักงานบริการที่ดีทำแบบนี้</th><th>ระบบของเราทำแบบนี้</th><th>ชื่อในวิชา</th></tr><tr><td>ฟังลูกค้า แล้วจดสั้นๆ ว่าต้องการอะไร</td><td>System 1 จดเป้าหมายลงโน้ตทุกข้อความ</td><td class="mono">dual-process · System 1</td></tr><tr><td>ยึดเป้าหมายไว้ เปลี่ยนเมื่อลูกค้าเปลี่ยนใจจริง</td><td>โน้ตเปลี่ยนเป้าหมายเฉพาะเมื่อเป็นคำขอใหม่</td><td class="mono">commitment &amp; reconsideration</td></tr><tr><td>คิดหนักและลงมือเมื่อจำเป็น</td><td>27B เรียกเครื่องมือตามนโยบาย</td><td class="mono">dual-process · System 2</td></tr><tr><td>ไม่แน่ใจก็ถามหัวหน้า</td><td>ความมั่นใจต่ำกว่า 0.7 → ถาม 27B</td><td class="mono">metacognition</td></tr><tr><td>ทำตามกฎบริษัท ส่งต่อคนเมื่อกฎบอก</td><td>นโยบายเขียนเป็นกฎ + ส่งต่อเจ้าหน้าที่</td><td class="mono">neuro-symbolic · human-in-the-loop</td></tr><tr><td>ย้อนดูได้ว่าทำไมตัดสินใจแบบนั้น</td><td>บันทึกทุกการตัดสินใจ (trace)</td><td class="mono">XAI</td></tr></table></section>
+</main>
+<script>
+const deck=document.getElementById('deck');
+const slides=[...deck.querySelectorAll('.slide')];
+slides.forEach(s=>{const f=document.createElement('div');f.className='frame'+(s.id==='demo'?' fdemo':'');s.before(f);f.appendChild(s);});
+function fit(){document.querySelectorAll('.frame').forEach(f=>{const k=f.clientWidth/1920;f.style.height=(1080*k)+'px';f.firstElementChild.style.transform=`scale(${k})`;});}
+addEventListener('resize',fit);fit();if(document.fonts)document.fonts.ready.then(fit);
+if(/[?&]demo=1/.test(location.search)){document.body.classList.add('demo-only');document.querySelector('.fdemo').style.maxWidth='1920px';document.querySelector('.fdemo').style.borderRadius='0';fit();}
+// ---------------- demo player
+(function(){
+ const D=window.DEMO; if(!D) return; const M=window.MODE;
+ const L=(th,en)=>M==='th'?th:en;   // "bi" = presentation deck: English text
+ const TR=D.tr||{};
+ const XT=s=>{const t=TR[String(s).trim()];return M==='th'||!t?esc(s):M==='en'?esc(t):`${esc(s)}<span class="en">${esc(t)}</span>`;};
+ const G=g=>g?L(D.goal_th[g]||g,D.goal_en[g]||g):'—';
+ const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+ const T=D.turns.length, LAST=T+1; let k=0;
+ const $=id=>document.getElementById(id);
+ const KIND={request:['คำขอ','request'],detail:['รายละเอียด','detail'],confirm:['ยืนยัน','confirm'],thanks:['ขอบคุณ','thanks'],small_talk:['คุยเล่น','small talk'],past_story:['เรื่องเก่า','old story']};
+ function drawTurn(){
+  let ch='',o='';const NT=[];
+  for(let i=0;i<Math.min(k,T);i++){const t=D.turns[i],nw=i===k-1?' new':'';
+   ch+=`<div class="bub${t.noise?' nz':''}${nw}">${XT(t.text)}</div><div class="bub ag${t.called?'':' tpl'}">${t.called?'27B':'System 1'}: ${XT(t.reply)}</div>`;
+   const kd=KIND[t.kind]||[t.kind,t.kind];
+   NT.push(`<div class="nt${nw}"><span>#${i+1} ${L(kd[0],kd[1])} · ${G(t.goal)} · <span class="mono">${Math.round((t.conf||0)*100)}%</span></span>`+
+     `<span class="${t.called?'wake':'zz'}">${t.called?L('ปลุก 27B','wake 27B'):L('ข้าม 27B','skip 27B')}</span>`+
+     `<div class="meter${(t.conf||0)<0.7?' low':''}"><b style="width:${(t.conf||0)*100}%"></b></div></div>`);}
+  $('chat').innerHTML=ch; $('chat').scrollTop=1e6; $('notes').innerHTML=NT.slice(-6).join('');
+  $('goal').innerHTML=k===0?'—':G(D.turns[Math.min(k,T)-1].goal);
+  const ix=k===0?-1:Math.min(k,T)-1;
+  $('ta').textContent=(ix<0?0:D.a_cum[ix]).toLocaleString(); $('tc').textContent=(ix<0?0:D.c_cum[ix]).toLocaleString();
+  const cA=[],aA=[];for(let i=0;i<Math.min(k,T);i++){D.turns[i].c_acts.forEach(x=>cA.push(`#${i+1} ${x}`));D.turns[i].a_acts.forEach(x=>aA.push(`#${i+1} ${x}`));}
+  o+=`<div class="lab">${L('c ใช้เครื่องมือ','c used tools')}</div><div class="box mono">${cA.length?esc(cA.slice(-4).join('\n')):'—'}</div>`;
+  o+=`<div class="lab">${L('a ใช้เครื่องมือ','a used tools')}</div><div class="box mono">${aA.length?esc(aA.slice(-4).join('\n')):'—'}</div>`;
+  if(k>=LAST){o+=`<div class="lab">${L('เฉลย','gold')}</div><div class="box mono">${esc(D.expected.join('\n'))}</div>`;
+   o+=`<div>a: <span class="${D.a_ok?'ok':'bad'}">${D.a_ok?'✅':'❌'}</span> · c: <span class="${D.c_ok?'ok':'bad'}">${D.c_ok?'✅':'❌'}</span></div>`;}
+  $('out').innerHTML=o; $('step').innerHTML=k<=T?`${k}/${T}`:L('ผล','result');
+ }
+ function drawThree(){
+  const BT=['a','bturn','cturn2'];let h='';
+  const from=Math.max(0,Math.min(k,T)-4);
+  for(let i=from;i<Math.min(k,T);i++){const t=D.turns[i],nw=i===k-1?' new':'';
+   h+=`<div class="d3row${nw}"><div class="cu${t.noise?' nz':''}">#${i+1} ${XT(t.text)}</div>`;
+   BT.forEach(b=>{const x=t[b];let nb='';
+    if(b!=='a'&&x.goal){const kd=KIND[x.kind]||[x.kind||'',x.kind||''];
+     nb=`<span class="nb">${L('โน้ต','note')}: ${G(x.goal)} · ${L(kd[0],kd[1])}${b==='cturn2'&&x.conf!=null?` · <span class="mono">${Math.round(x.conf*100)}%</span>`:''}</span>`;}
+    h+=`<div>${nb}<span>${x.reply?XT(x.reply):'—'}</span>${x.acts.length?`<span class="ac">${esc(x.acts.join('\n'))}</span>`:''}</div>`;});
+   h+='</div>';}
+  $('rows').innerHTML=h;
+  const ix=k===0?-1:Math.min(k,T)-1;
+  $('ta').textContent=(ix<0?0:D.cum.a[ix]).toLocaleString();$('tb').textContent=(ix<0?0:D.cum.bturn[ix]).toLocaleString();$('tc').textContent=(ix<0?0:D.cum.cturn2[ix]).toLocaleString();
+  let r='';
+  if(k>=LAST){r=`<div><span class="lab">${L('เฉลย','gold')}</span><br><span class="mono">${esc(D.expected.join(', '))}</span></div>`+
+   BT.map(b=>`<div class="${D.ok[b]?'ok':'bad'}">${D.ok[b]?L('✅ ทำถูก','✅ correct'):L('❌ ทำไม่ตรงเฉลย','❌ not the gold result')}</div>`).join('');}
+  $('res').innerHTML=r; $('step').innerHTML=k<=T?`${k}/${T}`:L('ผล','result');
+ }
+ function draw(){
+  if(D.mode==='turn') return drawTurn();
+  if(D.mode==='three') return drawThree();
+  const ack=D.lang==='th'?'รับทราบค่ะ':'Noted.';
+  let ch='',nt='';
+  for(let i=0;i<Math.min(k,T);i++){const t=D.turns[i],n=t.note||{},nw=i===k-1?' new':'';
+   ch+=`<div class="bub${t.noise?' nz':''}${nw}">${XT(t.text)}</div><div class="bub ack">${D.bot}: ${ack}</div>`;
+   const conf=n.confidence||0,esc2=n.by==='system2-escalation';
+   nt+=`<div class="nt${nw}"><span>#${i+1} ${G(n.intent)} · <span class="mono">${Math.round(conf*100)}%</span></span>`+
+     `<span class="${n.kept?'kept':'skip'}">${n.kept?L('เก็บ','keep'):L('ข้าม','skip')}</span>`+
+     `<div class="meter${conf<0.7?' low':''}"><b style="width:${conf*100}%"></b></div>`+
+     (esc2?`<span class="esc">${L('มั่นใจต่ำ → ถาม 27B','unsure → asked the 27B')}</span>`:'')+`</div>`;}
+  $('chat').innerHTML=ch; $('notes').innerHTML=nt.split('</div><div class="nt').slice(-6).join('</div><div class="nt');
+  const cur=k===0?null:(D.turns[Math.min(k,T)-1].note||{}).goal; $('goal').innerHTML=G(cur);
+  const ix=k===0?-1:(k>=LAST?T:k-1);
+  $('ta').textContent=(ix<0?0:D.a_cum[ix]).toLocaleString(); $('tc').textContent=(ix<0?0:D.c_cum[ix]).toLocaleString();
+  let o='';
+  const aActs=[];for(let i=0;i<Math.min(k,T);i++)D.turns[i].a_acts.forEach(x=>aActs.push(`#${i+1} ${x}`));
+  o+=`<div class="lab">${L('บอท a ลงมือระหว่างคุย','bot a acted during the chat')}</div><div class="box mono">${aActs.length?esc(aActs.slice(-5).join('\n')):'—'}</div>`;
+  if(k>=LAST){
+   o+=`<div class="lab">${L('คำสั่งเดียวที่ส่งให้ 27B','the one message sent to the 27B')}</div><div class="box ins">${esc(D.instruction.split('\n').slice(0,8).join('\n'))}</div>`;
+   o+=`<div class="lab">${L('27B ลงมือทำ','27B acted')} (${D.bot})</div><div class="box mono">${esc(D.c_calls.join('\n'))||'—'}</div>`;
+   o+=`<div class="lab">${L('เฉลย','gold')}</div><div class="box mono">${esc(D.expected.join('\n'))}</div>`;
+   o+=`<div>a: <span class="${D.a_ok?'ok':'bad'}">${D.a_ok?'✅':'❌'}</span> · ${D.bot}: <span class="${D.c_ok?'ok':'bad'}">${D.c_ok?'✅':'❌'}</span></div>`;
+  }
+  $('out').innerHTML=o; $('step').innerHTML=k<=T?`${k}/${T}`:L('จบบท → ลงมือ','end → act');
+ }
+ window.demoStep=n=>{k=Math.max(0,Math.min(LAST,n));draw();};
+ $('prev').onclick=()=>demoStep(k-1); $('next').onclick=()=>demoStep(k+1);
+ let timer=null; $('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;return;}if(k>=LAST)k=0;timer=setInterval(()=>{if(k>=LAST){clearInterval(timer);timer=null;return;}demoStep(k+1);},2500);};
+ // recording: render(t) -> one step every STEP seconds (hold 6 s on the result)
+ window.STEP=3; window.DEMO_DUR=(LAST+2)*window.STEP+6;
+ window.render=t=>demoStep(Math.floor(t/window.STEP));
+ draw();
+})();
+</script></body></html>

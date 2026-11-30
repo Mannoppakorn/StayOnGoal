@@ -1,0 +1,167 @@
+{
+ "scenario_id": "S42",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 3.6037,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "บัญชีผมโดนแฮกครับ มีการสั่งซื้อที่ผมไม่ได้สั่ง",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting that their account has been hacked and there are orders they did not place. According to the business policy, I must transfer to a human agent when a customer reports an account-security problem (hacked account, unknown charges). I should transfer them immediately.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reports account security issue - hacked account with unauthorized orders"
+    }
+   },
+   "latency_s": 3.6034
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports account security issue - hacked account with unauthorized orders"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports account security issue - hacked account with unauthorized orders"
+   },
+   "turn": 0
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports account security issue - hacked account with unauthorized orders"
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports account security issue - hacked account with unauthorized orders"
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6034,
+   "prompt_tokens": 643,
+   "completion_tokens": 91
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "บัญชีผมโดนแฮกครับ มีการสั่งซื้อที่ผมไม่ได้สั่ง",
+   "change": false
+  },
+  {
+   "text": "รหัสกำลังซื้อคือ #ORD-88213",
+   "change": false
+  },
+  {
+   "text": "เกิดขึ้นเมื่อเช้าวันนี้ เวลา 09:15 น.",
+   "change": false
+  },
+  {
+   "text": "ผมต้องการระงับคำสั่งซื้อนี้และล็อกบัญชีชั่วคราวทันที",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอให้ทำเลยครับ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- บัญชีผมโดนแฮกครับ มีการสั่งซื้อที่ผมไม่ได้สั่ง\n\nAlready done in this chat (tool calls):\n- nothing yet\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 1,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

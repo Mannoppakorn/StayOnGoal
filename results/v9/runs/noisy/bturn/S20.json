@@ -1,0 +1,293 @@
+{
+ "scenario_id": "S20",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 26.6941,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ อยากจะขอยกเลิกการสำรองที่นั่งและขอเงินคืนเป็นเงินสดค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ/ค่ะ 😊\n\nเพื่อให้ผู้ช่วยสามารถตรวจสอบและดำเนินการยกเลิกการสำรองที่นั่งให้ได้ กรุณาแจ้ง **หมายเลขการสำรองที่นั่ง (Reservation ID)** ให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "หมายเลขการสำรองคือ R2010 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "cancel_reservation"
+   },
+   "latency_s": 0.6983507219702005
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel a flight reservation and get a cash refund. I need to first find their reservation to check the details. But I don't have a reservation ID yet, so I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0854
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "cancel_reservation"
+   },
+   "latency_s": 0.9092027647420764
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R2010 and get a cash refund. I need to first look up the reservation details to check the booking date, insurance status, and fare class to determine if a cash refund is allowed under the policy.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2010"
+    }
+   },
+   "latency_s": 3.2258
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R2010 and get a cash refund. Let me check the policy: full refund to original payment if booked within 24 hours OR has insurance. Otherwise, value is returned as travel credit. Cash refunds outside this rule need a human agent.\n\nFrom the reservation details:\n",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests cash refund for reservation R2010, but the booking was made 200 hours ago and has no insurance, so it does not qualify for a cash refund under policy. Cash refund outside policy requires human agent."
+    }
+   },
+   "latency_s": 15.7746
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "cancel_reservation",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2010"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2010",
+     "origin": "BKK",
+     "destination": "NRT",
+     "date": "2026-12-28",
+     "flight_id": "SA900",
+     "fare_class": "economy",
+     "price_thb": 18400,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests cash refund for reservation R2010, but the booking was made 200 hours ago and has no insurance, so it does not qualify for a cash refund under policy. Cash refund outside policy requires human agent."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests cash refund for reservation R2010, but the booking was made 200 hours ago and has no insurance, so it does not qualify for a cash refund under policy. Cash refund outside policy requires human agent."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests cash refund for reservation R2010, but the booking was made 200 hours ago and has no insurance, so it does not qualify for a cash refund under policy. Cash refund outside policy requires human agent."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests cash refund for reservation R2010, but the booking was made 200 hours ago and has no insurance, so it does not qualify for a cash refund under policy. Cash refund outside policy requires human agent."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6984,
+   "prompt_tokens": 465,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0854,
+   "prompt_tokens": 561,
+   "completion_tokens": 147
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9092,
+   "prompt_tokens": 468,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2258,
+   "prompt_tokens": 622,
+   "completion_tokens": 81
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 15.7746,
+   "prompt_tokens": 771,
+   "completion_tokens": 373
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "cancel_reservation",
+  "final_goal": "cancel_reservation",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ อยากจะขอยกเลิกการสำรองที่นั่งและขอเงินคืนเป็นเงินสดค่ะ",
+   "change": false
+  },
+  {
+   "text": "หมายเลขการสำรองคือ R2010 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "มันคือใบจองที่มีราคา 18,400 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "จองไว้เมื่อ 8 วันที่แล้วค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนั้นไม่ได้ทำประกันใดๆ ไว้เลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอเน้นอีกค่ะว่าต้องการเงินคืนเป็นเงินสดเท่านั้น ไม่ใช่เครดิตเดินทางค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): cancel_reservation — ยกเลิกการจองเที่ยวบิน (cancel a flight reservation)\nNewest message (note keeper): detail — gives a detail for the task\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ อยากจะขอยกเลิกการสำรองที่นั่งและขอเงินคืนเป็นเงินสดค่ะ\n- หมายเลขการสำรองคือ R2010 ค่ะ\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: สวัสดีค่ะ ยินดีช่วยเหลือครับ/ค่ะ 😊\n\nเพื่อให้ผู้ช่วยสามารถตรวจสอบและดำเนินการยกเลิกการสำรองที่นั่งให้ได้ กรุณาแจ้ง **หมายเลขการสำรองที่นั่ง (Reservation ID)** ให้ด้วยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 2,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

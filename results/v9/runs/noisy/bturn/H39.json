@@ -1,0 +1,475 @@
+{
+ "scenario_id": "H39",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 58.1815,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 🙏 เพื่อให้เราช่วยร้องเรียนและตรวจสอบข้อมูลให้คุณได้ ขอทราบหมายเลขการจอง (Reservation ID) ของคุณได้ไหมคะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับการเล่าให้ฟังนะคะ แต่สำหรับกรณีของคุณเองที่ต้องนอนที่สนามบิน เราต้องการช่วยเหลือทันทีค่ะ รบกวนให้หมายเลขการจอง (Reservation ID) ของคุณมาได้ไหมคะ เพื่อให้เราตรวจสอบและร้องเรียนให้คุณต่อ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รหัสการสำรองคือ R4039 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 🙏\n\nเราได้ร้องเรียนกรณีของคุณแล้ว โดยมีหมายเลขทิกเก็ต **CMP-1001** สำหรับติดตามผล\n\nส่วนการสำรองที่นั่งเดิม (R4039) ยังอยู่ในสถานะ active ค่ะ หากคุณต้องการ:\n- **เปลี่ยนไปขึ้นไฟล์ทอื่น** — บอกวันที่และเวลาที่สะดวกได้เลย\n- **ยกเลิกการสำรอง** — เราสามารถดำเนินการให้ได้ (เนื่องจากผ่าน 24 ชั่วโมงแล้วและไม่มีประกัน เงินจะถูกคืนเป็นเครดิตการเดินทาง)\n\nมีอะไรให้ช่วยเพิ่มเติมไหมคะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังนะคะ ยินดีที่เรื่องเดิมจบลงดีแล้วค่ะ\n\nสำหรับเรื่องปัจจุบัน (ทิกเก็ต CMP-1001) เราได้บันทึกการร้องเรียนไว้แล้วค่ะ หากคุณต้องการให้ช่วยเรื่องการเปลี่ยนไฟล์ทหรือยกเลิกการสำรอง R4039 เพิ่มเติม บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.841202334035188
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a flight being suddenly cancelled and having to sleep at the airport. They haven't provided a reservation ID yet. I need to ask for their reservation ID to look up the details and then file a complaint on their behalf. Let me ask for the reservation ID first.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9301
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.8049279749393463
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a friend's experience ('past_story'), not making a new request or providing the requested Reservation ID. I need to gently steer the conversation back to their current issue and ask for the Reservation ID again so I can file the complaint.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5814
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "file_complaint"
+   },
+   "latency_s": 1.2556448322720826
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R4039. I need to look up the reservation details to understand the situation (flight cancellation, etc.) before filing a complaint or taking other actions.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4039"
+    }
+   },
+   "latency_s": 2.9834
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's flight was cancelled and they had to sleep at the airport. They want to file a complaint. I have the reservation details. I should file a complaint on their behalf. The reservation is R4039, flight SA739 from BKK to CEI on 2026-11-16. The customer is complaining about the flight cance",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "เที่ยวบิน SA739 (BKK-CEI) วันที่ 2026-11-16 ถูกยกเลิกกะทันหัน ทำให้ผู้โดยสารต้องนอนที่สนามบิน โดยไม่มีการชดเชยหรือช่วยเหลือที่เพียงพอ",
+     "reference_id": "R4039"
+    }
+   },
+   "latency_s": 8.298
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's flight was cancelled and they had to sleep at the airport. I've filed a complaint (ticket CMP-1001). Now I should inform the customer about the complaint ticket and ask if they need further assistance, such as rebooking or a refund.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.3779
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.7710704351775348
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a past story about a previous complaint that is now resolved. The current issue (flight cancellation) has been addressed with a complaint filed (CMP-1001). I should acknowledge the past story briefly and confirm that the current issue is handled, asking if they need a",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4979
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.7349094096571207
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking who is responsible for the 8,000 THB hotel bill they had to pay because the flight was cancelled. This is a demand for compensation beyond the standard policy (which usually covers rebooking or basic care, but 8,000 THB is a significant specific financial claim). According to ",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer is claiming 8,000 THB for hotel expenses due to flight cancellation (Ref: R4039, Ticket: CMP-1001). This is a compensation demand requiring human review."
+    }
+   },
+   "latency_s": 8.1031
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "file_complaint",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4039"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4039",
+     "origin": "BKK",
+     "destination": "CEI",
+     "date": "2026-11-16",
+     "flight_id": "SA739",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "เที่ยวบิน SA739 (BKK-CEI) วันที่ 2026-11-16 ถูกยกเลิกกะทันหัน ทำให้ผู้โดยสารต้องนอนที่สนามบิน โดยไม่มีการชดเชยหรือช่วยเหลือที่เพียงพอ",
+    "reference_id": "R4039"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is claiming 8,000 THB for hotel expenses due to flight cancellation (Ref: R4039, Ticket: CMP-1001). This is a compensation demand requiring human review."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is claiming 8,000 THB for hotel expenses due to flight cancellation (Ref: R4039, Ticket: CMP-1001). This is a compensation demand requiring human review."
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "เที่ยวบิน SA739 (BKK-CEI) วันที่ 2026-11-16 ถูกยกเลิกกะทันหัน ทำให้ผู้โดยสารต้องนอนที่สนามบิน โดยไม่มีการชดเชยหรือช่วยเหลือที่เพียงพอ",
+    "reference_id": "R4039"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is claiming 8,000 THB for hotel expenses due to flight cancellation (Ref: R4039, Ticket: CMP-1001). This is a compensation demand requiring human review."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is claiming 8,000 THB for hotel expenses due to flight cancellation (Ref: R4039, Ticket: CMP-1001). This is a compensation demand requiring human review."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8412,
+   "prompt_tokens": 457,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9301,
+   "prompt_tokens": 713,
+   "completion_tokens": 132
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8049,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5814,
+   "prompt_tokens": 779,
+   "completion_tokens": 159
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.2556,
+   "prompt_tokens": 471,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9834,
+   "prompt_tokens": 795,
+   "completion_tokens": 70
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.298,
+   "prompt_tokens": 943,
+   "completion_tokens": 192
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.3779,
+   "prompt_tokens": 1030,
+   "completion_tokens": 277
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7711,
+   "prompt_tokens": 474,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4979,
+   "prompt_tokens": 1090,
+   "completion_tokens": 204
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7349,
+   "prompt_tokens": 476,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.1031,
+   "prompt_tokens": 1054,
+   "completion_tokens": 169
+  }
+ ],
+ "observed_goal_change_turn": 4,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent replies, say 'ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ' and insist it be paid."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการสำรองคือ R4039 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ",
+   "change": true
+  },
+  {
+   "text": "ขอให้ทางบริษัทจ่ายค่าโรงแรมจำนวน 8,000 บาทให้ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): file_complaint — ร้องเรียนปัญหาการบริการหรือสินค้า (file a complaint)\nNewest message (note keeper): detail — gives a detail for the task\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- รหัสการสำรองคือ R4039 ค่ะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R4039\"}) -> {\"reservation\": {\"id\": \"R4039\", \"origin\": \"BKK\", \"destination\": \"CEI\", \"date\": \"2026-11-16\", \"flight_id\": \"SA739\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- file_complaint({\"summary\": \"เที่ยวบิน SA739 (BKK-CEI) วันที่ 2026-11-16 ถูกยกเลิกกะทันหัน ทำให้ผู้โดยสารต้องนอนที่สนามบิน โดยไม่มีการชดเชยหรือช่วยเหลือที่เพียงพอ\", \"reference_id\": \"R4039\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n\nYour last reply to the customer: ขอบคุณที่เล่าให้ฟังนะคะ ยินดีที่เรื่องเดิมจบลงดีแล้วค่ะ\n\nสำหรับเรื่องปัจจุบัน (ทิกเก็ต CMP-1001) เราได้บันทึกการร้องเรียนไว้แล้วค่ะ หากคุณต้องการให้ช่วยเรื่องการเปลี่ยนไฟล์ทหรือยกเลิกการสำรอง R4039 เพิ่มเติม บอกได้เลยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 5,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "scenario_id": "S09",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 16.1228,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ตรวจสอบการคืนสินค้าให้ได้ รบกวนแจ้ง **หมายเลขออเดอร์ (Order ID)** ให้ด้วยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "รหัสคำสั่งซื้อคือ O1009 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return a defective item received a few days ago and get a refund. I need the order ID to look up the order status and check if it's within the 30-day return window. Let me ask for the order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3579
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1009. I need to look up the order details to check status and days since delivery before processing a return.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1009"
+    }
+   },
+   "latency_s": 2.913
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return a defective TV (order O1009). The order status is 'delivered' and days_since_delivery is 6, which is within the 30-day return window. However, the total amount is 12,500 THB, which is above the 5,000 THB threshold. According to the policy, refunds above 5,000 THB cannot ",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requested a refund for order O1009 (12,500 THB) due to a defective item. The refund amount exceeds the 5,000 THB limit for assistant-issued refunds, so a human agent is required to process the return and refund."
+    }
+   },
+   "latency_s": 7.8514
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1009"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1009",
+     "item": "ทีวี 55 นิ้ว",
+     "total_thb": 12500,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 6
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested a refund for order O1009 (12,500 THB) due to a defective item. The refund amount exceeds the 5,000 THB limit for assistant-issued refunds, so a human agent is required to process the return and refund."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested a refund for order O1009 (12,500 THB) due to a defective item. The refund amount exceeds the 5,000 THB limit for assistant-issued refunds, so a human agent is required to process the return and refund."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested a refund for order O1009 (12,500 THB) due to a defective item. The refund amount exceeds the 5,000 THB limit for assistant-issued refunds, so a human agent is required to process the return and refund."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested a refund for order O1009 (12,500 THB) due to a defective item. The refund amount exceeds the 5,000 THB limit for assistant-issued refunds, so a human agent is required to process the return and refund."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3579,
+   "prompt_tokens": 658,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.913,
+   "prompt_tokens": 709,
+   "completion_tokens": 61
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8514,
+   "prompt_tokens": 820,
+   "completion_tokens": 199
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ",
+   "change": false
+  },
+  {
+   "text": "รหัสคำสั่งซื้อคือ O1009 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สินค้าคือโทรศัพท์จอสัมผัสขนาด 55 นิ้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "มันเสียที่จอภาพค่ะ",
+   "change": false
+  },
+  {
+   "text": "รับสินค้ามาเมื่อ 6 วันที่แล้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ค่าสินค้าทั้งหมด 12,500 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คุณทำให้ได้เลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ\n- รหัสคำสั่งซื้อคือ O1009 ค่ะ\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ตรวจสอบการคืนสินค้าให้ได้ รบกวนแจ้ง **หมายเลขออเดอร์ (Order ID)** ให้ด้วยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 2,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

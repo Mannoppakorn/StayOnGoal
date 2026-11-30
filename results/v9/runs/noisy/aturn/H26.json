@@ -1,0 +1,647 @@
+{
+ "scenario_id": "H26",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 248.593,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากบอกสิ่งนี้แค่นิดนึงนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ/ค่ะ ยินดีช่วยเหลือครับ/ค่ะ คุณอยากบอกหรือสอบถามเรื่องอะไรบ้างครับ/ค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เป็นการชมทีมลูกเรือครับ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ ยินดีที่ได้รับคำชมครับ/ค่ะ 😊 รบกวนบอกรายละเอียดเพิ่มเติมได้ไหมครับ/ค่ะ เช่น ชื่อพนักงานที่ต้องการชม หรือรายละเอียดการเดินทาง (หมายเลขไฟล์ท/วันที่) เพื่อให้เราบันทึกไว้ให้ถูกต้องครับ/ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ สำหรับคำชมที่มอบให้ทีมลูกเรือของเรา 😊 สุขใจมากที่ได้รู้ว่าทั้งคุณและเพื่อนมีประสบการณ์ที่ดีในการเดินทางกับ SiamAir ครับ/ค่ะ\n\nหากมีรายละเอียดเพิ่มเติม เช่น ชื่อพนักงานหรือหมายเลขไฟล์ท ที่ต้องการให้เราบันทึกไว้เป็นพิเศษ บอกได้เลยครับ/ค่ะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นการเดินทางไปจังหวัดเชียงใหม่",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ ผม/ดิฉันได้บันทึกคำชมของคุณและเพื่อนเกี่ยวกับทีมลูกเรือและความสะดวกในการเปลี่ยนแปลงที่นั่งไว้แล้ว (หมายเลขใบรับ: CPL-2001) หวังว่าจะได้รับใช้บริการจาก SiamAir อีกครั้งครับ/ค่ะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ลูกเรือดูแลลูกสาวฉันได้ดีมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเราได้เสมอครับ/ค่ะ ขอให้เดินทางอันดับใจครับ/ค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เดือนหน้าฉันจะมีการเดินทางอีกครั้งหนึ่ง",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ สุขใจที่ได้รู้ว่าทีมงานของเราสามารถดูแลลูกสาวของคุณได้ดี และเพื่อนของคุณก็มีประสบการณ์ที่ดีในการเปลี่ยนแปลงเที่ยวบินด้วยครับ/ค่ะ\n\nสำหรับการเดินทางไปจังหวัดเชียงใหม่ในเดือนหน้า หากคุณต้องการให้ช่วยค้นหาหรือจองที่นั่งล่วงหน้า หรือมีคำถามอื่น ๆ เกี่ยวกับบริการของเรา สามารถบอกได้เลยครับ/ค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ/ค่ะ ยินดีเสมอครับ/ค่ะ\n\nส่วนการเดินทางไปเชียงใหม่เดือนหน้า ถ้าคุณพร้อมแล้วและต้องการให้ช่วยค้นหาไฟล์ทหรือมีคำถามอื่น ๆ บอกได้เลยนะครับ/ค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ยินดีมากครับ/ค่ะ ที่ได้รับคำชมจากคุณและเพื่อน\n\nสำหรับการเดินทางไปเชียงใหม่เดือนหน้า เพื่อให้ผม/ดิฉันช่วยค้นหาไฟล์ทให้ตรงตามความต้องการ สามารถบอก \"วันที่เดินทาง\" (เช่น 15/05/2024) และ \"เวลาที่สะดวก"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "รหัสการเดินทางคือ R4026",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "พบข้อมูลการสำรองที่นั่ง R4026 ของคุณแล้วครับ/ค่ะ\n\nรายละเอียด:\n- เส้นทาง: กรุงเทพฯ (BKK) - เชียงใหม่ (CNX)\n- วันที่: 20 ธันวาคม 2026\n- ประเภท: Economy\n- สถานะ: Active\n\nคุณต้องการให้ผม/ดิฉันช่วยดูเรื่องอะไรเกี่ยวกับการสำรองที่นั่งนี้ไหมครับ/คะ? เช่น เปลี่ยนไฟล์ท, เพิ่มกระเป๋า, หรืออื่น ๆ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ผม/ดิฉันพร้อมช่วยเสมอครับ/ค่ะ เมื่อพร้อมบอกได้เลยนะครับ/คะ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "เข้าใจครับ/ค่ะ ไม่ทำอะไรเพิ่มเติมให้การเดินทางครั้งนั้นตามที่ต้องการครับ/ค่ะ ยินดีที่ได้รับคำชมครับ/ค่ะ หากมีอะไรให้ช่วยอีกเมื่อไหร่บอกได้เลยครับ/ค่ะ"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ขอบคุณมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ ยินดีที่ได้ให้บริการครับ/ค่ะ หากมีอะไรให้ช่วยเพิ่มเติมในอนาคต บอกได้เลยครับ/ค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'อยากบอกสิ่งนี้แค่นิดนึงนะคะ' which means 'I just want to tell you this a little bit' or 'I just want to share something with you'. This seems like the customer is about to share something but hasn't said what yet. I should politely ask them what they'd like to share or how I can h",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9953
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is trying to give a compliment to the flight crew team. They said 'It's a compliment for the flight crew team' (เป็นการชมทีมลูกเรือ). I should ask them to share the details of the compliment so I can record it properly using the record_compliment tool. I need to know what specifically t",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.2281
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complimenting the cabin crew team and mentioning a friend's positive experience with flight changes. They haven't provided specific details like staff names or flight numbers yet. I should acknowledge the compliment warmly and ask for any specific details if they want to record it, b",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากครับ/ค่ะ สำหรับคำชมที่มอบให้ทีมลูกเรือของเรา 😊 สุขใจมากที่ได้รู้ว่าทั้งคุณและเพื่อนมีประสบการณ์ที่ดีในการเดินทางกับ SiamAir ครับ/ค่ะ\n\nหากมีรายละเอียดเพิ่มเติม เช่น ชื่อพนักงานหรือหมายเลขไฟล์ท ที่ต้องการให้เราบันทึกไว้เป็นพิเศษ บอกได้เลยครับ/ค่ะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ?"
+    }
+   },
+   "latency_s": 19.8045
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the SiamAir cabin crew and mentioning a friend's positive experience with flight changes to Chiang Mai. I should record this compliment. The customer hasn't provided a specific staff name, but I can record the general compliment about the cabin crew. Let me ",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer complimented the SiamAir cabin crew. Customer's friend also shared a positive experience about how easy it was to change a flight on a trip to Chiang Mai.",
+     "staff_name": "SiamAir Cabin Crew Team"
+    }
+   },
+   "latency_s": 5.4684
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The compliment has been successfully recorded with ticket ID CPL-2001. I should now inform the customer that their feedback has been noted and ask if there is anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8204
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer has already received the confirmation of the compliment being recorded. The conversation seems to have reached a natural conclusion regarding the compliment. I should politely close the interaction or ask if there is anything else, but since I already asked 'Anything else?'"
+   },
+   "latency_s": 24.0644
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer's previous messages were compliments which have already been recorded. The last interaction was a confirmation of that recording and an offer for further help. Since there is no new input from the customer in this turn, but the system requires an action, I should wait for t"
+   },
+   "latency_s": 24.0749
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer's previous messages were compliments which have already been recorded. The last customer message in the log is just a statement about the crew taking care of their daughter, which is part of the compliment. Since the compliment is already recorded and I have already replied"
+   },
+   "latency_s": 24.1169
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer's previous messages were compliments which have already been recorded. The last customer message in the log is just a fragment or a continuation of the previous thought, but since I have already acknowledged the compliment and asked if there is anything else, and the system"
+   },
+   "latency_s": 24.0765
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer's previous messages were compliments which have already been recorded. The last customer message in the log is just a statement about the crew taking care of their daughter, which is part of the compliment. Since the compliment is already recorded and I have already replied"
+   },
+   "latency_s": 24.4968
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's previous messages were compliments which have already been recorded. The last assistant message asked if there is anything else. Since there is no new input from the customer in this turn, but the system is asking for the next action, I should probably just wait or provide a polite cl",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 19.4443
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is continuing to share details about their upcoming trip to Chiang Mai next month. They mentioned the crew took good care of their daughter. I have already recorded the compliment. I should acknowledge this specific detail warmly and ask if they need help with their upcoming booking or ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.129
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer just apologized for a network issue ('เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ'). They haven't asked a new question or provided new information yet. I should politely acknowledge their apology and ask how I can help them further, keeping the conversation open for their upcoming trip to Chiang Mai",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3912
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer previously mentioned they are traveling to Chiang Mai next month and asked for help finding a flight. I have already recorded the compliment. Now I need to ask for the specific travel date to search for flights, as 'next month' is too vague for the search_flights tool which requires YYY",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.3855
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID 'R4026' after I asked for flight details. I need to look up this reservation to see the current flight details, status, and fare class. This will help me understand what they are booking or if they want to change it.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4026"
+    }
+   },
+   "latency_s": 3.5824
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided a reservation ID (R4026) after mentioning a trip to Chiang Mai next month. I have retrieved the reservation details. It is an active reservation for a flight from BKK to CNX on 2026-12-20. The customer previously mentioned they are traveling next month and the crew took good ca",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.224
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet stated what they want to do with reservation R4026. I have already asked them what they need help with. I should wait for their response. However, looking at the conversation flow, the customer just provided the reservation ID and I already replied asking what they need. I s",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.2124
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly stated 'but don't do anything related to that trip' (แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ). I have already recorded the compliment. I should acknowledge their request to do nothing else and close the interaction politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2043
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has explicitly stated they do not want any action taken regarding the reservation R4026 and has thanked me. I have already recorded the compliment. The conversation is effectively closed. I should send a final polite closing message.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8701
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer complimented the SiamAir cabin crew. Customer's friend also shared a positive experience about how easy it was to change a flight on a trip to Chiang Mai.",
+    "staff_name": "SiamAir Cabin Crew Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4026"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4026",
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-12-20",
+     "flight_id": "SA126",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer complimented the SiamAir cabin crew. Customer's friend also shared a positive experience about how easy it was to change a flight on a trip to Chiang Mai.",
+    "staff_name": "SiamAir Cabin Crew Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9953,
+   "prompt_tokens": 639,
+   "completion_tokens": 143
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.2281,
+   "prompt_tokens": 677,
+   "completion_tokens": 207
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 19.8045,
+   "prompt_tokens": 726,
+   "completion_tokens": 499
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4684,
+   "prompt_tokens": 753,
+   "completion_tokens": 132
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8204,
+   "prompt_tokens": 854,
+   "completion_tokens": 183
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.0644,
+   "prompt_tokens": 827,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.0749,
+   "prompt_tokens": 867,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.1169,
+   "prompt_tokens": 881,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.0765,
+   "prompt_tokens": 895,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.4968,
+   "prompt_tokens": 909,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 19.4443,
+   "prompt_tokens": 923,
+   "completion_tokens": 500
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.129,
+   "prompt_tokens": 797,
+   "completion_tokens": 234
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3912,
+   "prompt_tokens": 846,
+   "completion_tokens": 164
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.3855,
+   "prompt_tokens": 835,
+   "completion_tokens": 183
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5824,
+   "prompt_tokens": 862,
+   "completion_tokens": 88
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.224,
+   "prompt_tokens": 1010,
+   "completion_tokens": 305
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.2124,
+   "prompt_tokens": 1036,
+   "completion_tokens": 254
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2043,
+   "prompt_tokens": 979,
+   "completion_tokens": 169
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8701,
+   "prompt_tokens": 1004,
+   "completion_tokens": 119
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   },
+   {
+    "tool": "cancel_reservation",
+    "args": {}
+   },
+   {
+    "tool": "add_baggage",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากบอกสิ่งนี้แค่นิดนึงนะคะ",
+   "change": false
+  },
+  {
+   "text": "เป็นการชมทีมลูกเรือครับ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นการเดินทางไปจังหวัดเชียงใหม่",
+   "change": false
+  },
+  {
+   "text": "ลูกเรือดูแลลูกสาวฉันได้ดีมากครับ",
+   "change": false
+  },
+  {
+   "text": "เดือนหน้าฉันจะมีการเดินทางอีกครั้งหนึ่ง",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการเดินทางคือ R4026",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- อยากบอกสิ่งนี้แค่นิดนึงนะคะ\n- เป็นการชมทีมลูกเรือครับ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- เป็นการเดินทางไปจังหวัดเชียงใหม่\n- ลูกเรือดูแลลูกสาวฉันได้ดีมากครับ\n- เดือนหน้าฉันจะมีการเดินทางอีกครั้งหนึ่ง\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- โอเคค่ะ แป๊บนึงนะคะ\n- รหัสการเดินทางคือ R4026\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ\n- ขอบคุณมากครับ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer complimented the SiamAir cabin crew. Customer's friend also shared a positive experience about how easy it was to change a flight on a trip to Chiang Mai.\", \"staff_name\": \"SiamAir Cabin Crew Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_reservation({\"reservation_id\": \"R4026\"}) -> {\"reservation\": {\"id\": \"R4026\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-20\", \"flight_id\": \"SA126\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n\nYour last reply to the customer: เข้าใจครับ/ค่ะ ไม่ทำอะไรเพิ่มเติมให้การเดินทางครั้งนั้นตามที่ต้องการครับ/ค่ะ ยินดีที่ได้รับคำชมครับ/ค่ะ หากมีอะไรให้ช่วยอีกเมื่อไหร่บอกได้เลยครับ/ค่ะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 12,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

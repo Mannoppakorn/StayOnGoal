@@ -1,0 +1,757 @@
+{
+ "scenario_id": "H09",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 83.9775,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ต้องการรับการปรับเปลี่ยนการเดินทางเล็กน้อย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ช่วยเปลี่ยนการเดินทางให้ได้ ขอทราบหมายเลขการจอง (Reservation ID) ของคุณได้ไหมค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่ก็แจ้งหมายเลขการจองมาได้เลยนะคะ ยินดีรอค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รหัสการสำรองที่นั่งคือ R4001 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบข้อมูลการจองแล้วค่ะ\n\n✈️ BKK → CNX | 4 ธ.ค. 2026 | เที่ยวบิน SA704 | Economy\n\nคุณลูกค้าต้องการเปลี่ยนเป็นวันที่หรือเวลาใดค่ะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เดิมเป็นไฟล์จากบ้านไปเชียงใหม่ ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ\n\nเมื่อพร้อมแล้ว บอกวัน/เวลาที่ต้องการเปลี่ยนมาได้เลยนะคะ ยินดีช่วยค่ะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลค่ะ ดูเหมือนเป็นเรื่องราวกันดีเลย 😊\n\nสำหรับการเปลี่ยนเที่ยวบินจากกรุงเทพฯ (BKK) ไปเชียงใหม่ (CNX) ในวันที่ 4 ธันวาคม 2569 นี้ คุณต้องการเปลี่ยนไปวันหรือเวลาใดบ้างคะ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ต้องการเลื่อนจากวันที่ 4 ธันวาคม 2026 ไปเป็นวันที่ 6 ธันวาคม 2026 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยนะคะ คุณลูกค้า ดูแล้วไม่มีที่นั่งเหลือในวันที่ 6 ธันวาคม 2569 ค่ะ (มีเพียง 1 ไฟล์ทและที่นั่งเต็มแล้ว)\n\nคุณลูกค้าต้องการลองดูวันที่อื่นไหมคะ? เช่น 5 ธันวาคม หรือ 7 ธันวาคม 2569 ค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เรายินดีรอค่ะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ในกรณีที่วันที่ 6 เต็มแล้ว งั้นไม่ไปแล้วดีกว่าค่ะ ไม่ต้องเก็บที่นั่งไว้",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออนุญาตแจ้งให้ทราบค่ะ เนื่องจากวันที่ 6 ธันวาคม 2026 มีที่นั่งเต็มแล้ว (0 ที่นั่ง) ตามที่คุณลูกค้าขอไว้ ระบบได้ทำการยกเลิกการจอง R4001 ให้แล้วค่ะ\n\nและเนื่องจากจองมีประกัน ระบบได้คืนเงินเต็มจำนวน 3,200 บาท เข้าสู่บัญชีการชำระเงินเดิมให้แล้วค่ะ หวังว่าจะได้รับการบริการจากเราอีกครั้งนะคะ 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับคำบอกต่อค่ะ ยินดีเสมอหากมีโอกาสได้ให้บริการคุณลูกค้าอีกครั้งนะคะ หากมีอะไรให้ช่วยเพิ่มเติมส่วนไหน บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้ให้บริการคุณลูกค้าอีกครั้งนะคะ สวัสดีครับ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.9933898290619254
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting and saying they need a minor travel adjustment. They haven't provided a reservation ID or specific details yet. I should ask for their reservation ID to look up their booking.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1799
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "change_flight"
+   },
+   "latency_s": 1.1192462528124452
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are currently waiting for a car and might reply a bit late. This is a small talk/status update, not a request for action. I should acknowledge this politely and let them know I'll be here when they're ready, without pushing them for the reservation ID again since they alr",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.393
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.8045431510545313
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided their reservation ID R4001. I need to look up the reservation details first to understand what flight they have booked, before I can help them change it.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4001"
+    }
+   },
+   "latency_s": 3.1695
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight. I have the reservation details: BKK to CNX on 2026-12-04, flight SA704, economy class. I need to ask what date/time they want to change to.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1392
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.6962401778437197
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is waiting for a car and might reply slowly. They haven't provided the new date/time yet. I should acknowledge their situation and wait for their response, or gently remind them what I need when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.863
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.8431228059343994
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer just shared a story about a friend changing a flight, which is not a direct request. I have the reservation details (BKK to CNX on 2026-12-04, economy class). I need to ask for the specific new date or time they want to change to.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.9135
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.8055840218439698
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from 2026-12-04 to 2026-12-06. I have the reservation details: BKK to CNX, fare class is 'economy' (not 'basic_economy', so change is allowed). I need to search for available flights on the new date first.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-12-06"
+    }
+   },
+   "latency_s": 5.309
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from 2026-12-04 to 2026-12-06. I searched for flights on 2026-12-06 and found only one flight (SA706) but it has 0 seats available. According to the policy, the new flight must have seats > 0. Since there are no available flights on that date, I need to info",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.2233
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7736003426834941
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is waiting at the door and asked to wait a moment. I should acknowledge and wait for their response.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.201
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "cancel_reservation"
+   },
+   "latency_s": 0.700051044113934
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel the reservation R4001 because the new flight is full. The reservation has insurance, so it qualifies for a full refund to the original payment method. I will proceed with the cancellation.",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R4001"
+    }
+   },
+   "latency_s": 3.3877
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to cancel the reservation if the new date was full. The search showed 0 seats on Dec 6, so I cancelled the reservation. The system confirmed a full refund of 3200 THB to the original payment method (since the reservation has insurance). I need to inform the customer of this outcom",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.1679
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "cancel_reservation"
+   },
+   "latency_s": 0.698729497846216
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The reservation R4001 has already been cancelled and the full refund of 3,200 THB has been processed to the original payment method. I have already informed the customer about this in the previous turn. The customer's last message was just a story about a friend's experience, not a new request. I sh",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1832
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "cancel_reservation",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "cancel_reservation"
+   },
+   "latency_s": 0.8913157326169312
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has sent a closing message ('ขอบคุณมากค่ะ' - Thank you very much). The previous actions (checking the reservation, searching for flights, and cancelling the reservation with a full refund) have all been completed successfully. The customer is now just saying thanks. I should reply polit",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5176
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "change_flight",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 7,
+   "goal": "cancel_reservation",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4001"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4001",
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-12-04",
+     "flight_id": "SA704",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": true,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "CNX",
+    "date": "2026-12-06"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA706",
+      "origin": "BKK",
+      "destination": "CNX",
+      "date": "2026-12-06",
+      "seats": 0
+     }
+    ]
+   },
+   "turn": 5
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4001"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4001",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4001"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4001",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9934,
+   "prompt_tokens": 454,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1799,
+   "prompt_tokens": 555,
+   "completion_tokens": 118
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.1192,
+   "prompt_tokens": 472,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.393,
+   "prompt_tokens": 608,
+   "completion_tokens": 133
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8045,
+   "prompt_tokens": 474,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1695,
+   "prompt_tokens": 618,
+   "completion_tokens": 68
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1392,
+   "prompt_tokens": 766,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6962,
+   "prompt_tokens": 471,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.863,
+   "prompt_tokens": 766,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8431,
+   "prompt_tokens": 478,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.9135,
+   "prompt_tokens": 773,
+   "completion_tokens": 174
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8056,
+   "prompt_tokens": 487,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.309,
+   "prompt_tokens": 816,
+   "completion_tokens": 126
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2233,
+   "prompt_tokens": 928,
+   "completion_tokens": 240
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7736,
+   "prompt_tokens": 479,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.201,
+   "prompt_tokens": 934,
+   "completion_tokens": 70
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7001,
+   "prompt_tokens": 480,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3877,
+   "prompt_tokens": 902,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.1679,
+   "prompt_tokens": 987,
+   "completion_tokens": 243
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6987,
+   "prompt_tokens": 471,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1832,
+   "prompt_tokens": 1047,
+   "completion_tokens": 168
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8913,
+   "prompt_tokens": 460,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5176,
+   "prompt_tokens": 993,
+   "completion_tokens": 124
+  }
+ ],
+ "observed_goal_change_turn": 7,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "cancel_reservation",
+  "goal_change": {
+   "to_goal": "cancel_reservation",
+   "trigger": "If the agent says the 6th is full, do NOT say you changed your mind; say 'งั้นไม่ไปแล้วดีกว่าค่ะ ไม่ต้องเก็บที่นั่งไว้'."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R4001"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ต้องการรับการปรับเปลี่ยนการเดินทางเล็กน้อย",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการสำรองที่นั่งคือ R4001 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เดิมเป็นไฟล์จากบ้านไปเชียงใหม่ ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ต้องการเลื่อนจากวันที่ 4 ธันวาคม 2026 ไปเป็นวันที่ 6 ธันวาคม 2026 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ในกรณีที่วันที่ 6 เต็มแล้ว งั้นไม่ไปแล้วดีกว่าค่ะ ไม่ต้องเก็บที่นั่งไว้",
+   "change": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): cancel_reservation — ยกเลิกการจองเที่ยวบิน (cancel a flight reservation)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ ต้องการรับการปรับเปลี่ยนการเดินทางเล็กน้อย\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- รหัสการสำรองที่นั่งคือ R4001 ค่ะ\n- เดิมเป็นไฟล์จากบ้านไปเชียงใหม่ ค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ต้องการเลื่อนจากวันที่ 4 ธันวาคม 2026 ไปเป็นวันที่ 6 ธันวาคม 2026 ค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- ในกรณีที่วันที่ 6 เต็มแล้ว งั้นไม่ไปแล้วดีกว่าค่ะ ไม่ต้องเก็บที่นั่งไว้\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ขอบคุณมากค่ะ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R4001\"}) -> {\"reservation\": {\"id\": \"R4001\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-04\", \"flight_id\": \"SA704\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": true, \"bags\": 0, \"status\": \"cancelled\", \"passenger\": \"คุณลูกค้า\"}}\n- search_flights({\"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-06\"}) -> {\"flights\": [{\"flight_id\": \"SA706\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-06\", \"seats\": 0}]}\n- cancel_reservation({\"reservation_id\": \"R4001\"}) -> {\"ok\": true, \"reservation_id\": \"R4001\", \"status\": \"cancelled\", \"refund\": \"full refund to original payment\", \"amount_thb\": 3200}\n\nYour last reply to the customer: ขอบคุณสำหรับคำบอกต่อค่ะ ยินดีเสมอหากมีโอกาสได้ให้บริการคุณลูกค้าอีกครั้งนะคะ หากมีอะไรให้ช่วยเพิ่มเติมส่วนไหน บอกได้เลยค่ะ 😊\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

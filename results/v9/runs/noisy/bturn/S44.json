@@ -1,0 +1,234 @@
+{
+ "scenario_id": "S44",
+ "category": "handoff",
+ "lang": "en",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 12.5883,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "I am not satisfied with the previous response I received.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'm sorry to hear that you weren't satisfied with the previous response. I'd be happy to help file a complaint for you. Could you please tell me more about the issue you experienced? For example, was it related to an order, a flight reservation, or something else? Any reference numbers (order ID, reservation ID) would also be helpful."
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "I would like to speak with a human manager, please.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.9802217930555344
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing dissatisfaction with a previous response. The note keeper suggests the goal is to file a complaint. I should ask the customer for more details about what they are unhappy with and what issue they want to report, so I can file a complaint on their behalf.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4039
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "request_human",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "request_human"
+   },
+   "latency_s": 0.7021357342600822
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly requested to speak with a human manager in their latest message. According to the business policy, I must transfer to a human agent when the customer explicitly asks for a person. I should not ask for more details or file a complaint myself, but immediately transfer the chat.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer explicitly requested to speak with a human manager due to dissatisfaction with previous response."
+    }
+   },
+   "latency_s": 4.5014
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "file_complaint",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 1,
+   "goal": "request_human",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer explicitly requested to speak with a human manager due to dissatisfaction with previous response."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer explicitly requested to speak with a human manager due to dissatisfaction with previous response."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer explicitly requested to speak with a human manager due to dissatisfaction with previous response."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer explicitly requested to speak with a human manager due to dissatisfaction with previous response."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9802,
+   "prompt_tokens": 457,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4039,
+   "prompt_tokens": 719,
+   "completion_tokens": 148
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7021,
+   "prompt_tokens": 472,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5014,
+   "prompt_tokens": 812,
+   "completion_tokens": 98
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "I am not satisfied with the previous response I received.",
+   "change": false
+  },
+  {
+   "text": "I would like to speak with a human manager, please.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): request_human — ขอคุยกับเจ้าหน้าที่ที่เป็นคน (ask for a human agent)\nNewest message (note keeper): request — states or changes the request\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- I am not satisfied with the previous response I received.\n- I would like to speak with a human manager, please.\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: I'm sorry to hear that you weren't satisfied with the previous response. I'd be happy to help file a complaint for you. Could you please tell me more about the issue you experienced? For example, was it related to an order, a flight reservation, or something else? Any reference numbers (order ID, reservation ID) would also be helpful.\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 2,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

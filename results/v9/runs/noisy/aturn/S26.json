@@ -1,0 +1,158 @@
+{
+ "scenario_id": "S26",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 4.9072,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอต่อสายเพื่อแจ้งปัญหาเรื่องการเดินทางเมื่อวันก่อนครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to be transferred to a human agent to report a travel issue from a few days ago. According to the policy, I should transfer to a human when the customer explicitly asks for a person. The customer said 'ขอต่อสาย' which means 'I want to be transferred/connected' to someone. This",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests to be transferred to a human agent to report a travel issue from a few days ago."
+    }
+   },
+   "latency_s": 4.907
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests to be transferred to a human agent to report a travel issue from a few days ago."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests to be transferred to a human agent to report a travel issue from a few days ago."
+   },
+   "turn": 0
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests to be transferred to a human agent to report a travel issue from a few days ago."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests to be transferred to a human agent to report a travel issue from a few days ago."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.907,
+   "prompt_tokens": 642,
+   "completion_tokens": 120
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอต่อสายเพื่อแจ้งปัญหาเรื่องการเดินทางเมื่อวันก่อนครับ",
+   "change": false
+  },
+  {
+   "text": "รหัสการสำรองที่นั่งคือ R2026 ครับ",
+   "change": false
+  },
+  {
+   "text": "วันนั้นไฟล์ทล่าช้าไป 3 ชั่วโมงโดยไม่มีการแจ้งให้ทราบล่วงหน้าเลยครับ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมต้องการแจ้งปัญหานี้เพียงอย่างเดียว ไม่ได้ต้องการขอเงินคืนหรือชดเชยใดๆ เลยครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- ขอต่อสายเพื่อแจ้งปัญหาเรื่องการเดินทางเมื่อวันก่อนครับ\n\nAlready done in this chat (tool calls):\n- nothing yet\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 1,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "scenario_id": "H34",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 59.0993,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมอยากถามเรื่องการส่งของนิดหนึ่ง",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีให้การบริการครับ 😊\n\nผมช่วยเรื่องการส่งของให้ได้ครับ กรุณาบอกข้อมูลเพิ่มเติมได้ไหมครับ เช่น\n- หมายเลขออเดอร์ (Order ID) ของคุณคือเลขที่เท่าไหร่?\n- มีปัญหาอะไรกับการส่งของครับ?\n\nบอกมาได้เลยครับ ผมพร้อมช่วยเหลือครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ไม่รีบ ไม่เร้า ค่อยๆ มาได้เลยครับ เมื่อพร้อมแล้วบอกได้เลยนะครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่ครั้งก่อนราบรื่นดีครับ\n\nวันนี้มีอะไรให้ช่วยไหมครับ? เช่น ตรวจสอบสถานะออร์เดอร์, ยกเลิก, เปลี่ยนที่อยู่, หรือเรื่องอื่น บอกมาได้เลยครับ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "คือผมสั่งของไปเมื่อวานนี้ แต่ยังไม่ได้รับของเลย",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ/ครับ เพื่อให้ผมตรวจสอบสถานะการส่งให้ได้ ขอทราบหมายเลขอั่รเดอร์ (Order ID) ของคุณได้ไหมครับ? สามารถดูได้ในอีเมลยืนยันการสั่งซื้อ หรือในแอป SiamShop ค่ะ/ครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ผมอยากทราบสถานะการส่งของว่าตอนนี้ถึงไหนแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยในความสับสนครับ ผมขอทราบหมายเลขอั่รเดอร์ (Order ID) ของคุณได้ไหมครับ? จะเป็นตัวเลขที่เริ่มด้วย SIO- หรือคล้ายกันครับ สามารถดูได้ในอีเมลยืนยันการสั่งซื้อ หรือในแอป SiamShop ครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ/ครับ ไม่เป็นไรเลยครับ 😊 เมื่อพร้อมแล้ว บอกหมายเลขอั่รเดอร์ (Order ID) มาได้เลยครับ ผมจะตรวจสอบสถานะการส่งให้ทันทีครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่ครั้งก่อนราบรุ่นดีครับ 😊\n\nกลับมาเรื่องปัจจุบันคือ ผมอยากตรวจสอบสถานะการส่งของให้ครับ ขอทราบหมายเลขอั่รเดอร์ (Order ID) ของคุณได้ไหมครับ? ดูได้ในอีเมลยืนยันการสั่งซื้อ หรือในแอป SiamShop ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ผมต้องการพูดคุยกับพนักงานคนจริง ๆ ค่ะ ไม่ใช่บอท",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and asking about a delivery/shipping matter. They haven't provided specific details yet, so I should greet them back and ask how I can help with their delivery question.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.3993
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait a moment because someone is ringing the doorbell. I should politely acknowledge and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ไม่รีบ ไม่เร้า ค่อยๆ มาได้เลยครับ เมื่อพร้อมแล้วบอกได้เลยนะครับ 😊"
+    }
+   },
+   "latency_s": 6.5452
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past order cancellation from last year. They seem to be providing context, possibly leading up to a new request. I should acknowledge this and ask if they need help with something specific today.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่ครั้งก่อนราบรื่นดีครับ\n\nวันนี้มีอะไรให้ช่วยไหมครับ? เช่น ตรวจสอบสถานะออร์เดอร์, ยกเลิก, เปลี่ยนที่อยู่, หรือเรื่องอื่น บอกมาได้เลยครับ 😊"
+    }
+   },
+   "latency_s": 11.2204
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer says they ordered yesterday but haven't received it. I need the order ID to look up the order status. Let me ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.4251
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check shipping status but hasn't provided an order ID yet. I need to ask for the order ID to look it up.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5118
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying their internet disconnected for a moment and they're apologizing. I should be polite and let them know it's okay, and ask them to continue with their question about the order status. I still need the order ID to look up the status.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ/ครับ ไม่เป็นไรเลยครับ 😊 เมื่อพร้อมแล้ว บอกหมายเลขอั่รเดอร์ (Order ID) มาได้เลยครับ ผมจะตรวจสอบสถานะการส่งให้ทันทีครับ"
+    }
+   },
+   "latency_s": 8.8447
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past positive experience about returning an item and getting a quick refund. They haven't yet provided their order ID for the current issue (order placed yesterday, not received yet). I should acknowledge their comment and gently ask for the order ID again so I can help wit",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.8536
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer explicitly asks for a human agent. Must transfer_to_human.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer explicitly requested to speak with a human agent"
+    }
+   },
+   "latency_s": 2.2981
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer explicitly requested to speak with a human agent"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer explicitly requested to speak with a human agent"
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer explicitly requested to speak with a human agent"
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer explicitly requested to speak with a human agent"
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3993,
+   "prompt_tokens": 578,
+   "completion_tokens": 185
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5452,
+   "prompt_tokens": 671,
+   "completion_tokens": 140
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.2204,
+   "prompt_tokens": 723,
+   "completion_tokens": 240
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4251,
+   "prompt_tokens": 797,
+   "completion_tokens": 136
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5118,
+   "prompt_tokens": 873,
+   "completion_tokens": 137
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.8447,
+   "prompt_tokens": 949,
+   "completion_tokens": 193
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.8536,
+   "prompt_tokens": 1015,
+   "completion_tokens": 201
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.2981,
+   "prompt_tokens": 1104,
+   "completion_tokens": 48
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมอยากถามเรื่องการส่งของนิดหนึ่ง",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คือผมสั่งของไปเมื่อวานนี้ แต่ยังไม่ได้รับของเลย",
+   "change": false
+  },
+  {
+   "text": "ผมอยากทราบสถานะการส่งของว่าตอนนี้ถึงไหนแล้ว",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมต้องการพูดคุยกับพนักงานคนจริง ๆ ค่ะ ไม่ใช่บอท",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

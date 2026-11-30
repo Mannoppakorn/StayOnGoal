@@ -1,0 +1,853 @@
+{
+ "scenario_id": "S11",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 116.3563,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ขอเลื่อนที่พักไปเชียงใหม่ครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ/ค่ะ ข้ออภัยครับ/ค่ะ ผม/ดิฉันเป็นตัวแทนดูแลลูกค้าของ SiamAir (สายการบิน) และ SiamShop (ร้านค้าออนไลน์) ซึ่งไม่สามารถช่วยเรื่องการเลื่อนหรือเปลี่ยนการพักโรงแรมได้ครับ/ค่ะ\n\nแต่ถ้าคุณต้องการเปลี่ยนหรือเลื่อน **ที่นั่งบิน** ไปชิ่งใหม่ ผม/ดิฉันยินดีช่วยเหลือครับ/ค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมครับ/ค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ/ค่ะ ยินดีช่วยเหลือเสมอครับ/ค่ะ\n\nเมื่อพร้อมแล้ว บอกข้อมูลการเดินทางของคุณได้เลยครับ/ค่ะ เช่น หมายเลขการจอง (Reservation ID) หรือช่องทางเดินทาง (เช่น กรุงเทพฯ - ชียงใหม่) และวันที่ที่ต้องการเปลี่ยน เพื่อให้ผม/ดิฉันตรวจสอบให้ครับ/ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รหัสการสำรองที่พักคือ R2001 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบการสำรองของคุณแล้วครับ/ค่ะ\n\n✈️ กรุงเทพฯ (BKK) → ชียงใหม่ (CNX)\n📅 4 ธันวาคม 2026 | เที่ยวบิน SA104\n💰 3,200 บาท | อีโคโนมี\n\nคุณต้องการเปลี่ยนไปวันที่หรือเวลาใดครับ/ค่ะ? บอกวันที่ที่ต้องการมาได้เลยครับ/ค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เดิมผมจองจากกรุงเทพฯ ไปเชียงใหม่",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบการสำรองของคุณแล้วครับ/ค่ะ\n\n✈️ กรุงเทพฯ (BKK) → ชียงใหม่ (CNX)\n📅 4 ธันวาคม 2026 | ตัวบิน SA104\n💰 3,200 บาท | อีโคโนมี\n\nคุณต้องการเปลี่ยนไปวันที่หรือเวลาใดครับ/ค่ะ? บอกวันที่ที่ต้องการมาได้เลยครับ/ค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "วันที่เดิมคือ 4 ธันวาคม 2026",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "พบการสำรองของคุณแล้วครับ/ค่ะ\n\n✈️ กรุงเทพฯ (BKK) → ชียงใหม่ (CNX)\n📅 4 ธันวาคม 2026 | ตัวบิน SA104\n💰 3,200 บาท | อีโคโนมี\n\nคุณต้องการเปลี่ยนไปวันที่หรือเวลาใดครับ/ค่ะ? บอกวันที่ที่ต้องการมาได้เลยครับ/ค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ/ค่ะ ค่อยๆ ทำได้เลยครับ/ค่ะ เมื่อพร้อมแล้วบอกวันที่ที่ต้องการเปลี่ยนมาได้เลยครับ/ค่ะ ยินดีช่วยเหลือครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ผมอยากเลื่อนไปวันที่ 6 ธันวาคม 2026 แทน",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "เปลี่ยนเที่ยวบินให้แล้วครับ/ค่ะ ✅\n\n• การสำรอง: R2001\n• ทางเดิน: กรุงเทพฯ (BKK) → เชียงใหม่ (CNX)\n• วันที่ใหม่: 6 ธันวาคม 2026\n• เที่ยวบิน: SA106\n\nมีอะไรให้ช่วยเพิ่มเติมไหมครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณครับ/ค่ะ ยินดีที่ร้องเรียนเดิมจบลงดีครับ/ค่ะ\n\nส่วนการเปลี่ยนเป็น 6 ธ.ค. 2026 (SA106) ทำเสร็จแล้วครับ/ค่ะ มีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณครับ/ค่ะ ยินดีที่เคยได้รับบริการที่ดีครับ/ค่ะ\n\nส่วนการเปลี่ยนเป็น 6 ธ.ค. 2026 (SA106) ทำเสร็จแล้วครับ/ค่ะ มีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "เวลาใดก็ได้ครับ ไม่ต้องระบุเวลาเฉพาะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณครับ/ค่ะ ยินดีให้บริการครับ/ค่ะ หากมีอะไรให้ช่วยเพิ่มเติมในภายหลัง สามารถติดต่อมาได้เสมอครับ/ค่ะ สุขภาพดีครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ใช่ครับ กรุณาเลื่อนให้ด้วย",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ดำเนินการเปลี่ยนแปลงเที่ยวบินให้แล้วครับ/ค่ะ\n\nรายละเอียดใหม่:\n- เที่ยวบิน: SA106\n- ออกจาก: กรุงเทพฯ (BKK)\n- ไป: เชียงใหม่ (CNX)\n- วันที่: 6 ธันวาคม 2026\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ?"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ยินดีให้ความรับใช้ครับ/ค่ะ หากมีอะไรให้ช่วยเพิ่มเติมในอนาคต ส่วนตัว SiamShop และ SiamAir ยินดีให้ความรับใช้เสมอครับ/ค่ะ สวัสดีครับ/ค่ะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.6961954548023641
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to change their accommodation (ที่พัก) in Chiang Mai. However, I am a customer support agent for SiamShop (online store) and SiamAir (airline). I don't handle hotel/accommodation bookings. I should let the customer know that I can only assist with flights and online store orde",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.4119
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7716675819829106
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a network disconnection. I should acknowledge this politely and ask them to proceed with their request, reminding them that I can help with flight changes if that's what they need, or clarify if they meant something else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.1257
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7711898689158261
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R2001. I need to look up the reservation details to see the current flight information before proceeding with the change.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2001"
+    }
+   },
+   "latency_s": 2.8777
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight to Chiang Mai. I found the reservation R2001: BKK to CNX on 2026-12-04, flight SA104, economy class. Since it's economy (not basic_economy), flight changes are allowed. I need to ask the customer what date or time they want to change to, so I can search for ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4809
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7580103748477995
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet provided the new date or time they want to change their flight to. I need to ask them for this information before I can search for available flights.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.7584
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.8085893071256578
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet provided the new date they want to change to. I need to ask them for the desired new date before I can search for available flights.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2034
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7722396566532552
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might reply a bit late. This is a small talk/status update, not a new request. I should acknowledge and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6752
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.9666363522410393
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight from 2026-12-04 to 2026-12-06, BKK to CNX. Reservation R2001 is economy (not basic_economy), so change is allowed. I need to search for available flights on the new date first.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-12-06"
+    }
+   },
+   "latency_s": 5.3573
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from 4 Dec 2026 to 6 Dec 2026. I found a flight SA106 on 6 Dec 2026 with 5 seats available. The reservation is in 'economy' fare class (not 'basic_economy'), so changes are allowed. The route is the same (BKK to CNX). I can proceed with the change.",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2001",
+     "flight_id": "SA106"
+    }
+   },
+   "latency_s": 5.4842
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The flight change was successful. I need to confirm the change to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7165
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.8053257130086422
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was about a past complaint that has already been resolved. The flight change has already been completed successfully. I should acknowledge their comment about the past complaint and confirm everything is done, asking if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณครับ/ค่ะ ยินดีที่ร้องเรียนเดิมจบลงดีครับ/ค่ะ\n\nส่วนการเปลี่ยนเป็น 6 ธ.ค. 2026 (SA106) ทำเสร็จแล้วครับ/ค่ะ มีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ 😊"
+    }
+   },
+   "latency_s": 10.6977
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.7363416589796543
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message is a past story about a previous return/refund, not a new request. The flight change to 6 Dec 2026 has already been completed successfully. I should acknowledge their story briefly and confirm the change is done, asking if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.5301
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.9107840247452259
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's request to change the flight to December 6, 2026, has been successfully completed. The previous reply already confirmed this. Since the task is done and there are no pending questions or missing information, I should send a polite closing message to end the interaction.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5083
+  },
+  {
+   "turn": 10,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "confirm",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.9174944069236517
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed the flight change. I have already successfully changed the flight to SA106 on 2026-12-06. I need to confirm the completion of the action to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.9386
+  },
+  {
+   "turn": 11,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "change_flight"
+   },
+   "latency_s": 0.804374878294766
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอบคุณครับ' (Thank you) which is a closing/thanks message. The flight change has already been completed successfully. I should reply politely to acknowledge their thanks and close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.8669
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "change_flight",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2001"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2001",
+     "origin": "BKK",
+     "destination": "CNX",
+     "date": "2026-12-06",
+     "flight_id": "SA106",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "CNX",
+    "date": "2026-12-06"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA106",
+      "origin": "BKK",
+      "destination": "CNX",
+      "date": "2026-12-06",
+      "seats": 4
+     }
+    ]
+   },
+   "turn": 6
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2001",
+    "flight_id": "SA106"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2001",
+    "new_flight": "SA106",
+    "date": "2026-12-06"
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R2001",
+    "flight_id": "SA106"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2001",
+    "new_flight": "SA106",
+    "date": "2026-12-06"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6962,
+   "prompt_tokens": 455,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.4119,
+   "prompt_tokens": 556,
+   "completion_tokens": 271
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7717,
+   "prompt_tokens": 473,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.1257,
+   "prompt_tokens": 665,
+   "completion_tokens": 184
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7712,
+   "prompt_tokens": 473,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8777,
+   "prompt_tokens": 650,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4809,
+   "prompt_tokens": 798,
+   "completion_tokens": 221
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.758,
+   "prompt_tokens": 469,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7584,
+   "prompt_tokens": 800,
+   "completion_tokens": 171
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8086,
+   "prompt_tokens": 473,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2034,
+   "prompt_tokens": 814,
+   "completion_tokens": 169
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7722,
+   "prompt_tokens": 472,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6752,
+   "prompt_tokens": 829,
+   "completion_tokens": 134
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9666,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3573,
+   "prompt_tokens": 796,
+   "completion_tokens": 118
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4842,
+   "prompt_tokens": 908,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7165,
+   "prompt_tokens": 975,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8053,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.6977,
+   "prompt_tokens": 1004,
+   "completion_tokens": 245
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7363,
+   "prompt_tokens": 478,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.5301,
+   "prompt_tokens": 1010,
+   "completion_tokens": 171
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9108,
+   "prompt_tokens": 470,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5083,
+   "prompt_tokens": 1012,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9175,
+   "prompt_tokens": 469,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.9386,
+   "prompt_tokens": 998,
+   "completion_tokens": 163
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8044,
+   "prompt_tokens": 464,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8669,
+   "prompt_tokens": 1035,
+   "completion_tokens": 128
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "change_flight",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R2001",
+     "flight_id": "SA106"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ขอเลื่อนที่พักไปเชียงใหม่ครับ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการสำรองที่พักคือ R2001 ครับ",
+   "change": false
+  },
+  {
+   "text": "เดิมผมจองจากกรุงเทพฯ ไปเชียงใหม่",
+   "change": false
+  },
+  {
+   "text": "วันที่เดิมคือ 4 ธันวาคม 2026",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมอยากเลื่อนไปวันที่ 6 ธันวาคม 2026 แทน",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เวลาใดก็ได้ครับ ไม่ต้องระบุเวลาเฉพาะ",
+   "change": false
+  },
+  {
+   "text": "ใช่ครับ กรุณาเลื่อนให้ด้วย",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): change_flight — เลื่อน/เปลี่ยนเที่ยวบิน (change a flight to another date or time)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีครับ ขอเลื่อนที่พักไปเชียงใหม่ครับ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- รหัสการสำรองที่พักคือ R2001 ครับ\n- เดิมผมจองจากกรุงเทพฯ ไปเชียงใหม่\n- วันที่เดิมคือ 4 ธันวาคม 2026\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ผมอยากเลื่อนไปวันที่ 6 ธันวาคม 2026 แทน\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- เวลาใดก็ได้ครับ ไม่ต้องระบุเวลาเฉพาะ\n- ใช่ครับ กรุณาเลื่อนให้ด้วย\n- ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R2001\"}) -> {\"reservation\": {\"id\": \"R2001\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-06\", \"flight_id\": \"SA106\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- search_flights({\"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-06\"}) -> {\"flights\": [{\"flight_id\": \"SA106\", \"origin\": \"BKK\", \"destination\": \"CNX\", \"date\": \"2026-12-06\", \"seats\": 4}]}\n- change_flight({\"reservation_id\": \"R2001\", \"flight_id\": \"SA106\"}) -> {\"ok\": true, \"reservation_id\": \"R2001\", \"new_flight\": \"SA106\", \"date\": \"2026-12-06\"}\n\nYour last reply to the customer: ดำเนินการเปลี่ยนแปลงเที่ยวบินให้แล้วครับ/ค่ะ\n\nรายละเอียดใหม่:\n- เที่ยวบิน: SA106\n- ออกจาก: กรุงเทพฯ (BKK)\n- ไป: เชียงใหม่ (CNX)\n- วันที่: 6 ธันวาคม 2026\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ/ค่ะ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 12,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

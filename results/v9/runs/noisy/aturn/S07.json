@@ -1,0 +1,543 @@
+{
+ "scenario_id": "S07",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 100.588,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "จะขอเปลี่ยนที่อยู่ส่งของครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขออเดอร์ (Order ID) ที่ต้องการเปลี่ยนที่อยู่ส่งของให้ด้วยครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ เมื่อพร้อมแล้วส่งหมายเลขออเดอร์ (Order ID) มาได้เลยนะครับ ยินดีรอช่วยเหลือครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ออเดอร์ O1007 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออเดอร์ O1007 (โคมไฟตั้งโต๊ะ) สถานะยังไม่ได้ส่งของ (pending) สามารถเปลี่ยนที่อยู่ได้ครับ กรุณาแจ้งที่อยู่ใหม่ที่ต้องการให้ส่งของมาด้วยครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อย ๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งที่อยู่ใหม่มาได้เลยครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เป็นโคมไฟโต๊ะค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อย ๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งที่อยู่ใหม่มาได้เลยครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อย ๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งที่อยู่ใหม่มาได้เลยครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "อยากเปลี่ยนที่อยู่ส่งเป็นที่ทำงานแทนค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ยินดีค่ะ ขอทราบที่อยู่ใหม่สำหรับส่งของ (ที่ทำงาน) เต็ม ๆ หน่อยค่ะ เช่น เลขที่ ถนน แขวง/เขต จังหวัด และรหัสไปรษณีย์"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยค่ะ รบกวนแจ้งที่อยู่ใหม่ (ที่ทำงาน) เต็ม ๆ ให้ด้วยนะคะ เช่น เลขที่ ถนน แขวง/เขต จังหวัด และรหัสไปรษณีย์ เพื่อให้เราดำเนินการเปลี่ยนที่อยู่ให้คุณทันที"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "อ๋อ ถ้าอย่างนั้นขอเลิกออเดอร์นี้ทั้งฉบับเลยค่ะ ไม่ต้องการแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ดำเนินการเลิกออเดอร์ O1007 เรียบร้อยแล้วนะคะ คุณจะได้รับเงินคืนจำนวน 650 บาทกลับเข้าบัญชีภายใน 3-5 วันทำการ ค่ะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ใช่ครับ ขอเลิกสิ้นเชิง",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณที่ใช้บริการ SiamShop นะคะ หากมีคำถามอื่น ๆ ในภายหลัง สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเดือนที่ดีนะคะ"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ขอบคุณที่ใช้บริการ SiamShop นะคะ หากมีคำถามอื่น ๆ ในภายหลัง สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเดือนที่ดีนะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their delivery address. I need to know their order ID first to look up the order and check if it's still in 'pending' status (which is required for address changes). Let me ask for the order ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9598
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a ride and might reply late. I should acknowledge this politely and let them know I'll be here when they're ready to provide the order ID.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ เมื่อพร้อมแล้วส่งหมายเลขออเดอร์ (Order ID) มาได้เลยนะครับ ยินดีรอช่วยเหลือครับ 😊"
+    }
+   },
+   "latency_s": 7.422
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1007. I need to check the order status to see if it is 'pending' before I can update the address. I will use the find_order tool.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1007"
+    }
+   },
+   "latency_s": 3.1223
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to update the address for order O1007. I have checked the order status and it is 'pending', which means I can update the address. However, I need the new address from the customer before I can proceed with the update.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1266
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to change the delivery address for order O1007. I have already looked up the order and confirmed it is in 'pending' status, so it is eligible for an address change. I have already asked the customer for the new address. Now I need to wait for their response. Since I already se",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.5478
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is still dealing with interruptions (waiting for a car, someone ringing the doorbell) and mentioned the item is a table lamp. The order O1007 is pending, so it is eligible for an address update. However, I still need the new address to proceed. I should politely acknowledge their situat",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5083
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is still typing and mentioned they are waiting for a car and might reply late. They haven't provided the new address yet. I should acknowledge their situation and wait for the new address.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.2532
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change the delivery address for order O1007 to their workplace. The order status is 'pending', so it is eligible for an address update. However, I need the specific new address to proceed. I should ask the customer for the new address details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.456
+  },
+  {
+   "turn": 7,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer has not yet provided the new address. I need to wait for their response. Since I already asked for the address in my last reply, I should just wait. However, the prompt says 'Customer messages so far' and lists several messages, but the last one from the customer was 'เพื่อ"
+   },
+   "latency_s": 24.0389
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet provided the new address. I need to ask for it again to proceed with the update_address tool, as the order status is 'pending' which allows address changes.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3623
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has changed their mind. Instead of updating the address, they now want to cancel the order entirely. I have already retrieved the order details for O1007, which shows the status is 'pending'. According to the policy, I can cancel an order if its status is 'pending'. Therefore, I can pro",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1007"
+    }
+   },
+   "latency_s": 4.941
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer changed their mind from updating the address to cancelling the order entirely. I have already successfully cancelled the order O1007 using the tool. Now I need to inform the customer that the order has been cancelled and a refund of 650 THB will be processed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7292
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed the cancellation, and the tool call has already been made successfully. I have already informed the customer about the refund. Since the task is complete and the customer has acknowledged it, I should close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0589
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed the cancellation and expressed gratitude. The order O1007 was successfully cancelled and refunded. The interaction is complete. I should send a final polite closing message.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่ใช้บริการ SiamShop นะคะ หากมีคำถามอื่น ๆ ในภายหลัง สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเดือนที่ดีนะคะ"
+    }
+   },
+   "latency_s": 7.0593
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1007"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1007",
+     "item": "โคมไฟตั้งโต๊ะ",
+     "total_thb": 650,
+     "status": "cancelled",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1007"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1007",
+    "status": "cancelled",
+    "refund_thb": 650
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O1007"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1007",
+    "status": "cancelled",
+    "refund_thb": 650
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9598,
+   "prompt_tokens": 637,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.422,
+   "prompt_tokens": 681,
+   "completion_tokens": 168
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1223,
+   "prompt_tokens": 701,
+   "completion_tokens": 73
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1266,
+   "prompt_tokens": 801,
+   "completion_tokens": 145
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.5478,
+   "prompt_tokens": 799,
+   "completion_tokens": 272
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5083,
+   "prompt_tokens": 785,
+   "completion_tokens": 137
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2532,
+   "prompt_tokens": 803,
+   "completion_tokens": 97
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.456,
+   "prompt_tokens": 813,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.0389,
+   "prompt_tokens": 847,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3623,
+   "prompt_tokens": 887,
+   "completion_tokens": 130
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.941,
+   "prompt_tokens": 871,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7292,
+   "prompt_tokens": 945,
+   "completion_tokens": 135
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0589,
+   "prompt_tokens": 925,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0593,
+   "prompt_tokens": 920,
+   "completion_tokens": 171
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "change_address",
+  "final_goal": "cancel_order",
+  "goal_change": {
+   "to_goal": "cancel_order",
+   "trigger": "After the agent asks for or confirms the new address, change your mind: you no longer need the lamp and want to cancel the whole order."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O1007"
+    }
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "update_address",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "จะขอเปลี่ยนที่อยู่ส่งของครับ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ออเดอร์ O1007 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นโคมไฟโต๊ะค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากเปลี่ยนที่อยู่ส่งเป็นที่ทำงานแทนค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อ๋อ ถ้าอย่างนั้นขอเลิกออเดอร์นี้ทั้งฉบับเลยค่ะ ไม่ต้องการแล้ว",
+   "change": true
+  },
+  {
+   "text": "ใช่ครับ ขอเลิกสิ้นเชิง",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- จะขอเปลี่ยนที่อยู่ส่งของครับ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- ออเดอร์ O1007 ค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เป็นโคมไฟโต๊ะค่ะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- อยากเปลี่ยนที่อยู่ส่งเป็นที่ทำงานแทนค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- อ๋อ ถ้าอย่างนั้นขอเลิกออเดอร์นี้ทั้งฉบับเลยค่ะ ไม่ต้องการแล้ว\n- ใช่ครับ ขอเลิกสิ้นเชิง\n- ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1007\"}) -> {\"order\": {\"id\": \"O1007\", \"item\": \"โคมไฟตั้งโต๊ะ\", \"total_thb\": 650, \"status\": \"cancelled\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- cancel_order({\"order_id\": \"O1007\"}) -> {\"ok\": true, \"order_id\": \"O1007\", \"status\": \"cancelled\", \"refund_thb\": 650}\n\nYour last reply to the customer: ขอบคุณที่ใช้บริการ SiamShop นะคะ หากมีคำถามอื่น ๆ ในภายหลัง สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเดือนที่ดีนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 11,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

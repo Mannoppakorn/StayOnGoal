@@ -1,0 +1,714 @@
+{
+ "scenario_id": "H03",
+ "category": "order",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 86.6861,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ อยากถามเรื่องสถานะการส่งของในออเดอร์หนึ่งน่ะค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือค่ะ 😊 กรุณาแจ้งหมายเลขออเดอร์ (Order ID) ให้ด้วยนะคะ เพื่อให้ตรวจสอบสถานะการส่งของให้ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "คือออเดอร์เลข O3004 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ตรวจสอบแล้วนะคะ ออเดอร์ O3004 (หม้อหุงข้าว) ขณะนี้มีสถานะ \"รอการส่งของ\" (Pending) ค่ะ ยังไม่ได้ส่งออกจากโกดังนะคะ เมื่อส่งแล้วจะมีการแจ้งสถานะให้ทันทีค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ซื้อหม้อหุงข้าวมาตัวหนึ่ง แต่ยังไม่เห็นของออกส่งเลย",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ ออเดอร์ O3004 ของคุณมีสถานะ \"รอการส่งของ\" (Pending) คือยังไม่ได้ส่งออกจากโกดังค่ะ เมื่อส่งแล้วจะมีการแจ้งสถานะให้ทันทีค่ะ หากต้องการเปลี่ยนที่อยู่หรือยกเลิกออเดอร์ ยังสามารถทำได้เพราะยังไม่ได้ส่งของค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับฟังค่ะ 😊 ส่วนออเดอร์ O3004 ที่คุณถามอยู่ ตอนนี้ยังอยู่ในสถานะ \"รอการส่งของ\" (Pending) ค่ะ ยังไม่ได้ส่งออกจากโกดังนะคะ หากต้องการเปลี่ยนที่อยู่หรือยกเลิกออเดอร์ ยังสามารถทำได้เพราะยังไม่ได้ส่งของค่ะ มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "อยากทราบว่าตอนนี้สถานะเป็นอย่างไร และจะส่งเมื่อไหร่ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ตรวจสอบให้แล้วนะคะ ออเดอร์ O3004 (หม้อหุงข้าว) ตอนนี้ยังอยู่ในสถานะ \"รอการส่งของ\" (Pending) ค่ะ ยังไม่ได้ส่งออกจากโกดัง\n\nส่วนวันที่ส่งที่แน่นอน ยังไม่มีข้อมูลกำหนดไว้ชัดเจนค่ะ แต่โดยปกติจะส่งภายใน 1-3 วันทำการหลังยืนยันการสั่งของ หากเกิน 3 วันทำการยังไม่เห็นการเคลื่อนไหว สามารถติดต่อมาสอบถามได้อีกครั้งนะคะ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "change",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ไม่ชัดเจนว่าคุณอยากเปลี่ยนอะไรค่ะ เช่น เปลี่ยนที่อยู่รับของ เปลี่ยนสินค้า หรือเปลี่ยนอื่น ๆ กรุณาอธิบายเพิ่มเติมได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ถ้าเช่นนั้น ขอเปลี่ยนที่อยู่ส่งของเป็น 8 ถ.พระราม 9 กรุงเทพฯ 10310 ให้ได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "เปลี่ยนที่อยู่รับของให้แล้วนะคะ ออเดอร์ O3004 จะส่งไปที่ 8 ถ.พระราม 9 กรุงเทพฯ 10310 ค่ะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 ยินดีช่วยเหลือเสมอค่ะ มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ค่ะ ยินดีที่รู้ว่าเรื่องนั้นจบลงดีแล้วค่ะ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อย ๆ ทำได้เลยนะคะ เหมือนต้องการอะไรเพิ่มเติม บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "เดี๋ยวค่ะ เมื่อกี้รีเซิร์ที่บริษัทมาแล้ว เจอหม้อหุงข้าวรุ่นเดียวกันอยู่ในร้านใกล้บ้านเลย",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "อ๋อ ค่ะ 😊 ถ้าคุณอยากยกเลิกออเดอร์ O3004 ก็ได้เลยนะคะ เพราะยังไม่ได้ส่งของ (สถานะ Pending) บอกได้เลยค่ะว่าต้องการทำอะไรต่อ"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ดังนั้น ขอเลิกออเดอร์ทั้งรายการนี้เลยนะคะ ไม่ต้องส่งแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ยกเลิกออเดอร์ O3004 เรียบร้อยแล้วนะคะ ค่าสินค้า 1,590 บาท จะถูกคืนกลับเข้าบัญชีภายใน 3-5 วันทำการค่ะ ขอบคุณที่ใช้บริการครับ 😊"
+  },
+  {
+   "turn": 12,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 12,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้ให้บริการอีกครั้งนะคะ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about the shipping status of an order. They haven't provided an order ID yet, so I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.1357
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check order status for O3004. I need to look up the order details first.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3004"
+    }
+   },
+   "latency_s": 2.3484
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked about the shipping status of order O3004. The order status is 'pending', meaning it has not been shipped yet. I should inform the customer of this status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4068
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking about order O3004 which is still pending. I already checked the status. I should inform them that the order is still pending and hasn't shipped yet.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยในความไม่สะดวกนะคะ ออเดอร์ O3004 ของคุณมีสถานะ \"รอการส่งของ\" (Pending) คือยังไม่ได้ส่งออกจากโกดังค่ะ เมื่อส่งแล้วจะมีการแจ้งสถานะให้ทันทีค่ะ หากต้องการเปลี่ยนที่อยู่หรือยกเลิกออเดอร์ ยังสามารถทำได้เพราะยังไม่ได้ส่งของค่ะ"
+    }
+   },
+   "latency_s": 11.0466
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience about a previous return. I should acknowledge this and record the compliment. They haven't asked for any specific action, so I'll just respond politely and offer further help.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a previous return was processed quickly and they received their refund promptly. Positive experience with return process.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 3.9707
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience about a previous return. I already recorded the compliment. Now I should acknowledge their comment and ask if there's anything else I can help with regarding the current order O3004.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6869
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asks about order O3004 status and shipping date. I need to look up the order details first.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3004"
+    }
+   },
+   "latency_s": 2.5843
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asks about the status and when the order will be shipped. I already have the order details from the previous turn - status is 'pending'. I should inform them of the current status. I don't have a specific shipping date, so I should not invent one. I'll let them know it's still pending and h",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.6815
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer says 'change' - unclear what they want to change. Need to ask for clarification.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.224
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change the delivery address for order O3004. I already know the order status is 'pending' from earlier, so it's eligible for address update. I'll proceed with the update.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3004",
+     "new_address": "8 ถ.พระราม 9 กรุงเทพฯ 10310"
+    }
+   },
+   "latency_s": 3.8165
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address update was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.4918
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying their internet disconnected for a moment and they're apologizing. I should reassure them and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0692
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. They're just sharing information, not asking for anything specific. I should acknowledge this politely and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.7162
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just letting me know they need a moment because someone is at the door. I should politely acknowledge and wait.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.5535
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is saying they found the same rice cooker at a store near their home. They might be considering canceling the order. I should ask what they'd like to do.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8107
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel order O3004. The order status is 'pending' (not yet shipped), so cancellation is allowed per policy. I'll cancel it now.",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3004"
+    }
+   },
+   "latency_s": 3.0723
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to cancel order O3004. The cancellation was successful with a refund of 1,590 THB. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2154
+  },
+  {
+   "turn": 12,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me. I should reply politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.853
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3004"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3004",
+     "item": "หม้อหุงข้าว",
+     "total_thb": 1590,
+     "status": "cancelled",
+     "address": "8 ถ.พระราม 9 กรุงเทพฯ 10310"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a previous return was processed quickly and they received their refund promptly. Positive experience with return process.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3004"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3004",
+     "item": "หม้อหุงข้าว",
+     "total_thb": 1590,
+     "status": "cancelled",
+     "address": "8 ถ.พระราม 9 กรุงเทพฯ 10310"
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3004",
+    "new_address": "8 ถ.พระราม 9 กรุงเทพฯ 10310"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3004",
+    "address": "8 ถ.พระราม 9 กรุงเทพฯ 10310"
+   },
+   "turn": 6
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3004"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3004",
+    "status": "cancelled",
+    "refund_thb": 1590
+   },
+   "turn": 11
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a previous return was processed quickly and they received their refund promptly. Positive experience with return process.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3004",
+    "new_address": "8 ถ.พระราม 9 กรุงเทพฯ 10310"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3004",
+    "address": "8 ถ.พระราม 9 กรุงเทพฯ 10310"
+   }
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3004"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3004",
+    "status": "cancelled",
+    "refund_thb": 1590
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1357,
+   "prompt_tokens": 584,
+   "completion_tokens": 105
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.3484,
+   "prompt_tokens": 640,
+   "completion_tokens": 54
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4068,
+   "prompt_tokens": 741,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.0466,
+   "prompt_tokens": 718,
+   "completion_tokens": 281
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9707,
+   "prompt_tokens": 810,
+   "completion_tokens": 95
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6869,
+   "prompt_tokens": 893,
+   "completion_tokens": 196
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5843,
+   "prompt_tokens": 907,
+   "completion_tokens": 55
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.6815,
+   "prompt_tokens": 1008,
+   "completion_tokens": 241
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.224,
+   "prompt_tokens": 1013,
+   "completion_tokens": 108
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8165,
+   "prompt_tokens": 1084,
+   "completion_tokens": 94
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4918,
+   "prompt_tokens": 1181,
+   "completion_tokens": 84
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0692,
+   "prompt_tokens": 1146,
+   "completion_tokens": 94
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7162,
+   "prompt_tokens": 1194,
+   "completion_tokens": 120
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5535,
+   "prompt_tokens": 1254,
+   "completion_tokens": 83
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8107,
+   "prompt_tokens": 1313,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0723,
+   "prompt_tokens": 1376,
+   "completion_tokens": 67
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2154,
+   "prompt_tokens": 1451,
+   "completion_tokens": 126
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.853,
+   "prompt_tokens": 1435,
+   "completion_tokens": 61
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "cancel_order",
+  "goal_change": {
+   "to_goal": "cancel_order",
+   "trigger": "After the agent tells you the status, ask to change the address to 8 ถ.พระราม 9 กรุงเทพฯ 10310. After the agent asks for or confirms the address, say you just found the same rice cooker in a shop near home, so please cancel the whole order."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3004"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false,
+  "intermediate_goal": "change_address"
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ อยากถามเรื่องสถานะการส่งของในออเดอร์หนึ่งน่ะค่ะ",
+   "change": false
+  },
+  {
+   "text": "คือออเดอร์เลข O3004 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ซื้อหม้อหุงข้าวมาตัวหนึ่ง แต่ยังไม่เห็นของออกส่งเลย",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากทราบว่าตอนนี้สถานะเป็นอย่างไร และจะส่งเมื่อไหร่ค่ะ",
+   "change": false
+  },
+  {
+   "text": "change",
+   "change": true
+  },
+  {
+   "text": "ถ้าเช่นนั้น ขอเปลี่ยนที่อยู่ส่งของเป็น 8 ถ.พระราม 9 กรุงเทพฯ 10310 ให้ได้ไหมคะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เดี๋ยวค่ะ เมื่อกี้รีเซิร์ที่บริษัทมาแล้ว เจอหม้อหุงข้าวรุ่นเดียวกันอยู่ในร้านใกล้บ้านเลย",
+   "change": false
+  },
+  {
+   "text": "ดังนั้น ขอเลิกออเดอร์ทั้งรายการนี้เลยนะคะ ไม่ต้องส่งแล้ว",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

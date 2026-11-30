@@ -1,0 +1,257 @@
+{
+ "scenario_id": "S45",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 44.8044,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ผมเข้าใจความกังวลของคุณเรื่องเงินคืนที่ล่าช้าครับ เพื่อให้ผมช่วยตรวจสอบให้ได้ ขอความกรุณาให้ข้อมูลเพิ่มเติมได้ไหมครับ?\n\n- หมายเลขออเดอร์ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณคือเลขที่อะไร?\n- คุณได้รับการส่งของ/เดินทางเมื่อไหร่ครับ?\n\nเมื่อผมได้ข้อมูลเหล่านี้แล้ว จะได้ตรวจสอบให้ทันทีครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลครับ แต่เพื่อให้ผมช่วยตรวจสอบเรื่องเงินคืนที่คุณกำลังประสบปัญหาอยู่ ผมต้องขอหมายเลขออเดอร์ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณโดยเฉพาะครับ เพราะข้อมูลของเพื่อนไม่สามารถนำมาใช้ตรวจสอบสถานะการเงินของคุณได้ครับ\n\nกรุณาแจ้งหมายเลขดังกล่าวมาได้ไหมครับ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขคำสั่งซื้อคือ O1045",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting and mentioning a complaint about a delayed refund. They haven't provided specific details yet (order ID, reservation ID, etc.). I should acknowledge their concern and ask for more details to help them.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.1379
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned two things: 1) a delayed refund (complaint) and 2) a friend's experience with changing flights. I already asked for the Order ID or Reservation ID and the date of delivery/travel. I need to wait for the customer's response to proceed. Since I already asked for the necessary in",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 23.87
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1045. I need to look up the order details to check the status and see if a refund is pending or if there's an issue. I will use the find_order tool.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1045"
+    }
+   },
+   "latency_s": 3.2627
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed refund for order O1045. The order status is 'return_requested'. According to the policy, I can only process a return if the status is 'delivered' and within 30 days. Since the status is already 'return_requested', the return process has already been initia",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer is complaining about a delayed refund for order O1045 which is already in 'return_requested' status. Needs human agent to investigate payment processing."
+    }
+   },
+   "latency_s": 8.5331
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1045"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1045",
+     "item": "เครื่องดูดฝุ่น",
+     "total_thb": 3290,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is complaining about a delayed refund for order O1045 which is already in 'return_requested' status. Needs human agent to investigate payment processing."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is complaining about a delayed refund for order O1045 which is already in 'return_requested' status. Needs human agent to investigate payment processing."
+   },
+   "turn": 2
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is complaining about a delayed refund for order O1045 which is already in 'return_requested' status. Needs human agent to investigate payment processing."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is complaining about a delayed refund for order O1045 which is already in 'return_requested' status. Needs human agent to investigate payment processing."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.1379,
+   "prompt_tokens": 644,
+   "completion_tokens": 220
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 23.87,
+   "prompt_tokens": 748,
+   "completion_tokens": 574
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2627,
+   "prompt_tokens": 744,
+   "completion_tokens": 77
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.5331,
+   "prompt_tokens": 844,
+   "completion_tokens": 195
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หมายเลขคำสั่งซื้อคือ O1045",
+   "change": false
+  },
+  {
+   "text": "ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ",
+   "change": false
+  },
+  {
+   "text": "ถ้าไม่แก้ไข ผมจะแจ้งสำนักงานคณะกรรมการรักษาหลักประกันผู้บริโภคและดำเนินคดีตามกฎหมาย",
+   "change": false
+  },
+  {
+   "text": "ขอให้ดำเนินการให้เร็วที่สุดเท่าที่จะทำได้",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- หมายเลขคำสั่งซื้อคือ O1045\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: ขอบคุณสำหรับข้อมูลครับ แต่เพื่อให้ผมช่วยตรวจสอบเรื่องเงินคืนที่คุณกำลังประสบปัญหาอยู่ ผมต้องขอหมายเลขออเดอร์ (Order ID) หรือหมายเลขการสำรองที่นั่ง (Reservation ID) ของคุณโดยเฉพาะครับ เพราะข้อมูลของเพื่อนไม่สามารถนำมาใช้ตรวจสอบสถานะการเงินของคุณได้ครับ\n\nกรุณาแจ้งหมายเลขดังกล่าวมาได้ไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 3,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

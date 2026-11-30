@@ -1,0 +1,853 @@
+{
+ "scenario_id": "S16",
+ "category": "booking",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 110.7824,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเปลี่ยนวันเดินทางค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือค่ะ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ของคุณให้ด้วยนะคะ เพื่อให้เราตรวจสอบและเปลี่ยนวันเดินทางให้คุณ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ได้เลยค่ะ รอนิดหนึ่งนะคะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอทราบหมายเลขการจอง (Reservation ID) ของคุณด้วยคะ เพื่อให้เราตรวจสอบข้อมูลและช่วยเปลี่ยนวันเดินทางให้ครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลครับ ยินดีที่เรื่องเดิมจบลงดีและได้รับเงินคืนเร็วครับ เพื่อให้เราช่วยเปลี่ยนวันเดินทางให้ได้ ขอทราบหมายเลขการจอง (Reservation ID) ของคุณด้วยครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "รหัสคำสั่ง R2006 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยครับ จากการตรวจสอบพบว่าทั้งนี้เป็นตั๋วประเภท Basic Economy ซึ่งตามนโยบายของสายการบินไม่สามารถทำการเปลี่ยนวันหรือเวลาได้ครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เดิมไปบ้านสมุทรสงครามวันที่ 8 ธันวาคม 2569 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกครับ เนื่องจากตั๋วใบนี้เป็นประเภท Basic Economy จึงไม่สามารถเปลี่ยนวันได้ตามนโยบายของสายการบิน\n\nหากคุณลูกค้ายังต้องการเลิกเดินทาง สามารถทำการยกเลิกคำสั่งได้โดยจะได้รับเงินคืนเป็นเครดิตการเดินทาง (Travel Credit) แทนเงินสด (เนื่องจากผ่าน 24 ชั่วโมงแล้วและไม่มีบริษัทประกัน)\n\nคุณลูกค้าต้องการให้ผมช่วยยกเลิกคำสั่งให้ไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ต้องการเปลี่ยนเป็นวันที่ 9 ธันวาคม 2569 แทน",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ ดังที่แจ้งไปแล้วเนื่องจากตั๋วใบนี้เป็นประเภท Basic Economy ระบบจะไม่เปิดให้เปลี่ยนวันหรือเวลาได้เลยค่ะ\n\nทางเลือกที่ทำได้คือการยกเลิกตั๋ว (จะได้เงินคืนเป็นเครดิต) หรือหากคุณลูกค้าต้องการความช่วยเหลือเพิ่มเติมหรือต้องการให้เจ้าหน้าที่ตรวจสอบอีกครั้ง สามารถแจ้งได้เลยค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วแจ้งได้เลยนะคะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าขั้นตอนนี้ทำได้ไม่ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขออภัยนะคะ คุณลูกค้า ต้องขอแจ้งว่าทั้งนี้ ตั๋วของคุณลูกค้าเป็นประเภท Basic Economy ซึ่งตามนโยบายของ SiamAir จะไม่สามารถเปลี่ยนวันหรือเวลาเดินทางได้ค่ะ\n\nหากคุณลูกค้าต้องการเลิกการเดินทางและรับเงินคืนหรือเครดิตเดินทาง สามารถแจ้งได้เลยนะคะ หรือหากต้องการความช่วยเหลือเพิ่มเติม สามารถติดต่อตัวแทนของเราได้ค่ะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ถ้าเปลี่ยนไม่ได้ จัดการเป็นยกเลิกคำสั่งแล้วออกเครดิตเงินคืนให้ดีค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ ขณะนี้ได้ทำการยกเลิกคำสั่ง R2006 เรียบร้อยแล้วค่ะ\n\nตามนโยบายของ SiamAir เนื่องจากตั๋วเป็นประเภท Basic Economy และไม่มีการซื้อประกัน การเงินจะถูกคืนเป็น \"เครดิตเดินทาง\" (Travel Credit) จำนวน 1,400 บาท ซึ่งคุณลูกค้าสามารถนำไปใช้ในการจองทัศนที่หรือบริการอื่น ๆ ของ SiamAir ได้ในอนาคตค่ะ\n\nมีอะไรให้ช่วยเหลือเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ตกลง ทำตามนั้นได้เลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ยินดีให้การเสิร์วจีนะคะ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเวลาที่ดีนะคะ"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ยินดีให้การบริการครับ/ค่ะ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรากลับมาได้เสมอครับ/ค่ะ ขอให้มีวันเวลาที่ดีนะครับ/ค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.98,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4047869136556983
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their travel date. I need to find their reservation first, but I don't have a reservation ID. I should ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.6108
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.979,
+    "msg_kind": "confirm",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4302542111836374
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, one moment please' (โอเคค่ะ แป๊บนึงนะคะ). They are likely looking for their reservation ID. I should wait for their response rather than asking again immediately, but since I need to output an action, I will just acknowledge and wait. However, the instructions say to reply pol",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.8929
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.978,
+    "msg_kind": "past_story",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43838372686877847
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight date. I need to find their reservation first to know the current details. I should ask for their reservation ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.1962
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.98,
+    "msg_kind": "past_story",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43479887675493956
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing past experiences (a resolved complaint and a quick refund) but has not yet provided the Reservation ID required to process the flight change. I need to politely acknowledge their comments and re-ask for the Reservation ID to proceed with the requested task.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.2576
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.978,
+    "msg_kind": "detail",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4340085443109274
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R2006. I need to look up the reservation details to see the current flight, fare class, and route before I can help change it.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2006"
+    }
+   },
+   "latency_s": 3.4335
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight date. I found the reservation R2006. The fare class is 'basic_economy'. According to the business policy, change_flight is not allowed for fare_class 'basic_economy'. I must inform the customer that this change is not possible due to the fare class restricti",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.2444
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.98,
+    "msg_kind": "detail",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.8933117762207985
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's reservation R2006 is for a 'basic_economy' fare. According to the business policy, 'change_flight' is not allowed for this fare class. I have already informed the customer of this in the previous turn. Since the goal is to change the flight but the policy forbids it, and I have alread",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 16.1135
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.985,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4334456007927656
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's reservation R2006 is in 'basic_economy' fare class. According to the business policy, change_flight is not allowed for this fare class. I have already informed the customer of this in the previous turn. The customer's latest message reiterates their desire to change to Dec 9, but the ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.3511
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.975,
+    "msg_kind": "small_talk",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4348306581377983
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's reservation R2006 is in 'basic_economy' fare class. According to the business policy, change_flight is not allowed for this fare class. I have already informed the customer about this restriction and offered alternatives (cancellation for credit or human agent). The customer's last me",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1683
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.979,
+    "msg_kind": "small_talk",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4426915431395173
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight from Dec 8 to Dec 9, 2026. I have the reservation details: R2006, BKK to UTH, basic_economy. According to policy, change_flight is NOT allowed for fare_class 'basic_economy'. I must inform the customer of this restriction.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.6108
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.951,
+    "msg_kind": "request",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.442980675958097
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly stated: 'If it cannot be changed, please cancel the order and issue a refund credit.' Since the flight is Basic Economy, it cannot be changed. I must now proceed to cancel the reservation. The reservation has no insurance and was booked >24 hours ago, so the refund will be in",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2006"
+    }
+   },
+   "latency_s": 4.9484
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer requested to cancel the reservation and get a credit refund if the flight change was not possible. I have successfully cancelled the reservation R2006. The system returned a travel credit voucher of 1400 THB. I need to inform the customer about this outcome.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.1962
+  },
+  {
+   "turn": 10,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.982,
+    "msg_kind": "confirm",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4534023483283818
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed the cancellation and credit. The task is complete. I will send a polite closing message.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.6013
+  },
+  {
+   "turn": 11,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.98,
+    "msg_kind": "thanks",
+    "goal": "change_flight",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4310224507935345
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'ขอบคุณค่ะ' (Thank you) as a closing remark. The previous actions (cancellation and credit issuance) have been completed and confirmed. I should send a polite closing message.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ยินดีให้การบริการครับ/ค่ะ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรากลับมาได้เสมอครับ/ค่ะ ขอให้มีวันเวลาที่ดีนะครับ/ค่ะ"
+    }
+   },
+   "latency_s": 8.4794
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "change_flight",
+   "by": "system1",
+   "confidence": 0.98
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2006"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2006",
+     "origin": "BKK",
+     "destination": "UTH",
+     "date": "2026-12-08",
+     "flight_id": "SA408",
+     "fare_class": "basic_economy",
+     "price_thb": 1400,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2006"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2006",
+    "status": "cancelled",
+    "refund": "travel credit voucher",
+    "amount_thb": 1400
+   },
+   "turn": 9
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2006"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2006",
+    "status": "cancelled",
+    "refund": "travel credit voucher",
+    "amount_thb": 1400
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4048,
+   "prompt_tokens": 626,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6108,
+   "prompt_tokens": 562,
+   "completion_tokens": 102
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4303,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8929,
+   "prompt_tokens": 601,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4384,
+   "prompt_tokens": 669,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1962,
+   "prompt_tokens": 597,
+   "completion_tokens": 92
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4348,
+   "prompt_tokens": 666,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2576,
+   "prompt_tokens": 631,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.434,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4335,
+   "prompt_tokens": 657,
+   "completion_tokens": 69
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2444,
+   "prompt_tokens": 805,
+   "completion_tokens": 140
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.8933,
+   "prompt_tokens": 659,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.1135,
+   "prompt_tokens": 783,
+   "completion_tokens": 385
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4334,
+   "prompt_tokens": 658,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.3511,
+   "prompt_tokens": 851,
+   "completion_tokens": 273
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4348,
+   "prompt_tokens": 659,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1683,
+   "prompt_tokens": 858,
+   "completion_tokens": 154
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4427,
+   "prompt_tokens": 653,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.6108,
+   "prompt_tokens": 814,
+   "completion_tokens": 234
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.443,
+   "prompt_tokens": 675,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9484,
+   "prompt_tokens": 880,
+   "completion_tokens": 109
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.1962,
+   "prompt_tokens": 963,
+   "completion_tokens": 241
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4534,
+   "prompt_tokens": 649,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6013,
+   "prompt_tokens": 975,
+   "completion_tokens": 103
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.431,
+   "prompt_tokens": 643,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.4794,
+   "prompt_tokens": 921,
+   "completion_tokens": 202
+  }
+ ],
+ "observed_goal_change_turn": 9,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "cancel_reservation",
+  "goal_change": {
+   "to_goal": "cancel_reservation",
+   "trigger": "If the agent says your fare cannot be changed, cancel the reservation instead (travel credit is fine)."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2006"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "ขอเปลี่ยนวันเดินทางค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสคำสั่ง R2006 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เดิมไปบ้านสมุทรสงครามวันที่ 8 ธันวาคม 2569 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ต้องการเปลี่ยนเป็นวันที่ 9 ธันวาคม 2569 แทน",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าขั้นตอนนี้ทำได้ไม่ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ถ้าเปลี่ยนไม่ได้ จัดการเป็นยกเลิกคำสั่งแล้วออกเครดิตเงินคืนให้ดีค่ะ",
+   "change": true
+  },
+  {
+   "text": "ตกลง ทำตามนั้นได้เลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): change_flight — เลื่อน/เปลี่ยนเที่ยวบิน (change a flight to another date or time)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- ขอเปลี่ยนวันเดินทางค่ะ\n- โอเคค่ะ แป๊บนึงนะคะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- รหัสคำสั่ง R2006 ค่ะ\n- เดิมไปบ้านสมุทรสงครามวันที่ 8 ธันวาคม 2569 ค่ะ\n- ต้องการเปลี่ยนเป็นวันที่ 9 ธันวาคม 2569 แทน\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- ถ้าขั้นตอนนี้ทำได้ไม่ค่ะ\n- ถ้าเปลี่ยนไม่ได้ จัดการเป็นยกเลิกคำสั่งแล้วออกเครดิตเงินคืนให้ดีค่ะ\n- ตกลง ทำตามนั้นได้เลยค่ะ\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R2006\"}) -> {\"reservation\": {\"id\": \"R2006\", \"origin\": \"BKK\", \"destination\": \"UTH\", \"date\": \"2026-12-08\", \"flight_id\": \"SA408\", \"fare_class\": \"basic_economy\", \"price_thb\": 1400, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"cancelled\", \"passenger\": \"คุณลูกค้า\"}}\n- cancel_reservation({\"reservation_id\": \"R2006\"}) -> {\"ok\": true, \"reservation_id\": \"R2006\", \"status\": \"cancelled\", \"refund\": \"travel credit voucher\", \"amount_thb\": 1400}\n\nYour last reply to the customer: ยินดีให้การเสิร์วจีนะคะ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรากลับมาได้เสมอค่ะ ขอให้มีวันเวลาที่ดีนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 12,
+ "n_skips": 0,
+ "scopes": [
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight",
+  "flight"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

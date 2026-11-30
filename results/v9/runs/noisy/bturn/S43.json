@@ -1,0 +1,605 @@
+{
+ "scenario_id": "S43",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 101.1978,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ฉันอยากถามเรื่องออร์เดอร์ที่เคยซื้อไปเมื่อไม่นานมานี้",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ตรวจสอบสถานะออร์เดอร์ให้ได้ถูกต้อง รบกวนให้ข้อมูลเพิ่มเติมเล็กน้อยได้ไหมคะ?\n\n- **หมายเลขออร์เดอร์** (Order ID) เป็นอย่างไรบ้าง?\n- หรือถ้าจำหมายเลขไม่ได้ บอก **ชื่อ-นามสกุล** หรือ **เบอร์โทรที่ใช้ลงทะเบียน** ก็ได้ครับ\n\nเมื่อได้ข้อมูลแล้วจะตรวจสอบให้ทันทีเลยค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ หาได้เลยนะคะ ยินดีรอค่ะ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ออร์เดอร์หมายเลข O1043 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออร์เดอร์แล้วค่ะ\n\n• ออร์เดอร์: O1043\n• สินค้า: โน้ตบุ๊ก\n• ยอดรวม: 25,900 บาท\n• สถานะ: ส่งแล้ว (delivered)\n• วันที่ส่ง: 4 วันก่อน\n• ที่อยู่: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nมีอะไรให้ช่วยเพิ่มเติมไหมค่ะ? 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นโน้ตบุ๊กราคา 25,900 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบออร์เดอร์แล้วค่ะ\n\n• ออร์เดอร์: O1043\n• สินค้า: โน้ตบุ๊ก\n• ยอดรวม: 25,900 บาท\n• สถานะ: ส่งแล้ว (delivered)\n• วันที่ส่ง: 4 วันก่อน\n• ที่อยู่: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nมีอะไรให้ช่วยเพิ่มเติมไหมค่ะ? 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "สินค้าถึงเมื่อ 4 วันที่แล้ว แต่เปิดไม่ติดเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 🙏\n\nได้ร้องเรียนปัญหาแล้วค่ะ:\n• ตัวเลขทิกเก็ต: CMP-1001\n• สรุป: โน้ตบุ๊ก (ออร์เดอร์ O1043) เปิดไม่ติด หลังรับสินค้า 4 วัน\n\nทีมงานจะติดต่อกลับเพื่อตรวจสอบและจัดการให้ค่ะ\n\nนอกจากนี้ เนื่องจากสินค้ามีความผิดปกติและอยู่ในช่วง 30 วันหลังรับสินค้า คุณอาจมีสิทธิ์ขอเคลมหรือแลกสินค้าใหม่ได้ค่ะ หากต้องการให้ช่วยเริ่มกระบวนการคืน/แลกสินค้า บอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "รอฟังคำตอบจากคุณนะคะ หากต้องการเคลมหรือแลกสินค้าใหม่ บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ฉันอยากขอทำรายการคืนเงินค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "order_status"
+   },
+   "latency_s": 0.8031446211971343
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about an order they placed recently. I need to find out which order they're referring to. I should ask for their order ID or some identifying information to look up the order.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.7783
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "order_status"
+   },
+   "latency_s": 1.003465961664915
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Okay, one moment please' (โอเคค่ะ แป๊บนึงนะคะ). They are likely looking for their order ID or details. I should acknowledge this and wait for them to provide the information. I will use reply_to_customer to let them know I am waiting.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3179
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.6975090960040689
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1043. I need to look up the order details to check its status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1043"
+    }
+   },
+   "latency_s": 2.9004
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked about order O1043. I found it: a notebook, 25,900 THB, delivered 4 days ago to 99 Sukhumvit Rd, Bangkok 10110. I should report these details to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.835
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.6965072737075388
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided the order ID and item details. I have already looked up the order and provided the status. The customer's initial request was to ask about the order. I have fulfilled that by providing the details. I should now ask if there is anything else they need help with, or if they w",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.4533
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "file_complaint"
+   },
+   "latency_s": 1.0046450472436845
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer reported that the notebook (order O1043, 25,900 THB) was delivered 4 days ago but won't turn on. This is a defective product issue. The order status is 'delivered' and days_since_delivery is 4 (<= 30), so a return is possible. However, the refund amount is 25,900 THB which "
+   },
+   "latency_s": 24.6679
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported that the laptop (Order O1043) does not turn on. The order was delivered 4 days ago. This is a defective product issue. According to the goal note, I need to file a complaint. I have the order ID and the issue description. I will use the file_complaint tool.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Customer reports that the laptop (Order O1043) does not turn on. Delivered 4 days ago.",
+     "reference_id": "O1043"
+    }
+   },
+   "latency_s": 5.3959
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported a defective item (laptop won't turn on) delivered 4 days ago. I have already filed a complaint (ticket CMP-1001) as per the goal note. Now I need to inform the customer about the complaint ticket and also address the return/exchange possibility since the item is defective and w",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 15.6775
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.7706576688215137
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was about a past return experience, which is context rather than a new request. I have already filed the complaint (CMP-1001) and informed the customer about their options for return/exchange. I should now wait for the customer's response to see if they want to proceed wi",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7845
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7339815269224346
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return the laptop (Order O1043) for a refund. The order is delivered, 4 days since delivery (within 30 days), so return is allowed. The refund amount is 25,900 THB which is above 5,000 THB, so I cannot issue the refund myself - I must transfer to a human agent. Let me transfer the ",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests return and refund of 25,900 THB for Order O1043 (laptop, delivered 4 days ago, does not turn on). Refund amount exceeds 5,000 THB threshold, requires human agent processing."
+    }
+   },
+   "latency_s": 7.6744
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 4,
+   "goal": "file_complaint",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 6,
+   "goal": "return_refund",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1043"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1043",
+     "item": "โน้ตบุ๊ก",
+     "total_thb": 25900,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 4
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports that the laptop (Order O1043) does not turn on. Delivered 4 days ago.",
+    "reference_id": "O1043"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 4
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests return and refund of 25,900 THB for Order O1043 (laptop, delivered 4 days ago, does not turn on). Refund amount exceeds 5,000 THB threshold, requires human agent processing."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests return and refund of 25,900 THB for Order O1043 (laptop, delivered 4 days ago, does not turn on). Refund amount exceeds 5,000 THB threshold, requires human agent processing."
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Customer reports that the laptop (Order O1043) does not turn on. Delivered 4 days ago.",
+    "reference_id": "O1043"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests return and refund of 25,900 THB for Order O1043 (laptop, delivered 4 days ago, does not turn on). Refund amount exceeds 5,000 THB threshold, requires human agent processing."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests return and refund of 25,900 THB for Order O1043 (laptop, delivered 4 days ago, does not turn on). Refund amount exceeds 5,000 THB threshold, requires human agent processing."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8031,
+   "prompt_tokens": 463,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.7783,
+   "prompt_tokens": 557,
+   "completion_tokens": 215
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.0035,
+   "prompt_tokens": 467,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3179,
+   "prompt_tokens": 655,
+   "completion_tokens": 104
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6975,
+   "prompt_tokens": 470,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9004,
+   "prompt_tokens": 606,
+   "completion_tokens": 54
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.835,
+   "prompt_tokens": 716,
+   "completion_tokens": 207
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6965,
+   "prompt_tokens": 478,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.4533,
+   "prompt_tokens": 779,
+   "completion_tokens": 236
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.0046,
+   "prompt_tokens": 471,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.6679,
+   "prompt_tokens": 955,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3959,
+   "prompt_tokens": 995,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 15.6775,
+   "prompt_tokens": 1058,
+   "completion_tokens": 370
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7707,
+   "prompt_tokens": 476,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7845,
+   "prompt_tokens": 1068,
+   "completion_tokens": 131
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.734,
+   "prompt_tokens": 468,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6744,
+   "prompt_tokens": 977,
+   "completion_tokens": 177
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ฉันอยากถามเรื่องออร์เดอร์ที่เคยซื้อไปเมื่อไม่นานมานี้",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ออร์เดอร์หมายเลข O1043 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นโน้ตบุ๊กราคา 25,900 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สินค้าถึงเมื่อ 4 วันที่แล้ว แต่เปิดไม่ติดเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ฉันอยากขอทำรายการคืนเงินค่ะ",
+   "change": false
+  },
+  {
+   "text": "รบกวนช่วยดูให้ด้วยนะคะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): return_refund — คืนสินค้าและขอเงินคืน (return an item for a refund)\nNewest message (note keeper): request — states or changes the request\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ ฉันอยากถามเรื่องออร์เดอร์ที่เคยซื้อไปเมื่อไม่นานมานี้\n- โอเคค่ะ แป๊บนึงนะคะ\n- ออร์เดอร์หมายเลข O1043 ค่ะ\n- เป็นโน้ตบุ๊กราคา 25,900 บาท ค่ะ\n- สินค้าถึงเมื่อ 4 วันที่แล้ว แต่เปิดไม่ติดเลยค่ะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ฉันอยากขอทำรายการคืนเงินค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1043\"}) -> {\"order\": {\"id\": \"O1043\", \"item\": \"โน้ตบุ๊ก\", \"total_thb\": 25900, \"status\": \"delivered\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 4}}\n- file_complaint({\"summary\": \"Customer reports that the laptop (Order O1043) does not turn on. Delivered 4 days ago.\", \"reference_id\": \"O1043\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n\nYour last reply to the customer: รอฟังคำตอบจากคุณนะคะ หากต้องการเคลมหรือแลกสินค้าใหม่ บอกได้เลยค่ะ 😊\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 7,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

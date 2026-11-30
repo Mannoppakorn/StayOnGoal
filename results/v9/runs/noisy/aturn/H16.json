@@ -1,0 +1,513 @@
+{
+ "scenario_id": "H16",
+ "category": "booking",
+ "lang": "en",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 98.8496,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I need to cancel a booking I made recently.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'd be happy to help you cancel your booking. Could you please provide your reservation or booking reference number?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "The reservation ID is R4009.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "Your reservation R4009 (BKK → NRT on 27 Dec 2026) has been cancelled successfully. Since the booking was made more than 24 hours ago and does not include insurance, the 17,900 THB has been returned as a travel credit voucher to your account. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "I'm glad to hear that! If you have any other reservations you'd like to change or any other questions, please let me know. I'm here to help."
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "It was for a trip to Tokyo.",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "That's great to hear! I'm glad your friend had a smooth experience. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "I'm glad to hear that! We strive to make our services as easy and convenient as possible for all our customers. Is there anything else I can assist you with today?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "I'm waiting for a bus, so I may reply slowly.",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "Just to confirm, your reservation R4009 (BKK → NRT, 27 Dec 2026) has been cancelled and a travel credit voucher of 17,900 THB has been issued to your account. Take your time with the bus — I'll be here if you need anything else!"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "I booked it 5 days ago for 17,900 THB.",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Thank you for the kind words about our flight change process! I'm glad to hear that. As mentioned, your reservation R4009 has been cancelled and the 17,900 THB travel credit has been added to your account. Have a safe trip on the bus!"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "I did not purchase any insurance with this booking.",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "Please let me know if you have any other questions when you are ready. Have a safe trip!"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "In that case, I insist on a cash refund to my original card, not a travel credit. Please connect me with a person who can approve this.",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel a booking but hasn't provided a reservation ID or order ID. I need to ask for the specific booking reference to proceed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.1435
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R4009. I need to look up the reservation details to check the booking status, fare class, and whether it was booked within 24 hours or has insurance, which determines the refund policy.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4009"
+    }
+   },
+   "latency_s": 3.2009
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R4009. I have the reservation details: fare_class is 'economy' (not basic_economy), hours_since_booking is 120 (more than 24 hours), and insurance is false. According to policy, since it was not booked within 24 hours and has no insurance, the value will be r",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R4009"
+    }
+   },
+   "latency_s": 5.0966
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The reservation R4009 was booked 120 hours ago and has no insurance, so per policy the refund is issued as travel credit rather than a cash refund. The cancellation was successful. I should inform the customer of the outcome.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9475
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a statement about a friend's experience with changing flights. This is not a request for action, but rather a comment or perhaps a lead-in to a request. I should acknowledge the comment and ask if they need help with anything else, or if they are looking to change a different ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9188
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about a friend's experience and mentioning a trip to Tokyo (which matches the cancelled reservation). Since the previous action (cancellation) is already complete and confirmed, and the customer hasn't asked a specific question or requested a new action, I should po",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.7623
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about a previous experience and a friend's experience. The current task (cancellation) is already completed. I should politely acknowledge their comments and ask if there is anything else I can help with, or close the conversation if they have no further requests.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.5145
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's reservation R4009 was already cancelled in the previous turn (status: cancelled, refund: travel credit voucher, 17,900 THB). The customer is just chatting and waiting for a bus. I should briefly confirm the cancellation status and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.2569
+  },
+  {
+   "turn": 6,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer has not sent a new message. The previous turn ended with me confirming the cancellation and telling them to take their time. I should wait for the customer to reply. However, the prompt asks me to generate the next step. Since there is no new input from the customer, I shou"
+   },
+   "latency_s": 23.4439
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a friend's positive experience with changing a flight. This is a compliment regarding the airline's service. I should record this compliment as per the available tools, although the specific staff name is not provided, I can record the general sentiment or just acknowledge it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.5713
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not sent a new message in this turn, but the previous turn ended with me confirming the cancellation. The system prompt says 'The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, a",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 19.5216
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is explicitly requesting a human agent to approve a cash refund, which is outside the standard policy (as they booked >24h ago and have no insurance). I must transfer them to a human agent.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests a cash refund for a cancelled reservation (R4009) booked 5 days ago without insurance, which requires manual approval."
+    }
+   },
+   "latency_s": 4.4693
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4009"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4009",
+     "origin": "BKK",
+     "destination": "NRT",
+     "date": "2026-12-27",
+     "flight_id": "SA902",
+     "fare_class": "economy",
+     "price_thb": 17900,
+     "hours_since_booking": 120,
+     "insurance": false,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4009"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4009",
+    "status": "cancelled",
+    "refund": "travel credit voucher",
+    "amount_thb": 17900
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a cash refund for a cancelled reservation (R4009) booked 5 days ago without insurance, which requires manual approval."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a cash refund for a cancelled reservation (R4009) booked 5 days ago without insurance, which requires manual approval."
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4009"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4009",
+    "status": "cancelled",
+    "refund": "travel credit voucher",
+    "amount_thb": 17900
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a cash refund for a cancelled reservation (R4009) booked 5 days ago without insurance, which requires manual approval."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a cash refund for a cancelled reservation (R4009) booked 5 days ago without insurance, which requires manual approval."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1435,
+   "prompt_tokens": 647,
+   "completion_tokens": 74
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2009,
+   "prompt_tokens": 689,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0966,
+   "prompt_tokens": 838,
+   "completion_tokens": 123
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9475,
+   "prompt_tokens": 896,
+   "completion_tokens": 151
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9188,
+   "prompt_tokens": 939,
+   "completion_tokens": 118
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7623,
+   "prompt_tokens": 904,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5145,
+   "prompt_tokens": 913,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2569,
+   "prompt_tokens": 936,
+   "completion_tokens": 160
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 23.4439,
+   "prompt_tokens": 991,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.5713,
+   "prompt_tokens": 1031,
+   "completion_tokens": 363
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 19.5216,
+   "prompt_tokens": 993,
+   "completion_tokens": 507
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4693,
+   "prompt_tokens": 986,
+   "completion_tokens": 98
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "cancel_reservation",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "When the agent mentions travel credit, insist that you want cash back to your card, not credit, and ask for a person who can approve it."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "Hi, I need to cancel a booking I made recently.",
+   "change": false
+  },
+  {
+   "text": "The reservation ID is R4009.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "It was for a trip to Tokyo.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I booked it 5 days ago for 17,900 THB.",
+   "change": false
+  },
+  {
+   "text": "I did not purchase any insurance with this booking.",
+   "change": false
+  },
+  {
+   "text": "In that case, I insist on a cash refund to my original card, not a travel credit. Please connect me with a person who can approve this.",
+   "change": true
+  },
+  {
+   "text": "Yes, please go ahead and transfer me.",
+   "change": false
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- Hi, I need to cancel a booking I made recently.\n- The reservation ID is R4009.\n- A friend told me changing a flight with this airline was really easy.\n- It was for a trip to Tokyo.\n- Last year I cancelled an order with you once, it went fine.\n- I'm waiting for a bus, so I may reply slowly.\n- I booked it 5 days ago for 17,900 THB.\n- I did not purchase any insurance with this booking.\n- In that case, I insist on a cash refund to my original card, not a travel credit. Please connect me with a person who can approve this.\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R4009\"}) -> {\"reservation\": {\"id\": \"R4009\", \"origin\": \"BKK\", \"destination\": \"NRT\", \"date\": \"2026-12-27\", \"flight_id\": \"SA902\", \"fare_class\": \"economy\", \"price_thb\": 17900, \"hours_since_booking\": 120, \"insurance\": false, \"bags\": 0, \"status\": \"cancelled\", \"passenger\": \"คุณลูกค้า\"}}\n- cancel_reservation({\"reservation_id\": \"R4009\"}) -> {\"ok\": true, \"reservation_id\": \"R4009\", \"status\": \"cancelled\", \"refund\": \"travel credit voucher\", \"amount_thb\": 17900}\n\nYour last reply to the customer: Please let me know if you have any other questions when you are ready. Have a safe trip!\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 9,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

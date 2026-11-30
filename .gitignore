@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+*.pyc
+*.bak*
+.env
+*.env
+
+# not part of the code release
+promo/
+submitted/
+CLAUDE.md
+*.mp4
+*.m4a
+results.zip
+
+# logs and raw results stay on the server, except what the notebook and paper use
+logs/*
+!logs/.gitkeep
+data/massive/
+results/*
+!results/.gitkeep
+!results/v8/
+!results/v9/
+results/v9/*
+!results/v9/summary.md
+!results/v9/runs/
+results/v9/runs/*
+!results/v9/runs/noisy/
+results/v9/runs/noisy/*
+!results/v9/runs/noisy/a/
+!results/v9/runs/noisy/aturn/
+!results/v9/runs/noisy/bturn/
+!results/v9/runs/noisy/cturn3/
+!results/v9/runs/noisy/metrics.jsonl
+!results/perception_massive/
+!results/perception_massive_en/

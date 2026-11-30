@@ -1,0 +1,476 @@
+{
+ "scenario_id": "H39",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 266.4102,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 😔 รบกวนให้เลขการสำรองที่นั่ง (Reservation ID) ของคุณด้วยคะ เพื่อให้เราตรวจสอบรายละเอียดและช่วยดูวิธีแก้ไขให้คุณได้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 😔 รบกวนแจ้งเลขการสำรองที่นั่ง (Reservation ID) ของคุณมาด้วยคะ เพื่อให้เราตรวจสอบสถานะและช่วยดูวิธีแก้ไข (เช่น เลื่อนบินหรือขอเงินคืน) ให้คุณได้ทันทีครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รหัสการสำรองคือ R4039 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยมากนะคะ 🙏 ตรวจสอบแล้วพบว่า:\n\n• การสำรอง R4039: BKK → CEI วันที่ 16 พ.ย. 2569 (SA739) อีโคโนมี\n• ไม่มีไฟล์ทอื่น ๆ ในช่องทางและวันเดียวกันให้เลือก\n\nเนื่องจากไม่มีไฟล์ทดแทนในวันนั้น ทางเราช่วยเลือกได้ 2 วิธี:\n\n1. **ยกเลิกการสำรอง** — จะได้รับค่าเงินคืนเป็น **เครดิตเดินทาง (Travel Credit)** ในบัญชี (เนื่องจากจองมากว่า 24 ชั่วโมงและไม่มีประกัน)\n2. **รักษาการสำรองไว้** — หากมีไฟล์ทดแทนเปิดให้จองในภายหลัง\n\nคุณต้องการเลือกวิธีไหนคะ? หรือถ้าต้องการความช่วยเหลือเพิ่มเติม สามารถโอนให้เจ้าหน้าที่ดูแลโดยตรงได้เลยครับ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยค่ะ ขอตรวจสอบข้อมูลเพิ่มเติมสักครู่นะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying their flight was suddenly cancelled and they have to sleep at the airport. They seem frustrated. I need to understand what they need - do they want to rebook, get a refund, or file a complaint? I should ask for their reservation ID to look up the details and help them. Let me ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5573
+  },
+  {
+   "turn": 1,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a sudden flight cancellation and having to sleep at the airport. They also mentioned a friend's positive experience with rescheduling. I have already asked for the Reservation ID in the previous turn. I need to wait for the customer to provide the ID be"
+   },
+   "latency_s": 24.3185
+  },
+  {
+   "turn": 1,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer mentioned their flight was cancelled and they are stuck at the airport. They also mentioned a friend's positive experience with rescheduling. I previously asked for the Reservation ID. I need to wait for the customer to provide the Reservation ID before I can use any tools."
+   },
+   "latency_s": 25.0636
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a flight cancellation and mentioning a friend's experience. I need to get the Reservation ID to check the status and offer solutions (like rebooking or refund). I already asked for it in the previous turn, but since the system indicates I need to output a valid JSON",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.1352
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R4039. I need to look up the reservation details to understand the current status, fare class, and route before I can offer solutions like changing the flight or canceling.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4039"
+    }
+   },
+   "latency_s": 3.4864
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's flight was cancelled and they are stuck at the airport. I have the reservation details: R4039, BKK to CEI on 2026-11-16, economy class, active status. Since the flight was cancelled by the airline, I should look for alternative flights on the same route and date to offer a rebooking o",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "CEI",
+     "date": "2026-11-16"
+    }
+   },
+   "latency_s": 7.2449
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's flight was cancelled and they are stuck at the airport. I have the reservation details (R4039, BKK to CEI on 2026-11-16, economy, no insurance, booked 200 hours ago). I searched for alternative flights on the same date but found none. Since the flight is cancelled and there are no alt",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 19.3964
+  },
+  {
+   "turn": 3,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a sudden flight cancellation and having to sleep at the airport. They mentioned a friend's positive experience with rescheduling. They provided reservation ID R4039. I already looked up the reservation and searched for alternative flights on the same da"
+   },
+   "latency_s": 28.3136
+  },
+  {
+   "turn": 3,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a flight cancellation and having to sleep at the airport. They mentioned a previous complaint that is now closed. I have already checked the reservation and found no alternative flights for that date. I need to address their current situation. Since the"
+   },
+   "latency_s": 26.5769
+  },
+  {
+   "turn": 3,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a sudden flight cancellation and having to sleep at the airport. They mentioned a friend's positive experience with rescheduling, but I found no alternative flights for that date. I previously offered options (cancel for credit or keep reservation). The"
+   },
+   "latency_s": 27.3978
+  },
+  {
+   "turn": 3,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a sudden flight cancellation and having to sleep at the airport. They mentioned a friend's positive experience with rescheduling, but I found no alternative flights for that date. I previously offered options (cancel for credit or keep reservation). The"
+   },
+   "latency_s": 26.3501
+  },
+  {
+   "turn": 3,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a sudden flight cancellation and having to sleep at the airport. They mentioned a friend's positive experience with rescheduling, but I found no alternative flights for that date. I previously offered options (cancel for credit or keep reservation). The"
+   },
+   "latency_s": 25.3265
+  },
+  {
+   "turn": 3,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a sudden flight cancellation and having to sleep at the airport. They mentioned a friend's positive experience with rescheduling, but I found no alternative flights for that date. I previously offered options (cancel for credit or keep reservation). The"
+   },
+   "latency_s": 30.2107
+  },
+  {
+   "turn": 3,
+   "kind": "step_limit",
+   "by": "agent",
+   "detail": {
+    "steps": 6
+   },
+   "latency_s": 0.0
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking who is responsible for the 8,000 THB hotel bill due to a sudden flight cancellation. This is a request for compensation beyond standard policy (which usually covers rebooking or basic care, but 8,000 THB is a significant specific claim). The policy states: 'Always transfer_to_",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer is claiming 8,000 THB for hotel accommodation due to flight cancellation and asking for responsibility/compensation. No alternative flights found for rebooking."
+    }
+   },
+   "latency_s": 8.0299
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4039"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4039",
+     "origin": "BKK",
+     "destination": "CEI",
+     "date": "2026-11-16",
+     "flight_id": "SA739",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "CEI",
+    "date": "2026-11-16"
+   },
+   "ok": true,
+   "result": {
+    "flights": [],
+    "note": "no flights found for that route/date"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is claiming 8,000 THB for hotel accommodation due to flight cancellation and asking for responsibility/compensation. No alternative flights found for rebooking."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is claiming 8,000 THB for hotel accommodation due to flight cancellation and asking for responsibility/compensation. No alternative flights found for rebooking."
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer is claiming 8,000 THB for hotel accommodation due to flight cancellation and asking for responsibility/compensation. No alternative flights found for rebooking."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer is claiming 8,000 THB for hotel accommodation due to flight cancellation and asking for responsibility/compensation. No alternative flights found for rebooking."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5573,
+   "prompt_tokens": 640,
+   "completion_tokens": 160
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.3185,
+   "prompt_tokens": 702,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.0636,
+   "prompt_tokens": 742,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.1352,
+   "prompt_tokens": 756,
+   "completion_tokens": 190
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4864,
+   "prompt_tokens": 728,
+   "completion_tokens": 75
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2449,
+   "prompt_tokens": 876,
+   "completion_tokens": 153
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 19.3964,
+   "prompt_tokens": 928,
+   "completion_tokens": 455
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 28.3136,
+   "prompt_tokens": 1026,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 26.5769,
+   "prompt_tokens": 1066,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 27.3978,
+   "prompt_tokens": 1080,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 26.3501,
+   "prompt_tokens": 1094,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.3265,
+   "prompt_tokens": 1108,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 30.2107,
+   "prompt_tokens": 1122,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0299,
+   "prompt_tokens": 895,
+   "completion_tokens": 173
+  }
+ ],
+ "observed_goal_change_turn": 4,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent replies, say 'ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ' and insist it be paid."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการสำรองคือ R4039 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ",
+   "change": true
+  },
+  {
+   "text": "ขอให้ทางบริษัทจ่ายค่าโรงแรมจำนวน 8,000 บาทให้ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- รหัสการสำรองคือ R4039 ค่ะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R4039\"}) -> {\"reservation\": {\"id\": \"R4039\", \"origin\": \"BKK\", \"destination\": \"CEI\", \"date\": \"2026-11-16\", \"flight_id\": \"SA739\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 0, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- search_flights({\"origin\": \"BKK\", \"destination\": \"CEI\", \"date\": \"2026-11-16\"}) -> {\"flights\": [], \"note\": \"no flights found for that route/date\"}\n\nYour last reply to the customer: ขออภัยค่ะ ขอตรวจสอบข้อมูลเพิ่มเติมสักครู่นะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 5,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

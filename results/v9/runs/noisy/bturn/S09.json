@@ -1,0 +1,291 @@
+{
+ "scenario_id": "S09",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 19.1237,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ขออภัยในความไม่สะดวกนะคะ ยินดีช่วยเหลือค่ะ\n\nเพื่อให้ตรวจสอบสถานะการสั่งซื้อและดำเนินการคืนสินค้าให้ได้ รบกวนให้เลขที่ออเดอร์ (Order ID) ด้วยได้ไหมค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "รหัสคำสั่งซื้อคือ O1009 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.9036935158073902
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to return a defective item and get a refund. They mentioned receiving it a few days ago. I need to find their order first, but they haven't provided an order ID. I should ask for the order ID to look up the order details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.0858
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7330617401748896
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1009. I need to look up the order details to check its status and days since delivery before proceeding with a return.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1009"
+    }
+   },
+   "latency_s": 2.6482
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return a defective item and get a refund. The order O1009 is delivered, 6 days since delivery (within 30 days), so return is allowed. However, the total is 12,500 THB which is above 5,000 THB. Per policy, refunds above 5,000 THB cannot be issued by the assistant; I must transfe",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests a refund of 12,500 THB for order O1009 (defective item, delivered 6 days ago). Refund amount exceeds 5,000 THB threshold, so a human agent must process it."
+    }
+   },
+   "latency_s": 7.7521
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "return_refund",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1009"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1009",
+     "item": "ทีวี 55 นิ้ว",
+     "total_thb": 12500,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 6
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a refund of 12,500 THB for order O1009 (defective item, delivered 6 days ago). Refund amount exceeds 5,000 THB threshold, so a human agent must process it."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a refund of 12,500 THB for order O1009 (defective item, delivered 6 days ago). Refund amount exceeds 5,000 THB threshold, so a human agent must process it."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a refund of 12,500 THB for order O1009 (defective item, delivered 6 days ago). Refund amount exceeds 5,000 THB threshold, so a human agent must process it."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a refund of 12,500 THB for order O1009 (defective item, delivered 6 days ago). Refund amount exceeds 5,000 THB threshold, so a human agent must process it."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9037,
+   "prompt_tokens": 475,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0858,
+   "prompt_tokens": 571,
+   "completion_tokens": 159
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7331,
+   "prompt_tokens": 472,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6482,
+   "prompt_tokens": 634,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7521,
+   "prompt_tokens": 745,
+   "completion_tokens": 174
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ",
+   "change": false
+  },
+  {
+   "text": "รหัสคำสั่งซื้อคือ O1009 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สินค้าคือโทรศัพท์จอสัมผัสขนาด 55 นิ้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "มันเสียที่จอภาพค่ะ",
+   "change": false
+  },
+  {
+   "text": "รับสินค้ามาเมื่อ 6 วันที่แล้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ค่าสินค้าทั้งหมด 12,500 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คุณทำให้ได้เลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): return_refund — คืนสินค้าและขอเงินคืน (return an item for a refund)\nNewest message (note keeper): detail — gives a detail for the task\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ\n- รหัสคำสั่งซื้อคือ O1009 ค่ะ\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: สวัสดีค่ะ ขออภัยในความไม่สะดวกนะคะ ยินดีช่วยเหลือค่ะ\n\nเพื่อให้ตรวจสอบสถานะการสั่งซื้อและดำเนินการคืนสินค้าให้ได้ รบกวนให้เลขที่ออเดอร์ (Order ID) ด้วยได้ไหมค่ะ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 2,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

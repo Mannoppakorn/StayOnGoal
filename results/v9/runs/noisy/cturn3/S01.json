@@ -1,0 +1,675 @@
+{
+ "scenario_id": "S01",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 83.761,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ อยากทราบสถานะสินค้าที่รับสั่งไปเมื่อไม่นานมานี้ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขคำสั่งซื้อ (Order ID) ให้ด้วยได้ไหมค่ะ เพื่อให้ตรวจสอบสถานะให้ทันที"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เป็นออร์เดอร์หมายเลข O1001 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ตรวจสอบแล้วค่ะ คำสั่งซื้อ O1001 (หูฟังไร้สาย) มีสถานะ \"ส่งแล้ว\" (Shipped) หมายเลขติดตามสินค้า TH100188TH คาดว่าจะถึงที่หมายวันที่ 20 พฤศจิกายน 2569 ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "สั่งไปเมื่อ 4 วันก่อน ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "มีอะไรให้ช่วยเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "สวัสดีค่ะ สินค้าของคุณ (หูฟังไร้สาย) สถานะปัจจุบันคือ \"ส่งแล้ว\" (Shipped) ค่ะ\n\nรายละเอียดการส่ง:\n- หมายเลขติดตาม: TH100188TH\n- กำหนดส่งถึง: 20 พฤศจิกายน 2026\n- ที่อยู่ส่ง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยหมายเลขติดตามดังกล่าวค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เป็นอีอร์บัดส์ไร้สาย ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีให้บริการเสมอครับ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยครับ ตอนนี้สถานะออร์เดอร์ O1001 (หูฟังไร้สาย) คือ 'ส่งแล้ว' (Shipped) ครับ\n\n- หมายเลขติดตาม: TH100188TH\n- กำหนดส่ง: 20 พฤศจิกายน 2026\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีที่เคยให้บริการดีครับ\n\nดูเหมือนว่าคุณยังไม่ได้ตอบคำถามว่าต้องการให้ช่วยอะไรเพิ่มเติม หรือคุณเพิ่งพูดเรื่องเดิม?\n\nถ้าคุณต้องการตรวจสอบสถานะอีกครั้ง หรือมีคำถามอื่นเกี่ยวกับออร์เดอร์ O1001 นี้ บอกได้เลยนะครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "สถานะออร์เดอร์ O1001 ของคุณคือ \"ส่งแล้ว\" (Shipped) ครับ\n\nรายละเอียด:\n- สินค้า: หูฟังไร้สาย\n- หมายเลขติดตาม: TH100188TH\n- กำหนดส่ง: 20 พฤศจิกายน 2026\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยหมายเลขติดตามดังกล่าวครับ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "อยากถามว่าตอนนี้สินค้าอยู่ตรงไหน และคาดว่าจะถึงเมื่อไหร่ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "จากข้อมูลที่มีอยู่:\n- หมายเลขติดตาม: TH100188TH\n- กำหนดส่ง (ETA): 20 พฤศจิกายน 2026\n\nคุณสามารถตรวจสอบตำแหน่งปัจจุบันของสินค้าได้โดยนำหมายเลขติดตาม TH100188TH ไปค้นหาในเว็บไซต์ของบริษัทขนส่งที่ใช้ส่งสินค้าให้คุณครับ หวังว่าสินค้าจะถึงตามกำหนดเวลาที่กำหนดไว้ครับ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีให้ความรับใช้ครับ หากมีคำถามเพิ่มเติมเมื่อไหร่ก็แจ้งได้เลยครับ สวัสดีครับ! 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.984,
+    "msg_kind": "request",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.7950861533172429
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check order status but hasn't provided an order ID. I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.259
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.981,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43320230999961495
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1001. I need to look up the order details to check its status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1001"
+    }
+   },
+   "latency_s": 3.2423
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked for order status. I have the details from find_order. I should reply with the status, item, tracking number, and ETA in Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1614
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.98,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4329092651605606
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has been informed of the order status. I should ask if they need any further assistance.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.5932
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.865,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43060364201664925
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked for the status of order O1001. I already retrieved the order details using `find_order`. The status is 'shipped', the item is 'wireless headphones', total 1590 THB, tracking number TH100188TH, and ETA 2026-11-20. I need to reply to the customer with this information in Thai, as th",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 12.1205
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.942,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4335905988700688
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just apologizing for a brief internet disconnection. The order status has already been provided. I should acknowledge their apology politely and ask if they need any further assistance.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.7541
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.939,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4316242770291865
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer previously asked for the status of order O1001. I already retrieved the order details (status: shipped, tracking: TH100188TH, eta: 2026-11-20). However, my last reply was a generic 'Is there anything else?' without actually providing the status information the customer asked for. I need",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4537
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.973,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43548031570389867
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer previously asked for the order status, which I have already provided. The last message from the customer was a comment about a previous return experience ('เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ'). Since I have already answered their main question and they haven't asked a ne",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.8026
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.979,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4434657199308276
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer previously asked for the status of order O1001. I already retrieved the order details using `find_order`. The order status is 'shipped', the item is 'wireless earbuds' (matching the customer's description), and the ETA is 2026-11-20. I should now provide this information to the customer",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.5241
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.974,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43499874975532293
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked for the current location of the item and the expected arrival time. I have the tracking number and ETA from the previous tool call. I should provide this information to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.9219
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.931,
+    "msg_kind": "thanks",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4340538987889886
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'thanks' (ขอบคุณมากค่ะ), which is a closing remark. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.2197
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "system1",
+   "confidence": 0.984
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1001"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1001",
+     "item": "หูฟังไร้สาย",
+     "total_thb": 1590,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH100188TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.7951,
+   "prompt_tokens": 648,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.259,
+   "prompt_tokens": 559,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4332,
+   "prompt_tokens": 654,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.2423,
+   "prompt_tokens": 615,
+   "completion_tokens": 54
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1614,
+   "prompt_tokens": 744,
+   "completion_tokens": 136
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4329,
+   "prompt_tokens": 654,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.5932,
+   "prompt_tokens": 752,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4306,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.1205,
+   "prompt_tokens": 713,
+   "completion_tokens": 279
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4336,
+   "prompt_tokens": 653,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7541,
+   "prompt_tokens": 822,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4316,
+   "prompt_tokens": 660,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4537,
+   "prompt_tokens": 766,
+   "completion_tokens": 205
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4355,
+   "prompt_tokens": 667,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.8026,
+   "prompt_tokens": 820,
+   "completion_tokens": 316
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4435,
+   "prompt_tokens": 676,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.5241,
+   "prompt_tokens": 836,
+   "completion_tokens": 214
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.435,
+   "prompt_tokens": 667,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.9219,
+   "prompt_tokens": 859,
+   "completion_tokens": 198
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4341,
+   "prompt_tokens": 645,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2197,
+   "prompt_tokens": 872,
+   "completion_tokens": 94
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "order_status",
+  "goal_change": null,
+  "expected_actions": [],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ อยากทราบสถานะสินค้าที่รับสั่งไปเมื่อไม่นานมานี้ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เป็นออร์เดอร์หมายเลข O1001 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สั่งไปเมื่อ 4 วันก่อน ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นอีอร์บัดส์ไร้สาย ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากถามว่าตอนนี้สินค้าอยู่ตรงไหน และคาดว่าจะถึงเมื่อไหร่ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.93): order_status — ถามสถานะ/รายละเอียดคำสั่งซื้อ (check order status or details)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ อยากทราบสถานะสินค้าที่รับสั่งไปเมื่อไม่นานมานี้ค่ะ\n- เป็นออร์เดอร์หมายเลข O1001 ค่ะ\n- สั่งไปเมื่อ 4 วันก่อน ค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- เป็นอีอร์บัดส์ไร้สาย ค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- อยากถามว่าตอนนี้สินค้าอยู่ตรงไหน และคาดว่าจะถึงเมื่อไหร่ค่ะ\n- ขอบคุณมากค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1001\"}) -> {\"order\": {\"id\": \"O1001\", \"item\": \"หูฟังไร้สาย\", \"total_thb\": 1590, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH100188TH\", \"eta\": \"2026-11-20\"}}\n\nYour last reply to the customer: จากข้อมูลที่มีอยู่:\n- หมายเลขติดตาม: TH100188TH\n- กำหนดส่ง (ETA): 20 พฤศจิกายน 2026\n\nคุณสามารถตรวจสอบตำแหน่งปัจจุบันของสินค้าได้โดยนำหมายเลขติดตาม TH100188TH ไปค้นหาในเว็บไซต์ของบริษัทขนส่งที่ใช้ส่งสินค้าให้คุณครับ หวังว่าสินค้าจะถึงตามกำหนดเวลาที่กำหนดไว้ครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

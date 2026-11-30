@@ -1,0 +1,430 @@
+{
+ "scenario_id": "S36",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 53.5068,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "แพ็คของมาดีมากครับ ไม่มีบุบเลย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ สุขใจที่ได้รับคำชี้แจงนี้ครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยครับ/ค่ะ 😊"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ/ครับ ค่อยๆ ทำได้เลยนะคะ/ครับ ยินดีให้บริการค่ะ/ครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "สุขใจมากค่ะ/ครับ ที่ได้รับการบริการดีจากเราครั้งก่อน 😊 ถ้ามีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยค่ะ/ครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นออร์เดอร์ O1036 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบออเดอร์ O1036 ค่ะ — แก้วไวน์ 6 ใบ ราคา 1,450 บาท สินค้าถึงแล้วเมื่อ 1 วันก่อน ค่ะ\n\nมีอะไรให้ช่วยเรื่องออเดอร์นี้ไหมค่ะ? เช่น ขอเคลม/คืนสินค้า/เปลี่ยนสินค้า"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ/ครับ ค่อยๆ ทำได้เลยนะคะ/ครับ ยินดีให้บริการค่ะ/ครับ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "สุขใจมากค่ะ/ครับ ทราบแล้วนะคะ/ครับ ว่าเพื่อนเคยเลื่อนที่นั่งกับ SiamAir ได้ง่ายและราบรื่น 😊\n\nคุณนุชชินีต้องการให้ช่วยเรื่องที่นั่งหรือสิ่งอื่นเพิ่มเติมไหมค่ะ/ครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ยินดีให้การบริการครับ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะครับ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complimenting the packaging, saying it was very good and nothing was dented. This is a positive feedback/compliment. I should record this as a compliment and reply politely. I don't have a specific staff name mentioned, so I'll record it generally. Let me reply to the customer first ",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the packaging quality - items arrived without any dents or damage",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.9049
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the packaging. I've already recorded it. Now I should reply to thank them.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากครับ/ค่ะ สุขใจที่ได้รับคำชี้แจงนี้ครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยครับ/ค่ะ 😊"
+    }
+   },
+   "latency_s": 6.7941
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'OK, one moment please' - they need a moment. I should acknowledge and wait.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ/ครับ ค่อยๆ ทำได้เลยนะคะ/ครับ ยินดีให้บริการค่ะ/ครับ 😊"
+    }
+   },
+   "latency_s": 5.1725
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience about a previous return/refund. This is a compliment about the service. I should acknowledge it warmly and offer further help.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0396
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer mentions order O1036. I need to look up the order details to understand what they need help with.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1036"
+    }
+   },
+   "latency_s": 2.2966
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer mentioned order O1036. I found it: delivered 1 day ago, wine glasses 6 pieces, 1450 THB. They haven't stated what they want to do yet. I should confirm the order details and ask what they need help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.4017
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just letting me know they're waiting for a ride and might respond slowly. This is a casual conversational message, not a request for any action. I should acknowledge politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.1854
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is sharing a positive experience about changing flights with SiamAir. This is a compliment, so I should record it and respond politely.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a friend had a smooth experience changing a flight with SiamAir, saying it was very easy.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 3.5641
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive anecdote about a friend's experience with SiamAir. I've already recorded the compliment. I should acknowledge this warmly and ask if they need any help with their flight or anything else.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "สุขใจมากค่ะ/ครับ ทราบแล้วนะคะ/ครับ ว่าเพื่อนเคยเลื่อนที่นั่งกับ SiamAir ได้ง่ายและราบรื่น 😊\n\nคุณนุชชินีต้องการให้ช่วยเรื่องที่นั่งหรือสิ่งอื่นเพิ่มเติมไหมค่ะ/ครับ?"
+    }
+   },
+   "latency_s": 10.556
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just saying thank you. I should reply politely and briefly, and offer further help if needed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.5906
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the packaging quality - items arrived without any dents or damage",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 0
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1036"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1036",
+     "item": "แก้วไวน์ 6 ใบ",
+     "total_thb": 1450,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 1
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend had a smooth experience changing a flight with SiamAir, saying it was very easy.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the packaging quality - items arrived without any dents or damage",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend had a smooth experience changing a flight with SiamAir, saying it was very easy.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9049,
+   "prompt_tokens": 577,
+   "completion_tokens": 118
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7941,
+   "prompt_tokens": 652,
+   "completion_tokens": 160
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1725,
+   "prompt_tokens": 627,
+   "completion_tokens": 125
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0396,
+   "prompt_tokens": 679,
+   "completion_tokens": 112
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.2966,
+   "prompt_tokens": 731,
+   "completion_tokens": 48
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4017,
+   "prompt_tokens": 842,
+   "completion_tokens": 172
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1854,
+   "prompt_tokens": 813,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5641,
+   "prompt_tokens": 865,
+   "completion_tokens": 83
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.556,
+   "prompt_tokens": 949,
+   "completion_tokens": 260
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5906,
+   "prompt_tokens": 930,
+   "completion_tokens": 87
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "แพ็คของมาดีมากครับ ไม่มีบุบเลย",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นออร์เดอร์ O1036 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

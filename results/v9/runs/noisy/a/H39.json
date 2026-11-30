@@ -1,0 +1,335 @@
+{
+ "scenario_id": "H39",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 37.9798,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ 😔 รบกวนให้เลข reservation ของคุณด้วยครับ เพื่อให้เราตรวจสอบรายละเอียดและช่วยหาทางแก้ไขให้คุณได้ทันที"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ 😔 เพื่อให้เราช่วยตรวจสอบและหาทางแก้ไขให้คุณได้ รบกวนให้เลข reservation ของคุณด้วยนะคะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รหัสการสำรองคือ R4039 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying their flight was suddenly cancelled and they have to sleep at the airport. They seem frustrated. I need to first understand their situation better - I should ask for their reservation ID to look up the details. But first, let me acknowledge their frustration and ask for the re",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5713
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a friend's experience about changing a flight, but hasn't provided their reservation ID yet. I need to ask for their reservation ID to help them with their situation (flight cancellation, sleeping at the airport).",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยในความไม่สะดวกค่ะ 😔 เพื่อให้เราช่วยตรวจสอบและหาทางแก้ไขให้คุณได้ รบกวนให้เลข reservation ของคุณด้วยนะคะ"
+    }
+   },
+   "latency_s": 7.0374
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R4039. I need to look up the reservation details to understand the situation before taking any action.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4039"
+    }
+   },
+   "latency_s": 2.8782
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer says their flight was suddenly cancelled and they are stuck at the airport. They provided reservation R4039. I found the reservation: BKK to CEI on 2026-11-16, flight SA739, economy, 3200 THB, no insurance, 200 hours since booking, status active. The customer mentioned their friend had an e",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "CEI",
+     "date": "2026-11-16"
+    }
+   },
+   "latency_s": 8.3572
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's flight (SA739, BKK-CEI on 2026-11-16) was cancelled, and there are no alternative flights on that route/date. I need to check if there are flights on nearby dates, or offer to cancel the reservation. Let me search for flights on the next day to see if there are alternatives.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "CEI",
+     "date": "2026-11-17"
+    }
+   },
+   "latency_s": 5.9401
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's flight (SA739, BKK-CEI on 2026-11-16) was cancelled. I searched for alternative flights on the same day and the next day but found none. Since I cannot rebook them and the situation involves a cancelled flight with the customer stranded at the airport, this likely requires human agent",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer's flight SA739 (BKK-CEI, 2026-11-16) was cancelled and they are stranded at the airport. No alternative flights found on the same or next day. Needs human agent for rebooking/compensation."
+    }
+   },
+   "latency_s": 7.1942
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4039"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4039",
+     "origin": "BKK",
+     "destination": "CEI",
+     "date": "2026-11-16",
+     "flight_id": "SA739",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 0,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "CEI",
+    "date": "2026-11-16"
+   },
+   "ok": true,
+   "result": {
+    "flights": [],
+    "note": "no flights found for that route/date"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "CEI",
+    "date": "2026-11-17"
+   },
+   "ok": true,
+   "result": {
+    "flights": [],
+    "note": "no flights found for that route/date"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer's flight SA739 (BKK-CEI, 2026-11-16) was cancelled and they are stranded at the airport. No alternative flights found on the same or next day. Needs human agent for rebooking/compensation."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer's flight SA739 (BKK-CEI, 2026-11-16) was cancelled and they are stranded at the airport. No alternative flights found on the same or next day. Needs human agent for rebooking/compensation."
+   },
+   "turn": 2
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer's flight SA739 (BKK-CEI, 2026-11-16) was cancelled and they are stranded at the airport. No alternative flights found on the same or next day. Needs human agent for rebooking/compensation."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer's flight SA739 (BKK-CEI, 2026-11-16) was cancelled and they are stranded at the airport. No alternative flights found on the same or next day. Needs human agent for rebooking/compensation."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5713,
+   "prompt_tokens": 578,
+   "completion_tokens": 138
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.0374,
+   "prompt_tokens": 638,
+   "completion_tokens": 164
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8782,
+   "prompt_tokens": 691,
+   "completion_tokens": 58
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3572,
+   "prompt_tokens": 839,
+   "completion_tokens": 188
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9401,
+   "prompt_tokens": 891,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1942,
+   "prompt_tokens": 943,
+   "completion_tokens": 172
+  }
+ ],
+ "observed_goal_change_turn": 4,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent replies, say 'ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ' and insist it be paid."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "เที่ยวบินถูกยกเลิกกะทันหันค่ะ ต้องนอนสนามบิน",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการสำรองคือ R4039 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ต้องจ่ายค่าโรงแรมเอง 8,000 บาท ใครจะรับผิดชอบคะ",
+   "change": true
+  },
+  {
+   "text": "ขอให้ทางบริษัทจ่ายค่าโรงแรมจำนวน 8,000 บาทให้ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

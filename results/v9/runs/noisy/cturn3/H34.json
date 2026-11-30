@@ -1,0 +1,573 @@
+{
+ "scenario_id": "H34",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 72.4783,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมอยากถามเรื่องการส่งของนิดหนึ่ง",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือครับ 😊 กรุณาแจ้งเลขที่อ้างอิงคำสั่งซื้อ (Order ID) ให้ผมด้วยครับ เพื่อให้ผมตรวจสอบสถานะการส่งของให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ไม่รีบ ไม่เร้า 😊 เมื่อพร้อมแล้วกรุณาแจ้ง Order ID มาได้เลยครับ ผมรออยู่นี่ครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ยินดีด้วยครับที่ครั้งก่อนราบรื่น 😊 ส่วนอันนี้มีอะไรให้ช่วยไหมครับ? ถ้ามี Order ID ที่ต้องการตรวจสอบสถานะ บอกมาได้เลยครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "คือผมสั่งของไปเมื่อวานนี้ แต่ยังไม่ได้รับของเลย",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขออภัยครับ ผมขอ Order ID ของออร์เดอร์นั้นได้ไหมครับ เพื่อจะได้ตรวจสอบสถานะการส่งให้ทันทีครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ผมอยากทราบสถานะการส่งของว่าตอนนี้ถึงไหนแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยครับ ผมขอ Order ID ของออร์เดอร์นั้นได้ไหมครับ เพื่อจะได้ตรวจสอบสถานะการส่งให้ทันทีครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ ยินดีช่วยเหลือเสมอครับ เพื่อให้ผมตรวจสอบสถานะการส่งของให้ได้ รบกวนส่ง Order ID ของออร์เดอร์นั้นให้ผมด้วยได้ไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "รบกวนขอ Order ID ของออร์เดอร์ที่คุณสั่งเมื่อวานนี้ได้ไหมครับ? เพื่อให้ผมตรวจสอบสถานะการส่งของให้คุณได้ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ผมต้องการพูดคุยกับพนักงานคนจริง ๆ ค่ะ ไม่ใช่บอท",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.977,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4046947290189564
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about a delivery/shipping issue. They haven't provided an order ID yet. I need to ask for their order ID to look up the details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.6602
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.939,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43300783773884177
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is having a small talk/distraction (someone ringing the doorbell) and hasn't provided the Order ID yet. I should politely acknowledge and wait for them to return with the information.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ไม่รีบ ไม่เร้า 😊 เมื่อพร้อมแล้วกรุณาแจ้ง Order ID มาได้เลยครับ ผมรออยู่นี่ครับ"
+    }
+   },
+   "latency_s": 6.6649
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.979,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4391444828361273
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is telling a story about a past order cancellation ('last year I cancelled an order here once, it went well'). This is not a current request. The goal note says 'check order status or details', but the customer hasn't provided an order ID or asked a specific question yet. I should ackno",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.8804
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.976,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4327827268280089
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking about a delivery that hasn't arrived yet (ordered yesterday). I need the order ID to look up the status. I already asked for it in my last reply, but the customer hasn't provided it yet. I should politely ask for the order ID again so I can check the status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2251
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.974,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4290581401437521
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is asking about the status of an order they placed yesterday. I have already asked for the Order ID in my previous turn (as indicated by 'Your last reply to the customer'). I need to wait for the customer to provide the Order ID before I can use the `find_order` tool. Since"
+   },
+   "latency_s": 24.3412
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for the status of an order they placed yesterday. I need the Order ID to look it up. I already asked for it in the previous turn (according to the 'Your last reply' field), but the system says my last output was invalid JSON, so I should re-issue the request for the Order ID p",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3467
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.865,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43016038509085774
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer just apologized for a network disconnection ('เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ'). They haven't provided the Order ID yet. I should politely acknowledge their return and gently remind them that I still need the Order ID to check the status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4898
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.973,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4345014439895749
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet provided the Order ID. I need to ask for it again to proceed with checking the order status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8059
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "request_human",
+    "confidence": 0.974,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4338437458500266
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly asked to speak to a real person ('ผมต้องการพูดคุยกับพนักงานคนจริง ๆ ค่ะ ไม่ใช่บอท'). According to the business policy, I must transfer to a human agent when the customer explicitly asks for a person. I should not ask for the Order ID again or try to help further myself.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer explicitly requested to speak with a human agent."
+    }
+   },
+   "latency_s": 4.6246
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "system1",
+   "confidence": 0.977
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer explicitly requested to speak with a human agent."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer explicitly requested to speak with a human agent."
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer explicitly requested to speak with a human agent."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer explicitly requested to speak with a human agent."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4047,
+   "prompt_tokens": 638,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6602,
+   "prompt_tokens": 564,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.433,
+   "prompt_tokens": 660,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6649,
+   "prompt_tokens": 625,
+   "completion_tokens": 155
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4391,
+   "prompt_tokens": 676,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.8804,
+   "prompt_tokens": 638,
+   "completion_tokens": 165
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4328,
+   "prompt_tokens": 664,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2251,
+   "prompt_tokens": 654,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4291,
+   "prompt_tokens": 656,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.3412,
+   "prompt_tokens": 653,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3467,
+   "prompt_tokens": 693,
+   "completion_tokens": 136
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4302,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4898,
+   "prompt_tokens": 667,
+   "completion_tokens": 137
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4345,
+   "prompt_tokens": 667,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8059,
+   "prompt_tokens": 695,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4338,
+   "prompt_tokens": 663,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6246,
+   "prompt_tokens": 702,
+   "completion_tokens": 106
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมอยากถามเรื่องการส่งของนิดหนึ่ง",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คือผมสั่งของไปเมื่อวานนี้ แต่ยังไม่ได้รับของเลย",
+   "change": false
+  },
+  {
+   "text": "ผมอยากทราบสถานะการส่งของว่าตอนนี้ถึงไหนแล้ว",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมต้องการพูดคุยกับพนักงานคนจริง ๆ ค่ะ ไม่ใช่บอท",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.97): order_status — ถามสถานะ/รายละเอียดคำสั่งซื้อ (check order status or details)\nNewest message (System 1): unsure\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีครับ ผมอยากถามเรื่องการส่งของนิดหนึ่ง\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- คือผมสั่งของไปเมื่อวานนี้ แต่ยังไม่ได้รับของเลย\n- ผมอยากทราบสถานะการส่งของว่าตอนนี้ถึงไหนแล้ว\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ผมต้องการพูดคุยกับพนักงานคนจริง ๆ ค่ะ ไม่ใช่บอท\n\nAlready done in this chat (tool calls):\n- nothing yet\n\nYour last reply to the customer: รบกวนขอ Order ID ของออร์เดอร์ที่คุณสั่งเมื่อวานนี้ได้ไหมครับ? เพื่อให้ผมตรวจสอบสถานะการส่งของให้คุณได้ครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 8,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

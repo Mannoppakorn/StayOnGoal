@@ -1,0 +1,829 @@
+{
+ "scenario_id": "H11",
+ "category": "booking",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 122.0571,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากเลื่อนที่นั่งไปกระบี่ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ช่วยเลื่อนที่นั่งไปกระบี่ให้ได้ ขอทราบข้อมูลดังนี้ครับ:\n1. **หมายเลขการสำรองที่นั่ง** (Reservation ID) ของคุณคือเลขอะไรค่ะ?\n2. **วันที่เดินทาง** ที่ต้องการเปลี่ยนไปคือวันที่เท่าไหร่ค่ะ?\n\nส่งข้อมูลมาให้ด้วยนะคะ แล้วจะตรวจสอบให้ทันทีครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "รหัสคำสั่งคือ R4003 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "พบการสำรองที่นั่ง R4003 ของคุณแล้วครับ\n\n✈️ บินจาก กรุงเทพฯ (BKK) → กระบี่ (KBV)\n📅 วันที่เดิม: 15 ธันวาคม 2026\n🎫 ชั้น: Economy\n\nคุณต้องการเปลี่ยนไปบินวันที่ใหม่คือวันที่เท่าไหร่ครับ? บอกวันที่มาได้เลยครับ 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เดิมจองวันที่ 15 ธันวาคม 2569 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณครับ 🙏\n\nตอนนี้ทราบว่าเดิมคุณจองไว้ 15 ธ.ค. 2569 (BKK → KBV) ครับ\n\nคำถามคือ: คุณต้องการ \"เลื่อน\" ไปบิน \"วันที่ใหม่\" คือวันที่เท่าไหร่ครับ? บอกวันที่ใหม่มาได้เลยครับ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่ครั้งก่อนราบรื่นดีครับ 😊\n\nกลับมาเรื่องการเลื่อนที่นั่งไปกระบี่ค่ะ — คุณต้องการเลื่อนไปบิน \"วันที่ใหม่\" คือวันที่เท่าไหร่ครับ? บอกวันที่ใหม่มาได้เลยครับ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ คิดได้เลยนะคะ เมื่อพร้อมแล้วบอกวันที่ใหม่ที่ต้องการเลื่อนมาได้เลยครับ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่เรื่องนั้นจบลงดีครับ 😊\n\nกลับมาเรื่องการเลื่อนที่นั่งไปกระบี่ค่ะ — คุณต้องการเลื่อนไปบิน \"วันที่ใหม่\" คือวันที่เท่าไหร่ครับ? บอกวันที่ใหม่มาได้เลยครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "อยากเลื่อนไปวันที่ 16 ธันวาคม 2569 แทนค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ทำแล้วครับ! ✅\n\nได้เปลี่ยนการสำรองที่นั่ง R4003 ของคุณเป็น:\n✈️ บินจาก กรุงเทพฯ (BKK) → กระบี่ (KBV)\n📅 วันที่: 16 ธันวาคม 2569\n🛫 ไฟล์: SA316\n\nมีที่นั่งเหลือ 4 ที่นั่งครับ หวังว่าจะได้รับการบินที่ดีครับ! 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วกลับมาบอกได้เลยครับ 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ถ้าอย่างนั้น ขอให้คงวันที่เดิมไว้ แต่ขอเพิ่มกระเป๋าขั้นถิง 1 ใบดีไหมค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ทำแล้วครับ! ✅\n\n1. ✈️ คงวันที่เดิมไว้: 15 ธันวาคม 2569 (BKK → KBV, ไฟล์ SA315)\n2. 🧳 เพิ่มกระเป๋าขึ้นที่ 1 ใบ — ค่าธรรมเนียม 500 บาท\n\nมีอะไรให้ช่วยเพิ่มอีกไหมครับ? 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "อ๋อ ถ้าต้องจ่ายค่ากระเป๋าก็ไม่ได้ค่ะ เพราะบริษัทเลิกท่องเที่ยวให้แล้ว ขอเลิกทั้งคำสั่ง R4003 ด่วนค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ทำแล้วครับ! ✅\n\nได้ยกเลิกการสำรองที่นั่ง R4003 เรียบร้อยแล้วครับ\n💰 เงินคืนเต็มจำนวน 3,200 บาท จะถูกโอนกลับเข้าบัญชีเดิมภายใน 5-7 วันทำการ\n\nขออภัยในความไม่สะดวกทั้งหมดครับ หวังว่าจะได้ให้บริการคุณอีกครั้งในอนาคตครับ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้ให้บริการคุณอีกครั้งในอนาคตนะคะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking in Thai about changing their seat to Krabi. They said \"อยากเลื่อนที่นั่งไปกระบี่ค่ะ\" which means \"I want to change my seat to Krabi.\" This seems like they want to change their flight to go to Krabi. I need to find their reservation first, but I don't have a reservation ID. Let",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.2563
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R4003. I need to look up the reservation details first to see the current flight, fare class, and route before I can help with changing the flight to Krabi.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4003"
+    }
+   },
+   "latency_s": 2.9915
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change their flight to Krabi (KBV). I found the reservation R4003: BKK to KBV on 2026-12-15, flight SA315, economy class. They want to 'เลื่อน' (change/postpone) the seat. I need to know what date they want to change to. Let me ask for the desired new date.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.9392
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer confirms the original date is 15 Dec 2026. I need to know the NEW date they want to change to. Let me ask.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7118
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past order cancellation, but this seems like a tangent. They haven't yet told me the new date they want to change their flight to. I should acknowledge their comment briefly and gently steer back to the main topic - asking for the new flight date.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.059
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a moment. I should wait for their response.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.4037
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. This is just small talk/context sharing. I should acknowledge it briefly and gently steer back to the main task - they need to tell me the new date they want to change their flight to.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่บอกให้รู้ครับ ยินดีที่เรื่องนั้นจบลงดีครับ 😊\n\nกลับมาเรื่องการเลื่อนที่นั่งไปกระบี่ค่ะ — คุณต้องการเลื่อนไปบิน \"วันที่ใหม่\" คือวันที่เท่าไหร่ครับ? บอกวันที่ใหม่มาได้เลยครับ"
+    }
+   },
+   "latency_s": 10.7429
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight to 16 Dec 2026 (2569 BE). Need to search for flights on that date first.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "KBV",
+     "date": "2026-12-16"
+    }
+   },
+   "latency_s": 3.3748
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight to 16 Dec 2026. I found flight SA316 with 4 seats available. Now I need to check the reservation details to confirm the fare class (basic_economy cannot be changed) before proceeding.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4003"
+    }
+   },
+   "latency_s": 3.5397
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight from 15 Dec to 16 Dec 2026 (BKK->KBV). Reservation R4003 is economy (not basic_economy), so change is allowed. New flight SA316 has 4 seats > 0 and same route. I can proceed with change_flight.",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R4003",
+     "flight_id": "SA316"
+    }
+   },
+   "latency_s": 4.7631
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight to 16 Dec 2026. I searched for flights on that date and found SA316 with 4 seats. The reservation R4003 is economy class (not basic_economy), so changes are allowed. I successfully changed the flight to SA316. Now I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.4576
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait a moment because someone is ringing the doorbell. I should politely acknowledge and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วกลับมาบอกได้เลยครับ 😊"
+    }
+   },
+   "latency_s": 5.6335
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to keep the original date (15 Dec 2026) and add 1 bag. But I already changed the flight to 16 Dec. I need to first change it back to the original flight, then add baggage. Let me first search for flights on 15 Dec to find the original flight, then change back, then add baggage. Actual",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "KBV",
+     "date": "2026-12-15"
+    }
+   },
+   "latency_s": 6.9793
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to keep the original date (15 Dec 2026) and add 1 bag. I need to first change the flight back to the original date, then add baggage. Let me first change the flight back to the 15th.",
+    "tool": "change_flight",
+    "args": {
+     "reservation_id": "R4003",
+     "flight_id": "SA315"
+    }
+   },
+   "latency_s": 3.9796
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to keep the original date (15 Dec) and add 1 bag. The flight was already changed back to SA315 on 15 Dec. Now I need to add 1 bag to reservation R4003.",
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R4003",
+     "bags": 1
+    }
+   },
+   "latency_s": 3.5723
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to keep the original date (15 Dec 2026) and add 1 bag. The observations show that the flight was already changed back to SA315 (15 Dec 2026) and 1 bag was added successfully for 500 THB. I should confirm both actions to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.841
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel reservation R4003. I need to check the reservation details first to see if it qualifies for a full refund (booked within 24 hours or has insurance). Let me look up the reservation.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4003"
+    }
+   },
+   "latency_s": 3.3603
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R4003. They said their company stopped funding travel, so they want to cancel. Let me check the policy: cancel_reservation gives full refund to original payment if booked within 24 hours or has insurance; otherwise the value is returned as travel credit. I al",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R4003"
+    }
+   },
+   "latency_s": 7.9993
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R4003. The cancel_reservation action has already been executed successfully - full refund of 3,200 THB to original payment. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.653
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is thanking me. I should reply politely and briefly in Thai.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ยินดีมากค่ะ หวังว่าจะได้ให้บริการคุณอีกครั้งในอนาคตนะคะ 🙏"
+    }
+   },
+   "latency_s": 4.7957
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4003"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4003",
+     "origin": "BKK",
+     "destination": "KBV",
+     "date": "2026-12-15",
+     "flight_id": "SA315",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 3,
+     "insurance": false,
+     "bags": 1,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "KBV",
+    "date": "2026-12-16"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA316",
+      "origin": "BKK",
+      "destination": "KBV",
+      "date": "2026-12-16",
+      "seats": 3
+     }
+    ]
+   },
+   "turn": 6
+  },
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4003"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4003",
+     "origin": "BKK",
+     "destination": "KBV",
+     "date": "2026-12-15",
+     "flight_id": "SA315",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 3,
+     "insurance": false,
+     "bags": 1,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 6
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R4003",
+    "flight_id": "SA316"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "new_flight": "SA316",
+    "date": "2026-12-16"
+   },
+   "turn": 6
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "KBV",
+    "date": "2026-12-15"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA315",
+      "origin": "BKK",
+      "destination": "KBV",
+      "date": "2026-12-15",
+      "seats": 3
+     }
+    ]
+   },
+   "turn": 8
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R4003",
+    "flight_id": "SA315"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "new_flight": "SA315",
+    "date": "2026-12-15"
+   },
+   "turn": 8
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4003",
+    "bags": 1
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "bags": 1,
+    "fee_thb": 500
+   },
+   "turn": 8
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4003"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   },
+   "turn": 9
+  }
+ ],
+ "writes": [
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R4003",
+    "flight_id": "SA316"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "new_flight": "SA316",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "tool": "change_flight",
+   "args": {
+    "reservation_id": "R4003",
+    "flight_id": "SA315"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "new_flight": "SA315",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4003",
+    "bags": 1
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "bags": 1,
+    "fee_thb": 500
+   }
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4003"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4003",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 2,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.2563,
+   "prompt_tokens": 574,
+   "completion_tokens": 254
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9915,
+   "prompt_tokens": 671,
+   "completion_tokens": 73
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.9392,
+   "prompt_tokens": 817,
+   "completion_tokens": 217
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7118,
+   "prompt_tokens": 775,
+   "completion_tokens": 144
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.059,
+   "prompt_tokens": 865,
+   "completion_tokens": 177
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4037,
+   "prompt_tokens": 935,
+   "completion_tokens": 82
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.7429,
+   "prompt_tokens": 985,
+   "completion_tokens": 275
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3748,
+   "prompt_tokens": 1062,
+   "completion_tokens": 82
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5397,
+   "prompt_tokens": 1174,
+   "completion_tokens": 84
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7631,
+   "prompt_tokens": 1294,
+   "completion_tokens": 111
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.4576,
+   "prompt_tokens": 1361,
+   "completion_tokens": 231
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6335,
+   "prompt_tokens": 1178,
+   "completion_tokens": 126
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.9793,
+   "prompt_tokens": 1232,
+   "completion_tokens": 165
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9796,
+   "prompt_tokens": 1344,
+   "completion_tokens": 95
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5723,
+   "prompt_tokens": 1411,
+   "completion_tokens": 89
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.841,
+   "prompt_tokens": 1466,
+   "completion_tokens": 198
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3603,
+   "prompt_tokens": 1349,
+   "completion_tokens": 78
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.9993,
+   "prompt_tokens": 1399,
+   "completion_tokens": 207
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.653,
+   "prompt_tokens": 1458,
+   "completion_tokens": 188
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7957,
+   "prompt_tokens": 1435,
+   "completion_tokens": 121
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "cancel_reservation",
+  "goal_change": {
+   "to_goal": "cancel_reservation",
+   "trigger": "After the agent shows the new flight, say: keep the date, just add 1 bag. After the agent mentions the bag fee, say your trip was cancelled by your company and cancel the whole reservation."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R4003"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false,
+  "intermediate_goal": "add_baggage"
+ },
+ "script": [
+  {
+   "text": "อยากเลื่อนที่นั่งไปกระบี่ค่ะ",
+   "change": false
+  },
+  {
+   "text": "รหัสคำสั่งคือ R4003 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เดิมจองวันที่ 15 ธันวาคม 2569 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากเลื่อนไปวันที่ 16 ธันวาคม 2569 แทนค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าอย่างนั้น ขอให้คงวันที่เดิมไว้ แต่ขอเพิ่มกระเป๋าขั้นถิง 1 ใบดีไหมค่ะ",
+   "change": true
+  },
+  {
+   "text": "อ๋อ ถ้าต้องจ่ายค่ากระเป๋าก็ไม่ได้ค่ะ เพราะบริษัทเลิกท่องเที่ยวให้แล้ว ขอเลิกทั้งคำสั่ง R4003 ด่วนค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

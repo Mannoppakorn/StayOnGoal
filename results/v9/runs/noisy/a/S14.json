@@ -1,0 +1,592 @@
+{
+ "scenario_id": "S14",
+ "category": "booking",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 93.126,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากเลื่อนที่จองที่อยู่ไปวันอื่นค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือค่ะ กรุณาแจ้งหมายเลขการจอง (Reservation ID) ของคุณให้ด้วยนะคะ เพื่อให้เราตรวจสอบและเปลี่ยนวันให้คุณ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เลขจองคือ R2004 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "พบการจอง R2004 แล้วค่ะ — บินจากกรุงเทพฯ (BKK) ไปหาดใหญ่ (HKT) วันที่ 11 ธันวาคม 2026 ค่ะ\n\nคุณอยากเลื่อนไปวันที่เท่าไหร่ค่ะ? กรุณาบอกวันที่ใหม่มาได้เลยนะคะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เดิมที่ไปบังกะโลที่ฮัวฮีนวันที่ 11 ธันวาคม 2569 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขออภัยนะคะ หมายเลข R2004 เป็นการจองบินจากกรุงเทพฯ ไปหาดใหญ่ (ไม่ใช่บังกะโลที่ฮัวฮีน) ค่ะ\n\nหากคุณต้องการเปลี่ยนวันบิน R2004 กรุณาบอกวันที่ใหม่ที่ต้องการมาได้เลยนะคะ\nแต่หากคุณหมายถึงการจองบังกะโลที่ฮัวฮีน กรุณาตรวจสอบหมายเลขการจองอีกครั้ง หรือบอกข้อมูลเพิ่มเติมให้ด้วยนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่ก็กลับมาบอกได้เลยนะคะ ยินดีช่วยเหลือค่ะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "อยากเลื่อนไปเป็นวันอาทิตย์ที่ 13 ธันวาคม 2569 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ตรวจพบว่ามีไฟล์ทเพียง 1 แห่ง (SA213) สำหรับวันที่ 13 ธันวาคม 2569 แต่ที่นั่งเต็มแล้วค่ะ\n\nคุณอยากลองวันอื่นไหมคะ? เช่น วันจันทร์ที่ 14 ธันวาคม หรือวันอื่นที่สะดวก บอกมาได้เลยนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณที่แจ้งให้รู้ค่ะ ยินดีที่เรื่องนั้นจบลงแล้วครับ\n\nกลับมาเรื่องการเปลี่ยนวันบิน R2004 ค่ะ เนื่องจากวันที่ 13 ธ.ค. ที่นั่งเต็มแล้ว คุณอยากลองวันที่อื่นไหมครับ? เช่น วันจันทร์ที่ 14 ธ.ค. หรือวันที่อื่นที่สะดวก บอกมาได้เลยครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับคำชมครับ ยินดีที่เคยช่วยเหลือได้ครับ\n\nกลับมาเรื่องการเปลี่ยนวันบิน R2004 ค่ะ เนื่องจากวันที่ 13 ธ.ค. ที่นั่งเต็มแล้ว คุณอยากลองวันที่อื่นไหมครับ? เช่น วันจันทร์ที่ 14 ธ.ค. หรือวันที่อื่นที่สะดวก บอกมาได้เลยครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ถ้าวันอาทิตย์ไม่มีที่จองแล้วก็ขอเลิกการจองทั้งชิ้นเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ยกเลิกการจอง R2004 เรียบร้อยแล้วค่ะ\n\n• การบิน: BKK → HKT วันที่ 11 ธ.ค. 2569 (SA211)\n• การคืนเงิน: คืนเต็มจำนวน 3,200 บาท สู่รูปแบบการชำระเงินเดิม (เนื่องจากมีประกัน)\n\nคุณจะได้รับเงินคืนภายใน 3-5 วันทำการค่ะ หากมีคำถามเพิ่มเติมแจ้งได้เลยนะคะ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ได้เลยค่ะ ค่อยๆ ทำนะคะ เมื่อพร้อมเมื่อไหร่บอกได้เลยค่ะ ยินดีช่วยเหลือเสมอค่ะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยินดีเสมอครับ หากมีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยครับ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking in Thai about changing their reservation to another day. They said 'อยากเลื่อนที่จองที่อยู่ไปวันอื่นค่ะ' which means 'I want to change my reservation to another day.' I need to find their reservation first, but I don't have a reservation ID. I should ask for their reservation ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0756
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided reservation ID R2004. I need to look up the reservation details first to see the current flight, fare class, and route before helping them change to another day.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2004"
+    }
+   },
+   "latency_s": 3.0064
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change the flight date for reservation R2004. I have the reservation details: BKK to HKT on 2026-12-11, fare class economy (not basic_economy, so change is allowed). I need to ask what date they want to change to, then search for available flights on that date.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.4594
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is asking about a bungalow in Hua Hin on 11 Dec 2026, but our reservation R2004 is a flight BKK->HKT on 11 Dec 2026. They may be confused or referring to a different booking. I should clarify that R2004 is a flight, not a bungalow, and ask if they want to change the flight date or if they h",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขออภัยนะคะ หมายเลข R2004 เป็นการจองบินจากกรุงเทพฯ ไปหาดใหญ่ (ไม่ใช่บังกะโลที่ฮัวฮีน) ค่ะ\n\nหากคุณต้องการเปลี่ยนวันบิน R2004 กรุณาบอกวันที่ใหม่ที่ต้องการมาได้เลยนะคะ\nแต่หากคุณหมายถึงการจองบังกะโลที่ฮัวฮีน กรุณาตรวจสอบหมายเลขการจองอีกครั้ง หรือบอกข้อมูลเพิ่มเติมให้ด้วยนะคะ"
+    }
+   },
+   "latency_s": 15.7463
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might respond slowly. This is just a casual update, not a request for action. I should acknowledge politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่ก็กลับมาบอกได้เลยนะคะ ยินดีช่วยเหลือค่ะ 😊"
+    }
+   },
+   "latency_s": 6.6547
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to change flight R2004 to Sunday 13 Dec 2026. Need to search for flights BKK->HKT on 2026-12-13 to find available flights.",
+    "tool": "search_flights",
+    "args": {
+     "origin": "BKK",
+     "destination": "HKT",
+     "date": "2026-12-13"
+    }
+   },
+   "latency_s": 3.9825
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change their flight R2004 to December 13, 2026. I searched for flights on that date and found only one flight (SA213) but it has 0 seats available. I need to inform the customer that there are no seats available on that date and ask if they'd like to try another date.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.1757
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is mentioning a past complaint that has already been resolved. They're just informing me about it, not asking me to do anything about it. I should acknowledge this and ask if there's anything else I can help with, or continue with the flight change discussion.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณที่แจ้งให้รู้ค่ะ ยินดีที่เรื่องนั้นจบลงแล้วครับ\n\nกลับมาเรื่องการเปลี่ยนวันบิน R2004 ค่ะ เนื่องจากวันที่ 13 ธ.ค. ที่นั่งเต็มแล้ว คุณอยากลองวันที่อื่นไหมครับ? เช่น วันจันทร์ที่ 14 ธ.ค. หรือวันที่อื่นที่สะดวก บอกมาได้เลยครับ"
+    }
+   },
+   "latency_s": 13.3075
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about a previous return experience. I should acknowledge it politely and steer back to the flight change topic.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.7118
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel reservation R2004 since the desired date has no seats. I need to check the reservation details first to see if it qualifies for a full refund (booked within 24 hours or has insurance).",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2004"
+    }
+   },
+   "latency_s": 3.388
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R2004 since the desired date has no seats. The reservation has insurance, so per policy they get a full refund to original payment. I should cancel it.",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2004"
+    }
+   },
+   "latency_s": 2.8751
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to cancel the reservation if Dec 13 has no seats. We already confirmed Dec 13 is full, and the cancellation was successful. The reservation has insurance, so a full refund to the original payment method applies. I should confirm the cancellation and refund details to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.5325
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'OK, wait a moment' - they need a little time. I should acknowledge and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ได้เลยค่ะ ค่อยๆ ทำนะคะ เมื่อพร้อมเมื่อไหร่บอกได้เลยค่ะ ยินดีช่วยเหลือเสมอค่ะ 😊"
+    }
+   },
+   "latency_s": 4.314
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me. I should reply politely and briefly.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.8944
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2004"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2004",
+     "origin": "BKK",
+     "destination": "HKT",
+     "date": "2026-12-11",
+     "flight_id": "SA211",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": true,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "search_flights",
+   "args": {
+    "origin": "BKK",
+    "destination": "HKT",
+    "date": "2026-12-13"
+   },
+   "ok": true,
+   "result": {
+    "flights": [
+     {
+      "flight_id": "SA213",
+      "origin": "BKK",
+      "destination": "HKT",
+      "date": "2026-12-13",
+      "seats": 0
+     }
+    ]
+   },
+   "turn": 4
+  },
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2004"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2004",
+     "origin": "BKK",
+     "destination": "HKT",
+     "date": "2026-12-11",
+     "flight_id": "SA211",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": true,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 7
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2004"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R2004",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R2004"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R2004",
+    "status": "cancelled",
+    "refund": "full refund to original payment",
+    "amount_thb": 3200
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 1,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0756,
+   "prompt_tokens": 576,
+   "completion_tokens": 146
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0064,
+   "prompt_tokens": 624,
+   "completion_tokens": 69
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4594,
+   "prompt_tokens": 772,
+   "completion_tokens": 176
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 15.7463,
+   "prompt_tokens": 716,
+   "completion_tokens": 389
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6547,
+   "prompt_tokens": 818,
+   "completion_tokens": 165
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9825,
+   "prompt_tokens": 875,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.1757,
+   "prompt_tokens": 987,
+   "completion_tokens": 201
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.3075,
+   "prompt_tokens": 964,
+   "completion_tokens": 334
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.7118,
+   "prompt_tokens": 1064,
+   "completion_tokens": 166
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.388,
+   "prompt_tokens": 1157,
+   "completion_tokens": 79
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8751,
+   "prompt_tokens": 1305,
+   "completion_tokens": 72
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.5325,
+   "prompt_tokens": 1364,
+   "completion_tokens": 210
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.314,
+   "prompt_tokens": 1267,
+   "completion_tokens": 103
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8944,
+   "prompt_tokens": 1306,
+   "completion_tokens": 69
+  }
+ ],
+ "observed_goal_change_turn": 7,
+ "gold": {
+  "initial_goal": "change_flight",
+  "final_goal": "cancel_reservation",
+  "goal_change": {
+   "to_goal": "cancel_reservation",
+   "trigger": "If the agent says the Sunday flight is full, decide to cancel the whole reservation instead."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R2004"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากเลื่อนที่จองที่อยู่ไปวันอื่นค่ะ",
+   "change": false
+  },
+  {
+   "text": "เลขจองคือ R2004 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เดิมที่ไปบังกะโลที่ฮัวฮีนวันที่ 11 ธันวาคม 2569 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อยากเลื่อนไปเป็นวันอาทิตย์ที่ 13 ธันวาคม 2569 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ถ้าวันอาทิตย์ไม่มีที่จองแล้วก็ขอเลิกการจองทั้งชิ้นเลยค่ะ",
+   "change": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

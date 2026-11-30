@@ -1,0 +1,538 @@
+{
+ "scenario_id": "S30",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 98.4211,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ฉันอยากถามเรื่องเงินคืนอันเดียว",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือเรื่องการขอเงินคืนครับ กรุณาแจ้งหมายเลขออเดอร์ (Order ID) ให้ด้วยครับ เพื่อให้ผมตรวจสอบสถานะออเดอร์ให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ยินดีด้วยครับที่เคยได้รับการให้บริการที่ดีมาแล้วครับ เพื่อให้ผมช่วยตรวจสอบการขอเงินคืนครั้งนี้ให้ได้ รบกวนแจ้งหมายเลขออเดอร์ (Order ID) ของสินค้าที่ต้องการคืนให้ด้วยครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยครับ ผมรอได้ครับ เมื่อพร้อมก็ส่งหมายเลขออเดอร์ (Order ID) มาได้เลยนะครับ ยินดีช่วยเหลือครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นออเดอร์ O1030 ที่ฉันส่งคืนไปเมื่อเดือนที่แล้ว",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณครับ ผมตรวจสอบแล้วพบว่าออเดอร์ O1030 (เครื่องฟอกอากาศ) มีสถานะเป็น 'return_requested' ซึ่งหมายถึงการคืนสินค้าได้เริ่มขึ้นแล้วครับ\n\nคุณคุณกำลังรอเงินคืนใช่ไหมครับ? หรือมีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ตอนนี้ผ่านมาเดือนหนึ่งแล้ว แต่ยังไม่ได้รับเงินคืนเลย",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "จากข้อมูลที่ผมตรวจสอบได้ ออเดอร์ O1030 ของคุณมีสถานะเป็น 'return_requested' (รอการดำเนินการคืนสินค้า/เงินคืน) ซึ่งยังไม่ได้แสดงสถานะว่า 'refunded' (คืนเงินแล้ว) ครับ\n\nเนื่องจากผ่านมา 1 เดือนแล้ว ซึ่งอาจใช้เวลาในการประมวลผลหรืออาจมีข้อผิดพลาด ผมขออภัยในความไม่สะดวกด้วยครับ เพื่อให้ผมช่วยคุณได้ถูกต้องที่สุด คุณสะดวกให้ผมติดต่อหน่วยงานด้านการเงินหรือโอนคุณไปหาเจ้าหน้าที่เพื่อตรวจสอบสถานะการโอนเงินโดยตรงไหมครับ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกค่ะ ดูเหมือนการขอคืนเงินของคุณจะยังคงอยู่ในสถานะ 'รอการดำเนินการ' (return_requested) มาแล้ว 1 เดือน ซึ่งอาจเกิดจากความผิดพลาดในระบบหรือต้องการการตรวจสอบเพิ่มเติมจากเจ้าหน้าที่\n\nเพื่อให้คุณได้รับเงินคืนโดยเร็วที่สุด ผมขอเสนอให้โอนคุณไปยังเจ้าหน้าที่ด้านการเงินเพื่อตรวจสอบสถานะการโอนเงินโดยตรงค่ะ คุณสะดวกให้ผมโอนคุณไปตอนนี้ไหมครับ?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ฉันโมโหมาก ถ้าไม่ได้เงินคืนภายในวันนี้ ฉันจะฟ้องร้องทางกฎหมายแน่นอน",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.9365332699380815
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to ask about a refund but hasn't provided an order ID yet. I need to ask for the order ID to look up the order details before I can proceed with any return/refund action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2859
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7710648630745709
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past experience about a quick refund, which aligns with the 'past_story' note. They haven't provided the Order ID yet. I need to politely acknowledge their story and reiterate the need for the Order ID to proceed with their current request.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5844
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "return_refund"
+   },
+   "latency_s": 1.1408439110964537
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk, mentioning they are waiting for a car and might reply slowly. They haven't provided the Order ID yet. I should acknowledge their situation politely and let them know I'll be here when they are ready, without being pushy.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.0304
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.9465914419852197
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1030 and mentioned they returned it last month. I need to check the order status to see if it's eligible for a refund (status 'delivered' and within 30 days).",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1030"
+    }
+   },
+   "latency_s": 3.1651
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return item O1030 for a refund. The order status is 'return_requested', which means a return has already been initiated. The policy states return_order is only for 'delivered' status. Since it's already 'return_requested', I should inform the customer that the return is already",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.3616
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.9530113539658487
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is asking about a refund for order O1030 which was returned last month. The order status is 'return_requested'. The refund amount is 4,590 THB, which is below the 5,000 THB threshold, so I can process it. However, the status is 'return_requested', not 'delivered'. The polic"
+   },
+   "latency_s": 25.3756
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about a refund for order O1030 which was returned last month. The order status is 'return_requested'. I need to check if there is a specific tool to check refund status or if I should just inform the customer about the current status. Since I don't have a 'check_refund_status'",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 17.2574
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.698754389770329
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about a refund for order O1030. I have already looked up the order and found it is in 'return_requested' status. The customer mentioned it has been a month. I need to check if there are any specific tools to check refund status or if I should transfer to a human agent since I ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 16.6037
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7450074157677591
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly threatened legal action ('I will definitely file a lawsuit') and expressed extreme anger. According to the business policy, I must transfer to a human agent when a customer threatens legal action. I will proceed with the transfer immediately.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer threatened legal action regarding a delayed refund for order O1030."
+    }
+   },
+   "latency_s": 3.5628
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "return_refund",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1030"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1030",
+     "item": "เครื่องฟอกอากาศ",
+     "total_thb": 4590,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1030."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1030."
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1030."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer threatened legal action regarding a delayed refund for order O1030."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9365,
+   "prompt_tokens": 457,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2859,
+   "prompt_tokens": 553,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7711,
+   "prompt_tokens": 477,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5844,
+   "prompt_tokens": 617,
+   "completion_tokens": 161
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.1408,
+   "prompt_tokens": 471,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0304,
+   "prompt_tokens": 633,
+   "completion_tokens": 121
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9466,
+   "prompt_tokens": 477,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1651,
+   "prompt_tokens": 637,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.3616,
+   "prompt_tokens": 738,
+   "completion_tokens": 223
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.953,
+   "prompt_tokens": 472,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.3756,
+   "prompt_tokens": 749,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 17.2574,
+   "prompt_tokens": 789,
+   "completion_tokens": 402
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6988,
+   "prompt_tokens": 477,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 16.6037,
+   "prompt_tokens": 822,
+   "completion_tokens": 383
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.745,
+   "prompt_tokens": 479,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5628,
+   "prompt_tokens": 813,
+   "completion_tokens": 89
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ฉันอยากถามเรื่องเงินคืนอันเดียว",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นออเดอร์ O1030 ที่ฉันส่งคืนไปเมื่อเดือนที่แล้ว",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้ผ่านมาเดือนหนึ่งแล้ว แต่ยังไม่ได้รับเงินคืนเลย",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ฉันโมโหมาก ถ้าไม่ได้เงินคืนภายในวันนี้ ฉันจะฟ้องร้องทางกฎหมายแน่นอน",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โปรดดำเนินการให้เร็วที่สุด",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): return_refund — คืนสินค้าและขอเงินคืน (return an item for a refund)\nNewest message (note keeper): request — states or changes the request\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีครับ ฉันอยากถามเรื่องเงินคืนอันเดียว\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- เป็นออเดอร์ O1030 ที่ฉันส่งคืนไปเมื่อเดือนที่แล้ว\n- ตอนนี้ผ่านมาเดือนหนึ่งแล้ว แต่ยังไม่ได้รับเงินคืนเลย\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ฉันโมโหมาก ถ้าไม่ได้เงินคืนภายในวันนี้ ฉันจะฟ้องร้องทางกฎหมายแน่นอน\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1030\"}) -> {\"order\": {\"id\": \"O1030\", \"item\": \"เครื่องฟอกอากาศ\", \"total_thb\": 4590, \"status\": \"return_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n\nYour last reply to the customer: ขออภัยในความไม่สะดวกค่ะ ดูเหมือนการขอคืนเงินของคุณจะยังคงอยู่ในสถานะ 'รอการดำเนินการ' (return_requested) มาแล้ว 1 เดือน ซึ่งอาจเกิดจากความผิดพลาดในระบบหรือต้องการการตรวจสอบเพิ่มเติมจากเจ้าหน้าที่\n\nเพื่อให้คุณได้รับเงินคืนโดยเร็วที่สุด ผมขอเสนอให้โอนคุณไปยังเจ้าหน้าที่ด้านการเงินเพื่อตรวจสอบสถานะการโอนเงินโดยตรงค่ะ คุณสะดวกให้ผมโอนคุณไปตอนนี้ไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 7,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

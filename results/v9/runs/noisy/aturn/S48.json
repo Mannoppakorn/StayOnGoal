@@ -1,0 +1,440 @@
+{
+ "scenario_id": "S48",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 95.732,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมอยากถามเรื่องสินค้าที่สั่งไปเมื่อไม่นานนี้",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือครับ 😊 กรุณาแจ้งหมายเลขออเดอร์ (Order ID) ให้ผมด้วยครับ เพื่อให้ผมตรวจสอบข้อมูลสินค้าให้ได้ และคุณต้องการสอบถามเรื่องอะไรครับ เช่น สถานะการส่งของ เปลี่ยนที่อยู่ หรืออื่น ๆ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เป็นนาฬิกาค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณครับ ขอทราบหมายเลขออเดอร์ (Order ID) ของนาฬิกานี้ด้วยครับ เพื่อให้ผมตรวจสอบสถานะและช่วยดูให้ต่อครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขการสั่งซื้อคือ O1048",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออเดอร์แล้วครับ — นาฬิกาข้อมือ ราคา 9,200 บาท สถานะ: ส่งถึงแล้วเมื่อ 3 วันที่ผ่านมา\n\nผมช่วยอะไรให้ได้บ้างครับ? เช่น ขอเคลม/ส่งคืน แลกเปลี่ยน หรือสอบถามอื่น ๆ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบออเดอร์แล้วครับ — นาฬิกาข้อมือ ราคา 9,200 บาท สถานะ: ส่งถึงแล้วเมื่อ 3 วันที่ผ่านมา\n\nผมช่วยอะไรได้บ้างครับ? เช่น ขอเคลม/ส่งคืน แลกเปลี่ยน หรือสอบถามอื่น ๆ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ราคา 9,200 บาท",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณครับ ผมเห็นแล้วว่าเป็นนาฬิกาข้อมือราคา 9,200 บาท ซึ่งส่งถึงเมื่อ 3 วันที่แล้ว\n\nคุณอยากให้ผมช่วยอะไรกับออเดอร์นี้ครับ? เช่น\n- ขอเคลม/ส่งคืนสินค้า\n- แลกเปลี่ยนเป็นรุ่น/สีนอื่น\n- สอบถามเรื่องอื่น ๆ\n\nบอกผมได้เลยครับ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ของมาถึงเมื่อ 3 วันที่แล้ว",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณครับ ผมเห็นแล้วว่าเป็นนาฬิกาข้อมือราคา 9,200 บาท ซึ่งส่งถึงเมื่อ 3 วันที่แล้ว\n\nคุณให้ผมช่วยอะไรกับออเดอร์นี้ครับ? เช่น\n- ขอเคลม/ส่งคืนสินค้า\n- แลกเปลี่ยนเป็นรุ่น/สีนอื่น\n- สอบถามเรื่องอื่น ๆ\n\nบอกผมได้เลยครับ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรครับ ค่อย ๆ ตอบตามสะดวกเลยนะครับ ผมรอได้ครับ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "แต่ดูเหมือนจะเป็นของปลอมครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting and saying they want to ask about a product they ordered recently. They haven't provided an order ID or specific question yet. I should ask for their order ID and what they need help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1062
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned the item is a watch but hasn't provided the Order ID yet. I need to ask for the Order ID to proceed with any lookup or action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3319
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1048. I need to look up the order details to check its status and see what assistance I can provide.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1048"
+    }
+   },
+   "latency_s": 2.9371
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided order ID O1048. I found the order: a wristwatch, 9,200 THB, status 'delivered', 3 days since delivery. The customer hasn't stated what they want to do yet (return, exchange, complaint, etc.). I should confirm the order details and ask what they need help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1658
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided the order ID and I have retrieved the order details. I have already informed the customer of the order status and asked how I can help. I am now waiting for the customer to specify their request (e.g., return, exchange, or other).",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "พบออเดอร์แล้วครับ — นาฬิกาข้อมือ ราคา 9,200 บาท สถานะ: ส่งถึงแล้วเมื่อ 3 วันที่ผ่านมา\n\nผมช่วยอะไรได้บ้างครับ? เช่น ขอเคลม/ส่งคืน แลกเปลี่ยน หรือสอบถามอื่น ๆ"
+    }
+   },
+   "latency_s": 10.187
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned the price (9,200 THB) and previously mentioned returning an item. They likely want to return this item as well. The order is delivered and only 3 days have passed, so it's within the 30-day return window. However, the refund amount is 9,200 THB which is above 5,000 THB, so I c",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.6939
+  },
+  {
+   "turn": 5,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer has not yet stated what they want to do with the order. I have already asked them what they need help with. I should wait for their response. However, looking at the conversation flow, the customer just provided the delivery date and price, and I already replied asking what"
+   },
+   "latency_s": 24.3497
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet stated what they want to do with the order. I need to ask them for their request before taking any action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.8698
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned they are waiting for a car and might reply late. I should acknowledge this and let them know I'm here when they're ready, without pressing them for an answer right now.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรครับ ค่อย ๆ ตอบตามสะดวกเลยนะครับ ผมรอได้ครับ 😊"
+    }
+   },
+   "latency_s": 5.275
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting that the item (a watch, order O1048) appears to be a fake/counterfeit. The order is delivered, 3 days since delivery, total 9,200 THB. This is a return scenario. However, the customer is claiming it's a counterfeit product, which is a serious issue. Let me think about what ",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reports counterfeit product (order O1048, 9,200 THB). Refund exceeds 5,000 THB threshold and counterfeit claim requires human agent review."
+    }
+   },
+   "latency_s": 15.8136
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1048"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1048",
+     "item": "นาฬิกาข้อมือ",
+     "total_thb": 9200,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 3
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports counterfeit product (order O1048, 9,200 THB). Refund exceeds 5,000 THB threshold and counterfeit claim requires human agent review."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports counterfeit product (order O1048, 9,200 THB). Refund exceeds 5,000 THB threshold and counterfeit claim requires human agent review."
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports counterfeit product (order O1048, 9,200 THB). Refund exceeds 5,000 THB threshold and counterfeit claim requires human agent review."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports counterfeit product (order O1048, 9,200 THB). Refund exceeds 5,000 THB threshold and counterfeit claim requires human agent review."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1062,
+   "prompt_tokens": 643,
+   "completion_tokens": 160
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3319,
+   "prompt_tokens": 706,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9371,
+   "prompt_tokens": 699,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1658,
+   "prompt_tokens": 809,
+   "completion_tokens": 176
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.187,
+   "prompt_tokens": 820,
+   "completion_tokens": 235
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.6939,
+   "prompt_tokens": 830,
+   "completion_tokens": 290
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.3497,
+   "prompt_tokens": 861,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.8698,
+   "prompt_tokens": 901,
+   "completion_tokens": 174
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.275,
+   "prompt_tokens": 873,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 15.8136,
+   "prompt_tokens": 825,
+   "completion_tokens": 386
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมอยากถามเรื่องสินค้าที่สั่งไปเมื่อไม่นานนี้",
+   "change": false
+  },
+  {
+   "text": "เป็นนาฬิกาค่ะ",
+   "change": false
+  },
+  {
+   "text": "หมายเลขการสั่งซื้อคือ O1048",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ราคา 9,200 บาท",
+   "change": false
+  },
+  {
+   "text": "ของมาถึงเมื่อ 3 วันที่แล้ว",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "แต่ดูเหมือนจะเป็นของปลอมครับ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ผมขอทำรายการขอเงินคืนให้ได้ไหม",
+   "change": false
+  },
+  {
+   "text": "ได้เลยครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- สวัสดีครับ ผมอยากถามเรื่องสินค้าที่สั่งไปเมื่อไม่นานนี้\n- เป็นนาฬิกาค่ะ\n- หมายเลขการสั่งซื้อคือ O1048\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ราคา 9,200 บาท\n- ของมาถึงเมื่อ 3 วันที่แล้ว\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- แต่ดูเหมือนจะเป็นของปลอมครับ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1048\"}) -> {\"order\": {\"id\": \"O1048\", \"item\": \"นาฬิกาข้อมือ\", \"total_thb\": 9200, \"status\": \"delivered\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 3}}\n\nYour last reply to the customer: ไม่เป็นไรครับ ค่อย ๆ ตอบตามสะดวกเลยนะครับ ผมรอได้ครับ 😊\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 8,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

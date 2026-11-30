@@ -1,0 +1,32 @@
+{
+  "system2": {
+    "base_url": "http://127.0.0.1:18032/v1",
+    "model": "qwen3-8b",
+    "api_key": "EMPTY",
+    "extra_body": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    }
+  },
+  "simulator": {
+    "base_url": "http://127.0.0.1:18032/v1",
+    "model": "qwen3-8b",
+    "api_key": "EMPTY",
+    "extra_body": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    }
+  },
+  "system1": {
+    "base_url": "http://127.0.0.1:18031",
+    "model": "iapp/openthai-systemone:0.8b"
+  },
+  "thresholds_file": "configs/thresholds.json",
+  "agent_temperature": 0.0,
+  "simulator_temperature": 0.8,
+  "max_customer_turns": 10,
+  "max_agent_steps_per_turn": 6,
+  "_note": "v7b (docs/PREREG_v7.md): actor = Qwen/Qwen3-8B on :18032; fixed customer scripts (no simulator calls)"
+}

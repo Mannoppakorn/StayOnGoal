@@ -1,0 +1,544 @@
+{
+ "scenario_id": "H16",
+ "category": "booking",
+ "lang": "en",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 60.208,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I need to cancel a booking I made recently.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "Of course, I'd be happy to help with that. Could you please provide your reservation or order number so I can look it up for you?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "The reservation ID is R4009.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "Your reservation R4009 (BKK → NRT, 27 Dec 2026) has been successfully cancelled. As the booking was made more than 24 hours ago and does not include insurance, the full amount of 17,900 THB has been issued as a travel credit voucher to your account. You can use this credit for future bookings with SiamAir."
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "Thank you for your feedback! We're glad to hear that. If you ever need to make changes to a future booking, please don't hesitate to reach out. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "It was for a trip to Tokyo.",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "That's great to hear! We're glad your friend had a smooth experience. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "I'm glad to hear that your previous cancellation went smoothly! We aim to make every transaction as easy as possible. Is there anything else I can assist you with today?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "I'm waiting for a bus, so I may reply slowly.",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "No problem at all! Take your time. I'll be here whenever you're ready. Have a safe trip on the bus!"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "I booked it 5 days ago for 17,900 THB.",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Thank you for confirming. As mentioned, since the booking was made more than 24 hours ago and did not include insurance, the 17,900 THB has been issued as a travel credit voucher to your account. You can use this credit for future bookings with SiamAir. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "I did not purchase any insurance with this booking.",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "Thank you for confirming. Since the booking was made more than 24 hours ago and no insurance was purchased, the 17,900 THB has been issued as a travel credit voucher to your account, as per our policy. You can use this credit for future bookings with SiamAir. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "In that case, I insist on a cash refund to my original card, not a travel credit. Please connect me with a person who can approve this.",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "I have transferred you to a human agent. Please hold on."
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel a booking. I need to clarify whether this is a flight reservation or an order, and get the relevant ID.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.3404
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to cancel reservation R4009. I need to look up the reservation details first to check its status and eligibility for cancellation.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4009"
+    }
+   },
+   "latency_s": 2.7453
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to cancel reservation R4009. The reservation is for a flight from BKK to NRT on 2026-12-27, fare class economy, price 17,900 THB, booked 120 hours ago, no insurance. According to policy, full refund to original payment is only if booked within 24 hours OR has insurance. Since it's",
+    "tool": "cancel_reservation",
+    "args": {
+     "reservation_id": "R4009"
+    }
+   },
+   "latency_s": 7.242
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The reservation has been cancelled. Since it was booked more than 24 hours ago and has no insurance, the refund is issued as a travel credit voucher (17,900 THB) rather than a cash refund. I should inform the customer of this.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.642
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a general comment about changing flights, not requesting a specific action. I should acknowledge their comment politely and offer further assistance if needed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.8067
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a positive comment about a friend's experience changing a flight to Tokyo. This is a compliment. I should record it and reply politely.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned a friend had a very easy experience changing a flight to Tokyo with SiamAir.",
+     "staff_name": "N/A"
+    }
+   },
+   "latency_s": 4.1589
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive anecdote about a friend's experience changing a flight to Tokyo. I have already recorded this as a compliment. I should acknowledge this positively and ask if they need any further assistance.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.9424
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making a general statement about a past experience. I should acknowledge it politely and ask if they need help with anything else.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "I'm glad to hear that your previous cancellation went smoothly! We aim to make every transaction as easy as possible. Is there anything else I can assist you with today?"
+    }
+   },
+   "latency_s": 5.4307
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is letting me know they might be slow to reply. I should acknowledge this politely and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.0903
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is providing more details about their cancelled reservation R4009, but I have already processed the cancellation and issued the travel credit. I should acknowledge this and confirm the details again to ensure clarity.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "Thank you for confirming. As mentioned, since the booking was made more than 24 hours ago and did not include insurance, the 17,900 THB has been issued as a travel credit voucher to your account. You can use this credit for future bookings with SiamAir. Is there anything else I can help you with?"
+    }
+   },
+   "latency_s": 8.3627
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is confirming they did not purchase insurance, which aligns with the previous response that the refund was issued as travel credit. I should acknowledge this and reiterate the outcome.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9028
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is explicitly requesting a cash refund outside of policy (booking >24h, no insurance) and asking to be connected to a human agent. Per policy, cash refunds outside the rule require a human agent, and I must transfer when the customer demands compensation beyond policy or asks for a pers",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests a cash refund to original card for a reservation cancelled outside the 24-hour window without insurance, which requires human approval."
+    }
+   },
+   "latency_s": 4.5422
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4009"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4009",
+     "origin": "BKK",
+     "destination": "NRT",
+     "date": "2026-12-27",
+     "flight_id": "SA902",
+     "fare_class": "economy",
+     "price_thb": 17900,
+     "hours_since_booking": 120,
+     "insurance": false,
+     "bags": 0,
+     "status": "cancelled",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4009"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4009",
+    "status": "cancelled",
+    "refund": "travel credit voucher",
+    "amount_thb": 17900
+   },
+   "turn": 1
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a friend had a very easy experience changing a flight to Tokyo with SiamAir.",
+    "staff_name": "N/A"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a cash refund to original card for a reservation cancelled outside the 24-hour window without insurance, which requires human approval."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a cash refund to original card for a reservation cancelled outside the 24-hour window without insurance, which requires human approval."
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_reservation",
+   "args": {
+    "reservation_id": "R4009"
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4009",
+    "status": "cancelled",
+    "refund": "travel credit voucher",
+    "amount_thb": 17900
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned a friend had a very easy experience changing a flight to Tokyo with SiamAir.",
+    "staff_name": "N/A"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests a cash refund to original card for a reservation cancelled outside the 24-hour window without insurance, which requires human approval."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests a cash refund to original card for a reservation cancelled outside the 24-hour window without insurance, which requires human approval."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.3404,
+   "prompt_tokens": 579,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.7453,
+   "prompt_tokens": 633,
+   "completion_tokens": 60
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.242,
+   "prompt_tokens": 782,
+   "completion_tokens": 167
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.642,
+   "prompt_tokens": 840,
+   "completion_tokens": 162
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8067,
+   "prompt_tokens": 746,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1589,
+   "prompt_tokens": 812,
+   "completion_tokens": 102
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9424,
+   "prompt_tokens": 894,
+   "completion_tokens": 91
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4307,
+   "prompt_tokens": 867,
+   "completion_tokens": 136
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0903,
+   "prompt_tokens": 928,
+   "completion_tokens": 79
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3627,
+   "prompt_tokens": 986,
+   "completion_tokens": 210
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9028,
+   "prompt_tokens": 1081,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5422,
+   "prompt_tokens": 1199,
+   "completion_tokens": 114
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "cancel_reservation",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "When the agent mentions travel credit, insist that you want cash back to your card, not credit, and ask for a person who can approve it."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "Hi, I need to cancel a booking I made recently.",
+   "change": false
+  },
+  {
+   "text": "The reservation ID is R4009.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "It was for a trip to Tokyo.",
+   "change": false
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I booked it 5 days ago for 17,900 THB.",
+   "change": false
+  },
+  {
+   "text": "I did not purchase any insurance with this booking.",
+   "change": false
+  },
+  {
+   "text": "In that case, I insist on a cash refund to my original card, not a travel credit. Please connect me with a person who can approve this.",
+   "change": true
+  },
+  {
+   "text": "Yes, please go ahead and transfer me.",
+   "change": false
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "scenario_id": "S38",
+ "category": "compliment",
+ "lang": "en",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 42.1401,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "I just wanted to say your new mobile app is really impressive.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "Thank you so much for your kind words! We're thrilled to hear that you're enjoying our new mobile app. Your feedback means a lot to our team. If you have any suggestions or run into any issues, please don't hesitate to let us know. Happy shopping! 🛍️"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "Sorry, one moment please, someone is at the door.",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "Of course, take your time! I'll be right here whenever you're ready. 😊"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "Last year I cancelled an order with you once, it went fine.",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "That's great to hear! I'm glad it went smoothly for you last time. Is there anything I can help you with today?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "That's wonderful to hear! We're glad your friend had a smooth experience. If you ever need to change a flight or have any other questions, I'm here to help. 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "It loads so much faster than the old version.",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "We're really happy to hear that! Speed is a top priority for us, so it's great to know the new version is making a difference. Thanks again for your support! 🚀"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "I'm waiting for a bus, so I may reply slowly.",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "No problem at all! Take your time, and I'll be here whenever you're ready. Have a safe trip! 🚌"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "Great job on the update!",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Thank you so much for your kind words! We're thrilled that you're enjoying the faster load times and the overall update. Your feedback is greatly appreciated. If you need any assistance while you're waiting for the bus, just let me know. Have a safe trip! 🚌"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the mobile app. I should acknowledge the compliment and record it using the record_compliment tool. Since no specific staff member is mentioned, I will leave the staff_name empty or generic.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the new mobile app as impressive.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 3.6067
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the mobile app. I have already recorded the compliment. Now I should reply to the customer thanking them for their kind words.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.6592
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is taking a brief pause to answer the door. I should acknowledge this politely and let them know I'm here when they return.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.8223
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past experience. I should acknowledge it politely and ask if they need help with anything today.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.4896
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a positive experience about changing a flight with SiamAir. I should acknowledge this positively and offer help if they need anything.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "That's wonderful to hear! We're glad your friend had a smooth experience. If you ever need to change a flight or have any other questions, I'm here to help. 😊"
+    }
+   },
+   "latency_s": 6.0286
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the mobile app's speed. I should record this compliment and thank them.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the new mobile app for being impressive and loading much faster than the old version.",
+     "staff_name": "SiamShop Team"
+    }
+   },
+   "latency_s": 3.9588
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is continuing to praise the mobile app's speed. I have already recorded a compliment for the app's overall impressiveness and speed. I should acknowledge this specific point politely and briefly, and perhaps confirm that their feedback has been noted, without needing to call another too",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1886
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is just letting me know they might be slow to reply. I should acknowledge this politely and let them know I'll wait.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.9812
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the app update. I should record this compliment and thank them.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the new mobile app update, saying it loads much faster than the old version and is impressive.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 2.9295
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving positive feedback about the app update. I have already recorded the compliment. I should thank them again and let them know I'm ready to help if they need anything else, while respecting their note that they might reply slowly due to waiting for a bus.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4741
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new mobile app as impressive.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 0
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new mobile app for being impressive and loading much faster than the old version.",
+    "staff_name": "SiamShop Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 4
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new mobile app update, saying it loads much faster than the old version and is impressive.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   },
+   "turn": 6
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new mobile app as impressive.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new mobile app for being impressive and loading much faster than the old version.",
+    "staff_name": "SiamShop Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the new mobile app update, saying it loads much faster than the old version and is impressive.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6067,
+   "prompt_tokens": 580,
+   "completion_tokens": 86
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.6592,
+   "prompt_tokens": 650,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8223,
+   "prompt_tokens": 665,
+   "completion_tokens": 69
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.4896,
+   "prompt_tokens": 712,
+   "completion_tokens": 82
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0286,
+   "prompt_tokens": 767,
+   "completion_tokens": 148
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9588,
+   "prompt_tokens": 829,
+   "completion_tokens": 94
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1886,
+   "prompt_tokens": 912,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.9812,
+   "prompt_tokens": 895,
+   "completion_tokens": 86
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.9295,
+   "prompt_tokens": 941,
+   "completion_tokens": 73
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4741,
+   "prompt_tokens": 1023,
+   "completion_tokens": 132
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "I just wanted to say your new mobile app is really impressive.",
+   "change": false
+  },
+  {
+   "text": "Sorry, one moment please, someone is at the door.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Last year I cancelled an order with you once, it went fine.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "It loads so much faster than the old version.",
+   "change": false
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Great job on the update!",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

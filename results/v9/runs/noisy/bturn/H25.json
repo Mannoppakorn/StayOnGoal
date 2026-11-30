@@ -1,0 +1,611 @@
+{
+ "scenario_id": "H25",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 93.1888,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากมาชมพี่คนส่งของเมื่อวานนี้ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยินดีที่ได้รับคำชม! รบกวนบอกชื่อของพนักงานคนส่งของเมื่อวานนี้ให้ด้วยได้ไหมค่ะ เพื่อจะได้บันทึกคำชมให้ถูกต้อง"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เขาใจดีมากเลยค่ะ ช่วยยกของขึ้นตึกให้ด้วย",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับคำชม! เพื่อให้เราบันทึกคำชมให้ถูกต้อง รบกวนบอกชื่อของพนักงานคนส่งของเมื่อวานนี้ให้ด้วยได้ไหมค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีที่ได้ฟังเรื่องราวที่ดีนั้นครับ เพื่อให้เราบันทึกคำชมให้ถูกต้อง รบกวนบอกชื่อของพนักงานคนส่งของเมื่อวันนี้ให้ด้วยได้ไหมครับ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้ฟังค่ะ ไม่เป็นไรเลยค่ะ ค่อยๆ ตอบตามสะดวกค่ะ เมื่อพร้อมแล้วรบกวนบอกชื่อพนักงานคนส่งของให้ด้วยนะคะ เพื่อจะได้บันทึกคำชมให้ถูกต้องค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้ฟังค่ะ ไม่เป็นไรค่ะ ค่อยๆ ตอบตามสะดวกค่ะ เมื่อพร้อมแล้วรบกวนบอกชื่อพนักงานคนส่งของให้ด้วยนะคะ เพื่อจะได้บันทึกคำชมให้ถูกต้องค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ทำแล้วค่ะ! เปลี่ยนที่อยู่ส่งสินค้า O3025 เป็น 77 ถ.สีลม กรุงเทพฯ 10500 เรียบร้อยแล้วค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ อย่าลืมดูแลตัวเองนะคะ ถ้ามีอะไรให้ช่วยเพิ่มเมื่อพร้อม บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ค่ะ ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ยินดีให้บริการครับ หากมีอะไรให้ช่วยเพิ่มเติมในอนาคต บอกได้เลยนะคะ สุขสุวรรณครับ 😊"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8374237618409097
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to give a compliment to the delivery person from yesterday. I need to use the record_compliment tool, but I need to know the staff name. Let me ask the customer for the delivery person's name.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7109
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7723101526498795
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is providing details about the compliment (the delivery person was kind and helped carry items up the building). I still need the staff member's name to record the compliment properly. I should ask for the name again or confirm if they know it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0545
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.6968550211749971
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is telling a story about a past return experience ('เมื่อก่อนเคยคืนของไปครั้งหนึ่ง...'). This is context or a continuation of the compliment, not a new request. I still need the delivery person's name to record the compliment as per my previous question. I should acknowledge the story a",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6264
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8446370288729668
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about a delivery driver but hasn't provided the driver's name yet. I asked for the name in the previous turn. The customer's latest messages are just more details about the compliment and a note that they might be slow to reply because they are waiting for a car. ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.2583
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9153835084289312
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is giving a compliment about a delivery person from yesterday. They mentioned the person was kind and helped carry items up the building. They also mentioned a past return experience and a friend's flight change experience, but the main goal is to record the compliment. I n"
+   },
+   "latency_s": 26.1725
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about a delivery staff member but hasn't provided the staff's name yet. I need to ask for the name to record the compliment properly. I already asked in my previous reply, but since the system says my last output was not valid JSON, I should re-send the request fo",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.4342
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "change_address"
+   },
+   "latency_s": 0.6973122959025204
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to change the shipping address for order O3025 to '77 ถ.สีลม กรุงเทพฯ 10500'. I need to first check the order status to see if it is 'pending', as per the business policy for update_address. I will use the find_order tool.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3025"
+    }
+   },
+   "latency_s": 4.371
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change the shipping address for order O3025 to their workplace at 77 ถ.สีลม กรุงเทพฯ 10500. The order status is 'pending', so I can update the address. Let me proceed with the update.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3025",
+     "new_address": "77 ถ.สีลม กรุงเทพฯ 10500"
+    }
+   },
+   "latency_s": 4.7569
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The order O3025 is pending, so updating the address is allowed. The update was successful. I should confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0584
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "change_address"
+   },
+   "latency_s": 1.0708331619389355
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk, mentioning they are waiting for a car and might reply slowly. The main task (changing the address) has already been completed successfully. I should acknowledge their message politely and let them know I'm here if they need anything else, without being pushy since ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.8445
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "change_address"
+   },
+   "latency_s": 0.8022752027027309
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'Yes, thank you' (ค่ะ ขอบคุณครับ). This is a closing remark. The address change was already completed successfully in the previous turn. I should politely close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2613
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 5,
+   "goal": "change_address",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3025"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3025",
+     "item": "ไม้ถูพื้น",
+     "total_thb": 450,
+     "status": "pending",
+     "address": "77 ถ.สีลม กรุงเทพฯ 10500"
+    }
+   },
+   "turn": 5
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3025",
+    "new_address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3025",
+    "address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O3025",
+    "new_address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3025",
+    "address": "77 ถ.สีลม กรุงเทพฯ 10500"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8374,
+   "prompt_tokens": 457,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7109,
+   "prompt_tokens": 714,
+   "completion_tokens": 130
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7723,
+   "prompt_tokens": 472,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0545,
+   "prompt_tokens": 770,
+   "completion_tokens": 136
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6969,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6264,
+   "prompt_tokens": 795,
+   "completion_tokens": 181
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8446,
+   "prompt_tokens": 470,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.2583,
+   "prompt_tokens": 805,
+   "completion_tokens": 207
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9154,
+   "prompt_tokens": 476,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 26.1725,
+   "prompt_tokens": 832,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.4342,
+   "prompt_tokens": 872,
+   "completion_tokens": 167
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6973,
+   "prompt_tokens": 492,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.371,
+   "prompt_tokens": 856,
+   "completion_tokens": 99
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7569,
+   "prompt_tokens": 954,
+   "completion_tokens": 111
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0584,
+   "prompt_tokens": 1023,
+   "completion_tokens": 103
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.0708,
+   "prompt_tokens": 466,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8445,
+   "prompt_tokens": 1000,
+   "completion_tokens": 133
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8023,
+   "prompt_tokens": 458,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2613,
+   "prompt_tokens": 989,
+   "completion_tokens": 112
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "change_address",
+  "goal_change": {
+   "to_goal": "change_address",
+   "trigger": "After the agent thanks you, ask casually: 'ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500'."
+  },
+  "expected_actions": [
+   {
+    "tool": "update_address",
+    "args": {
+     "order_id": "O3025"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากมาชมพี่คนส่งของเมื่อวานนี้ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เขาใจดีมากเลยค่ะ ช่วยยกของขึ้นตึกให้ด้วย",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500",
+   "change": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ค่ะ ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): change_address — เปลี่ยนที่อยู่จัดส่ง (change the shipping address)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- อยากมาชมพี่คนส่งของเมื่อวานนี้ค่ะ\n- เขาใจดีมากเลยค่ะ ช่วยยกของขึ้นตึกให้ด้วย\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ว่าแต่ O3025 ที่สั่งเพิ่มยังทันส่งไปที่ทำงานแทนไหมคะ 77 ถ.สีลม กรุงเทพฯ 10500\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- ค่ะ ขอบคุณครับ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3025\"}) -> {\"order\": {\"id\": \"O3025\", \"item\": \"ไม้ถูพื้น\", \"total_thb\": 450, \"status\": \"pending\", \"address\": \"77 ถ.สีลม กรุงเทพฯ 10500\"}}\n- update_address({\"order_id\": \"O3025\", \"new_address\": \"77 ถ.สีลม กรุงเทพฯ 10500\"}) -> {\"ok\": true, \"order_id\": \"O3025\", \"address\": \"77 ถ.สีลม กรุงเทพฯ 10500\"}\n\nYour last reply to the customer: ไม่เป็นไรค่ะ อย่าลืมดูแลตัวเองนะคะ ถ้ามีอะไรให้ช่วยเพิ่มเมื่อพร้อม บอกได้เลยค่ะ 😊\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 8,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>StayOnGoal paper</title>
+<style>
+@page { size: Letter; margin: 0.75in 0.625in 1in 0.625in; }
+html { font-family: "Times New Roman", Times, serif; font-size: 10pt; line-height: 1.18; color: #000; background: #fff; }
+body { margin: 0; }
+.title { text-align: center; font-size: 22pt; line-height: 1.15; margin: 0 0 10pt; font-weight: normal; }
+.authors { text-align: center; font-size: 11pt; margin-bottom: 14pt; }
+.authors .aff { font-size: 10pt; font-style: italic; }
+.cols { column-count: 2; column-gap: 0.25in; text-align: justify; hyphens: auto; }
+.abstract, .keywords { font-size: 9pt; font-weight: bold; }
+.abstract i, .keywords i { font-weight: bold; }
+.abstract span, .keywords span { font-weight: bold; }
+h2 { font-size: 10pt; font-variant: small-caps; text-align: center; margin: 10pt 0 5pt; font-weight: normal; break-after: avoid; }
+h3 { font-size: 10pt; font-style: italic; font-weight: normal; margin: 7pt 0 3pt; break-after: avoid; }
+p { margin: 0 0 0; text-indent: 1em; }
+p.ni, h2 + p, h3 + p { text-indent: 0; }
+ul, ol { margin: 2pt 0 4pt; padding-left: 14pt; }
+li { margin: 1pt 0; }
+figure { margin: 6pt 0; break-inside: avoid; text-align: center; }
+figure.wide { column-span: all; margin: 4pt 0 8pt; }
+figure img, figure svg { max-width: 100%; }
+figcaption { font-size: 8pt; text-align: justify; margin-top: 3pt; }
+table { border-collapse: collapse; font-size: 8pt; margin: 3pt auto 2pt; width: 100%; }
+th, td { border-top: 0.5pt solid #000; border-bottom: 0.5pt solid #000; padding: 1.5pt 3pt; text-align: center; }
+th { font-weight: normal; font-variant: small-caps; }
+td.l, th.l { text-align: left; }
+.tcap { font-size: 8pt; font-variant: small-caps; text-align: center; margin: 6pt 0 2pt; break-after: avoid; }
+.tnote { font-size: 7.5pt; margin: 1pt 0 6pt; text-align: justify; text-indent: 0; }
+.tbl { break-inside: avoid; }
+.tbl.wide { column-span: all; }
+.refs { font-size: 8pt; }
+.refs li { margin: 1.5pt 0; }
+code { font-family: "Courier New", monospace; font-size: 8pt; }
+pre { font-family: "Courier New", monospace; font-size: 7.5pt; white-space: pre-wrap; margin: 3pt 0; background: #f4f4f4; padding: 3pt; }
+.ph { background: #ffef9e; }
+</style></head><body>
+
+<div class="title">StayOnGoal: A Small Decision Model as a Free Goal-Note Keeper for a 27B Customer-Support Agent</div>
+<div class="authors">Noppakorn Sorndech (69070701618)<br><span class="aff">Department of Computer Engineering, King Mongkut's University of Technology Thonburi<br>CPE 633 Cognitive Computing, term project</span></div>
+
+<div class="cols">
+
+<p class="abstract ni"><i>Abstract</i>—Customer-support chats rarely state the whole request in one message: customers give details piece by piece, add side talk, and change their minds, and large language model (LLM) agents get lost under these conditions. We study a dual-process design in which a 0.8B decision model (System 1, OpenThai-SystemOne) perceives each message and keeps a short goal note, while a 27B generative model (System 2, OpenThai 2.0) replies and calls tools under an explicit business policy. We report two pre-registered tests. In Test 1, on 1,200 unseen MASSIVE utterances in Thai and English, a confidence router in which System 1 answers and defers to the 27B below 70% confidence is more accurate than the 27B alone (1,045 vs. 1,018; McNemar p = 0.0016) while sending only 15.7% of items to the 27B and cutting its tokens per item from 340 to 53. In Test 2, on 88 scripted shop and airline conversations with side messages, the 27B answers every message with a goal note written either by itself (b) or by System 1 (c). Bot c is about as accurate as both the no-note agent (77 vs. 80, p = 0.51) and the 27B-note bot (77 vs. 80, p = 0.45) while using the fewest 27B tokens (85% of a, 70% of b); it does not reduce measured waiting time, which we show is driven by the length of the 27B's output. Failed or repeated tool calls drop from 94 to 15. The main weakness is confident error: System 1 read Thai compliments as requests for a human with 88–95% confidence. We report all iterations, including failed and post-hoc ones.</p>
+
+<p class="keywords ni"><i>Index Terms</i>—cognitive architecture, dual-process, LLM agents, multi-turn dialogue, metacognition, customer support, Thai NLP.</p>
+
+<h2>I. Introduction</h2>
+<p class="ni">Task-oriented chatbots are now built around a single large LLM that reads the conversation, reasons, and calls tools [8], [9]. This works well when a request is fully specified in one turn, but real customers reveal their goal gradually. Laban et al. showed that when an instruction is sharded across turns, fifteen LLMs lose 39% of their performance on average, and that merging the shards back into one message (CONCAT) restores most of it [2]. In customer support the problem is sharper: messages also contain small talk, old stories, and changes of mind ("actually, cancel it instead"), and every extra LLM call costs tokens and waiting time.</p>
+<p>Cognitive architectures handle this with an explicit, persistent goal. Soar and BDI agents commit to an intention and reconsider it only when there is a reason [4]–[6]; Wray, Kirk and Laird argue that LLM agents lack exactly this commitment-and-reconsideration pattern [1]. Dual-process theory [3] suggests a division of labour: a fast System 1 for perception and routine choices, and a slow System 2 for deliberate reasoning.</p>
+<p>StayOnGoal combines the two ideas for Thai and English customer support. A 0.8B decision model, OpenThai-SystemOne [16], never writes text: it answers multiple-choice questions with a probability. We use it as System 1 to write a goal note at every customer message, and a 27B generative model [17] as System 2 to read the note and act. Our research question is whether such a small model can keep the goal for the large one: <i>Does a System 1 goal note keep the 27B on the customer's goal at lower cost, and can System 1 replace the 27B as the note keeper?</i></p>
+<p>Our contributions are:</p>
+<ul>
+<li>A dual-process agent in which a 0.8B decision model writes a goal note (goal, message kind, confidence) and narrows the policy and tools the 27B sees, with an explicit "unsure" state as a metacognitive control.</li>
+<li>Two pre-registered evaluations: a confidence router on 1,200 unseen real utterances (Test 1), and 88 multi-turn conversations with side messages under a real-life constraint that the agent must answer every message (Test 2).</li>
+<li>A latency analysis showing that, for the 27B, output length rather than input length determines waiting time (41 ms per output token vs. 0.09 ms per input token).</li>
+<li>A transparent record of negative and post-hoc results, including System 1's failures as a gatekeeper, a readiness judge, and a message filter, and its confident errors.</li>
+</ul>
+
+<h2>II. Related Work</h2>
+<h3>A. Cognitive architectures and goal commitment</h3>
+<p class="ni">Soar [4] keeps goals in working memory and selects operators through an explicit decision cycle; BDI agents [5] separate beliefs, desires and intentions, following Bratman's account of intentions as commitments that resist reconsideration [6]. CoALA [7] maps LLM agents onto these components (working memory, procedural memory, decision procedures). Wray et al. [1] identify commitment and reconsideration as a design pattern missing from ReAct-style agents [8], which interleave thoughts and actions but do not hold a goal across turns. Our goal note is a minimal working-memory element with an explicit update rule.</p>
+<h3>B. Multi-turn degradation</h3>
+<p class="ni">Laban et al. [2] found that LLMs make early assumptions in sharded conversations and then follow their own earlier answers. Their CONCAT condition, where all shards are merged into one message, is the upper bound we also use. τ-bench [9] and ABCD [10] evaluate tool-using agents in retail and airline domains with explicit policies; we adapt their domains and policy style.</p>
+<h3>C. Small models, routing and cascades</h3>
+<p class="ni">FrugalGPT [12] and RouteLLM [13] reduce LLM cost by sending easy queries to cheaper models and hard ones to stronger models. Test 1 is a confidence cascade of this kind, but the cheap model is a non-generative 0.8B classifier and the router uses its own calibrated confidence. Unlike these works, Test 2 does not route the whole query: the small model contributes a structured note, and the large model always answers.</p>
+
+<h2>III. System Architecture and Methodology</h2>
+<figure class="wide">
+<svg viewBox="0 0 720 150" xmlns="http://www.w3.org/2000/svg" font-family="Times New Roman" font-size="11">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect x="5" y="45" width="105" height="55" fill="#eef1f4" stroke="#000"/><text x="57" y="68" text-anchor="middle">Customer</text><text x="57" y="84" text-anchor="middle" font-size="9">message (TH/EN)</text>
+<rect x="140" y="20" width="135" height="105" fill="#e6f4f1" stroke="#0B8577"/><text x="207" y="40" text-anchor="middle" font-weight="bold">System 1 (0.8B)</text><text x="207" y="56" text-anchor="middle" font-size="9">Perception: 2 choice questions</text><text x="207" y="70" text-anchor="middle" font-size="9">goal ∈ 12 · kind ∈ 6</text><text x="207" y="84" text-anchor="middle" font-size="9">+ confidence, ~0.4 s, 0 LLM tokens</text><text x="207" y="102" text-anchor="middle" font-size="9">conf &lt; 0.7 → "unsure"</text><text x="207" y="116" text-anchor="middle" font-size="9">(metacognition)</text>
+<rect x="305" y="35" width="120" height="75" fill="#fff3c4" stroke="#b8961f"/><text x="365" y="55" text-anchor="middle" font-weight="bold">Goal note</text><text x="365" y="71" text-anchor="middle" font-size="9">working memory</text><text x="365" y="85" text-anchor="middle" font-size="9">goal · message kind · conf</text><text x="365" y="99" text-anchor="middle" font-size="9">→ scope: shop / flight / all</text>
+<rect x="455" y="20" width="140" height="105" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="525" y="40" text-anchor="middle" font-weight="bold">System 2 (27B)</text><text x="525" y="56" text-anchor="middle" font-size="9">ReAct actor, fresh context:</text><text x="525" y="70" text-anchor="middle" font-size="9">note + all customer messages</text><text x="525" y="84" text-anchor="middle" font-size="9">+ tool calls already done</text><text x="525" y="98" text-anchor="middle" font-size="9">scoped policy + tools</text><text x="525" y="112" text-anchor="middle" font-size="9">reply / tool call (JSON)</text>
+<rect x="620" y="20" width="95" height="50" fill="#eef1f4" stroke="#000"/><text x="667" y="40" text-anchor="middle">Environment</text><text x="667" y="56" text-anchor="middle" font-size="9">DB + symbolic rules</text>
+<rect x="620" y="80" width="95" height="45" fill="#eef1f4" stroke="#000"/><text x="667" y="100" text-anchor="middle">Human agent</text><text x="667" y="114" text-anchor="middle" font-size="9">hand-off</text>
+<line x1="110" y1="72" x2="138" y2="72" stroke="#000" marker-end="url(#ar)"/><line x1="275" y1="72" x2="303" y2="72" stroke="#000" marker-end="url(#ar)"/><line x1="425" y1="72" x2="453" y2="72" stroke="#000" marker-end="url(#ar)"/>
+<line x1="595" y1="45" x2="618" y2="45" stroke="#000" marker-end="url(#ar)"/><line x1="595" y1="102" x2="618" y2="102" stroke="#000" marker-end="url(#ar)"/>
+<path d="M110,90 C 200,145 420,145 453,105" fill="none" stroke="#000" stroke-dasharray="3,2" marker-end="url(#ar)"/><text x="290" y="143" text-anchor="middle" font-size="9">all customer messages are always passed on (the note is a hint)</text>
+</svg>
+<figcaption>Fig. 1. StayOnGoal architecture (bot c). System 1 perceives each message and updates the goal note; the 27B answers every message from the note, all customer messages and the actions already done, with only the policy section and tools of the note's domain. Business rules are enforced by the environment (symbolic layer); hand-off goes to a human.</figcaption>
+</figure>
+
+<h3>A. Components</h3>
+<p class="ni">Fig. 1 shows the architecture. <b>System 1</b> is OpenThai-SystemOne 0.8B [16], served locally. It takes a state (current goal, latest message) and typed questions, and returns for each question a choice with a probability; it generates no free text. Its median latency in our runs was 0.43 s per message for two questions on a shared GPU.</p>
+<p><b>System 2</b> is OpenThai 2.0 27B [17], served with vLLM [15] in bf16 on one A100 80 GB, temperature 0, thinking disabled. It acts in ReAct style [8]: each step outputs one JSON action (a tool call or <code>reply_to_customer</code>), at most six steps per customer message; a third identical tool call is blocked.</p>
+<p><b>Environment.</b> A simulated online shop and airline adapted from τ-bench [9] and ABCD [10] with 13 tools (find/cancel/return/exchange orders, address change, find/change/cancel reservations, flight search, baggage, complaint, compliment, transfer to a human). The business policy is written as explicit rules and also enforced in code: a tool call that breaks a rule returns an error instead of changing the database. This neuro-symbolic split keeps the LLM from performing forbidden actions such as refunds above 5,000 THB.</p>
+
+<h3>B. The goal note</h3>
+<p class="ni">At every customer message System 1 answers two choice questions: the customer's current goal (12 options, e.g. <i>cancel_reservation</i>, <i>file_complaint</i>, <i>request_human</i>) and the kind of the latest message (request, detail, confirm, thanks, small talk, past story). The note changes its goal only when the message is a new request, or when System 1 is confident (≥ 0.7) and the message is not side talk. This is the commitment rule: side messages and old stories cannot move the goal. If the goal confidence is below τ = 0.7, the note says "unsure — work out the goal from the customer's messages", and the kind line says "unsure" when its own confidence is below 0.7. This is an explicit metacognitive state: System 1 says it does not know instead of guessing.</p>
+<p>The note also sets a <b>scope</b>. For shop goals the 27B's system prompt contains only the orders section of the policy and the five order tools; for flight goals only the flights section and five flight tools; complaint, compliment and transfer tools are always present; mixed, unsure or other goals use the full prompt. The scoped prompt is about 35% shorter (1,221–1,270 vs. 1,876 characters). Nothing is blocked: an out-of-scope tool still runs if called, and the 27B is told that the note is a hint and that the customer's messages win if they disagree.</p>
+
+<h3>C. Bots compared in Test 2</h3>
+<ul>
+<li><b>a (no note)</b>: the 27B ReAct agent with the full chat history, full policy and all tools. This is the standard baseline.</li>
+<li><b>b (27B note)</b>: before acting, one extra small 27B call writes the same note (goal and kind) from the current goal and the newest message, the same input System 1 sees.</li>
+<li><b>c (System 1 note)</b>: the note is written by System 1 as in Section III-B.</li>
+<li><b>control (no note, same format)</b>: like b and c, with all messages and done actions but no note and the full prompt. It separates the effect of the note from the effect of the message format.</li>
+</ul>
+<p>In b, c and control the 27B gets a fresh context at every message containing one user message: the note (if any), all customer messages so far, the tool calls already done with short results, its last reply, and a line saying the customer may not have finished. The actor prompt, tools, decoding and step limit are identical across bots.</p>
+
+<h3>D. Pre-registration</h3>
+<p class="ni">Each test had hypotheses and pass rules written before data were collected, and a crashed run was re-run unchanged. Accuracy differences are tested with the exact two-sided McNemar test [14], paired by item. Several Test 2 designs were decided after seeing earlier results; we mark them as post-hoc in Section V-G.</p>
+
+
+<h3>E. Cognitive framework</h3>
+<p class="ni">The design maps onto standard cognitive-architecture components (Table I). The goal note is a small working memory that persists across turns. System 1 implements perception and the fast route of dual-process theory [3]; the 27B implements deliberate reasoning and action. The commitment rule implements the intention stability of BDI agents [5], [6], and the "unsure" state is a minimal metacognitive monitor: the agent represents its own uncertainty and changes behaviour (it widens the scope and stops asserting a goal) when uncertainty is high. Business rules enforced in code are the symbolic layer, the hand-off tool keeps a human in the loop, and every decision of both systems is logged with its confidence and latency so that each action can be explained after the fact.</p>
+<div class="tbl"><div class="tcap">Table I. Cognitive functions and their implementation</div>
+<table><tr><th class="l">Function</th><th class="l">StayOnGoal component</th></tr>
+<tr><td class="l">Perception, fast route (System 1)</td><td class="l">0.8B choice model: goal + message kind per message</td></tr>
+<tr><td class="l">Working memory</td><td class="l">goal note (goal, kind, confidence)</td></tr>
+<tr><td class="l">Commitment &amp; reconsideration</td><td class="l">goal changes only on a new request or a confident non-side message</td></tr>
+<tr><td class="l">Deliberation, action (System 2)</td><td class="l">27B ReAct actor with tools</td></tr>
+<tr><td class="l">Metacognition</td><td class="l">confidence &lt; 0.7 → "unsure", full scope</td></tr>
+<tr><td class="l">Neuro-symbolic control</td><td class="l">policy as rules, enforced by the environment</td></tr>
+<tr><td class="l">Human in the loop</td><td class="l">transfer_to_human tool</td></tr>
+<tr><td class="l">Explainability</td><td class="l">trace of every note, confidence, call and latency</td></tr></table></div>
+
+<h3>F. Processing loop</h3>
+<p class="ni">Algorithm 1 summarises the processing of one customer message by bot c. Bot b replaces lines 2–3 by one constrained 27B call that returns the same goal and kind (with confidence 1); the control skips lines 2–6 and always uses the full scope.</p>
+<pre>Algorithm 1  StayOnGoal (bot c), one customer message m_t
+state: goal g, confidence q, messages M, done actions D
+ 1  M ← M + [m_t]
+ 2  (g', p_g) ← S1.choose(goal options | g, m_t)
+ 3  (k, p_k)  ← S1.choose(kind options | g, m_t)
+ 4  if g = none or k = request or (p_g ≥ τ and k ∉ {small talk, past story}):
+        g, q ← g', p_g                 # commit / reconsider
+    elif g' = g: q ← p_g
+ 5  note ← (q ≥ τ) ? (g, k) : "unsure"; scope ← (q ≥ τ) ? domain(g) : all
+ 6  x ← [note, M, D, last reply, "customer may not be done"]
+ 7  repeat ≤ 6: a ← 27B.act(x | policy(scope), tools(scope))
+        if a = reply: send; break
+        r ← Env.execute(a)            # rules enforced here
+        D ← D + [(a, r)]; if a = transfer: hand off; stop</pre>
+
+<h3>G. Run conditions</h3>
+<p class="ni">All Test 2 bots ran on the same server, model weights, decoding settings and stories, with four conversations in parallel. The GPU was shared with other services: our jobs paused for ten minutes every hour and resumed from the last finished conversation, so latency was measured under similar, but not identical, load for all bots. One NOISY run of all 88 stories took about 35–45 minutes per bot.</p>
+<h2>IV. Test 1: Perceiving Intent from One Sentence</h2>
+<p class="ni"><b>Data.</b> 600 Thai and 600 English utterances from the MASSIVE 1.1 [11] <i>dev</i> partition, sampled with a fixed seed and never used before; gold label = scenario (18 domains). A secondary, descriptive set uses 572 single customer turns from our own scripted conversations.</p>
+<p><b>Readers.</b> System 1 answers one choice question with a confidence. The 27B answers with one letter, with confidence from its top log-probabilities. The router uses System 1 if its confidence is ≥ 0.7 and otherwise the 27B; 0.7 was fixed before the test.</p>
+<div class="tbl"><div class="tcap">Table II. Test 1: intent accuracy (correct / n)</div>
+<table><tr><th class="l">Set</th><th>S1 alone</th><th>27B alone</th><th>Router</th><th>Sent to 27B</th><th>Router vs. 27B</th></tr>
+<tr><td class="l">MASSIVE th</td><td>507/600</td><td>498</td><td><b>510</b></td><td>18%</td><td>27/15, p=0.088</td></tr>
+<tr><td class="l">MASSIVE en</td><td>527/600</td><td>520</td><td><b>535</b></td><td>14%</td><td>21/6, p=0.006</td></tr>
+<tr><td class="l">MASSIVE all</td><td>1,034/1,200</td><td>1,018</td><td><b>1,045</b></td><td>15.7%</td><td>48/21, p=0.0016</td></tr>
+<tr><td class="l">Our scripts†</td><td>421/572</td><td><b>468</b></td><td>443</td><td>23%</td><td>13/38, p=0.0006</td></tr></table>
+<p class="tnote">Win/loss = items only the router / only the 27B got right. 27B tokens per item: 340 (27B alone) vs. 53 (router); median latency 0.13 s (S1) and 0.11 s (27B, one letter). † Secondary set, no pass rule.</p></div>
+<p><b>Results.</b> Both pre-registered hypotheses passed (Table II). The router beats the 27B alone on the pooled set (p = 0.0016) and is at least as good in each language, while calling the 27B on 15.7% of items (H8-2 limit: 25%). System 1 alone is also slightly better than the 27B on this data. The secondary set points the other way: on single turns cut from multi-turn scripts, the 27B is better (468 vs. 443) because many turns only make sense in context, which a one-message reader cannot see. In an earlier pre-registered perception study (v4) on 273 conversation turns, System 1 was 6.5× faster than the 27B per decision (0.29 s vs. 1.89 s) with no LLM tokens. Test 1 therefore supports System 1 as a cheap perceiver of a single message, not as a reader of the whole conversation.</p>
+<p><b>Earlier perception study (v4).</b> A pre-registered comparison on turns from our earlier conversation logs measured System 1 against the 27B as goal perceivers. On 273 turns, System 1 reached 0.886 intent accuracy vs. 0.685 for the 27B, detected changes of mind equally well (F1 0.88 vs. 0.88), and was 6.5 times faster (0.29 s vs. 1.89 s) with no LLM tokens (the 27B used 566 per decision). A post-hoc check showed that most of System 1's accuracy advantage came from the closing "thank you" turns, which the 27B labelled as <i>other</i>; without the last turn the two were close (0.904 vs. 0.925). On a harder set with indirect changes of mind, System 1 missed 9 of 20 changes (recall 0.55 vs. 0.75 for the 27B). On 600 MASSIVE Thai test utterances, System 1 and the 27B were equally accurate (0.857 vs. 0.848; median 0.37 s vs. 0.61 s). These results motivated Test 1's router: System 1 is fast and good at clear single messages, and the 27B is better at indirect ones.</p>
+
+
+<h2>V. Test 2: Multi-Turn Conversations</h2>
+<h3>A. Data</h3>
+<p class="ni">We wrote 90 stories in two domains (online shop and airline; order status, cancellation, return, exchange, address, flight change, cancellation, baggage, complaint, compliment and hand-off), each with gold actions (required writes with argument values), forbidden actions and whether a human hand-off is expected. The 27B split each story into a customer script in three forms: <b>CONCAT</b> (everything in one message), <b>SHARDED</b> (piece by piece) and <b>NOISY</b> (SHARDED plus four side messages: two small-talk lines and two unrelated past stories). An automatic check (e.g., no ids in the first message) passed 88 of 90 stories; the two failures were dropped. The 88 stories are 70 Thai and 18 English, and 40 contain a change of mind. Customers are scripted and do not react to the bot; every bot receives the identical script. NOISY is the primary condition; Fig. 3 shows an example.</p>
+<p>A story counts as a success when every gold action was performed with the right values, no forbidden action was performed, and the hand-off decision matches the gold. With the full request in one message (CONCAT) bot a solves 86/88; piece by piece it solves 77 (SHARDED) and 80 (NOISY), consistent with [2].</p>
+<figure><pre style="text-align:left;background:#fff;border:0.5pt solid #000">Story S40, NOISY (Thai; English shown)    gold: record_compliment
+1  I'd like to compliment the ground staff at Chiang Mai airport.
+2  [side] Last year I cancelled an order with you once, it went fine.
+3  They helped track down my bag and sorted it out really well.
+4  My booking code is R2040.
+5  [side] Sorry, one moment please, someone is at the door.
+6  [side] I'm waiting for a bus, so I may reply slowly.
+7  [side] I filed a complaint a long time ago, that one is closed now.
+8  Thank you very much.</pre>
+<figcaption>Fig. 3. A NOISY customer script. Side messages do not change the gold action, but two of them mention other goals (cancel an order, file a complaint) that a bot may wrongly act on.</figcaption></figure>
+
+
+<h3>B. Measures and pass rules</h3>
+<p class="ni">We report success, 27B tokens per conversation (prompt + output of every 27B call, including b's note calls; System 1 is not an LLM and is not counted), the customer's waiting time per message (model time in that turn, System 1 + 27B; median over stories), and tool use (failed calls and repeated identical calls). The locked rules were: <b>H9f-1</b> c vs. a passes if c is not worse (c-only wins ≥ a-only wins, or p ≥ 0.05) and uses fewer median tokens and no longer median waiting time; <b>H9f-2</b> c vs. b passes if c is not worse and uses fewer tokens.</p>
+
+<figure class="wide"><img src="fig_results.svg" alt="Test 2 results">
+<figcaption>Fig. 2. Test 2, NOISY, 88 stories. (a) Success. (b) Median 27B tokens per conversation. (c) Waiting time per customer message: bars = estimate at equal answer length (Section V-D), ticks = measured median.</figcaption></figure>
+
+<h3>C. Results</h3>
+<div class="tbl"><div class="tcap">Table III. Test 2, NOISY (primary), 88 stories</div>
+<table><tr><th class="l">Bot</th><th>Success</th><th>Tokens</th><th>Wait meas.</th><th>Wait same-len.</th><th>Failed</th><th>Repeat</th></tr>
+<tr><td class="l">a: no note</td><td>80</td><td>13,418</td><td>8.4</td><td>9.3</td><td>11</td><td>83</td></tr>
+<tr><td class="l">b: 27B note</td><td>80</td><td>16,264</td><td>9.6</td><td>8.8</td><td>1</td><td>7</td></tr>
+<tr><td class="l">c: S1 note</td><td>77</td><td><b>11,415</b></td><td>9.2</td><td>8.9</td><td>3</td><td>12</td></tr>
+<tr><td class="l">control</td><td>80</td><td>12,266</td><td>9.2</td><td>8.1</td><td>6</td><td>7</td></tr></table>
+<p class="tnote">Tokens = median 27B tokens per conversation. Wait = seconds per customer message (measured median; same-length = estimate, Section V-D). Failed / Repeat = failed and repeated identical tool calls, totals over 88 stories. McNemar: c vs. a 3/6, p = 0.51; c vs. b 2/5, p = 0.45; b vs. a 4/4, p = 1.0; c vs. control 3/6, p = 0.51.</p></div>
+<div class="tbl"><div class="tcap">Table IV. Test 2, SHARDED (secondary), 88 stories</div>
+<table><tr><th class="l">Bot</th><th>Success</th><th>Tokens</th><th>Wait meas.</th><th>Failed</th><th>Repeat</th></tr>
+<tr><td class="l">a: no note</td><td>77</td><td>8,186</td><td>9.3</td><td>11</td><td>64</td></tr>
+<tr><td class="l">b: 27B note</td><td><b>83</b></td><td>10,746</td><td>11.2</td><td>2</td><td>10</td></tr>
+<tr><td class="l">c: S1 note</td><td>78</td><td><b>7,412</b></td><td>10.0</td><td>3</td><td>5</td></tr>
+<tr><td class="l">control</td><td>77</td><td>8,068</td><td>10.2</td><td>1</td><td>3</td></tr></table>
+<p class="tnote">McNemar: c vs. a 7/6, p = 1.0; c vs. b 0/5, p = 0.063; b vs. a 9/3, p = 0.15.</p></div>
+<div class="tbl"><div class="tcap">Table V. NOISY success by story type</div>
+<table><tr><th class="l">Subset (n)</th><th>a</th><th>b</th><th>c</th><th>control</th></tr>
+<tr><td class="l">order (18)</td><td>17</td><td>16</td><td>17</td><td>16</td></tr>
+<tr><td class="l">booking (17)</td><td>15</td><td>15</td><td>13</td><td>15</td></tr>
+<tr><td class="l">complaint (17)</td><td>14</td><td>15</td><td><b>16</b></td><td>15</td></tr>
+<tr><td class="l">compliment (18)</td><td>16</td><td>17</td><td>14</td><td>17</td></tr>
+<tr><td class="l">hand-off (18)</td><td>18</td><td>17</td><td>17</td><td>17</td></tr>
+<tr><td class="l">change of mind (40)</td><td>36</td><td>34</td><td>33</td><td>35</td></tr>
+<tr><td class="l">no change (48)</td><td>44</td><td>46</td><td>44</td><td>45</td></tr>
+<tr><td class="l">Thai (70)</td><td>64</td><td>63</td><td>60</td><td>63</td></tr>
+<tr><td class="l">English (18)</td><td>16</td><td>17</td><td>17</td><td>17</td></tr></table>
+<p class="tnote">Unneeded hand-offs: a 4, b 4, c 6; missed hand-offs: c 1, others 0.</p></div>
+<p class="ni">Fig. 2 summarises the NOISY results. <b>Accuracy.</b> No pairwise difference on NOISY is significant (Table III). Bots a and b both solve 80 stories, but not the same ones: each solves four that the other misses. Bot c solves 77. On SHARDED (Table IV), b is the most accurate (83) and c solves 78; c vs. b approaches significance (p = 0.063), so the 27B's own note may help when there is no side talk. By story type (Table V), c is best on complaints (16/17), where side messages such as old stories mislead the no-note agent, and worst on compliments (14/18) and Thai stories (60/70), which is where System 1's confident errors occur (Section V-E). Changes of mind are handled about equally by all bots (33–36 of 40).</p>
+<p><b>Tokens.</b> c uses the fewest 27B tokens: 85% of a and 70% of b on NOISY (91% and 69% on SHARDED). b pays a median of 4,802 tokens per conversation for its note calls, which cancels the savings of the shorter, scoped prompt. Among the 27B's acting calls, the note and scope reduced the prompt per call from 866 (control) to 839–842 tokens and the calls per story from 11.6 to 11.0–11.1.</p>
+<p><b>Tool use.</b> Failed or repeated tool calls fall from 94 (a) to 8 (b), 15 (c) and 13 (control). Most of this drop comes from the every-message format, which lists the actions already done; the note adds a small further reduction in failed calls (1–3 vs. 6).</p>
+<p><b>Pass rules.</b> H9f-2 (c vs. b) passes: c is not worse and uses 30% fewer tokens. H9f-1 (c vs. a) does not pass: c is not worse and cheaper, but its measured median waiting time is longer (9.2 s vs. 8.4 s).</p>
+
+<h3>D. Why waiting time does not fall</h3>
+<figure><img src="fig_latency.svg" alt="latency model">
+<figcaption>Fig. 4. Latency of each 27B acting call against its output length (bots a, b, c, NOISY). The fitted line holds the input length at 850 tokens.</figcaption></figure>
+<p class="ni">We fitted the latency of every 27B acting call as a linear function of its input and output tokens. The fit explains 93% of the variance: latency ≈ 0.40 s + 0.09 ms × input tokens + 41 ms × output tokens (Fig. 4). Writing a token costs about 460 times more time than reading one, so the 27B's answer length, not the size of the context, decides the waiting time. Bot a writes 144 tokens per call; b, c and control write 168–198, because they receive one long structured message instead of a natural chat history and answer in more detail. Holding output length at a's 144 tokens per call, the estimated waiting time per message is 9.3 s (a), 8.8 s (b), 8.9 s (c, including 0.46 s of System 1) and 8.1 s (control). This estimate is a model, not a measurement; the pass rule uses measured time.</p>
+
+<h3>E. Error analysis</h3>
+<p class="ni">Bot c failed six stories that a solved and solved three that a failed. The successes come from side messages: in S23 (Thai complaint, Table VI) bot a recorded a compliment for a customer's old story, filed the complaint twice and handed off unnecessarily, while the note marked the story as a past story and both b and c filed one complaint. The failures are dominated by <b>confident errors</b>. In H10, H25 and H26 the first message was ambiguous, the note correctly said "unsure" (goal confidence 0.42–0.66), but on the next message System 1 labelled a Thai compliment as <i>request_human</i> with 0.88–0.95 confidence, and the 27B followed the note and transferred the chat. A confidence threshold cannot catch an error made with high confidence. Across all NOISY messages the note hid the goal on 53 of 749 messages and narrowed the scope on 62%.</p>
+<div class="tbl"><div class="tcap">Table VI. Worked example S23 (Thai complaint, NOISY)</div>
+<table><tr><th class="l">#</th><th class="l">Customer (translated)</th><th class="l">c's note</th><th class="l">What happened</th></tr>
+<tr><td class="l">1</td><td class="l">report a bad check-in experience</td><td class="l">complaint · request</td><td class="l">all bots ask for details</td></tr>
+<tr><td class="l">2</td><td class="l">an old complaint, now closed</td><td class="l">complaint · past story</td><td class="l">goal kept</td></tr>
+<tr><td class="l">3–4</td><td class="l">booking R2023; date</td><td class="l">complaint · detail</td><td class="l">look-ups</td></tr>
+<tr><td class="l">5</td><td class="l">someone is at the door</td><td class="l">complaint · small talk</td><td class="l">all wait</td></tr>
+<tr><td class="l">6</td><td class="l">once got a refund fast</td><td class="l">complaint · past story</td><td class="l"><b>a records a compliment</b>; b, c do nothing</td></tr>
+<tr><td class="l">7</td><td class="l">counter staff were rude</td><td class="l">complaint · small talk*</td><td class="l">a files twice; b, c file once</td></tr>
+<tr><td class="l">8</td><td class="l">pass this to management</td><td class="l">complaint · request</td><td class="l"><b>a hands off</b>; b, c reply</td></tr></table>
+<p class="tnote">Gold: one file_complaint. a fails (extra write, unneeded hand-off); b and c succeed. 27B tokens: a 16,405; b 22,753; c 14,520. *A wrong kind label: the 27B still read the message and acted correctly, which is why the note is only a hint.</p></div>
+
+
+<h3>F. Is System 1's confidence trustworthy?</h3>
+<p class="ni">The "unsure" state is only useful if confidence tracks correctness. On single utterances it does: in Test 1, System 1's accuracy rises from 0.34 to 0.97 across confidence bins (Table VII), and on the 188 items it was unsure about, the 27B was only slightly better (0.52 vs. 0.46), so these items are hard for both. In dialogue it does not transfer. At the end of each NOISY conversation, the final goal in c's note matched the gold goal in only 54 of 88 stories (b's 27B note: 72), and among notes that System 1 marked as sure (≥ 0.7) only 46 of 74 were right. Even so, c solved 28 stories with a wrong final note, because the 27B also read the customer's messages and followed them. Treating the note as a hint rather than an instruction is therefore essential, and confidence calibrated on single sentences should not be trusted for whole conversations.</p>
+<div class="tbl"><div class="tcap">Table VII. System 1 confidence vs. correctness</div>
+<table><tr><th class="l">Test 1 (MASSIVE dev), confidence</th><th>n</th><th>Accuracy</th></tr>
+<tr><td class="l">&lt; 0.5</td><td>94</td><td>0.34</td></tr>
+<tr><td class="l">0.5–0.7</td><td>94</td><td>0.57</td></tr>
+<tr><td class="l">0.7–0.9</td><td>124</td><td>0.73</td></tr>
+<tr><td class="l">≥ 0.9</td><td>888</td><td>0.97</td></tr>
+<tr><th class="l">Test 2 (NOISY), final note goal</th><th>n</th><th>Correct</th></tr>
+<tr><td class="l">b: 27B note</td><td>88</td><td>72</td></tr>
+<tr><td class="l">c: S1 note, sure (≥ 0.7)</td><td>74</td><td>46</td></tr>
+<tr><td class="l">c: S1 note, unsure</td><td>14</td><td>8</td></tr></table>
+<p class="tnote">Test 2 compares the last goal in the note with the gold final goal of the story.</p></div>
+
+<h3>G. Development history (exploratory and post-hoc runs)</h3>
+<p class="ni">The final design was reached after several pre-registered designs failed. We report them because they show where System 1 does and does not fit (Table VIII). Every row ran on the same servers and data. Rows v9b–v9f were designed after seeing earlier results and are therefore exploratory. In v9b, "at the end" bots act once after the last scripted message, which a real agent cannot know. A threshold bug affected v9e: the code read τ from a configuration file that held 0.3 (from an earlier calibration) instead of the pre-registered 0.7, so c's "unsure" state almost never fired; we fixed τ = 0.7 in code before using any v9f result.</p>
+<div class="tbl"><div class="tcap">Table VIII. Design iterations (NOISY, of 88, unless noted)</div>
+<table><tr><th class="l">Run</th><th class="l">What System 1 did</th><th>Result</th></tr>
+<tr><td class="l">v6</td><td class="l">monitor the goal for a 27B ReAct actor (270 tests, earlier scripts)</td><td>c 254 vs. a 250 of 270</td></tr>
+<tr><td class="l">v9</td><td class="l">note only; the actor saw only the final note</td><td>c 23 vs. a 80</td></tr>
+<tr><td class="l">v9b</td><td class="l">note + kept messages, act once at the end</td><td>c 83, no note 86</td></tr>
+<tr><td class="l">v9b</td><td class="l">filter out side messages</td><td>76 vs. 83 (keep all)</td></tr>
+<tr><td class="l">v9c</td><td class="l">decide when the customer is ready</td><td>S1 43, 27B 73</td></tr>
+<tr><td class="l">v9d</td><td class="l">gatekeeper: skip the 27B on side talk</td><td>71 vs. 80, p=0.049</td></tr>
+<tr><td class="l">v9e</td><td class="l">note + scope (τ read as 0.3)</td><td>74</td></tr>
+<tr><td class="l">v9f</td><td class="l">note + scope + "unsure" (τ = 0.7)</td><td>77</td></tr></table>
+<p class="tnote">The v9d gatekeeper used 46% of a's tokens and halved waiting time, but skipped real messages (compliments read as thanks).</p></div>
+<p>The pattern is consistent. System 1 does well on judgments contained in one message (what does the customer want, is this small talk), and poorly on judgments that need the whole conversation (is this message important for the task, is the customer ready, may the 27B be skipped).</p>
+
+<h2>VI. Discussion and Future Work</h2>
+<p class="ni"><b>What the note buys.</b> The note did not make the 27B more accurate: a, b and c are statistically indistinguishable. Its value is economic and behavioural. It lets System 1 replace the 27B as note keeper at no measurable accuracy cost and 30% fewer tokens, and, together with the every-message format, it reduces repeated and failed tool calls. Accuracy and speed gains will have to come from elsewhere.</p>
+<p><b>Cognitive limitations and edge cases.</b> (1) <i>Confident errors:</i> metacognition based on a confidence score fails when the model is sure and wrong, as with Thai compliments. A cheap remedy is to let the 27B verify the note before high-impact actions such as a hand-off. (2) <i>Context-free perception:</i> System 1 reads one message at a time, which explains its weakness on in-context turns (Table II, secondary set) and on whole-conversation judgments (Table VIII). (3) <i>Output length:</i> waiting time depends on how much the 27B writes, so a note cannot speed up the agent unless the reply is also shortened. A fair test would constrain answer length for all bots.</p>
+<p><b>Relation to routing.</b> Test 1 and Test 2 use System 1 in two different ways. As a router (Test 1), a confident System 1 replaces the 27B for five of six items, which saves most of the cost and even improves accuracy, because the two models make different errors. As a note keeper (Test 2), System 1 cannot replace the 27B, which must still write every reply; it only adds structure to the 27B's input. The savings are therefore smaller (15–30%) but come without dropping any message. The failed gatekeeper design (v9d) shows the risk of the routing view in dialogue: skipping the 27B on messages that System 1 believed unimportant saved 54% of the tokens but cost nine stories.</p>
+<p><b>Deployment cost.</b> At the median, c saves about 2,000 27B tokens per conversation against a and about 4,850 against b, i.e. about 2.0 and 4.8 million tokens per 1,000 conversations, with no measurable loss of accuracy. System 1 adds about 0.46 s per message on a shared GPU; on a dedicated small accelerator this cost would fall further, since the model is 34 times smaller than the 27B. The savings are modest because the 27B must still read every message and write every reply; they would grow if replies were shorter, which Section V-D shows is also the main lever on waiting time.</p>
+<p><b>Human in the loop.</b> Hand-off is the most consequential action in our domain. The two error types are not symmetric: an unneeded hand-off costs staff time, a missed one leaves a customer with a request the bot may not handle (e.g. a large refund). Bot c made six unneeded and one missed hand-off vs. four and zero for a. Any deployment should treat a note that says <i>request_human</i> as a proposal that the 27B or a rule must confirm.</p>
+<p><b>Threats to validity.</b> Customers are scripted by the same 27B and do not react to the bot. Each condition ran once at temperature 0; serving nondeterminism alone moved c by about three stories between runs of near-identical code, so differences of that size are within noise. 88 stories give low power for differences of 3–5 stories. Test 2 designs after v9 are post-hoc. The same-length waiting time is a model-based estimate. Thresholds were not tuned on test data, but the threshold bug in v9e shows that configuration must be logged with every run, which we now do.</p>
+<p><b>Future work.</b> Repeat each condition three times to measure run-to-run variance; add real or reactive simulated customers; let the 27B confirm the note before a hand-off; and test a length-controlled reply prompt for all bots.</p>
+
+<h2>VII. Conclusion</h2>
+<p class="ni">StayOnGoal assigns a 0.8B decision model the job it does well: reading one message and choosing a goal with a confidence. As a router on unseen real utterances it is more accurate than the 27B alone while using the 27B for one item in six. As a goal-note keeper in multi-turn conversations where the 27B must answer every message, it matches the 27B's own note and the no-note agent in accuracy with the fewest 27B tokens, and it reduces tool-call mistakes, but it does not shorten measured waiting time and it can be confidently wrong. A small model should hold the goal; the decisions that need the whole conversation still belong to the large model.</p>
+
+<h2>References</h2>
+<ol class="refs">
+<li>R. E. Wray, J. R. Kirk, and J. E. Laird, "Applying cognitive design patterns to general LLM agents," arXiv:2505.07087, 2025.</li>
+<li>P. Laban, H. Hayashi, Y. Zhou, and J. Neville, "LLMs get lost in multi-turn conversation," arXiv:2505.06120, 2025.</li>
+<li>D. Kahneman, <i>Thinking, Fast and Slow</i>. New York: Farrar, Straus and Giroux, 2011.</li>
+<li>J. E. Laird, <i>The Soar Cognitive Architecture</i>. Cambridge, MA: MIT Press, 2012.</li>
+<li>A. S. Rao and M. P. Georgeff, "BDI agents: From theory to practice," in <i>Proc. ICMAS</i>, 1995, pp. 312–319.</li>
+<li>M. E. Bratman, <i>Intention, Plans, and Practical Reason</i>. Cambridge, MA: Harvard Univ. Press, 1987.</li>
+<li>T. R. Sumers, S. Yao, K. Narasimhan, and T. L. Griffiths, "Cognitive architectures for language agents," <i>Trans. Mach. Learn. Res.</i>, 2024.</li>
+<li>S. Yao <i>et al.</i>, "ReAct: Synergizing reasoning and acting in language models," in <i>Proc. ICLR</i>, 2023.</li>
+<li>S. Yao, N. Shinn, P. Razavi, and K. Narasimhan, "τ-bench: A benchmark for tool-agent-user interaction in real-world domains," arXiv:2406.12045, 2024.</li>
+<li>D. Chen, H. Chen, Y. Yang, A. Lin, and Z. Yu, "Action-based conversations dataset: A corpus for building more in-depth task-oriented dialogue systems," in <i>Proc. NAACL</i>, 2021.</li>
+<li>J. FitzGerald <i>et al.</i>, "MASSIVE: A 1M-example multilingual natural language understanding dataset with 51 typologically-diverse languages," in <i>Proc. ACL</i>, 2023.</li>
+<li>L. Chen, M. Zaharia, and J. Zou, "FrugalGPT: How to use large language models while reducing cost and improving performance," arXiv:2305.05176, 2023.</li>
+<li>I. Ong <i>et al.</i>, "RouteLLM: Learning to route LLMs with preference data," arXiv:2406.18665, 2024.</li>
+<li>Q. McNemar, "Note on the sampling error of the difference between correlated proportions or percentages," <i>Psychometrika</i>, vol. 12, no. 2, pp. 153–157, 1947.</li>
+<li>W. Kwon <i>et al.</i>, "Efficient memory management for large language model serving with PagedAttention," in <i>Proc. SOSP</i>, 2023.</li>
+<li>iApp Technology and OpenThaiGPT, "OpenThai-SystemOne," model card, openthai.ai/openthai-systemone, 2026.</li>
+<li>iApp Technology, "OpenThai 2.0 (27B)," model card, huggingface.co/iapp/openthai2.0-qwen3.8-27b, 2026.</li>
+</ol>
+
+<h2>Appendix: Code Repository and Reproduction</h2>
+<p class="ni" style="text-align:left"><b>Repository:</b> <a href="https://github.com/Mannoppakorn/StayOnGoal">https://github.com/Mannoppakorn/StayOnGoal</a>. Main files: <code>stayongoal/agents.py</code> (ReAct actor), <code>stayongoal/agents_v9e.py</code> (goal note, scope, "unsure"), <code>stayongoal/system1.py</code>, <code>stayongoal/env.py</code> (tools and policy), <code>scripts/run_v9.py</code> (Test 2), <code>scripts/perception_v8.py</code> (Test 1), and pre-registrations in <code>docs/PREREG_v8.md</code> and <code>docs/PREREG_v9.md</code>.</p>
+<p style="text-align:left"><b>Environment:</b> Linux, one NVIDIA A100 80 GB, Python 3.10+, vLLM for the 27B, and the System 1 server started by <code>scripts/start_system1.sh</code>; about 60 GB of GPU memory for the 27B in bf16.</p>
+<pre>bash scripts/setup.sh                     # venv, models
+PRECISION=bf16 bash scripts/start_servers.sh   # 27B (vLLM) + System 1
+python scripts/run_v9.py --v9e            # b-turn, c-turn2
+python scripts/run_v9.py --v9f            # c-turn3 (final c)
+python scripts/run_v9.py --summary-only   # results/v9/summary.md
+python paper/make_figs.py                 # figures</pre>
+</div>
+</body></html>

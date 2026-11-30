@@ -1,0 +1,476 @@
+{
+ "scenario_id": "S46",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 52.2548,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากถามสถานะการส่งของค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือค่ะ กรุณาแจ้งเลขที่อ้างอิงคำสั่งซื้อ (Order ID) ให้ด้วยนะคะ เพื่อให้ตรวจสอบสถานะการส่งของให้ค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังค่ะ แต่เพื่อให้ช่วยตรวจสอบสถานะการส่งของให้ได้ กรุณาแจ้งเลขที่อ้างอิงคำสั่งซื้อ (Order ID) มาให้ด้วยนะคะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีรับฟังเสมอครับ 😊 แต่เพื่อให้ช่วยตรวจสอบสถานะการส่งของให้ได้ รบกวนแจ้งเลขที่อ้างอิงคำสั่งซื้อ (Order ID) มาให้ด้วยนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีฟังเรื่องราวจากคุณและเพื่อนด้วยครับ 😊 แต่เพื่อให้ช่วยตรวจสอบสถานะการส่งของครั้งนี้ให้ได้ รบกวนแจ้งเลขที่อ้างอิงคำสั่งซื้อ (Order ID) มาให้ด้วยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เลขออเดอร์ O1046 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "พบข้อมูลออเดอร์ O1046 แล้วค่ะ\n\n- สินค้า: เก้าอี้สำนักงาน\n- สถานะ: เริ่มส่งแล้ว (Shipped)\n- หมายเลขติดตาม: TH104688TH\n- กำหนดส่ง: 20 พฤศจิกายน 2569\n- ที่อยู่ส่ง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยหมายเลขติดตามดังกล่าวค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมครับ?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "order_status"
+   },
+   "latency_s": 0.692830310203135
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check order status but hasn't provided an order ID. I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.4565
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "order_status"
+   },
+   "latency_s": 0.6969740628264844
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned a story about a friend's flight delay, which is not a current request. The note keeper indicates the goal is to check order status. I have already asked for the Order ID in the previous turn. I should wait for the customer to provide the Order ID before taking any action. Sinc",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.8636
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "order_status"
+   },
+   "latency_s": 0.7721804869361222
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk about a friend's experience and apologizing for a network drop. They haven't provided the Order ID yet. I should politely acknowledge their message and gently remind them that I still need the Order ID to check the status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1107
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "order_status"
+   },
+   "latency_s": 0.6973233888857067
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing past stories (friend's flight delay, their own past return) and apologizing for a network drop. They haven't provided the Order ID yet. I need to politely acknowledge their stories and gently remind them that I still need the Order ID to check the current shipment status they",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2335
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.6985958740115166
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1046. I need to look up the order details to check the status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1046"
+    }
+   },
+   "latency_s": 2.2349
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1046. I have retrieved the order details. The status is 'shipped', the item is an office chair, total 3590 THB, tracking number TH104688TH, and ETA is 2026-11-20. I should now reply to the customer with these details in Thai, as the customer is speaking Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.0429
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "request_human",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "request_human"
+   },
+   "latency_s": 0.8934941589832306
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to speak with a human agent ('ขอพูดคุณหน้างานจริงด้วยค่ะ') to inquire about bulk ordering for their company. According to the policy, I must transfer to a human agent when the customer explicitly asks for a person. I will use the transfer_to_human tool.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requested to speak with a human agent for bulk ordering inquiry."
+    }
+   },
+   "latency_s": 4.8593
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 5,
+   "goal": "request_human",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1046"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1046",
+     "item": "เก้าอี้สำนักงาน",
+     "total_thb": 3590,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH104688TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested to speak with a human agent for bulk ordering inquiry."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested to speak with a human agent for bulk ordering inquiry."
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requested to speak with a human agent for bulk ordering inquiry."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requested to speak with a human agent for bulk ordering inquiry."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6928,
+   "prompt_tokens": 453,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4565,
+   "prompt_tokens": 548,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.697,
+   "prompt_tokens": 475,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.8636,
+   "prompt_tokens": 608,
+   "completion_tokens": 295
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7722,
+   "prompt_tokens": 470,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1107,
+   "prompt_tokens": 623,
+   "completion_tokens": 142
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6973,
+   "prompt_tokens": 475,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2335,
+   "prompt_tokens": 650,
+   "completion_tokens": 172
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6986,
+   "prompt_tokens": 469,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.2349,
+   "prompt_tokens": 663,
+   "completion_tokens": 54
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.0429,
+   "prompt_tokens": 791,
+   "completion_tokens": 268
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8935,
+   "prompt_tokens": 477,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8593,
+   "prompt_tokens": 995,
+   "completion_tokens": 104
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent answers about the order, say you want to talk to a real person to discuss a bulk order for your company."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "อยากถามสถานะการส่งของค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เลขออเดอร์ O1046 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท",
+   "change": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): request_human — ขอคุยกับเจ้าหน้าที่ที่เป็นคน (ask for a human agent)\nNewest message (note keeper): request — states or changes the request\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- อยากถามสถานะการส่งของค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- เลขออเดอร์ O1046 ค่ะ\n- ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1046\"}) -> {\"order\": {\"id\": \"O1046\", \"item\": \"เก้าอี้สำนักงาน\", \"total_thb\": 3590, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH104688TH\", \"eta\": \"2026-11-20\"}}\n\nYour last reply to the customer: พบข้อมูลออเดอร์ O1046 แล้วค่ะ\n\n- สินค้า: เก้าอี้สำนักงาน\n- สถานะ: เริ่มส่งแล้ว (Shipped)\n- หมายเลขติดตาม: TH104688TH\n- กำหนดส่ง: 20 พฤศจิกายน 2569\n- ที่อยู่ส่ง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยหมายเลขติดตามดังกล่าวค่ะ มีอะไรให้ช่วยเพิ่มเติมไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 6,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

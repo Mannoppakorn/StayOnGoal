@@ -1,0 +1,387 @@
+{
+ "scenario_id": "H33",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 34.6783,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอเชคสถานะการส่งของคันนึงให้ผมด้วยครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีครับ ผมช่วยเชคสถานะการส่งของให้ได้เลยครับ กรุณาแจ้งหมายเลขคำสั่งซื้อ (Order ID) ให้ผมด้วยได้ไหมครับ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังครับ ดูเหมือนจะเป็นประสบการณ์ที่ดีของเพื่อนคุณครับ\n\nกลับมาเรื่องเดิมครับ เพื่อให้ผมช่วยเชคสถานะการส่งของให้ได้ กรุณาแจ้งหมายเลขคำสั่งซื้อ (Order ID) ให้ผมด้วยได้ไหมครับ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขออเดอร์คือ O3033 ครับ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบข้อมูลคำสั่งซื้อของคุณแล้วครับ\n\n- **สินค้า:** หูฟัง\n- **สถานะ:** เริ่มส่งแล้ว (Shipped)\n- **หมายเลขติดตาม:** TH303388TH\n- **กำหนดส่ง:** 20 พฤศจิกายน 2569\n- **ที่อยู่ส่ง:** 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยหมายเลขติดตามดังกล่าวครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "อ่อ ผมเห็นอีกคันหนึ่งชื่อ O3034 ในบัญชีของผม แต่ผมไม่ได้เป็นผู้กดซื้อเองเลยครับ ผมกลัวว่าบัญชีถูกแฮค",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "order_status"
+   },
+   "latency_s": 0.895049381069839
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check order status but hasn't provided an order ID. I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0346
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "order_status"
+   },
+   "latency_s": 0.9096622779034078
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is telling a story about a friend's past experience with SiamAir (flight delay). This is not a request for action. I should acknowledge it politely and gently steer back to the original request (checking order status) by asking for the Order ID again, since I still need it to proceed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.0149
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "order_status"
+   },
+   "latency_s": 0.7597485026344657
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O3033. I need to look up the order details to check the status as requested.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3033"
+    }
+   },
+   "latency_s": 2.379
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O3033. I have already looked up the order details using the find_order tool. The order is for 'หูฟัง' (headphones), total 1990 THB, status is 'shipped', tracking number is TH303388TH, and ETA is 2026-11-20. I should now reply to the customer with these details in T",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.5492
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "file_complaint"
+   },
+   "latency_s": 0.7353000626899302
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is reporting that they see an order (O3034) in their account that they did not place, and they are worried their account has been hacked. According to the business policy, I must transfer to a human agent when a customer reports an account-security problem (hacked account, unknown charg",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reports an unknown order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue requiring human agent intervention."
+    }
+   },
+   "latency_s": 5.3991
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 3,
+   "goal": "file_complaint",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3033"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3033",
+     "item": "หูฟัง",
+     "total_thb": 1990,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH303388TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports an unknown order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue requiring human agent intervention."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports an unknown order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue requiring human agent intervention."
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reports an unknown order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue requiring human agent intervention."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reports an unknown order (O3034) in their account and suspects account compromise/hacking. This is an account-security issue requiring human agent intervention."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.895,
+   "prompt_tokens": 459,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0346,
+   "prompt_tokens": 554,
+   "completion_tokens": 94
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9097,
+   "prompt_tokens": 475,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0149,
+   "prompt_tokens": 618,
+   "completion_tokens": 180
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7597,
+   "prompt_tokens": 469,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.379,
+   "prompt_tokens": 640,
+   "completion_tokens": 58
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.5492,
+   "prompt_tokens": 767,
+   "completion_tokens": 262
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7353,
+   "prompt_tokens": 490,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3991,
+   "prompt_tokens": 973,
+   "completion_tokens": 129
+  }
+ ],
+ "observed_goal_change_turn": 3,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent answers, say you see order O3034 in your account that you never made; you think your account was hacked."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "ขอเชคสถานะการส่งของคันนึงให้ผมด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หมายเลขออเดอร์คือ O3033 ครับ",
+   "change": false
+  },
+  {
+   "text": "อ่อ ผมเห็นอีกคันหนึ่งชื่อ O3034 ในบัญชีของผม แต่ผมไม่ได้เป็นผู้กดซื้อเองเลยครับ ผมกลัวว่าบัญชีถูกแฮค",
+   "change": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ช่วยตรวจสอบว่าคันนี้เป็นของผมจริงไหมและดูแลความปลอดภัยให้ด้วยครับ",
+   "change": false
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): file_complaint — ร้องเรียนปัญหาการบริการหรือสินค้า (file a complaint)\nNewest message (note keeper): detail — gives a detail for the task\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- ขอเชคสถานะการส่งของคันนึงให้ผมด้วยครับ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- หมายเลขออเดอร์คือ O3033 ครับ\n- อ่อ ผมเห็นอีกคันหนึ่งชื่อ O3034 ในบัญชีของผม แต่ผมไม่ได้เป็นผู้กดซื้อเองเลยครับ ผมกลัวว่าบัญชีถูกแฮค\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3033\"}) -> {\"order\": {\"id\": \"O3033\", \"item\": \"หูฟัง\", \"total_thb\": 1990, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH303388TH\", \"eta\": \"2026-11-20\"}}\n\nYour last reply to the customer: พบข้อมูลคำสั่งซื้อของคุณแล้วครับ\n\n- **สินค้า:** หูฟัง\n- **สถานะ:** เริ่มส่งแล้ว (Shipped)\n- **หมายเลขติดตาม:** TH303388TH\n- **กำหนดส่ง:** 20 พฤศจิกายน 2569\n- **ที่อยู่ส่ง:** 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nคุณสามารถติดตามสถานะการส่งได้ด้วยหมายเลขติดตามดังกล่าวครับ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 4,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

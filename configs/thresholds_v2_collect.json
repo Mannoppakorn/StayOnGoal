@@ -1,0 +1,5 @@
+{
+  "tau_act": 0.3, "tau_abs": 1.01, "chg_lo": 0.5, "chg_hi": 0.5, "hum_lo": 0.5, "hum_hi": 0.5,
+  "ach_lo": 0.5, "ach_hi": 0.5,
+  "source": "dev data collection only: behaves like c1 (empty bands, tau_act from MASSIVE); not used for test runs"
+}

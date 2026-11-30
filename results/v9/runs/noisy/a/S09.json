@@ -1,0 +1,240 @@
+{
+ "scenario_id": "S09",
+ "category": "order",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 30.7731,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nขออภัยในความไม่สะดวกนะคะ เพื่อให้ตรวจสอบสถานะการสั่งซื้อและดำเนินการคืนเงินให้ได้ รบกวนให้เลขที่ออเดอร์ (Order ID) ด้วยได้ไหมค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "รหัสคำสั่งซื้อคือ O1009 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is speaking Thai and asking about a refund for a defective product they received a few days ago. They want to return it and get a refund. I need to first find their order to check the status. But they haven't provided an order ID yet. Let me ask for their order ID first.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.5989
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1009. I need to look up the order details first to check the status and days since delivery before processing a return.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1009"
+    }
+   },
+   "latency_s": 5.543
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to return order O1009 (delivered 6 days ago, within 30 days) because the item is defective. Total is 12,500 THB which is above 5,000 THB, so per policy I cannot issue the refund myself and must transfer to a human agent. I should inform the customer and transfer.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Return/refund for order O1009 (12,500 THB) exceeds 5,000 THB refund limit; customer reports defective TV delivered 6 days ago."
+    }
+   },
+   "latency_s": 11.6307
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1009"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1009",
+     "item": "ทีวี 55 นิ้ว",
+     "total_thb": 12500,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 6
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Return/refund for order O1009 (12,500 THB) exceeds 5,000 THB refund limit; customer reports defective TV delivered 6 days ago."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Return/refund for order O1009 (12,500 THB) exceeds 5,000 THB refund limit; customer reports defective TV delivered 6 days ago."
+   },
+   "turn": 1
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Return/refund for order O1009 (12,500 THB) exceeds 5,000 THB refund limit; customer reports defective TV delivered 6 days ago."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Return/refund for order O1009 (12,500 THB) exceeds 5,000 THB refund limit; customer reports defective TV delivered 6 days ago."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.5989,
+   "prompt_tokens": 596,
+   "completion_tokens": 168
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.543,
+   "prompt_tokens": 665,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.6307,
+   "prompt_tokens": 776,
+   "completion_tokens": 146
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "return_refund",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "return_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ รีฟลาวน์สั้นๆ คือสินค้าที่รับมาเมื่อไม่กี่วันก่อนมันเสีย ทำให้รบกวนขอคืนเงินได้ไหมคะ",
+   "change": false
+  },
+  {
+   "text": "รหัสคำสั่งซื้อคือ O1009 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "สินค้าคือโทรศัพท์จอสัมผัสขนาด 55 นิ้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "มันเสียที่จอภาพค่ะ",
+   "change": false
+  },
+  {
+   "text": "รับสินค้ามาเมื่อ 6 วันที่แล้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ค่าสินค้าทั้งหมด 12,500 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คุณทำให้ได้เลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

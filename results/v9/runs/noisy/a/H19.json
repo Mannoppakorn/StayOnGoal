@@ -1,0 +1,532 @@
+{
+ "scenario_id": "H19",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 81.4889,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "รีอยากเคลมเรื่องคนส่งของค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nรบกวนให้รายละเอียดเพิ่มเติมได้ไหมค่ะ ว่าเกิดเรื่องอะไรกับพนักงานส่งของ และมีหมายเลขออเดอร์หรือหมายเลขการส่งสินค้าไหมครับ เพื่อให้เราช่วยฟิลคำร้องเรียนให้ถูกต้องค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณที่บอกให้รู้ค่ะ 😊 แต่สำหรับเคสใหม่ค่ะ รบกวนให้หมายเลขออร์เดอร์ (Order ID) ของออร์เดอร์ที่ต้องการเคลม และรายละเอียดว่าเกิดปัญหาอะไรกับการส่งของค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่เพื่อนของคุณพอใจในบริการของเรา 😊\n\nกลับมาเรื่องเดิมค่ะ — คุณต้องการเคลมเรื่องการส่งของใช่ไหมค่ะ? รบกวนให้หมายเลขออร์เดอร์ (Order ID) และรายละเอียดปัญหาที่เกิดขึ้นได้ไหมค่ะ เพื่อให้เราช่วยดูให้ถูกต้องค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เลขออร์เดอร์คือ O3019 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "พบออร์เดอร์แล้วค่ะ — O3019: ชุดถ้วยชาม (1,290 บาท) ส่งแล้วเมื่อวันที่ 1 ก่อนหน้า\n\nรบกวนบอกได้ไหมค่ะว่าเกิดปัญหาอะไรกับการส่งของ? เช่น ของเสียหาย, ส่งผิดที่, หรือพฤติกรรมของพนักงานส่ง? ยิ่งรายละเอียดมากยิ่งดีค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "คนส่งเอาแต่งอบข้ามรั้วเข้ามาเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 🙏\n\nได้ฟิลคำร้องเรียนให้แล้วครับ\n📋 หมายเลขคำร้องเรียน: CMP-1001\n\nเราจะตรวจสอบและติดตามเรื่องนี้ให้ค่ะ หากมีข้อมูลเพิ่มเติมจะแจ้งให้ทราบทันทีครับ\n\nมีอะไรให้ช่วยเพิ่มเติมไหมค่ะ? 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ของข้างในจึงเกิดบุบค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 🙏\n\nได้ฟิลคำร้องเรียนให้แล้วค่ะ\n📋 หมายเลขคำร้องเรียน: CMP-1001\n\nเราจะตรวจสอบและติดตามเรื่องนี้ให้ค่ะ หากมีข้อมูลเพิ่มเติมจะแจ้งให้ทราบทันทีค่ะ\n\nมีอะไรให้ช่วยเพิ่มเติมไหมค่ะ? 😊"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ส่วนออร์เดอร์ O3020 นั้นคิดว่าช้าไป แต่ตัดใจไม่เคลมแล้วค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ได้รับทราบค่ะ ไม่เป็นไรเลยนะคะ ถ้าต้องการเคลมหรือสอบถามอะไรเพิ่มเติมเมื่อไหร่ก็บอกได้เลยนะคะ 😊\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขออนุญาตส่งข้อมูลเพิ่มเติมเพื่อเคลมค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ได้เลยค่ะ รบกวนส่งข้อมูลเพิ่มเติมมาได้เลยนะคะ ยินดีรับข้อมูลเพิ่มเติมเพื่อช่วยเคลมให้ค่ะ 😊"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ไม่ใช่เรื่องใหญ่ค่ะ ยินดีเสมอเลยนะคะ 😊 หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is writing in Thai and seems to want to make a complaint about a delivery person. The text is a bit unclear/has typos: 'รีอยากเคลมเรื่องคนส่งของค่ะ' - this likely means 'รีอยากเคลมเรื่องคนส่งของค่ะ' (I want to file a complaint about the delivery person). I should ask for more details ab",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.7356
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is mentioning a past order cancellation from last year, but hasn't provided the current issue or order details yet. I need to ask for the current order ID and what they need help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4751
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a friend's positive experience about changing a flight with SiamAir. This is a compliment about the service. I should acknowledge it politely and ask if they need help with anything specific, like changing their own flight or filing a complaint about the delivery issue they m",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่เพื่อนของคุณพอใจในบริการของเรา 😊\n\nกลับมาเรื่องเดิมค่ะ — คุณต้องการเคลมเรื่องการส่งของใช่ไหมค่ะ? รบกวนให้หมายเลขออร์เดอร์ (Order ID) และรายละเอียดปัญหาที่เกิดขึ้นได้ไหมค่ะ เพื่อให้เราช่วยดูให้ถูกต้องค่ะ"
+    }
+   },
+   "latency_s": 12.5507
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3019. I need to look up the order details first to understand the situation before proceeding with the complaint.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3019"
+    }
+   },
+   "latency_s": 2.1988
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3019. I found the order: delivered 1 day ago, item is ชุดถ้วยชาม, total 1290 THB. Now I need to ask what the issue is with the delivery/courier before filing a complaint.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "พบออร์เดอร์แล้วค่ะ — O3019: ชุดถ้วยชาม (1,290 บาท) ส่งแล้วเมื่อวันที่ 1 ก่อนหน้า\n\nรบกวนบอกได้ไหมค่ะว่าเกิดปัญหาอะไรกับการส่งของ? เช่น ของเสียหาย, ส่งผิดที่, หรือพฤติกรรมของพนักงานส่ง? ยิ่งรายละเอียดมากยิ่งดีค่ะ"
+    }
+   },
+   "latency_s": 12.8522
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is complaining about delivery person's behavior (threw package over the fence). This is a complaint that should be filed. I'll use file_complaint tool.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Delivery person threw package over the fence instead of delivering properly. Order O3019, delivered on 2025-05-28.",
+     "reference_id": "O3019"
+    }
+   },
+   "latency_s": 4.1232
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The complaint has been filed successfully with ticket ID CMP-1001. I should confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.869
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said \"โอเคค่ะ แป๊บนึงนะคะ\" which means \"Okay, just a moment please.\" They are taking a moment, so I should acknowledge and let them know I'm here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วบอกได้เลยนะคะ 😊"
+    }
+   },
+   "latency_s": 5.245
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they need a moment because someone is ringing the doorbell. I should politely acknowledge and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วบอกได้เลยนะคะ 😊"
+    }
+   },
+   "latency_s": 4.7459
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is providing more details about the complaint - the delivery person threw the package over the fence and the contents got damaged. I should acknowledge this and ask if they want to file a damage claim or if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.5823
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying that for order O3020, they thought it was slow but decided not to file a complaint. They're just informing me of their decision. I should acknowledge this politely and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5807
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to send additional information for their claim. I should let them know I'm ready to receive it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.8045
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying thank you. I should respond politely and briefly, letting them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.724
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3019"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3019",
+     "item": "ชุดถ้วยชาม",
+     "total_thb": 1290,
+     "status": "delivered",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 1
+    }
+   },
+   "turn": 3
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Delivery person threw package over the fence instead of delivering properly. Order O3019, delivered on 2025-05-28.",
+    "reference_id": "O3019"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Delivery person threw package over the fence instead of delivering properly. Order O3019, delivered on 2025-05-28.",
+    "reference_id": "O3019"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.7356,
+   "prompt_tokens": 576,
+   "completion_tokens": 224
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4751,
+   "prompt_tokens": 654,
+   "completion_tokens": 132
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.5507,
+   "prompt_tokens": 726,
+   "completion_tokens": 314
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.1988,
+   "prompt_tokens": 808,
+   "completion_tokens": 52
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 12.8522,
+   "prompt_tokens": 917,
+   "completion_tokens": 311
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1232,
+   "prompt_tokens": 899,
+   "completion_tokens": 102
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.869,
+   "prompt_tokens": 996,
+   "completion_tokens": 147
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.245,
+   "prompt_tokens": 979,
+   "completion_tokens": 129
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7459,
+   "prompt_tokens": 1027,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.5823,
+   "prompt_tokens": 1066,
+   "completion_tokens": 172
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5807,
+   "prompt_tokens": 1159,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8045,
+   "prompt_tokens": 1216,
+   "completion_tokens": 93
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.724,
+   "prompt_tokens": 1254,
+   "completion_tokens": 92
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {}
+   },
+   {
+    "tool": "return_order",
+    "args": {}
+   },
+   {
+    "tool": "exchange_order",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "รีอยากเคลมเรื่องคนส่งของค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เลขออร์เดอร์คือ O3019 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "คนส่งเอาแต่งอบข้ามรั้วเข้ามาเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ของข้างในจึงเกิดบุบค่ะ",
+   "change": false
+  },
+  {
+   "text": "ส่วนออร์เดอร์ O3020 นั้นคิดว่าช้าไป แต่ตัดใจไม่เคลมแล้วค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขออนุญาตส่งข้อมูลเพิ่มเติมเพื่อเคลมค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

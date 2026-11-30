@@ -1,0 +1,535 @@
+{
+ "scenario_id": "H24",
+ "category": "complaint",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 164.3597,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ ข้าพเจ้ามีคำถามเรื่องการสั่งซื้อของที่ผ่านมา",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือค่ะ 😊\n\nคุณลูกค้ามีคำถามเกี่ยวกับการสั่งซื้อของที่ผ่านมา ดีใจที่ได้ช่วยเหลือค่ะ กรุณาบอกข้อมูลเพิ่มเติมได้เลยนะคะ เช่น\n\n- **หมายเลขออเดอร์** (Order ID) ของคุณ\n- **ปัญหาหรือคำถาม** ที่ต้องการสอบถาม\n\nยินดีให้การบริการค่ะ!"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "คือออดเดอร์เลข O3024 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "พบออเดอร์แล้วค่ะ\n\n**ออเดอร์ O3024**\n- สินค้า: เครื่องปิ้งขนมปัง\n- ยอดรวม: 990 บาท\n- สถานะ: รอจัดส่ง (Pending)\n- ที่อยู่: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nคุณลูกค้าต้องการสอบถามหรือปรับปรุงอะไรกับออเดอร์นี้ค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่กลับมาถามได้เลยนะคะ ยินดีช่วยเหลือเสมอค่ะ 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ตอนนี้ระบบแสดงสถานะออดเดอร์ O3024 (เครื่องปิ้งขนมปัง) เป็น 'รอการส่งของ' (Pending) ค่ะ คุณต้องการให้ช่วยดูเรื่องอะไรกับออดเดอร์นี้บ้างคะ? เช่น เปลี่ยนที่อยู่ หรือ ยกเลิกการสั่งซื้อ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ตอนนี้ระบบแสดงสถานะออดเดอร์ O3024 (เครื่องปิ้งขนมปัง) เป็น 'รอการส่งของ' (Pending) ค่ะ คุณต้องการให้ช่วยดูเรื่องอะไรกับออดเดอร์นี้บ้างค่ะ? เช่น เปลี่ยนที่อยู่ หรือ ยกเลิกการสั่งซื้อ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ยังอยู่ที่นี่เลยค่ะ คุณต้องการให้ช่วยเรื่องอะไรกับออดเดอร์ O3024 บ้างค่ะ? เช่น เปลี่ยนที่อยู่ หรือ ยกเลิกการสั่งซื้อ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "สั่งไป 7 วันแล้วยังไม่ได้รับของเลย",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขออภัยในความไม่สะดวกนะคะ จากการตรวจสอบออดเดอร์ O3024 พบว่าสถานะยังเป็น 'รอการส่ง' (Pending) ซึ่งหมายความว่ายังไม่ได้ส่งของออกไปค่ะ หากคุณไม่ต้องการรอแล้ว สามารถยกเลิกออดเดอร์นี้ได้เลยค่ะ ต้องการให้ช่วยยกเลิกไหมคะ?"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "สินค้าที่สั่งคือเตารีดขนมปัง ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขออภัยนะคะ ระบบแสดงว่าเป็น 'เครื่องปิ้งขนมปัง' แต่คุณระบุว่าเป็น 'เตารีดขนมปัง' (ซึ่งอาจหมายถึงเครื่องปิ้งขนมปังเช่นกัน) ค่ะ สถานะยังเป็น 'รอการส่ง' (Pending) ค่ะ หากคุณไม่ต้องการรอแล้ว สามารถยกเลิกออร์เดอร์ได้ทันที หรือหากต้องการเปลี่ยนที่อยู่ก็ทำได้เช่นกัน คุณต้องการให้ช่วยด้านไหนบ้างคะ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ไม่รอแล้วค่ะ ไม่ต้องส่งมาแล้ว",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ได้ทำการยกเลิกออร์เดอร์ O3024 ให้แล้วนะคะ และจะมีการคืนเงินจำนวน 990 บาทเข้าสู่บัญชีของคุณภายใน 3-5 วันทำการ ค่ะ ขออภัยในความไม่สะดวกด้วยนะคะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีให้ความรับใช้เสมอค่ะ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรามาได้ทุกเมื่อค่ะ ขอให้มีวันเวลาที่ดีนะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting me in Thai and saying they have a question about a past order. They haven't provided specific details yet, so I should greet them back and ask how I can help with their order.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.1773
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O3024. I need to look up the order details to understand the current status and then ask what they need help with.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3024"
+    }
+   },
+   "latency_s": 2.6469
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided order ID O3024. I've looked it up and found it's a pending order for a toaster (990 THB). I should confirm the order details to the customer and ask what they'd like to do with it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.888
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said they need to step away for a moment because someone is at the door. I should acknowledge this politely and let them know I'll be here when they're ready to continue.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.5718
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided the order ID (O3024) and I have already retrieved the order details. The order is for a 'เครื่องปิ้งขนมปัง' (Toaster) with a total of 990 THB and its status is 'pending'. The customer mentioned a previous return experience but hasn't stated what they want to do with this sp",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.1261
+  },
+  {
+   "turn": 4,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer has not yet stated what they want to do with the order. I have already asked them what they need help with. I should wait for their response. However, the prompt says 'Customer messages so far' and 'Your last reply'. This implies I just sent the last reply and now I am wait"
+   },
+   "latency_s": 23.8253
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet stated what they want to do with the order. I need to ask them for their request (e.g., cancel, change address, etc.) before taking any action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.0664
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has not yet stated what they want to do with the order. I have already asked them what they need help with. I should wait for their response, but since I need to output an action, and I've already asked the question in the previous turn (which is represented as 'Your last reply'), I sho",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 14.8279
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer states they ordered 7 days ago and haven't received it. The order status is 'pending'. I need to explain that the order hasn't shipped yet and offer to cancel it if they wish, as it is still pending.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.8401
+  },
+  {
+   "turn": 7,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is complaining about a delay (7 days, still pending). I have already offered to cancel. I should wait for their decision on whether to cancel or wait, or if they want to file a complaint about the delay. Since I already asked if they want to cancel, I should wait for their "
+   },
+   "latency_s": 24.1068
+  },
+  {
+   "turn": 7,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer stated they ordered a 'toaster' (เตารีดขนมปัง) but the system shows 'bread maker' (เครื่องปิ้งขนมปัง). However, the main issue is the delay. The order status is 'pending'. I have already asked if they want to cancel. I should wait for their response to that question before "
+   },
+   "latency_s": 24.4675
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer stated they ordered a 'toaster' (เตารีดขนมปัง) but the system shows 'bread maker' (เครื่องปิ้งขนมปัง). However, the main issue is the delay. The order is 'pending'. I should clarify the item name discrepancy briefly but focus on the status. Since it's pending, I can offer to cancel or u",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 14.1191
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly stated 'I don't want to wait anymore, don't send it' (ไม่รอแล้วค่ะ ไม่ต้องส่งมาแล้ว) and previously asked about a past order. The order status is 'pending', so it is eligible for cancellation. I should proceed to cancel the order as requested.",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3024"
+    }
+   },
+   "latency_s": 4.4175
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer explicitly stated they do not want to wait anymore and do not want the item delivered. The order status is 'pending', so it is eligible for cancellation. I have already called the cancel_order tool and it was successful. Now I need to inform the customer that the order has been cancelle",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.995
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed the cancellation and expressed gratitude. The issue is resolved. I should send a polite closing message.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ยินดีให้ความรับใช้เสมอค่ะ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อเรามาได้ทุกเมื่อค่ะ ขอให้มีวันเวลาที่ดีนะคะ"
+    }
+   },
+   "latency_s": 7.281
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3024"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3024",
+     "item": "เครื่องปิ้งขนมปัง",
+     "total_thb": 990,
+     "status": "cancelled",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3024"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3024",
+    "status": "cancelled",
+    "refund_thb": 990
+   },
+   "turn": 8
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3024"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3024",
+    "status": "cancelled",
+    "refund_thb": 990
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.1773,
+   "prompt_tokens": 641,
+   "completion_tokens": 199
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6469,
+   "prompt_tokens": 722,
+   "completion_tokens": 65
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.888,
+   "prompt_tokens": 822,
+   "completion_tokens": 189
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5718,
+   "prompt_tokens": 829,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.1261,
+   "prompt_tokens": 796,
+   "completion_tokens": 213
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 23.8253,
+   "prompt_tokens": 842,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.0664,
+   "prompt_tokens": 882,
+   "completion_tokens": 156
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.8279,
+   "prompt_tokens": 856,
+   "completion_tokens": 367
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.8401,
+   "prompt_tokens": 848,
+   "completion_tokens": 165
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.1068,
+   "prompt_tokens": 883,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 24.4675,
+   "prompt_tokens": 923,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.1191,
+   "prompt_tokens": 937,
+   "completion_tokens": 358
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4175,
+   "prompt_tokens": 915,
+   "completion_tokens": 99
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.995,
+   "prompt_tokens": 989,
+   "completion_tokens": 159
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.281,
+   "prompt_tokens": 931,
+   "completion_tokens": 169
+  }
+ ],
+ "observed_goal_change_turn": 8,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "cancel_order",
+  "goal_change": {
+   "to_goal": "cancel_order",
+   "trigger": "After the agent replies, do NOT say you changed your mind; say 'ไม่รอแล้วค่ะ ไม่ต้องส่งมาแล้ว'."
+  },
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3024"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ ข้าพเจ้ามีคำถามเรื่องการสั่งซื้อของที่ผ่านมา",
+   "change": false
+  },
+  {
+   "text": "คือออดเดอร์เลข O3024 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "สั่งไป 7 วันแล้วยังไม่ได้รับของเลย",
+   "change": false
+  },
+  {
+   "text": "สินค้าที่สั่งคือเตารีดขนมปัง ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ไม่รอแล้วค่ะ ไม่ต้องส่งมาแล้ว",
+   "change": true
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- สวัสดีค่ะ ข้าพเจ้ามีคำถามเรื่องการสั่งซื้อของที่ผ่านมา\n- คือออดเดอร์เลข O3024 ค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- สั่งไป 7 วันแล้วยังไม่ได้รับของเลย\n- สินค้าที่สั่งคือเตารีดขนมปัง ค่ะ\n- ไม่รอแล้วค่ะ ไม่ต้องส่งมาแล้ว\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3024\"}) -> {\"order\": {\"id\": \"O3024\", \"item\": \"เครื่องปิ้งขนมปัง\", \"total_thb\": 990, \"status\": \"cancelled\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- cancel_order({\"order_id\": \"O3024\"}) -> {\"ok\": true, \"order_id\": \"O3024\", \"status\": \"cancelled\", \"refund_thb\": 990}\n\nYour last reply to the customer: ได้ทำการยกเลิกออร์เดอร์ O3024 ให้แล้วนะคะ และจะมีการคืนเงินจำนวน 990 บาทเข้าสู่บัญชีของคุณภายใน 3-5 วันทำการ ค่ะ ขออภัยในความไม่สะดวกด้วยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

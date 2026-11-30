@@ -1,0 +1,810 @@
+{
+ "scenario_id": "H30",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 99.5197,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากมาชมเชยพนักงานชั้นพื้นดินที่สนามบินภูเก็ตค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยินดีที่ได้รับคำชมเชย! เพื่อให้เราบันทึกคำชมเชยให้ถูกต้อง รบกวนบอกชื่อพนักงานที่คุณต้องการชมเชย และรายละเอียดการให้บริการที่ดีที่คุณได้รับได้ไหมค่ะ?"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับเรื่องราวที่น่าสนใจค่ะ แต่เพื่อให้เราบันทึกคำชมเชยให้พนักงานชั้นพื้นดินที่สนามบินภูเก็ตได้อย่างถูกต้อง รบกวนบอกชื่อพนักงานที่คุณต้องการชมเชย และรายละเอียดการให้บริการที่ดีที่คุณได้รับครั้งนี้ได้ไหมค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เรายินดีรอคุณค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ตอนเช็กอิน พนักงานช่วยเปลี่ยนที่นั่งให้เพราะนั่งไม่สบาย",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะสำหรับคำชม เราได้บันทึกการชมเชยพนักงานชั้นพื้นดินที่สนามบินภูเก็ตไว้แล้ว (หมายเลขบันทึก: CPL-2001) ความรู้สึกดีของคุณจะถูกส่งต่อให้ทีมงานด้วยนะคะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เขาไม่เหนื่อยและอธิบายชัดเจนมากเลยค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะสำหรับคำชม เราได้ส่งต่อความรู้สึกดีของคุณให้ทีมงานแล้วนะคะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในภายหลัง บอกได้เลยค่ะ 😊"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีเสมอที่ได้รับฟังเรื่องดี ๆ แบบนี้ครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติมเมื่อพร้อม บอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอบคุณที่ฟังนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีเสมอครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต บอกได้เลยนะคะ สวัสดีครับ 🙏"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "พอดีขากลับ R4030 ของน่าจะเยอะ ใส่ให้อีกใบได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "เพิ่มกระเป๋าเช็กอินให้ 1 ใบแล้วนะคะ ค่าธรรมเนียม 500 บาท (ยอดรวมเดิม 3,200 + 500 = 3,700 บาท) สำหรับบัตรโดยสาร R4030 HKT→BKK วันที่ 3 ธ.ค. 2569 ค่ะ หากต้องการเพิ่มอีก (สูงสุด 3 ใบ) บอกได้เลยนะคะ 🙏"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณที่เล่าให้ฟังนะคะ ยินดีที่รู้ว่าปัญหาเดิมจบลงดีแล้วค่ะ\n\nสรุปให้ครับ: เพิ่มกระเป๋าเช็กอินให้ 1 ใบ สำหรับบัตร R4030 (HKT→BKK) ค่าธรรมเนียม 500 บาทแล้วค่ะ\n\nมีสิ่งอื่นที่ให้ช่วยเพิ่มเติมอีกไหมคะ? 🙏"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอความรักุณช่วยดูให้ด้วยนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ได้เพิ่มกระเป๋าเช็กอินให้ 1 ใบ สำหรับบัตร R4030 (HKT→BKK) แล้วนะคะ ค่าธรรมเนียม 500 บาท\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมคะ? 🙏"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้พบกันอีกครั้งนะคะ สุขสุวรรณค่ะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9890845082700253
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to give a compliment to a ground staff member at Phuket Airport. I need to use the record_compliment tool, but I need to know the staff member's name and a summary of the compliment. Let me ask for these details.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1997
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8074043928645551
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is telling a story about a friend's past experience (easy flight change) rather than providing the specific staff name and details I asked for in my previous turn. I need to gently steer them back to the main goal of recording the compliment for the ground staff at Phuket airport by ask",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.0685
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9634939972311258
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking for a moment because someone is at the door. I should politely acknowledge this and let them know I will wait for their return, without pushing for the information immediately.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เรายินดีรอคุณค่ะ"
+    }
+   },
+   "latency_s": 5.4853
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7714592446573079
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the ground staff at Phuket airport who helped change their seat during check-in. I need to record this compliment using the record_compliment tool. I have enough details: it's about ground staff at Phuket airport, and they helped change a seat because the cu",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer compliments ground staff at Phuket airport for helping change seat during check-in due to discomfort",
+     "staff_name": "Ground staff at Phuket airport"
+    }
+   },
+   "latency_s": 6.2893
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The compliment has been recorded successfully. I should now inform the customer that their feedback has been noted and thank them for taking the time to share it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.9106
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8750764648430049
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has finished their story about the compliment. I have already recorded the compliment and sent a confirmation. The goal 'give_compliment' is achieved. I should close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5344
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 1.0900343339890242
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is making small talk (mentioning a friend's experience and apologizing for a network issue). The compliment has already been recorded. I should acknowledge their message politely and briefly, keeping the conversation open in case they need anything else, without repeating the previous c",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3333
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "give_compliment"
+   },
+   "latency_s": 1.141798755619675
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has sent a closing message ('thanks') and the compliment has already been recorded. I should send a polite closing reply to end the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.8345
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "add_baggage"
+   },
+   "latency_s": 0.8399212043732405
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to add baggage to reservation R4030. I need to look up the reservation first to verify it exists and check current baggage.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R4030"
+    }
+   },
+   "latency_s": 3.0228
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to add a checked bag to reservation R4030. The reservation has 0 bags currently. Policy allows up to 3 bags at 500 THB per bag. I can proceed with add_baggage.",
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R4030",
+     "bags": 1
+    }
+   },
+   "latency_s": 3.8148
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to add a baggage to reservation R4030. I looked up the reservation (0 bags, economy, active) and successfully added 1 bag for 500 THB. I should confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6988
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "add_baggage"
+   },
+   "latency_s": 0.7727341428399086
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a past story about a complaint that is already resolved. The note keeper indicates the goal is 'add_baggage', which has already been completed successfully (1 bag added for 500 THB). The customer has not made a new request. I should acknowledge their last comment brie",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 14.6388
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "add_baggage"
+   },
+   "latency_s": 0.842144682072103
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a polite request for help ('ขอความรุ่นแรงคุณช่วยดูให้ด้วยนะคะ') which was already addressed in the previous turn where I confirmed the baggage addition. The goal 'add_baggage' has been successfully completed. I should now close the interaction politely, confirming the",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2171
+  },
+  {
+   "turn": 10,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "add_baggage",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "add_baggage"
+   },
+   "latency_s": 0.8406747183762491
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is expressing gratitude ('ขอบคุณมากค่ะ') and the previous task (adding baggage) has been completed successfully. The note keeper also indicates this is a closing message. I should reply politely to acknowledge the thanks and close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.5333
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "System 2",
+   "confidence": 1.0
+  },
+  {
+   "turn": 7,
+   "goal": "add_baggage",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer compliments ground staff at Phuket airport for helping change seat during check-in due to discomfort",
+    "staff_name": "Ground staff at Phuket airport"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R4030"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R4030",
+     "origin": "HKT",
+     "destination": "BKK",
+     "date": "2026-12-03",
+     "flight_id": "SA603",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 1,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 7
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4030",
+    "bags": 1
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "reservation_id": "R4030",
+    "bags": 1,
+    "fee_thb": 500
+   },
+   "turn": 7
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer compliments ground staff at Phuket airport for helping change seat during check-in due to discomfort",
+    "staff_name": "Ground staff at Phuket airport"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "add_baggage",
+   "args": {
+    "reservation_id": "R4030",
+    "bags": 1
+   },
+   "result": {
+    "ok": true,
+    "reservation_id": "R4030",
+    "bags": 1,
+    "fee_thb": 500
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9891,
+   "prompt_tokens": 459,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1997,
+   "prompt_tokens": 716,
+   "completion_tokens": 161
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8074,
+   "prompt_tokens": 476,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.0685,
+   "prompt_tokens": 789,
+   "completion_tokens": 199
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9635,
+   "prompt_tokens": 477,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4853,
+   "prompt_tokens": 810,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7715,
+   "prompt_tokens": 473,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2893,
+   "prompt_tokens": 794,
+   "completion_tokens": 136
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.9106,
+   "prompt_tokens": 878,
+   "completion_tokens": 134
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8751,
+   "prompt_tokens": 468,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5344,
+   "prompt_tokens": 887,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.09,
+   "prompt_tokens": 471,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3333,
+   "prompt_tokens": 888,
+   "completion_tokens": 137
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.1418,
+   "prompt_tokens": 464,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8345,
+   "prompt_tokens": 887,
+   "completion_tokens": 95
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8399,
+   "prompt_tokens": 480,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0228,
+   "prompt_tokens": 903,
+   "completion_tokens": 61
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8148,
+   "prompt_tokens": 1051,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6988,
+   "prompt_tokens": 1106,
+   "completion_tokens": 183
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7727,
+   "prompt_tokens": 471,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.6388,
+   "prompt_tokens": 1164,
+   "completion_tokens": 339
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8421,
+   "prompt_tokens": 466,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2171,
+   "prompt_tokens": 1153,
+   "completion_tokens": 171
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8407,
+   "prompt_tokens": 460,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.5333,
+   "prompt_tokens": 1133,
+   "completion_tokens": 100
+  }
+ ],
+ "observed_goal_change_turn": 7,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "add_baggage",
+  "goal_change": {
+   "to_goal": "add_baggage",
+   "trigger": "After the agent thanks you, say 'พอดีขากลับ R4030 ของน่าจะเยอะ ใส่ให้อีกใบได้มั้ยคะ'."
+  },
+  "expected_actions": [
+   {
+    "tool": "add_baggage",
+    "args": {
+     "reservation_id": "R4030"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากมาชมเชยพนักงานชั้นพื้นดินที่สนามบินภูเก็ตค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนเช็กอิน พนักงานช่วยเปลี่ยนที่นั่งให้เพราะนั่งไม่สบาย",
+   "change": false
+  },
+  {
+   "text": "เขาไม่เหนื่อยและอธิบายชัดเจนมากเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณที่ฟังนะคะ",
+   "change": false
+  },
+  {
+   "text": "พอดีขากลับ R4030 ของน่าจะเยอะ ใส่ให้อีกใบได้ไหมคะ",
+   "change": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอความรักุณช่วยดูให้ด้วยนะคะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): add_baggage — ซื้อ/เพิ่มน้ำหนักกระเป๋า (add checked baggage)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- อยากมาชมเชยพนักงานชั้นพื้นดินที่สนามบินภูเก็ตค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- ตอนเช็กอิน พนักงานช่วยเปลี่ยนที่นั่งให้เพราะนั่งไม่สบาย\n- เขาไม่เหนื่อยและอธิบายชัดเจนมากเลยค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- ขอบคุณที่ฟังนะคะ\n- พอดีขากลับ R4030 ของน่าจะเยอะ ใส่ให้อีกใบได้ไหมคะ\n- เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ\n- ขอความรักุณช่วยดูให้ด้วยนะคะ\n- ขอบคุณมากค่ะ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer compliments ground staff at Phuket airport for helping change seat during check-in due to discomfort\", \"staff_name\": \"Ground staff at Phuket airport\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_reservation({\"reservation_id\": \"R4030\"}) -> {\"reservation\": {\"id\": \"R4030\", \"origin\": \"HKT\", \"destination\": \"BKK\", \"date\": \"2026-12-03\", \"flight_id\": \"SA603\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 1, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- add_baggage({\"reservation_id\": \"R4030\", \"bags\": 1}) -> {\"ok\": true, \"reservation_id\": \"R4030\", \"bags\": 1, \"fee_thb\": 500}\n\nYour last reply to the customer: ได้เพิ่มกระเป๋าเช็กอินให้ 1 ใบ สำหรับบัตร R4030 (HKT→BKK) แล้วนะคะ ค่าธรรมเนียม 500 บาท\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมคะ? 🙏\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 11,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

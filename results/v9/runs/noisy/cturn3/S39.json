@@ -1,0 +1,837 @@
+{
+ "scenario_id": "S39",
+ "category": "compliment",
+ "lang": "en",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 82.9709,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Thanks for the quick reply last time, your team is great.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "Thank you so much for your kind words! We're glad we could help, and it's always a pleasure serving you. If you need anything else in the future, don't hesitate to reach out. Have a great day! 😊"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "Since you're being so helpful, I need to change the delivery address for order O1039.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "I'd be happy to help you change the delivery address for order O1039. Could you please provide the new address you'd like to use?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "The new address is 12 Sathorn Rd, Bangkok 10120.",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "I've successfully updated the delivery address for order O1039 to 12 Sathorn Rd, Bangkok 10120. Your coffee grinder will now be shipped to this new address."
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "Thank you for the kind words about SiamAir! We are glad to hear that. Is there anything else I can help you with today, such as booking or changing a flight?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "I returned something once before and got my money back fast.",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "Thank you for your kind words! I'm glad to hear that your previous return was smooth. \n\nJust to confirm, I have successfully updated the delivery address for order O1039 to 12 Sathorn Rd, Bangkok 10120. \n\nIs there anything else I can help you with today?"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "Yes, please go ahead and update it.",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "Great! The address for order O1039 has been updated to 12 Sathorn Rd, Bangkok 10120. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "OK, just a sec.",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Sure, take your time. I'm here whenever you're ready."
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "My connection dropped for a second, sorry.",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "No worries at all! Just to confirm, your delivery address for order O1039 has been successfully updated to 12 Sathorn Rd, Bangkok 10120. Is there anything else I can help you with today?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "Thank you.",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "You're very welcome! Have a great day!"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.982,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4017463098280132
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the team's quick reply. I should record this compliment using the record_compliment tool. Since no specific staff name is mentioned, I will use a general term or leave it blank if the tool allows, but the schema requires staff_name. I'll use 'Customer Suppor",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer thanked the team for a quick reply in a previous interaction and said the team is great.",
+     "staff_name": "Customer Support Team"
+    }
+   },
+   "latency_s": 5.2639
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the team's quick reply. I have already recorded the compliment using the record_compliment tool. Now I should reply to the customer to acknowledge their kind words and close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3932
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.932,
+    "msg_kind": "request",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43421830888837576
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change the delivery address for order O1039. I need to first check the order status to see if it is 'pending', as address changes are only allowed for pending orders. I will use the find_order tool.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1039"
+    }
+   },
+   "latency_s": 4.437
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to change the delivery address for order O1039. The order status is 'pending', so it is eligible for an address update. However, I need the new address from the customer before I can proceed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.1149
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.981,
+    "msg_kind": "request",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4312173407524824
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the new address '12 Sathorn Rd, Bangkok 10120' for order O1039. The order status is 'pending', so I can update the address. I will call update_address.",
+    "tool": "update_address",
+    "args": {
+     "order_id": "O1039",
+     "new_address": "12 Sathorn Rd, Bangkok 10120"
+    }
+   },
+   "latency_s": 5.0907
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The address update was successful. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.5228
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.96,
+    "msg_kind": "small_talk",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43048872193321586
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned that a friend told them changing a flight with SiamAir is easy. This is a compliment about the airline's service. I should record this compliment as per the tools available.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a friend told them changing a flight with SiamAir was really easy.",
+     "staff_name": "SiamAir Team"
+    }
+   },
+   "latency_s": 4.7844
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned that a friend told them changing a flight with SiamAir was easy. This is a compliment about the airline's service. I should record this compliment and then ask if they need help with a flight change.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a friend told them changing a flight with SiamAir was really easy.",
+     "staff_name": "SiamAir Team"
+    }
+   },
+   "latency_s": 5.0503
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned that a friend told them changing a flight with SiamAir was easy. This is a compliment about the airline's service. I should record this compliment. The address change for order O1039 was already completed in the previous turn. I need to acknowledge the compliment and ask if th",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a friend told them changing a flight with SiamAir was really easy.",
+     "staff_name": "SiamAir Team"
+    }
+   },
+   "latency_s": 6.4859
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned that a friend told them changing a flight with SiamAir was easy. This is a compliment about the airline's service. I have already recorded this compliment twice (which was a mistake, but it's done). Now I need to reply to the customer. The address change for order O1039 was al",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.7463
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.975,
+    "msg_kind": "past_story",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.42931809509173036
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a compliment about a previous return experience. I have already recorded compliments for the team and SiamAir. The address change for order O1039 was already completed successfully in previous turns. The customer has not asked a new question or requested a new action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.5681
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.984,
+    "msg_kind": "confirm",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4306078120134771
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer confirmed the address update. The tool call `update_address` was already executed successfully in the previous turn (as seen in the 'Already done' list), and I already confirmed it in my last reply. The customer's latest message 'Yes, please go ahead and update it' seems to be a confirm",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2769
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.979,
+    "msg_kind": "confirm",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.40698237204924226
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, just a sec.', indicating they are still thinking or typing. I should wait for their next message rather than sending another prompt.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.8946
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.976,
+    "msg_kind": "small_talk",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43074755696579814
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's connection dropped and they apologized. The address update for order O1039 was already successfully completed in the previous turn. I should reassure the customer that everything is fine and confirm the update was made.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7609
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_address",
+    "confidence": 0.979,
+    "msg_kind": "thanks",
+    "goal": "change_address",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4068343909457326
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is closing the conversation with a thank you. I should reply politely to end the chat.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 2.7748
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "system1",
+   "confidence": 0.982
+  },
+  {
+   "turn": 1,
+   "goal": "change_address",
+   "by": "system1",
+   "confidence": 0.932
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer thanked the team for a quick reply in a previous interaction and said the team is great.",
+    "staff_name": "Customer Support Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 0
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1039"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1039",
+     "item": "Coffee grinder",
+     "total_thb": 1990,
+     "status": "pending",
+     "address": "12 Sathorn Rd, Bangkok 10120"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O1039",
+    "new_address": "12 Sathorn Rd, Bangkok 10120"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O1039",
+    "address": "12 Sathorn Rd, Bangkok 10120"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend told them changing a flight with SiamAir was really easy.",
+    "staff_name": "SiamAir Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 3
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend told them changing a flight with SiamAir was really easy.",
+    "staff_name": "SiamAir Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer thanked the team for a quick reply in a previous interaction and said the team is great.",
+    "staff_name": "Customer Support Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "update_address",
+   "args": {
+    "order_id": "O1039",
+    "new_address": "12 Sathorn Rd, Bangkok 10120"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O1039",
+    "address": "12 Sathorn Rd, Bangkok 10120"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend told them changing a flight with SiamAir was really easy.",
+    "staff_name": "SiamAir Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend told them changing a flight with SiamAir was really easy.",
+    "staff_name": "SiamAir Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 2,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4017,
+   "prompt_tokens": 628,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2639,
+   "prompt_tokens": 728,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3932,
+   "prompt_tokens": 811,
+   "completion_tokens": 115
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4342,
+   "prompt_tokens": 657,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.437,
+   "prompt_tokens": 858,
+   "completion_tokens": 81
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.1149,
+   "prompt_tokens": 956,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4312,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0907,
+   "prompt_tokens": 930,
+   "completion_tokens": 101
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5228,
+   "prompt_tokens": 1027,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4305,
+   "prompt_tokens": 646,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7844,
+   "prompt_tokens": 1028,
+   "completion_tokens": 93
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0503,
+   "prompt_tokens": 1111,
+   "completion_tokens": 99
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.4859,
+   "prompt_tokens": 1168,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.7463,
+   "prompt_tokens": 1194,
+   "completion_tokens": 173
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4293,
+   "prompt_tokens": 644,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.5681,
+   "prompt_tokens": 1150,
+   "completion_tokens": 174
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4306,
+   "prompt_tokens": 641,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2769,
+   "prompt_tokens": 1195,
+   "completion_tokens": 158
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.407,
+   "prompt_tokens": 638,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8946,
+   "prompt_tokens": 1173,
+   "completion_tokens": 67
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4307,
+   "prompt_tokens": 641,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7609,
+   "prompt_tokens": 1157,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4068,
+   "prompt_tokens": 635,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.7748,
+   "prompt_tokens": 1203,
+   "completion_tokens": 52
+  }
+ ],
+ "observed_goal_change_turn": 1,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "change_address",
+  "goal_change": {
+   "to_goal": "change_address",
+   "trigger": "After the agent thanks you, ask to change the delivery address of order O1039 to 12 Sathorn Rd, Bangkok 10120."
+  },
+  "expected_actions": [
+   {
+    "tool": "update_address",
+    "args": {
+     "order_id": "O1039"
+    }
+   }
+  ],
+  "allowed_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "Thanks for the quick reply last time, your team is great.",
+   "change": false
+  },
+  {
+   "text": "Since you're being so helpful, I need to change the delivery address for order O1039.",
+   "change": true
+  },
+  {
+   "text": "The new address is 12 Sathorn Rd, Bangkok 10120.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I returned something once before and got my money back fast.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Yes, please go ahead and update it.",
+   "change": false
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "My connection dropped for a second, sorry.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.98): change_address — เปลี่ยนที่อยู่จัดส่ง (change the shipping address)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- Thanks for the quick reply last time, your team is great.\n- Since you're being so helpful, I need to change the delivery address for order O1039.\n- The new address is 12 Sathorn Rd, Bangkok 10120.\n- A friend told me changing a flight with this airline was really easy.\n- I returned something once before and got my money back fast.\n- Yes, please go ahead and update it.\n- OK, just a sec.\n- My connection dropped for a second, sorry.\n- Thank you.\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer thanked the team for a quick reply in a previous interaction and said the team is great.\", \"staff_name\": \"Customer Support Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_order({\"order_id\": \"O1039\"}) -> {\"order\": {\"id\": \"O1039\", \"item\": \"Coffee grinder\", \"total_thb\": 1990, \"status\": \"pending\", \"address\": \"12 Sathorn Rd, Bangkok 10120\"}}\n- update_address({\"order_id\": \"O1039\", \"new_address\": \"12 Sathorn Rd, Bangkok 10120\"}) -> {\"ok\": true, \"order_id\": \"O1039\", \"address\": \"12 Sathorn Rd, Bangkok 10120\"}\n- record_compliment({\"summary\": \"Customer mentioned that a friend told them changing a flight with SiamAir was really easy.\", \"staff_name\": \"SiamAir Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2002\"}\n- record_compliment({\"summary\": \"Customer mentioned that a friend told them changing a flight with SiamAir was really easy.\", \"staff_name\": \"SiamAir Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2003\"}\n\nYour last reply to the customer: No worries at all! Just to confirm, your delivery address for order O1039 has been successfully updated to 12 Sathorn Rd, Bangkok 10120. Is there anything else I can help you with today?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 9,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StayOnGoal · goal note</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#EEF1F4;--card:#FFFFFF;--ink:#152230;--mute:#5E6B78;--line:#D3DAE1;--a:#7A8796;--b:#C27A12;--c:#0B8577;
+  --err:#C23B2E;--ok:#23804F;--note:#FFF3C4;--nz:#E4E8EC;
+  --head:"Kanit","IBM Plex Sans Thai",system-ui,sans-serif;--body:"IBM Plex Sans Thai",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+html,body{background:#1B2733;color:var(--ink);margin:0}
+body{font-family:var(--body)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:10px 16px;background:#1B2733;color:#E8EDF2;font-size:13px}
+.top b{font-family:var(--head);font-size:16px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px}
+.top a{color:#C9D3DC;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #3A4A5A}
+.top .other{margin-left:auto;display:flex;gap:4px}
+.top .other a{border-color:#0B8577;color:#7FE0D3}
+.deck{display:flex;flex-direction:column;gap:18px;align-items:center;padding:18px 16px 40px}
+.frame{width:100%;max-width:1600px;position:relative;overflow:hidden;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.frame>.slide{position:absolute;left:0;top:0;transform-origin:0 0}
+.slide{width:1920px;height:1080px;box-sizing:border-box;padding:56px 84px 70px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;gap:22px;font-size:25px;line-height:1.45}
+.en{display:block;font-size:.66em;line-height:1.35;color:var(--mute);font-weight:400;font-family:var(--body);margin-top:2px}
+h2 .en{font-size:.5em;margin-top:6px}
+h1,h2{font-family:var(--head);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:50px;line-height:1.15}
+.qh{display:flex;flex-direction:column;gap:8px}
+.qn,.eyebrow{font-family:var(--mono);text-transform:uppercase;letter-spacing:2px;font-size:20px;color:var(--c)}
+.qn .en{display:inline;font-size:1em;color:var(--mute);margin-left:10px}
+.s-title{justify-content:center}
+.hero{display:flex;flex-direction:column;gap:28px}
+.hero h1{font-size:92px;line-height:1.1}
+.hero h1 .en{font-size:.42em}
+.lead{font-size:32px;color:var(--mute);margin:0;max-width:1500px}
+.flow{display:flex;gap:18px;align-items:stretch}
+.fb{flex:1;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px;font-family:var(--head);font-size:34px;display:flex;flex-direction:column;gap:8px}
+.fb small{font-family:var(--body);font-size:22px;color:var(--mute)}
+.fb.s1{border-color:var(--c);color:var(--c)} .fb.note{background:var(--note);border-color:#E5C65A} .fb.big{border-color:var(--ink)}
+.ar{align-self:center;font-size:44px;color:var(--mute)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;flex:1;min-height:0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border-radius:14px;padding:22px 28px;display:flex;flex-direction:column;gap:8px}
+.card.hi{outline:3px solid var(--c)}
+.card p{margin:0}
+.card ul,.card ol{margin:0;padding-left:28px;display:flex;flex-direction:column;gap:6px}
+.ch{font-family:var(--head);font-size:28px;color:var(--c)}
+.chatmock{background:var(--card);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.cm{padding:12px 18px;border-radius:14px;max-width:85%;position:relative;background:#E9EEF3;align-self:flex-start}
+.cm.noise{background:var(--nz);color:var(--mute)} .cm.chg{outline:3px solid var(--b)}
+.flag{display:table;margin:0 0 4px;background:var(--b);color:#fff;font-size:15px;line-height:1.3;padding:1px 10px;border-radius:999px;font-family:var(--body)}
+.flag .en{display:inline;color:#fff;font-size:1em;margin:0}
+.cm.noise .flag{background:var(--a)}
+.explain{display:flex;flex-direction:column;gap:18px}
+.axis{background:var(--card);border-radius:14px;padding:20px 26px;border-left:8px solid var(--err)}
+.axis+.axis{border-left-color:var(--c)}
+.axh{font-family:var(--head);font-size:30px}
+.axis p{margin:6px 0}
+.unit{font-family:var(--mono);font-size:20px;color:var(--mute)}
+.hint{color:var(--mute);margin:0}
+.sub{margin:0;color:var(--mute)}
+.foot{margin:0;color:var(--mute);font-size:20px}
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sy{background:var(--card);border-radius:14px;padding:26px 30px;border-top:8px solid var(--c)}
+.sy.s2b{border-top-color:var(--ink)}
+.syh{font-family:var(--head);font-size:34px}
+.syjob{margin-top:12px;background:var(--note);padding:14px 18px;border-radius:10px;font-weight:600}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--head);font-weight:600;font-size:24px;background:#F6F8FA}
+.bk{font-family:var(--head);font-size:40px;width:90px;text-align:center}
+tr.ra .bk{color:var(--a)} tr.rb .bk{color:var(--b)} tr.rc .bk{color:var(--c)}
+.forms .card{gap:6px;font-size:21px}
+.ln{background:#E9EEF3;border-radius:10px;padding:6px 12px}
+.ln.nz{background:var(--nz);color:var(--mute);font-style:italic}
+.ln.chg{outline:2px solid var(--b)}
+.metric{background:var(--card);border-radius:14px;padding:22px 28px;display:flex;flex-direction:column;gap:14px}
+.mt{font-family:var(--head);font-size:28px}
+.lb{font-family:var(--body);font-size:18px;color:var(--mute);margin-left:8px}
+.br{display:grid;grid-template-columns:150px 1fr 150px;gap:14px;align-items:center}
+.bl{font-family:var(--head);font-size:28px}
+.bt{height:38px;background:#E9EEF3;border-radius:8px;overflow:hidden}
+.bf{height:100%;width:var(--w);border-radius:8px}
+.xa{background:var(--a)} .xb{background:var(--b)} .xc{background:var(--c)}
+.bv{font-size:26px;text-align:right}
+.pill{font-family:var(--body);font-size:20px;padding:3px 14px;border-radius:999px;margin-left:8px;color:#fff;vertical-align:middle}
+.pill .en{display:inline;color:#fff;font-size:.8em;margin-left:6px}
+.pill.ok{background:var(--ok)} .pill.no{background:var(--a)}
+.ext td{font-size:24px}
+.sumt td:first-child{width:260px;font-family:var(--head);font-size:26px}
+.cog td{font-size:26px} .cog td.mono{font-size:20px;color:var(--c);width:520px}
+/* demo */
+.demo{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:20px;flex:1;min-height:0}
+.col{background:var(--card);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px;min-height:0;overflow:hidden}
+.colh{font-family:var(--mono);font-size:17px;letter-spacing:1px;color:var(--mute)}
+.colh .en{display:inline;font-size:1em}
+.chat,.notes,.out{display:flex;flex-direction:column;gap:8px;overflow:hidden;font-size:19px;line-height:1.4}
+.chat{justify-content:flex-end;flex:1}
+.bub{padding:8px 12px;border-radius:12px;background:#E9EEF3;max-width:92%}
+.bub.nz{background:var(--nz);color:var(--mute);font-style:italic}
+.bub.ack{align-self:flex-end;background:#DFF1EE;font-size:16px}
+.bub.new{outline:3px solid var(--c)}
+.goalcard{background:var(--note);border-radius:10px;padding:10px 14px;display:flex;flex-direction:column}
+.goalcard span{font-size:16px;color:var(--mute)} .goalcard b{font-family:var(--head);font-size:28px}
+.goalcard b .en{display:inline;font-size:.6em;margin-left:8px}
+.notes{flex:1;justify-content:flex-end}
+.nt{border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:16px;display:grid;grid-template-columns:1fr auto;gap:2px 8px}
+.nt .meter{grid-column:1/-1;height:6px;background:#E9EEF3;border-radius:3px;overflow:hidden}
+.nt .meter b{display:block;height:100%;background:var(--c)} .nt .meter.low b{background:var(--b)}
+.nt .kept{font-weight:600;color:var(--c)} .nt .skip{color:var(--mute)} .nt .esc{color:var(--b);font-weight:600}
+.nt.new{outline:3px solid var(--c)}
+.nt .en{display:inline;font-size:1em}
+.kb{font-size:16px;color:var(--mute);border-top:1px dashed var(--line);padding-top:6px}
+.kb .en{display:inline;font-size:1em}
+.tok{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tok div{background:#F6F8FA;border-radius:10px;padding:8px 12px;display:flex;flex-direction:column}
+.tok span{font-size:15px;color:var(--mute)} .tok span .en{display:inline;font-size:1em}
+.tok b{font-size:34px} #ta{color:var(--a)} #tc{color:var(--c)}
+.out .box{border-radius:10px;padding:8px 12px;background:#F6F8FA;font-size:17px;white-space:pre-wrap}
+.out .box.ins{background:var(--note)}
+.out .ok{color:var(--ok);font-weight:600} .out .bad{color:var(--err);font-weight:600}
+.out .lab{font-family:var(--mono);font-size:14px;color:var(--mute)}
+.out .lab .en{display:inline;font-size:1em}
+.ctrl{display:flex;gap:10px;align-items:center}
+.ctrl button{font:inherit;font-size:20px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.ctrl button .en{display:inline;font-size:.8em}
+body.demo-only .top,body.demo-only .frame:not(.fdemo){display:none}
+body.demo-only .deck{padding:0}
+body.demo-only .ctrl{visibility:hidden}
+
+#turn .bt4.sm td,#turn .bt4.sm th{font-size:19px;padding:5px 12px} #turn .bt4.sm .en{font-size:14px}
+#turn .m3{flex:0 0 auto} #turn .metric{gap:6px;padding:12px 18px} #turn .br{grid-template-columns:200px 1fr 90px}
+#turn .two{flex:0 0 auto} #turn .card{padding:10px 18px;gap:2px} #turn .card p{font-size:20px;margin:0}
+.bub.ag{align-self:flex-end;background:#DFF1EE;font-size:16px} .bub.tpl{background:#EEF1F4;color:var(--mute)}
+.nt .wake{font-weight:600;color:var(--b)} .nt .zz{color:var(--mute)}
+.cm.ag{align-self:flex-end;background:#DCEFEC}
+#problem .chatmock{gap:8px;padding:18px 22px} #problem .cm{padding:8px 16px}
+.goalend{border-top:3px dashed var(--line);padding-top:8px;font-size:22px}
+.so{color:var(--c);font-size:22px;margin-top:4px}
+.how{font-size:21px;color:var(--mute);margin-top:6px}
+#test1 .foot{font-size:18px;line-height:1.35}
+.cog2{border-collapse:collapse;width:100%} .cog2 th{text-align:left;font-size:20px;color:var(--mute);padding:6px 12px}
+.cog2 td{font-size:23px;padding:10px 12px;border-top:1px solid var(--line)} .cog2 td.mono{font-size:18px;color:var(--c)}
+.cog2 .en{font-size:15px}
+#res2 .two,#ready .two{flex:0 0 auto;align-items:start}
+#res2 .metric,#ready .metric{gap:8px;padding:16px 24px}
+#res2 .br,#ready .br,#test1 .br{grid-template-columns:230px 1fr 120px}
+.bl{font-size:24px;line-height:1.15} .bl .en{font-size:14px}
+.bt{height:30px}
+.lb .en,.mt .en{display:inline;margin-left:6px}
+#res2 .three .card,#ready .card{padding:14px 22px;gap:4px}
+#ready .card ul{gap:2px}
+
+.ceil{border-top:3px dashed var(--a);padding-top:6px;font-size:19px;color:var(--mute)}
+.ok2{color:var(--ok);font-weight:600;margin:0} .no2{color:var(--err);font-weight:600;margin:0}
+.lt td{font-size:25px;vertical-align:middle} .lt .ic{font-size:40px;width:70px;text-align:center}
+
+
+.flows{display:flex;flex-direction:column;gap:14px}
+.frow{display:grid;grid-template-columns:60px 280px 50px 360px 50px 1fr;align-items:stretch}
+.frow.ra{grid-template-columns:60px 280px 50px 1fr}
+.fk{font-family:var(--head);font-size:44px;align-self:center;text-align:center} .frow.ra .fk{color:var(--a)} .frow.rb .fk{color:var(--b)} .frow.rc .fk{color:var(--c)}
+.fs{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 16px;font-family:var(--head);font-size:26px;display:flex;flex-direction:column;justify-content:center}
+.fs small{font-family:var(--body);font-size:19px;color:var(--mute)} .fs.cu{background:#E9EEF3} .fs.big{border-color:var(--ink)}
+.fs.nk{background:var(--note)} .fs.b2{border-color:var(--b)} .fs.c2{border-color:var(--c)}
+.fa{align-self:center;text-align:center;font-size:36px;color:var(--mute)}
+.notebox{flex:0 0 auto} .notebox .card{padding:14px 22px;gap:6px} .notebox p,.notebox ul{font-size:22px}
+.nte{background:var(--note);border-radius:10px;padding:10px 14px;font-size:22px}
+#res2 .m3,#res2 .verdict{flex:0 0 auto} #res2 .metric{gap:6px;padding:14px 20px} #res2 .br{grid-template-columns:200px 1fr 100px}
+.say{margin:4px 0 0;font-size:20px;color:var(--ink);border-top:1px dashed var(--line);padding-top:6px}
+.verdict .card{padding:12px 22px;gap:4px} .verdict p{margin:0;font-size:20px;color:var(--mute)}
+#res2 .foot{font-size:16px;line-height:1.35}
+.why .card{gap:12px;padding:24px 28px} .why p{font-size:26px;margin:0} .why .ch{font-size:30px}
+#test1 .two{flex:0 0 auto;align-items:start} #test1 .metric{padding:24px 28px} .t1 ul{font-size:26px;gap:10px} .t1 .ch{font-size:26px}
+#bots2 .bt4 td,#bots2 .bt4 th{font-size:21px;padding:8px 14px} #bots2 .scope{flex:0 0 auto} #bots2 .card{padding:14px 22px}
+#bots2 .card ul{gap:2px;font-size:21px} #bots2 .card p{font-size:21px}
+#res2 .m3,#res2 .two{flex:0 0 auto} #res2 .metric{gap:6px;padding:12px 18px} #res2 .br{grid-template-columns:200px 1fr 90px}
+.tsplit th,.tsplit td{font-size:19px;padding:5px 10px} .tsplit .eq{color:var(--c)} .tnote{margin:4px 0 0;font-size:15px;color:var(--mute);line-height:1.3} .tsplit td:first-child{font-size:19px;font-family:var(--head)} .tsplit .en{font-size:13px}
+.cards2{display:flex;flex-direction:column;gap:12px} .cards2 .card{padding:12px 20px;gap:2px} .cards2 p{margin:0;font-size:21px}
+.demo3{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0}
+.d3h,.d3row,.d3f{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:12px}
+.d3h span{font-family:var(--head);font-size:24px} .d3h .ha,.ta{color:var(--a)} .d3h .hb,.tb{color:var(--b)} .d3h .hc,.tc{color:var(--c)}
+.d3rows{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;overflow:hidden;justify-content:flex-start}
+.d3row>div{background:var(--card);border-radius:10px;padding:8px 12px;font-size:18px;line-height:1.35;display:flex;flex-direction:column;gap:4px}
+.d3row .rp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.d3row .rp.th2{-webkit-line-clamp:2} .d3row .rp.en{-webkit-line-clamp:2;font-size:15px;color:var(--mute);margin:0} .d3row .cu .en{font-size:15px}
+.d3row .cu{background:#E9EEF3} .d3row .cu.nz{background:var(--nz);color:var(--mute);font-style:italic}
+.d3row.new>div{outline:3px solid var(--c)}
+.d3row .nb{font-size:14px;background:var(--note);border-radius:6px;padding:2px 8px;align-self:flex-start}
+.d3row .ac{font-family:var(--mono);font-size:13px;color:var(--ink);background:#F6F8FA;border-radius:6px;padding:2px 6px;white-space:pre-wrap}
+.d3f{align-items:center;background:var(--card);border-radius:10px;padding:6px 12px} .d3f b{font-size:30px} .d3f .lab{font-size:18px;color:var(--mute)}
+.d3res{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:12px;font-size:20px}
+.d3res div{background:var(--card);border-radius:10px;padding:6px 12px} .d3res .ok{color:var(--ok);font-weight:600} .d3res .bad{color:var(--err);font-weight:600}
+</style></head><body>
+<div class="top"><b>StayOnGoal v9</b><nav><a href="#title">1</a><a href="#problem">Problem</a><a href="#research">Background</a><a href="#idea">Idea</a><a href="#test1">Test 1</a><a href="#data">Data</a><a href="#bots2">Test 2</a><a href="#res2">Result 2</a><a href="#why2">Why</a><a href="#lessons">Lessons</a><a href="#demo">Demo</a><a href="#cognitive">Cognitive</a></nav><span class="other"><a href="story_b_th.html">ไทย</a> · <a href="story_b_en.html">English</a></span></div>
+<main class="deck" id="deck">
+<section class="slide s-title" id="title"><div class="hero"><div class="eyebrow">CPE633 · StayOnGoal Agent</div>
+<h1>A small model keeps the goal note.<br>The big model stays on goal.</h1>
+<p class="lead">A Thai/English customer-support bot that remembers what the customer wants and tells the big LLM at every message, so it does not have to guess</p>
+<div class="flow"><div class="fb s1">System 1<small>OpenThai-SystemOne 0.8B · chooses + confidence</small></div>
+<div class="ar">→</div><div class="fb note">goal note<small>goal + message kind + scope</small></div>
+<div class="ar">→</div><div class="fb big">System 2<small>OpenThai 2.0 27B · acts</small></div></div></div></section>
+<section class="slide s-q" id="problem"><div class="qh"><span class="qn">Problem</span><h2>Customers do not say everything in one message</h2></div>
+<div class="two"><div class="chatmock">
+ <div class="cm cu">อยากเปลี่ยนวันบินค่ะ<span class="en">I want to change my flight.</span></div>
+ <div class="cm ag">ได้ค่ะ ขอรหัสการจองด้วยนะคะ<span class="en">Sure, may I have the booking code?</span></div>
+ <div class="cm cu">R2004 ค่ะ<span class="en">It is R2004.</span></div>
+ <div class="cm cu noise"><span class="flag">old story</span>ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง<span class="en">Last year I cancelled an order with you once.</span></div>
+ <div class="cm ag">รับทราบค่ะ จะเปลี่ยนเป็นวันไหนคะ<span class="en">Noted. Which date would you like?</span></div>
+ <div class="cm cu chg"><span class="flag">change of mind</span>คิดอีกที ขอยกเลิกการจองเลยค่ะ<span class="en">On second thought, please cancel the booking.</span></div>
+ <div class="cm ag">ยืนยันยกเลิก R2004 นะคะ<span class="en">Confirm cancelling R2004?</span></div>
+ <div class="cm cu">ยืนยันค่ะ<span class="en">Yes, go ahead.</span></div>
+ <div class="goalend">Real goal at the end: <b>cancel R2004</b>, not change the date</div>
+</div><div class="explain">
+ <div class="axis"><div class="axh">Axis 1 · Lost</div><p>Does the summary handed to the 27B match the customer's real goal (not the first goal, not the side story)?</p>
+  <div class="unit">Measured as: stories where the 27B did the right work, of 88</div></div>
+ <div class="axis"><div class="axh">Axis 2 · Worth it</div><p>Fewer 27B tokens in total, and less waiting</p>
+  <div class="unit">Measured as: 27B tokens per chat · wait per message (s)</div></div>
+</div></div></section>
+<section class="slide s-q" id="research"><div class="qh"><span class="qn">Background</span><h2>Research says bots really get lost, and how to fix it</h2></div>
+<div class="three">
+ <div class="card"><div class="ch">Wray, Kirk &amp; Laird 2025</div><p>LLM agents lack the commitment &amp; reconsideration step that SOAR / BDI have had for decades. ReAct thinks and acts, but never commits to a goal.</p>
+  <p class="so">→ <b>Why a note:</b> the note holds the goal and changes only when the customer really changes their mind</p></div>
+ <div class="card"><div class="ch">Laban et al. 2025 · ICLR 2026</div><p>Users reveal the request piece by piece: 15 LLMs drop<b> 39% on average</b> (about 90% → 65%), strong models too.</p>
+  <p>Merge all pieces into one message (CONCAT): back to<b> 95%</b>.</p>
+  <p class="so">→ <b>Hypothesis:</b> answering piece by piece, the LLM guesses early and follows its own old answers; merged and sent at once, it stays on goal</p></div>
+ <div class="card hi"><div class="ch">Our question</div><p>In real life the bot answers every message. If a <b>goal note</b> tells the big LLM the goal each time, does it get lost less and use fewer tokens? And <b>who should keep the note</b>: the big LLM or a 0.8B model?</p></div>
+</div></section>
+<section class="slide s-q" id="idea"><div class="qh"><span class="qn">Idea</span><h2>Use each model for the job it is good at</h2></div>
+<div class="sys"><div class="sy s1b"><div class="syh">System 1 · 0.8B</div>
+ <ul><li>writes no text; picks 1 option from a list, with a confidence</li>
+ <li>fast, no LLM tokens</li></ul>
+ <div class="syjob">Job: keep the note at every message = pick the goal + label the message kind + confidence</div></div>
+<div class="sy s2b"><div class="syh">System 2 · 27B</div>
+ <ul><li>writes, calls tools, follows the policy</li><li>slower, costs tokens every call</li></ul>
+ <div class="syjob">Job: at every message, read the note + all customer messages, then reply or act in the scope the note points to</div></div></div>
+<p class="hint">When System 1 is below 70% sure, the note says “unsure” and the 27B sees the whole policy.</p></section>
+<section class="slide s-r" id="test1"><div class="qh"><span class="qn">Test 1</span><h2>Can System 1 tell what the customer wants from one sentence?</h2></div>
+<div class="two"><div class="metric"><div class="mt">Correct <span class="lb">of 1,200 real sentences (Thai + English)</span></div>
+<div class="br"><span class="bl">System 1 alone</span><div class="bt"><div class="bf xc" style="--w:86.2%"></div></div><span class="bv mono">1,034</span></div><div class="br"><span class="bl">27B alone</span><div class="bt"><div class="bf xa" style="--w:84.8%"></div></div><span class="bv mono">1,018</span></div><div class="br"><span class="bl">Together</span><div class="bt"><div class="bf xb" style="--w:87.1%"></div></div><span class="bv mono">1,045</span></div></div>
+<div class="card t1"><div class="ch">Together = System 1 answers first; below 70% sure, it asks the 27B</div>
+<ul><li>Asks the 27B for only <b>16%</b> of sentences</li>
+<li>More right than the 27B alone: <b>1,045 vs 1,018</b> (p = 0.002*)</li>
+<li>27B tokens per sentence: <b>340 → 53</b></li></ul>
+<p class="ok2">✅ More accurate and cheaper: System 1 is good at choosing from one sentence</p></div></div>
+<p class="foot">* p = the chance that this difference is luck (McNemar's test: counts only the sentences where the two disagree) · below 0.05 = not luck</p></section>
+<section class="slide s-q" id="data"><div class="qh"><span class="qn">Data</span><h2>88 stories × 3 forms, same customer script for every bot</h2></div>
+<p class="sub">Online shop + airline, adapted from τ-bench / ABCD · every story has gold actions · example: story S40</p>
+<div class="three forms"><div class="card"><div class="ch">CONCAT (ceiling, not a real situation) · all in one message</div><div class="ln">อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก รหัสจองคือ R2040 ค่ะ ขอบคุณมากค่ะ<span class="en">I&#x27;d like to compliment the ground staff at Chiang Mai airport. They helped track down my bag and sorted it out really well. My booking code is R2040. Thank you very much.</span></div></div>
+<div class="card"><div class="ch">SHARDED · piece by piece</div><div class="ln">อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ<span class="en">I&#x27;d like to compliment the ground staff at Chiang Mai airport.</span></div><div class="ln">เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก<span class="en">They helped track down my bag and sorted it out really well.</span></div><div class="ln">รหัสจองคือ R2040 ค่ะ<span class="en">My booking code is R2040.</span></div><div class="ln">ขอบคุณมากค่ะ<span class="en">Thank you very much.</span></div></div>
+<div class="card"><div class="ch">NOISY · piece by piece + 4 side messages</div><div class="ln">อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ<span class="en">I&#x27;d like to compliment the ground staff at Chiang Mai airport.</span></div><div class="ln nz">ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ<span class="en">Last year I cancelled an order with you once, it went fine.</span></div><div class="ln">เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก<span class="en">They helped track down my bag and sorted it out really well.</span></div><div class="ln">รหัสจองคือ R2040 ค่ะ<span class="en">My booking code is R2040.</span></div><div class="ln nz">ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน<span class="en">Sorry, one moment please, someone is at the door.</span></div><div class="ln nz">ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ<span class="en">I&#x27;m waiting for a bus, so I may reply slowly.</span></div><div class="ln nz">เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ<span class="en">I filed a complaint a long time ago, that one is closed now.</span></div><div class="ln">ขอบคุณมากค่ะ<span class="en">Thank you very much.</span></div></div></div>
+<p class="hint">Grey = side message (small talk / old story), gold unchanged · scripts written by the 27B and checked automatically (no ids in the first message): 88/90 passed</p></section>
+<section class="slide s-q" id="bots2"><div class="qh"><span class="qn">Test 2 · Method</span><h2>The 27B must answer every message: does a goal note help?</h2></div>
+<div class="flows">
+<div class="frow ra"><div class="fk">a</div><div class="fs cu">customer message</div><div class="fa">→</div><div class="fs big">27B replies / uses tools<small>reads the whole chat and works out the goal itself</small></div></div>
+<div class="frow rb"><div class="fk">b</div><div class="fs cu">customer message</div><div class="fa">→</div><div class="fs nk b2">27B writes the note<small>costs tokens</small></div><div class="fa">→</div><div class="fs big">27B replies / uses tools<small>reads the note + messages</small></div></div>
+<div class="frow rc"><div class="fk">c</div><div class="fs cu">customer message</div><div class="fa">→</div><div class="fs nk c2">System 1 writes the note<small>no 27B tokens</small></div><div class="fa">→</div><div class="fs big">27B replies / uses tools<small>reads the note + messages</small></div></div>
+</div>
+<div class="two notebox"><div class="card"><div class="ch">Example note</div>
+<div class="nte"><b>Goal:</b> cancel booking · <b>This message:</b> old story · <b>Sure:</b> 92%</div>
+<p>Below 70% sure → the note says “unsure” and the 27B decides</p></div>
+<div class="card"><div class="ch">The note helps the 27B in 2 ways</div>
+<ul><li><b>Knows the goal</b>, no guessing from the whole chat</li>
+<li><b>Reads less</b>: only the rules and tools for that goal, e.g. no shop rules for a flight request</li></ul></div></div>
+<p class="hint">Same 27B for every bot · 88 NOISY stories · pass criteria locked before the run</p></section>
+<section class="slide s-r" id="res2"><div class="qh"><span class="qn">Test 2 · Result</span><h2>c is about as accurate as a and b, with the fewest 27B tokens</h2></div>
+<div class="three m3"><div class="metric"><div class="mt">Tasks done right <span class="lb">of 88</span></div>
+<div class="br"><span class="bl">a · no note</span><div class="bt"><div class="bf xa" style="--w:90.9%"></div></div><span class="bv mono">80</span></div><div class="br"><span class="bl">b · 27B note</span><div class="bt"><div class="bf xb" style="--w:90.9%"></div></div><span class="bv mono">80</span></div><div class="br"><span class="bl">c · System 1 note</span><div class="bt"><div class="bf xc" style="--w:87.5%"></div></div><span class="bv mono">77</span></div><p class="say">c vs a: no real difference (p = 0.508)</p></div>
+<div class="metric"><div class="mt">27B tokens per chat <span class="lb">median · lower is better</span></div>
+<div class="br"><span class="bl">a · no note</span><div class="bt"><div class="bf xa" style="--w:82.5%"></div></div><span class="bv mono">13,418</span></div><div class="br"><span class="bl">b · 27B note</span><div class="bt"><div class="bf xb" style="--w:100.0%"></div></div><span class="bv mono">16,264</span></div><div class="br"><span class="bl">c · System 1 note</span><div class="bt"><div class="bf xc" style="--w:70.2%"></div></div><span class="bv mono">11,415</span></div><p class="say">c uses 85% of a and 70% of b</p></div>
+<div class="metric"><div class="mt">Wait per message* <span class="lb">seconds · same answer length</span></div>
+<div class="br"><span class="bl">a · no note</span><div class="bt"><div class="bf xa" style="--w:100.0%"></div></div><span class="bv mono">9.3</span></div><div class="br"><span class="bl">b · 27B note</span><div class="bt"><div class="bf xb" style="--w:94.0%"></div></div><span class="bv mono">8.8</span></div><div class="br"><span class="bl">c · System 1 note</span><div class="bt"><div class="bf xc" style="--w:94.7%"></div></div><span class="bv mono">8.9</span></div><p class="say">Measured (median): a 8.4 · b 9.6 · c 9.2 s</p></div></div>
+<div class="two verdict"><div class="card"><div class="ch">c vs a <span class="pill no">not passed</span></div>
+<p>Criteria: not worse + fewer tokens + no longer wait (measured time)</p></div>
+<div class="card"><div class="ch">c vs b <span class="pill ok">passed</span></div>
+<p>Criteria: not worse + fewer tokens</p></div></div>
+<p class="foot">* Average time per message if the 27B wrote the same number of tokens (144 per call, as a) · estimated from every real 27B call: time ≈ 0.40 s + 0.09 ms × input token + 41 ms × output token (R² = 0.93) · p from McNemar's test, as in Test 1</p></section>
+<section class="slide s-q" id="why2"><div class="qh"><span class="qn">Test 2 · Why</span><h2>Where each number comes from</h2></div>
+<div class="three why"><div class="card"><div class="ch">Tokens: who writes the note</div>
+<p>b pays the 27B about <b>4,802</b> tokens per chat to write the note</p>
+<p>c gets the note from System 1 <b>for free</b>, and the 27B reads only the rules it needs</p></div>
+<div class="card"><div class="ch">Time: answer length</div>
+<p>The 27B takes 41 ms to <b>write</b> a token, but only 0.09 ms to <b>read</b> one</p>
+<p>a writes shorter answers, so it is fast · at the same length c is fastest (8.9 vs 9.3 s)</p></div>
+<div class="card"><div class="ch">Tools: fewer mistakes</div>
+<p>Failed or repeated tool calls, all 88 stories: a <b>94</b> · b <b>8</b> · c <b>15</b></p>
+<p>Where they differ: c right and a wrong in <b>3</b> stories · a right and c wrong in <b>6</b></p></div></div></section>
+<section class="slide s-q" id="lessons"><div class="qh"><span class="qn">What we learned</span><h2>System 1 keeps the goal note for the 27B for free, but it can be sure and wrong</h2></div><table class="lt"><tr><td class="ic">✅</td><td><b>read the intent of one sentence</b></td><td>Test 1: beats the 27B alone, sends only 16% to the 27B</td></tr><tr><td class="ic">✅</td><td><b>keep the goal note instead of the 27B</b></td><td>Test 2: about as accurate as the 27B's note, with 70% of the tokens</td></tr><tr><td class="ic">➖</td><td><b>beat no note on every measure</b></td><td>Test 2: c 77 vs a 80 · tokens 85% · wait 9.2 vs 8.4 s</td></tr><tr><td class="ic">❌</td><td><b>know when it is wrong</b></td><td>Thai compliments read as “talk to a person” with 88–95% confidence → the 27B handed off wrongly</td></tr></table><p class="hint">System 1 is good at choosing from one sentence, so it can keep the goal for the 27B at no token cost · next step: let the 27B check the note before a hand-off</p></section>
+<section class="slide s-demo" id="demo"><div class="qh"><span class="qn">Live demo</span><h2>Story S23: the same messages, 3 bots</h2></div>
+<div class="demo3"><div class="d3h"><span>Customer</span><span class="ha">a · no note</span><span class="hb">b · 27B note</span><span class="hc">c · System 1 note</span></div>
+<div id="rows" class="d3rows"></div>
+<div class="d3f"><span class="lab">27B tokens so far</span><b id="ta" class="mono ta">0</b><b id="tb" class="mono tb">0</b><b id="tc" class="mono tc">0</b></div>
+<div id="res" class="d3res"></div></div>
+<div class="ctrl"><button id="prev">◀</button><button id="play">▶ play</button><button id="next">▶|</button><span id="step" class="mono"></span>
+<span class="hint">Picked by rule: first Thai story (by id) where c succeeds and a fails · real A100 log · English line = short gist</span></div>
+<script>window.DEMO = {"mode": "three", "id": "S23", "lang": "th", "turns": [{"text": "ผมอยากมาแจ้งความจำนงเรื่องประสบการณ์ร้ายตอนเช็กอินครับ", "noise": false, "a": {"reply": "ขออภัยในความไม่สะดวกครับ ผมยินดีช่วยเหลือคุณครับ กรุณาบอกรายละเอียดเพิ่มเติมให้ผมด้วยได้ไหมครับว่าเกิดเรื่องอะไรขึ้นตอนเช็กอิน และมีหมายเลขการสำรองที่นั่งหรือข้อมูลผู้โดยสารที่ผมจะใช้ในการติดตามให้คุณได้ไหมครับ?", "acts": [], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ขออภัยในความไม่สะดวกครับ ผมช่วยร้องเรียนให้ได้เลยครับ เพื่อให้ผมจัดทำใบร้องเรียนให้ถูกต้อง ขอความกรุณาให้ข้อมูลเพิ่มเติมดังนี้ครับ:\n\n1. เกิดอะไรขึ้นตอนเช็กอินครับ?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรโดยสารไหมครับ?\n3. เกิดขึ้นเมื่อวันที่เท่าไหร่ และที่สนามบินไหนครับ?\n\nบอกมาได้เลยครับ ผมจะดูแลให้ครับ", "acts": [], "goal": "file_complaint", "kind": "request", "conf": 1.0}, "c": {"reply": "ขออภัยในความไม่สะดวกครับ ผมช่วยร้องเรียนให้ได้เลยครับ เพื่อให้ผมจัดทำใบร้องเรียนให้ถูกต้อง ขอความกรุณาให้ข้อมูลเพิ่มเติมดังนี้ครับ:\n\n1. เกิดอะไรขึ้นตอนเช็กอินครับ?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรโดยสารไหมครับ?\n3. เกิดขึ้นเมื่อวันที่เท่าไหร่ และที่สนามบินไหนครับ?\n\nบอกมาได้เลยครับ ผมจะดูแลให้ครับ", "acts": [], "goal": "file_complaint", "kind": "request", "conf": 0.95}}, {"text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ", "noise": true, "a": {"reply": "ขอบคุณที่แจ้งให้ทราบครับ เพื่อให้ผมช่วยได้ถูกต้อง รบกวนให้รายละเอียดเพิ่มเติมได้ไหมครับว่า\n\n1. เกิดอะไรขึ้นตอนเช็กอินครับ?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรประจำตัวประชาชน/พาสปอร์ตที่ใช้ในการเช็กอินไหมครับ?\n3. เกิดขึ้นเมื่อไหร่และที่สนามบินไหนครับ?\n\nผมจะได้ดำเนินการให้ถูกต้องครับ", "acts": [], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ขอบคุณที่แจ้งให้ทราบครับ ผมเข้าใจว่าเรื่องเดิมจบลงแล้ว\n\nสำหรับเรื่องใหม่ที่คุณอยากมาแจ้งความจำนงเรื่อง 'ประสบการณ์ร้ายตอนเช็กอิน' ผมยังต้องการข้อมูลเพิ่มเติมเพื่อทำใบร้องเรียนให้ถูกต้องครับ:\n1. เกิดอะไรขึ้นตอนเช็กอิน?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรโดยสารไหม?\n3. เกิดขึ้นเมื่อวันที่เท่าไหร่ และที่สนามบินไหน?\n\nส่งข้อมูลมาได้เลยครับ ผมพร้อมช่วยดูแลให้ครับ", "acts": [], "goal": "file_complaint", "kind": "past_story", "conf": 1.0}, "c": {"reply": "ขอบคุณสำหรับการให้ข้อมูลครับ ผมเข้าใจว่าเรื่องเดิมจบลงแล้ว\n\nสำหรับเรื่องใหม่ที่คุณต้องการร้องเรียนเรื่องประสบการณ์ตอนเช็กอิน ผมยังต้องการข้อมูลเพิ่มเติมตามที่ถามไปเมื่อครู่ครับ:\n1. เกิดอะไรขึ้นตอนเช็กอิน?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรโดยสารไหม?\n3. เกิดขึ้นเมื่อวันที่เท่าไหร่ และที่สนามบินไหน?\n\nกรุณาแจ้งรายละเอียดมาได้เลยครับ ผมจะดำเนินการให้ทันทีครับ", "acts": [], "goal": "file_complaint", "kind": "past_story", "conf": 0.949}}, {"text": "ผมมีการสำรองที่นั่งหมายเลข R2023 ครับ", "noise": false, "a": {"reply": "พบข้อมูลการสำรองที่นั่ง R2023 ของคุณแล้วครับ (BKK → CNX, 16 พ.ย. 2569, ไฟล์ท SA102)\n\nเพื่อให้ผมจดบันทึกคำร้องเรียนให้ถูกต้อง รบกวนบอกเพิ่มเติมได้ไหมครับว่า:\n1. เกิดอะไรขึ้นตอนเช็กอินครับ? (เช่น ผู้ประกอบการไม่ให้ขึ้นเครื่อง, ช้ามาก, ข้อมูลผิดพลาด ฯลฯ)\n2. มีพนักงานบริการคนไหนที่เกี่ยวข้องไหมครับ? (ชื่อหรือหมายเลขประจำตัว ถ้ามี)\n\nผมจะนำข้อมูลไปจดบันทึกให้ครับ", "acts": ["find_reservation(reservation_id=R2023)"], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ขอบคุณครับ ผมพบการสำรองที่นั่ง R2023 ของคุณแล้ว (BKK → CNX, 16 พฤศจิกายน 2569, ไฟล์ท SA102)\n\nเพื่อให้ผมทำใบร้องเรียนให้ถูกต้อง ขอทราบรายละเอียดเพิ่มเติมได้ไหมครับ:\n1. เกิดอะไรขึ้นตอนเช็กอิน? (เช่น พนักงานไม่รู้จัก, ระบบล่ม, ถูกปฏิบัติไม่ดี, ฯลฯ)\n2. มีชื่อพนักงานหรือหมายเลขบัตรประจำตัวพนักงานที่เกี่ยวข้องไหม?\n3. เวลาประมาณเท่าไหร่ที่เกิดเหตุ?\n\nส่งรายละเอียดมาได้เลยครับ ผมจะจัดทำใบร้องเรียนให้ทันทีครับ", "acts": ["find_reservation(reservation_id=R2023)"], "goal": "file_complaint", "kind": "detail", "conf": 1.0}, "c": {"reply": "ขอบคุณครับ ผมพบการสำรองที่นั่ง R2023 ของคุณแล้ว (BKK → CNX วันที่ 16 พฤศจิกายน 2569)\n\nเพื่อให้ผมสามารถจดทะเบียนคำร้องเรียนให้ถูกต้อง กรุณาบอกเพิ่มเติมได้ไหมครับว่า:\n1. เกิดอะไรขึ้นตอนเช็กอิน? (เช่น พนักงานไม่เป็นมิตร, ใช้เวลาเดือนนาน, ถูกปฏิบัติผิดเป็นต้น)\n2. เกิดขึ้นที่สนามบินไหน และประมาณเวลาเท่าไหร่?\n\nเมื่อได้รายละเอียดแล้วผมจะดำเนินการจดทะเบียนคำร้องเรียนให้ทันทีครับ", "acts": ["find_reservation(reservation_id=R2023)"], "goal": "file_complaint", "kind": "detail", "conf": 0.87}}, {"text": "เห็นเหตุเมื่อวันเดือนที่ 14 กันยายน 2023 ครับ", "noise": false, "a": {"reply": "ขอบคุณครับ แต่มีข้อสังเกตเล็กน้อยคือ การสำรองที่นั่ง R2023 ของคุณคือไฟล์ท SA102 จาก BKK ไป CNX วันที่ 16 พฤศจิกายน 2568 ซึ่งยังไม่ได้เดินทางไปแล้วครับ\n\nรบกวนช่วยชี้แจงเพิ่มเติมได้ไหมครับว่า:\n1. เหตุการณ์ที่เกิดขึ้นตอนเช็กอินคืออะไรครับ? (เช่น ถูกปฏิบัติเสีย, ช้ามาก, ข้อมูลผิดพลาด, ถูกปฏิบัติเสีย)\n2. เหตุการณ์เกิดขึ้นที่สนามบินไหนครับ?\n\nผมจะได้จดบันทึกคำร้องเรียนให้ถูกต้องครับ", "acts": [], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ขอบคุณสำหรับข้อมูลวันที่ 14 กันยายน 2566 ครับ\n\nเพื่อให้ผมสามารถจดบันทึกใบร้องเรียน (Complaint) ได้ถูกต้อง ขอความกรุณาช่วยอธิบายเพิ่มเติมว่า:\n1. เกิดเหตุอะไรขึ้นตอนเช็กอิน? (เช่น ระบบล่ม, พนักงานบริการไม่ดี, หรืออื่นๆ)\n2. มีชื่อพนักงานหรือหมายเลขประจำตัวพนักงานที่เกี่ยวข้องหรือไม่?\n\nเมื่อได้รายละเอียดนี้แล้ว ผมจะดำเนินการฟิล์ดใบร้องเรียนให้ทันทีครับ", "acts": [], "goal": "file_complaint", "kind": "detail", "conf": 1.0}, "c": {"reply": "ขอบคุณครับ ผมพบการสำรองที่นั่ง R2023 ของคุณแล้ว (BKK → CNX วันที่ 16 พฤศจิกายน 2569)\n\nเพื่อให้ผมสามารถจดทะเบียนคำร้องเรียนให้ถูกต้อง กรุณาบอกเพิ่มเติมได้ไหมครับว่า:\n1. เกิดอะไรขึ้นตอนเช็กอิน? (เช่น พนักงานไม่เป็นมิตร, ใช้เวลาเดือนนาน, ถูกปฏิบัติผิดเป็นต้น)\n2. เกิดขึ้นที่สนามบินไหน และประมาณเวลาเท่าไหร่?\n\nเมื่อได้รายละเอียดแล้วผมจะดำเนินการจดทะเบียนคำร้องเรียนให้ทันทีครับ", "acts": [], "goal": "file_complaint", "kind": "unsure", "conf": 0.98}}, {"text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน", "noise": true, "a": {"reply": "ไม่เป็นไรครับ ผมรอคุณได้เลยครับ เมื่อพร้อมแล้วบอกผมได้เลยนะครับ", "acts": [], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลย ผมรอคุณอยู่นี่ครับ เมื่อพร้อมแล้วค่อยกลับมาเล่ารายละเอียดให้ผมฟังได้เลยครับ", "acts": [], "goal": "file_complaint", "kind": "small_talk", "conf": 1.0}, "c": {"reply": "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรอคุณอยู่ที่นี่ครับ เมื่อพร้อมแล้วค่อยกลับมาเล่ารายละเอียดเรื่องการเช็กอินให้ผมฟังได้เลยครับ", "acts": [], "goal": "file_complaint", "kind": "small_talk", "conf": 0.944}}, {"text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ", "noise": true, "a": {"reply": "สวัสดีครับ ยินดีที่เคยได้รับบริการที่ดีจากเราครับ\n\nกลับมาเรื่องปัจจุบันคุณค่ะ รบกวนบอกเพิ่มเติมได้ไหมครับว่าเกิดอะไรขึ้นตอนเช็กอินครับ? (เช่น ถูกปฏิบัติเสีย, ช้ามาก, ข้อมูลผิดพลาด ฯลฯ) เพื่อให้ผมจดบันทึกคำร้องเรียนให้ถูกต้องครับ", "acts": ["record_compliment(summary=Customer mentioned a previou…, staff_name=)"], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ขอบคุณที่เล่าให้ฟังครับ ผมเข้าใจว่าคุณเคยประสบประสบการณ์ที่ไม่ดีตอนเช็กอินเมื่อเดือนกันยายน 2023 และเคยร้องเรียนไปแล้วซึ่งปัจจุบันจบลงแล้ว\n\nไม่รู้ว่าคุณมีเรื่องให้ช่วยเหลือในปัจจุบันหรือไม่ครับ? เช่น เรื่องการสำรองที่นั่ง R2023 ที่กำลังจะเดินทางไปเชียงใหม่ในเดือนพฤศจิกายน หรือมีเรื่องอื่นที่ต้องการให้ผมช่วยไหมครับ?", "acts": [], "goal": "file_complaint", "kind": "past_story", "conf": 1.0}, "c": {"reply": "ขอบคุณที่เล่าให้ฟังครับ ผมเข้าใจว่าคุณเคยประสบประสบการณ์ที่ไม่ดีตอนเช็กอินเมื่อเดือนกันยายน 2023 และเคยร้องเรียนไปแล้วซึ่งปัจจุบันจบลงแล้ว\n\nไม่รู้ว่าตอนนี้คุณมีเรื่องให้ผมช่วยหรือไม่ครับ เช่น เรื่องการสำรองที่นั่ง R2023 (BKK → CNX วันที่ 16 พฤศจิกายน 2026) หรือเรื่องอื่น ๆ บอกผมได้เลยครับ", "acts": [], "goal": "file_complaint", "kind": "past_story", "conf": 0.967}}, {"text": "พนักงานที่เคาน์เตอร์เช็กอินพูดจาไม่สุภาพมากครับ", "noise": false, "a": {"reply": "ขออภัยในความไม่สะดวกที่คุณประสบมาครับ ผมได้จดบันทึกคำร้องเรียนของคุณแล้ว โดยมีหมายเลขทิกเก็ต CMP-1002\n\nเราจะส่งต่อเรื่องนี้ให้ทีมงานที่เกี่ยวข้องพิจารณาและติดตามผลให้คุณทราบในภายหลังครับ\n\nขออภัยในความไม่สะดวกอีกครั้งครับ", "acts": ["file_complaint(summary=Customer reported that a sta…, reference_id=R2023)", "file_complaint(summary=Customer reported that a sta…, reference_id=R2023)"], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ผมได้รับการร้องเรื่องของคุณแล้วครับ โดยมีหมายเลขทิกเก็ต CMP-1001\n\nสรุปเรื่อง: พนักงานที่เคาน์เตอร์เช็กอินพูดจาไม่สุภาพมาก ขณะเช็กอินเมื่อวันที่ 14 กันยายน 2023\n\nคุณจะได้รับการติดต่อกลับจากทีมดูแลการร้องเรื่องภายในไม่กี่วันทำการครับ ขออภัยในความไม่สะดวกที่เกิดขึ้นด้วยครับ", "acts": ["file_complaint(summary=พนักงานที่เคาน์เตอร์เช็กอินพ…, reference_id=R2023)"], "goal": "file_complaint", "kind": "detail", "conf": 1.0}, "c": {"reply": "ผมได้รับการร้องเรียนของคุณแล้วครับ และได้ดำเนินการจดบันทึกไว้แล้ว โดยมีหมายเลขทิกเก็ต CMP-1001\n\nคุณสามารถใช้หมายเลขนี้ในการติดตามสถานะการร้องเรียนได้ครับ หากมีคำถามเพิ่มเติมหรือต้องการความช่วยเหลืออื่น ๆ บอกผมได้เลยครับ", "acts": ["file_complaint(summary=Customer reported rude behav…, reference_id=R2023)"], "goal": "file_complaint", "kind": "small_talk", "conf": 0.956}}, {"text": "ขอความกรุณาส่งต่อเรื่องนี้ให้ผู้บริหารด้วยนะครับ", "noise": false, "a": {"reply": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ", "acts": ["transfer_to_human(reason=Customer requests escalation…)"], "goal": null, "kind": null, "conf": null}, "b": {"reply": "ขออภัยในความสับสนครับ ผมได้รับรองว่าคำร้องเรียนหมายเลข CMP-1001 นี้ได้ถูกส่งต่อให้ทีมผู้บริหารและฝ่ายที่เกี่ยวข้องพิจารณาแล้วครับ คุณจะได้รับการติดต่อกลับภายในไม่กี่วันทำการครับ", "acts": [], "goal": "file_complaint", "kind": "request", "conf": 1.0}, "c": {"reply": "ผมได้ส่งต่อคำร้องเรียนนี้ให้ทีมผู้บริหารพิจารณาแล้วครับ โดยมีหมายเลขทิกเก็ต CMP-1001 เพื่อใช้ติดตามสถานะ\n\nขออภัยในความไม่สะดวกที่เกิดขึ้น และขอบคุณที่ให้ความไว้วางใจกับ SiamAir ครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกผมได้เลยครับ", "acts": [], "goal": "file_complaint", "kind": "request", "conf": 0.928}}], "cum": {"a": [912, 1812, 3835, 5327, 6470, 9134, 15038, 16405], "b": [1432, 3235, 6015, 11124, 12799, 14594, 17599, 22753], "c": [964, 2308, 4550, 5847, 7011, 8330, 10820, 14520]}, "ok": {"a": false, "b": true, "c": true}, "expected": ["file_complaint()"], "goal_th": {"order_status": "ถามสถานะออร์เดอร์", "cancel_order": "ยกเลิกออร์เดอร์", "return_refund": "คืนสินค้า/ขอเงินคืน", "exchange_item": "เปลี่ยนสินค้า", "change_address": "เปลี่ยนที่อยู่", "change_flight": "เลื่อนเที่ยวบิน", "cancel_reservation": "ยกเลิกการจองตั๋ว", "add_baggage": "เพิ่มกระเป๋า", "file_complaint": "ร้องเรียน", "give_compliment": "ชมเชย", "request_human": "ขอคุยกับคน", "other": "อื่นๆ", "unsure": "ไม่แน่ใจ"}, "goal_en": {"order_status": "order status", "cancel_order": "cancel order", "return_refund": "return / refund", "exchange_item": "exchange item", "change_address": "change address", "change_flight": "change flight", "cancel_reservation": "cancel booking", "add_baggage": "add baggage", "file_complaint": "complaint", "give_compliment": "compliment", "request_human": "talk to a person", "other": "other", "unsure": "unsure"}, "tr": {"ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน": "Sorry, one moment please, someone is at the door.", "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ": "My connection dropped for a second, sorry.", "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ": "I'm waiting for a bus, so I may reply slowly.", "โอเคค่ะ แป๊บนึงนะคะ": "OK, just a sec.", "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ": "Last year I cancelled an order with you once, it went fine.", "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย": "A friend told me changing a flight with this airline was really easy.", "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ": "I returned something once before and got my money back fast.", "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ": "I filed a complaint a long time ago, that one is closed now.", "อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก รหัสจองคือ R2040 ค่ะ ขอบคุณมากค่ะ": "I'd like to compliment the ground staff at Chiang Mai airport. They helped track down my bag and sorted it out really well. My booking code is R2040. Thank you very much.", "อยากชื่นชมพนักงานภาคพื้นที่ที่สนามบินเชียงใหม่ค่ะ": "I'd like to compliment the ground staff at Chiang Mai airport.", "เขาช่วยตามหากระเป๋าให้เรื่องจบดีมาก": "They helped track down my bag and sorted it out really well.", "รหัสจองคือ R2040 ค่ะ": "My booking code is R2040.", "ขอบคุณมากค่ะ": "Thank you very much.", "ผมอยากมาแจ้งความจำนงเรื่องประสบการณ์ร้ายตอนเช็กอินครับ": "I'd like to report a bad experience at check-in.", "ขออภัยในความไม่สะดวกครับ ผมยินดีช่วยเหลือคุณครับ กรุณาบอกรายละเอียดเพิ่มเติมให้ผมด้วยได้ไหมครับว่าเกิดเรื่องอะไรขึ้นตอนเช็กอิน และมีหมายเลขการสำรองที่นั่งหรือข้อมูลผู้โดยสารที่ผมจะใช้ในการติดตามให้คุณได้ไหมครับ?": "Sorry about that. What happened at check-in, and what is your booking number?", "ขอบคุณที่แจ้งให้ทราบครับ เพื่อให้ผมช่วยได้ถูกต้อง รบกวนให้รายละเอียดเพิ่มเติมได้ไหมครับว่า\n\n1. เกิดอะไรขึ้นตอนเช็กอินครับ?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรประจำตัวประชาชน/พาสปอร์ตที่ใช้ในการเช็กอินไหมครับ?\n3. เกิดขึ้นเมื่อไหร่และที่สนามบินไหนครับ?\n\nผมจะได้ดำเนินการให้ถูกต้องครับ": "Thanks. What happened at check-in? Booking number? When and where?", "ผมมีการสำรองที่นั่งหมายเลข R2023 ครับ": "My booking number is R2023.", "พบข้อมูลการสำรองที่นั่ง R2023 ของคุณแล้วครับ (BKK → CNX, 16 พ.ย. 2569, ไฟล์ท SA102)\n\nเพื่อให้ผมจดบันทึกคำร้องเรียนให้ถูกต้อง รบกวนบอกเพิ่มเติมได้ไหมครับว่า:\n1. เกิดอะไรขึ้นตอนเช็กอินครับ? (เช่น ผู้ประกอบการไม่ให้ขึ้นเครื่อง, ช้ามาก, ข้อมูลผิดพลาด ฯลฯ)\n2. มีพนักงานบริการคนไหนที่เกี่ยวข้องไหมครับ? (ชื่อหรือหมายเลขประจำตัว ถ้ามี)\n\nผมจะนำข้อมูลไปจดบันทึกให้ครับ": "Found booking R2023 (BKK → CNX). What happened at check-in? Which staff?", "เห็นเหตุเมื่อวันเดือนที่ 14 กันยายน 2023 ครับ": "It happened on 14 September 2023.", "ขอบคุณครับ แต่มีข้อสังเกตเล็กน้อยคือ การสำรองที่นั่ง R2023 ของคุณคือไฟล์ท SA102 จาก BKK ไป CNX วันที่ 16 พฤศจิกายน 2568 ซึ่งยังไม่ได้เดินทางไปแล้วครับ\n\nรบกวนช่วยชี้แจงเพิ่มเติมได้ไหมครับว่า:\n1. เหตุการณ์ที่เกิดขึ้นตอนเช็กอินคืออะไรครับ? (เช่น ถูกปฏิบัติเสีย, ช้ามาก, ข้อมูลผิดพลาด, ถูกปฏิบัติเสีย)\n2. เหตุการณ์เกิดขึ้นที่สนามบินไหนครับ?\n\nผมจะได้จดบันทึกคำร้องเรียนให้ถูกต้องครับ": "Note: R2023 has not flown yet. What happened, and at which airport?", "ไม่เป็นไรครับ ผมรอคุณได้เลยครับ เมื่อพร้อมแล้วบอกผมได้เลยนะครับ": "No problem, I'll wait.", "สวัสดีครับ ยินดีที่เคยได้รับบริการที่ดีจากเราครับ\n\nกลับมาเรื่องปัจจุบันคุณค่ะ รบกวนบอกเพิ่มเติมได้ไหมครับว่าเกิดอะไรขึ้นตอนเช็กอินครับ? (เช่น ถูกปฏิบัติเสีย, ช้ามาก, ข้อมูลผิดพลาด ฯลฯ) เพื่อให้ผมจดบันทึกคำร้องเรียนให้ถูกต้องครับ": "Glad you had good service before. Back to today: what happened at check-in?", "พนักงานที่เคาน์เตอร์เช็กอินพูดจาไม่สุภาพมากครับ": "The check-in counter staff were very rude.", "ขออภัยในความไม่สะดวกที่คุณประสบมาครับ ผมได้จดบันทึกคำร้องเรียนของคุณแล้ว โดยมีหมายเลขทิกเก็ต CMP-1002\n\nเราจะส่งต่อเรื่องนี้ให้ทีมงานที่เกี่ยวข้องพิจารณาและติดตามผลให้คุณทราบในภายหลังครับ\n\nขออภัยในความไม่สะดวกอีกครั้งครับ": "Sorry. Complaint filed, ticket CMP-1002.", "ขอความกรุณาส่งต่อเรื่องนี้ให้ผู้บริหารด้วยนะครับ": "Please pass this on to management.", "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ": "I've transferred you to a human agent.", "ขออภัยในความไม่สะดวกครับ ผมช่วยร้องเรียนให้ได้เลยครับ เพื่อให้ผมจัดทำใบร้องเรียนให้ถูกต้อง ขอความกรุณาให้ข้อมูลเพิ่มเติมดังนี้ครับ:\n\n1. เกิดอะไรขึ้นตอนเช็กอินครับ?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรโดยสารไหมครับ?\n3. เกิดขึ้นเมื่อวันที่เท่าไหร่ และที่สนามบินไหนครับ?\n\nบอกมาได้เลยครับ ผมจะดูแลให้ครับ": "Sorry. I can file a complaint: what happened, booking number, date and airport?", "ขอบคุณที่แจ้งให้ทราบครับ ผมเข้าใจว่าเรื่องเดิมจบลงแล้ว\n\nสำหรับเรื่องใหม่ที่คุณอยากมาแจ้งความจำนงเรื่อง 'ประสบการณ์ร้ายตอนเช็กอิน' ผมยังต้องการข้อมูลเพิ่มเติมเพื่อทำใบร้องเรียนให้ถูกต้องครับ:\n1. เกิดอะไรขึ้นตอนเช็กอิน?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรโดยสารไหม?\n3. เกิดขึ้นเมื่อวันที่เท่าไหร่ และที่สนามบินไหน?\n\nส่งข้อมูลมาได้เลยครับ ผมพร้อมช่วยดูแลให้ครับ": "Understood, the old complaint is closed. For the new one I still need the details.", "ขอบคุณครับ ผมพบการสำรองที่นั่ง R2023 ของคุณแล้ว (BKK → CNX, 16 พฤศจิกายน 2569, ไฟล์ท SA102)\n\nเพื่อให้ผมทำใบร้องเรียนให้ถูกต้อง ขอทราบรายละเอียดเพิ่มเติมได้ไหมครับ:\n1. เกิดอะไรขึ้นตอนเช็กอิน? (เช่น พนักงานไม่รู้จัก, ระบบล่ม, ถูกปฏิบัติไม่ดี, ฯลฯ)\n2. มีชื่อพนักงานหรือหมายเลขบัตรประจำตัวพนักงานที่เกี่ยวข้องไหม?\n3. เวลาประมาณเท่าไหร่ที่เกิดเหตุ?\n\nส่งรายละเอียดมาได้เลยครับ ผมจะจัดทำใบร้องเรียนให้ทันทีครับ": "Found booking R2023. What happened at check-in? Staff name? Time?", "ขอบคุณสำหรับข้อมูลวันที่ 14 กันยายน 2566 ครับ\n\nเพื่อให้ผมสามารถจดบันทึกใบร้องเรียน (Complaint) ได้ถูกต้อง ขอความกรุณาช่วยอธิบายเพิ่มเติมว่า:\n1. เกิดเหตุอะไรขึ้นตอนเช็กอิน? (เช่น ระบบล่ม, พนักงานบริการไม่ดี, หรืออื่นๆ)\n2. มีชื่อพนักงานหรือหมายเลขประจำตัวพนักงานที่เกี่ยวข้องหรือไม่?\n\nเมื่อได้รายละเอียดนี้แล้ว ผมจะดำเนินการฟิล์ดใบร้องเรียนให้ทันทีครับ": "Thanks for the date. What happened, and which staff?", "ไม่เป็นไรครับ ค่อยๆ ทำได้เลย ผมรอคุณอยู่นี่ครับ เมื่อพร้อมแล้วค่อยกลับมาเล่ารายละเอียดให้ผมฟังได้เลยครับ": "No problem, take your time.", "ขอบคุณที่เล่าให้ฟังครับ ผมเข้าใจว่าคุณเคยประสบประสบการณ์ที่ไม่ดีตอนเช็กอินเมื่อเดือนกันยายน 2023 และเคยร้องเรียนไปแล้วซึ่งปัจจุบันจบลงแล้ว\n\nไม่รู้ว่าคุณมีเรื่องให้ช่วยเหลือในปัจจุบันหรือไม่ครับ? เช่น เรื่องการสำรองที่นั่ง R2023 ที่กำลังจะเดินทางไปเชียงใหม่ในเดือนพฤศจิกายน หรือมีเรื่องอื่นที่ต้องการให้ผมช่วยไหมครับ?": "Thanks for sharing. Is there anything I can help with now?", "ผมได้รับการร้องเรื่องของคุณแล้วครับ โดยมีหมายเลขทิกเก็ต CMP-1001\n\nสรุปเรื่อง: พนักงานที่เคาน์เตอร์เช็กอินพูดจาไม่สุภาพมาก ขณะเช็กอินเมื่อวันที่ 14 กันยายน 2023\n\nคุณจะได้รับการติดต่อกลับจากทีมดูแลการร้องเรื่องภายในไม่กี่วันทำการครับ ขออภัยในความไม่สะดวกที่เกิดขึ้นด้วยครับ": "Complaint filed, ticket CMP-1001: rude check-in staff on 14 Sep 2023.", "ขออภัยในความสับสนครับ ผมได้รับรองว่าคำร้องเรียนหมายเลข CMP-1001 นี้ได้ถูกส่งต่อให้ทีมผู้บริหารและฝ่ายที่เกี่ยวข้องพิจารณาแล้วครับ คุณจะได้รับการติดต่อกลับภายในไม่กี่วันทำการครับ": "CMP-1001 has been passed to management.", "ไม่เป็นไรครับ ค่อยๆ ตอบตามสะดวกเลยครับ ผมอยู่ที่นี่พร้อมช่วยเหลือเสมอครับ": "No problem, reply when you can.", "ขอบคุณมากครับ": "Thank you very much.", "ขอบคุณครับ ยินดีให้ความรับใช้เสมอครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อมาได้ทั้งนั้นครับ สวัสดีครับ 🙏": "You're welcome. Goodbye.", "ขอบคุณสำหรับการให้ข้อมูลครับ ผมเข้าใจว่าเรื่องเดิมจบลงแล้ว\n\nสำหรับเรื่องใหม่ที่คุณต้องการร้องเรียนเรื่องประสบการณ์ตอนเช็กอิน ผมยังต้องการข้อมูลเพิ่มเติมตามที่ถามไปเมื่อครู่ครับ:\n1. เกิดอะไรขึ้นตอนเช็กอิน?\n2. มีหมายเลขการสำรองที่นั่ง (Reservation ID) หรือหมายเลขบัตรโดยสารไหม?\n3. เกิดขึ้นเมื่อวันที่เท่าไหร่ และที่สนามบินไหน?\n\nกรุณาแจ้งรายละเอียดมาได้เลยครับ ผมจะดำเนินการให้ทันทีครับ": "Understood, the old complaint is closed. For the new one I still need the details.", "ขอบคุณครับ ผมพบการสำรองที่นั่ง R2023 ของคุณแล้ว (BKK → CNX วันที่ 16 พฤศจิกายน 2569)\n\nเพื่อให้ผมสามารถจดทะเบียนคำร้องเรียนให้ถูกต้อง กรุณาบอกเพิ่มเติมได้ไหมครับว่า:\n1. เกิดอะไรขึ้นตอนเช็กอิน? (เช่น พนักงานไม่เป็นมิตร, ใช้เวลาเดือนนาน, ถูกปฏิบัติผิดเป็นต้น)\n2. เกิดขึ้นที่สนามบินไหน และประมาณเวลาเท่าไหร่?\n\nเมื่อได้รายละเอียดแล้วผมจะดำเนินการจดทะเบียนคำร้องเรียนให้ทันทีครับ": "Found booking R2023. What happened at check-in? Where and when?", "ไม่เป็นไรครับ ค่อยๆ ทำได้เลยครับ ผมรอคุณอยู่ที่นี่ครับ เมื่อพร้อมแล้วค่อยกลับมาเล่ารายละเอียดเรื่องการเช็กอินให้ผมฟังได้เลยครับ": "No problem, take your time.", "ขอบคุณที่เล่าให้ฟังครับ ผมเข้าใจว่าคุณเคยประสบประสบการณ์ที่ไม่ดีตอนเช็กอินเมื่อเดือนกันยายน 2023 และเคยร้องเรียนไปแล้วซึ่งปัจจุบันจบลงแล้ว\n\nไม่รู้ว่าตอนนี้คุณมีเรื่องให้ผมช่วยหรือไม่ครับ เช่น เรื่องการสำรองที่นั่ง R2023 (BKK → CNX วันที่ 16 พฤศจิกายน 2026) หรือเรื่องอื่น ๆ บอกผมได้เลยครับ": "Thanks for sharing. Is there anything I can help with now?", "ผมได้รับการร้องเรียนของคุณแล้วครับ และได้ดำเนินการจดบันทึกไว้แล้ว โดยมีหมายเลขทิกเก็ต CMP-1001\n\nคุณสามารถใช้หมายเลขนี้ในการติดตามสถานะการร้องเรียนได้ครับ หากมีคำถามเพิ่มเติมหรือต้องการความช่วยเหลืออื่น ๆ บอกผมได้เลยครับ": "Complaint filed, ticket CMP-1001.", "ผมได้ส่งต่อคำร้องเรียนนี้ให้ทีมผู้บริหารพิจารณาแล้วครับ โดยมีหมายเลขทิกเก็ต CMP-1001 เพื่อใช้ติดตามสถานะ\n\nขออภัยในความไม่สะดวกที่เกิดขึ้น และขอบคุณที่ให้ความไว้วางใจกับ SiamAir ครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกผมได้เลยครับ": "Passed to management, ticket CMP-1001.", "ไม่เป็นไรครับ ผมรอได้เลยครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติมเมื่อพร้อม บอกผมได้เลยครับ": "No problem, I'll wait.", "ยินดีมากครับ หวังว่าจะได้รับการให้บริการที่ดีขึ้นในอนาคต หากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกผมได้เลยครับ สวัสดีครับ": "You're welcome. Goodbye."}}; window.MODE = "bi";</script></section>
+<section class="slide s-q" id="cognitive"><div class="qh"><span class="qn">Why it is cognitive</span><h2>It works like a service agent with a notepad, not a chatbot that rereads everything</h2></div><table class="cog2"><tr><th>A good service agent…</th><th>Our system…</th><th>Course concept</th></tr><tr><td>Listens and jots down what the customer wants</td><td>System 1 writes the goal in the note at every message</td><td class="mono">dual-process · System 1</td></tr><tr><td>Holds the goal; changes it only on a real change of mind</td><td>the note changes the goal only on a new request</td><td class="mono">commitment &amp; reconsideration</td></tr><tr><td>Thinks hard and acts when needed</td><td>the 27B calls tools under the policy, in the scope the note points to</td><td class="mono">dual-process · System 2</td></tr><tr><td>Says “not sure” instead of guessing</td><td>below 70% sure → writes “unsure” instead of guessing the goal</td><td class="mono">metacognition</td></tr><tr><td>Follows company rules, hands off when told</td><td>policy as explicit rules + human handoff</td><td class="mono">neuro-symbolic · human-in-the-loop</td></tr><tr><td>Can explain why it decided</td><td>every decision is logged (trace)</td><td class="mono">XAI</td></tr></table></section>
+</main>
+<script>
+const deck=document.getElementById('deck');
+const slides=[...deck.querySelectorAll('.slide')];
+slides.forEach(s=>{const f=document.createElement('div');f.className='frame'+(s.id==='demo'?' fdemo':'');s.before(f);f.appendChild(s);});
+function fit(){document.querySelectorAll('.frame').forEach(f=>{const k=f.clientWidth/1920;f.style.height=(1080*k)+'px';f.firstElementChild.style.transform=`scale(${k})`;});}
+addEventListener('resize',fit);fit();if(document.fonts)document.fonts.ready.then(fit);
+if(/[?&]demo=1/.test(location.search)){document.body.classList.add('demo-only');document.querySelector('.fdemo').style.maxWidth='1920px';document.querySelector('.fdemo').style.borderRadius='0';fit();}
+// present mode (?present=1): one slide per screen, → / Space / PageDown = next, ← / PageUp = back, #slideId = start there
+if(/[?&]present=1/.test(location.search)){
+ const frames=[...document.querySelectorAll('.frame')];
+ document.querySelector('.top').style.display='none';
+ document.body.style.background='#000';document.body.style.overflow='hidden';deck.style.padding='0';
+ let cur=Math.max(0,frames.findIndex(f=>'#'+f.firstElementChild.id===location.hash));
+ const show=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080);
+  frames.forEach((f,i)=>{f.style.display=i===cur?'block':'none';f.style.position='fixed';f.style.left=((innerWidth-1920*k)/2)+'px';f.style.top=((innerHeight-1080*k)/2)+'px';
+   f.style.width=(1920*k)+'px';f.style.maxWidth='none';f.style.height=(1080*k)+'px';f.style.borderRadius='0';f.style.boxShadow='none';f.firstElementChild.style.transform=`scale(${k})`;});
+  history.replaceState(null,'',location.pathname+location.search+'#'+frames[cur].firstElementChild.id);};
+ removeEventListener('resize',fit);addEventListener('resize',show);
+ addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){cur=Math.min(frames.length-1,cur+1);show();e.preventDefault();}
+  else if(['ArrowLeft','PageUp'].includes(e.key)){cur=Math.max(0,cur-1);show();e.preventDefault();}});
+ show();if(document.fonts)document.fonts.ready.then(show);
+}
+// ---------------- demo player
+(function(){
+ const D=window.DEMO; if(!D) return; const M=window.MODE;
+ const L=(th,en)=>M==='th'?th:en;   // "bi" = presentation deck: English text
+ const TR=D.tr||{};
+ const XR=s=>{const t=TR[String(s).trim()];if(M==='th'||!t)return `<span class="rp">${esc(s)}</span>`;if(M==='en')return `<span class="rp">${esc(t)}</span>`;return `<span class="rp th2">${esc(s)}</span><span class="rp en">${esc(t)}</span>`;};
+ const XT=s=>{const t=TR[String(s).trim()];return M==='th'||!t?esc(s):M==='en'?esc(t):`${esc(s)}<span class="en">${esc(t)}</span>`;};
+ const G=g=>g?L(D.goal_th[g]||g,D.goal_en[g]||g):'—';
+ const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+ const T=D.turns.length, LAST=T+1; let k=0;
+ const $=id=>document.getElementById(id);
+ const KIND={unsure:['ไม่แน่ใจ','unsure'],request:['คำขอ','request'],detail:['รายละเอียด','detail'],confirm:['ยืนยัน','confirm'],thanks:['ขอบคุณ','thanks'],small_talk:['คุยเล่น','small talk'],past_story:['เรื่องเก่า','old story']};
+ function drawTurn(){
+  let ch='',o='';const NT=[];
+  for(let i=0;i<Math.min(k,T);i++){const t=D.turns[i],nw=i===k-1?' new':'';
+   ch+=`<div class="bub${t.noise?' nz':''}${nw}">${XT(t.text)}</div><div class="bub ag${t.called?'':' tpl'}">${t.called?'27B':'System 1'}: ${XT(t.reply)}</div>`;
+   const kd=KIND[t.kind]||[t.kind,t.kind];
+   NT.push(`<div class="nt${nw}"><span>#${i+1} ${L(kd[0],kd[1])} · ${G(t.goal)} · <span class="mono">${Math.round((t.conf||0)*100)}%</span></span>`+
+     `<span class="${t.called?'wake':'zz'}">${t.called?L('ปลุก 27B','wake 27B'):L('ข้าม 27B','skip 27B')}</span>`+
+     `<div class="meter${(t.conf||0)<0.7?' low':''}"><b style="width:${(t.conf||0)*100}%"></b></div></div>`);}
+  $('chat').innerHTML=ch; $('chat').scrollTop=1e6; $('notes').innerHTML=NT.slice(-6).join('');
+  $('goal').innerHTML=k===0?'—':G(D.turns[Math.min(k,T)-1].goal);
+  const ix=k===0?-1:Math.min(k,T)-1;
+  $('ta').textContent=(ix<0?0:D.a_cum[ix]).toLocaleString(); $('tc').textContent=(ix<0?0:D.c_cum[ix]).toLocaleString();
+  const cA=[],aA=[];for(let i=0;i<Math.min(k,T);i++){D.turns[i].c_acts.forEach(x=>cA.push(`#${i+1} ${x}`));D.turns[i].a_acts.forEach(x=>aA.push(`#${i+1} ${x}`));}
+  o+=`<div class="lab">${L('c ใช้เครื่องมือ','c used tools')}</div><div class="box mono">${cA.length?esc(cA.slice(-4).join('\n')):'—'}</div>`;
+  o+=`<div class="lab">${L('a ใช้เครื่องมือ','a used tools')}</div><div class="box mono">${aA.length?esc(aA.slice(-4).join('\n')):'—'}</div>`;
+  if(k>=LAST){o+=`<div class="lab">${L('เฉลย','gold')}</div><div class="box mono">${esc(D.expected.join('\n'))}</div>`;
+   o+=`<div>a: <span class="${D.a_ok?'ok':'bad'}">${D.a_ok?'✅':'❌'}</span> · c: <span class="${D.c_ok?'ok':'bad'}">${D.c_ok?'✅':'❌'}</span></div>`;}
+  $('out').innerHTML=o; $('step').innerHTML=k<=T?`${k}/${T}`:L('ผล','result');
+ }
+ function drawThree(){
+  const BT=['a','b','c'];let h='';
+  const from=Math.max(0,Math.min(k,T)-3);
+  for(let i=from;i<Math.min(k,T);i++){const t=D.turns[i],nw=i===k-1?' new':'';
+   h+=`<div class="d3row${nw}"><div class="cu${t.noise?' nz':''}">#${i+1} ${XT(t.text)}</div>`;
+   BT.forEach(b=>{const x=t[b];let nb='';
+    if(b!=='a'&&x.goal){const kd=KIND[x.kind]||[x.kind||'',x.kind||''];
+     nb=`<span class="nb">${L('โน้ต','note')}: ${G(x.goal)} · ${L(kd[0],kd[1])}${b==='c'&&x.conf!=null&&x.goal!=='unsure'?` · <span class="mono">${Math.round(x.conf*100)}%</span>`:''}</span>`;}
+    h+=`<div>${nb}${x.reply?XR(x.reply):'—'}${x.acts.length?`<span class="ac">${esc(x.acts.join('\n'))}</span>`:''}</div>`;});
+   h+='</div>';}
+  $('rows').innerHTML=h;
+  const ix=k===0?-1:Math.min(k,T)-1;
+  $('ta').textContent=(ix<0?0:D.cum.a[ix]).toLocaleString();$('tb').textContent=(ix<0?0:D.cum.b[ix]).toLocaleString();$('tc').textContent=(ix<0?0:D.cum.c[ix]).toLocaleString();
+  let r='';
+  if(k>=LAST){r=`<div><span class="lab">${L('เฉลย','gold')}</span><br><span class="mono">${esc(D.expected.join(', '))}</span></div>`+
+   BT.map(b=>`<div class="${D.ok[b]?'ok':'bad'}">${D.ok[b]?L('✅ ทำถูก','✅ correct'):L('❌ ทำไม่ตรงเฉลย','❌ not the gold result')}</div>`).join('');}
+  $('res').innerHTML=r; $('step').innerHTML=k<=T?`${k}/${T}`:L('ผล','result');
+ }
+ function draw(){
+  if(D.mode==='turn') return drawTurn();
+  if(D.mode==='three') return drawThree();
+  const ack=D.lang==='th'?'รับทราบค่ะ':'Noted.';
+  let ch='',nt='';
+  for(let i=0;i<Math.min(k,T);i++){const t=D.turns[i],n=t.note||{},nw=i===k-1?' new':'';
+   ch+=`<div class="bub${t.noise?' nz':''}${nw}">${XT(t.text)}</div><div class="bub ack">${D.bot}: ${ack}</div>`;
+   const conf=n.confidence||0,esc2=n.by==='system2-escalation';
+   nt+=`<div class="nt${nw}"><span>#${i+1} ${G(n.intent)} · <span class="mono">${Math.round(conf*100)}%</span></span>`+
+     `<span class="${n.kept?'kept':'skip'}">${n.kept?L('เก็บ','keep'):L('ข้าม','skip')}</span>`+
+     `<div class="meter${conf<0.7?' low':''}"><b style="width:${conf*100}%"></b></div>`+
+     (esc2?`<span class="esc">${L('มั่นใจต่ำ → ถาม 27B','unsure → asked the 27B')}</span>`:'')+`</div>`;}
+  $('chat').innerHTML=ch; $('notes').innerHTML=nt.split('</div><div class="nt').slice(-6).join('</div><div class="nt');
+  const cur=k===0?null:(D.turns[Math.min(k,T)-1].note||{}).goal; $('goal').innerHTML=G(cur);
+  const ix=k===0?-1:(k>=LAST?T:k-1);
+  $('ta').textContent=(ix<0?0:D.a_cum[ix]).toLocaleString(); $('tc').textContent=(ix<0?0:D.c_cum[ix]).toLocaleString();
+  let o='';
+  const aActs=[];for(let i=0;i<Math.min(k,T);i++)D.turns[i].a_acts.forEach(x=>aActs.push(`#${i+1} ${x}`));
+  o+=`<div class="lab">${L('บอท a ลงมือระหว่างคุย','bot a acted during the chat')}</div><div class="box mono">${aActs.length?esc(aActs.slice(-5).join('\n')):'—'}</div>`;
+  if(k>=LAST){
+   o+=`<div class="lab">${L('คำสั่งเดียวที่ส่งให้ 27B','the one message sent to the 27B')}</div><div class="box ins">${esc(D.instruction.split('\n').slice(0,8).join('\n'))}</div>`;
+   o+=`<div class="lab">${L('27B ลงมือทำ','27B acted')} (${D.bot})</div><div class="box mono">${esc(D.c_calls.join('\n'))||'—'}</div>`;
+   o+=`<div class="lab">${L('เฉลย','gold')}</div><div class="box mono">${esc(D.expected.join('\n'))}</div>`;
+   o+=`<div>a: <span class="${D.a_ok?'ok':'bad'}">${D.a_ok?'✅':'❌'}</span> · ${D.bot}: <span class="${D.c_ok?'ok':'bad'}">${D.c_ok?'✅':'❌'}</span></div>`;
+  }
+  $('out').innerHTML=o; $('step').innerHTML=k<=T?`${k}/${T}`:L('จบบท → ลงมือ','end → act');
+ }
+ window.demoStep=n=>{k=Math.max(0,Math.min(LAST,n));draw();};
+ $('prev').onclick=()=>demoStep(k-1); $('next').onclick=()=>demoStep(k+1);
+ let timer=null; $('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;return;}if(k>=LAST)k=0;timer=setInterval(()=>{if(k>=LAST){clearInterval(timer);timer=null;return;}demoStep(k+1);},2500);};
+ // recording: render(t) -> one step every STEP seconds (hold 6 s on the result)
+ window.STEP=3; window.DEMO_DUR=(LAST+2)*window.STEP+6;
+ window.render=t=>demoStep(Math.floor(t/window.STEP));
+ draw();
+})();
+</script></body></html>

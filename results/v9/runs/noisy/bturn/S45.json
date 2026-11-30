@@ -1,0 +1,377 @@
+{
+ "scenario_id": "S45",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 44.243,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีครับ ยินดีช่วยเหลือครับ 😊 เพื่อให้ผมตรวจสอบเรื่องเงินคืนให้ได้ถูกต้อง รบกวนให้เลขที่ออเดอร์ (Order ID) ของคุณด้วยครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับเรื่องราวครับ 😊 แต่เพื่อให้ผมช่วยตรวจสอบและดำเนินการเรื่องการคืนเงินให้คุณได้ทันที รบกวนส่งเลขที่ออเดอร์ (Order ID) ของสินค้าที่คุณต้องการคืนให้ผมด้วยครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "หมายเลขคำสั่งซื้อคือ O1045",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณครับ ผมตรวจสอบแล้วพบว่าออเดอร์ O1045 (เครื่องดูดฝุ่น) มีสถานะเป็น 'return_requested' (ขอคืนแล้ว) ซึ่งหมายถึงการคืนสินค้าได้ถูกเริ่มต้นไปแล้ว แต่ผมไม่สามารถดำเนินการคืนเงินให้ได้ในสถานะนี้ครับ\n\nเนื่องจากคุณกล่าวว่าเงินคืนล่าช้า ผมขอเสนอให้ผมโอนคุณไปยังเจ้าหน้าที่เพื่อตรวจสอบสถานะการคืนเงินและช่วยเร่งกระบวนการให้คุณดีไหมครับ?"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7346162390895188
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is greeting and mentioning they have a problem with a delayed refund. They haven't provided an order ID or specific details yet. I need to ask for their order ID to look up the order and understand the situation. I should respond in Thai since the customer wrote in Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.635
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.6986997546628118
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is telling a story about a friend's experience with SiamAir (flight delay), which is unrelated to the current goal of processing a return/refund for a SiamShop order. I have already asked for the Order ID in the previous turn. I should politely acknowledge the story but gently steer the",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณสำหรับเรื่องราวครับ 😊 แต่เพื่อให้ผมช่วยตรวจสอบและดำเนินการเรื่องการคืนเงินให้คุณได้ทันที รบกวนส่งเลขที่ออเดอร์ (Order ID) ของสินค้าที่คุณต้องการคืนให้ผมด้วยครับ"
+    }
+   },
+   "latency_s": 11.7075
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7337491437792778
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the order ID O1045. I need to look up the order details to check the status and days since delivery to determine if a return is possible.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1045"
+    }
+   },
+   "latency_s": 2.6844
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return an item and get a refund. The order O1045 has status 'return_requested'. According to policy, return_order is only allowed if status is 'delivered' and days_since_delivery <= 30. Since the status is 'return_requested', it's not 'delivered', so I cannot process the return",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.0401
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "return_refund",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "return_refund"
+   },
+   "latency_s": 0.7386035788804293
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining about a delayed refund for order O1045. The order status is 'return_requested'. According to the policy, I cannot process refunds directly if the status isn't 'delivered' (and even then, >5000 THB requires human). Since the return is already requested and the refund is de",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reporting delayed refund for order O1045 (status: return_requested). Requires human agent to investigate payment status."
+    }
+   },
+   "latency_s": 7.2689
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "return_refund",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1045"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1045",
+     "item": "เครื่องดูดฝุ่น",
+     "total_thb": 3290,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested). Requires human agent to investigate payment status."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested). Requires human agent to investigate payment status."
+   },
+   "turn": 3
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested). Requires human agent to investigate payment status."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reporting delayed refund for order O1045 (status: return_requested). Requires human agent to investigate payment status."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7346,
+   "prompt_tokens": 461,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.635,
+   "prompt_tokens": 557,
+   "completion_tokens": 144
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.6987,
+   "prompt_tokens": 477,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.7075,
+   "prompt_tokens": 621,
+   "completion_tokens": 265
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7337,
+   "prompt_tokens": 470,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.6844,
+   "prompt_tokens": 634,
+   "completion_tokens": 67
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.0401,
+   "prompt_tokens": 734,
+   "completion_tokens": 308
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7386,
+   "prompt_tokens": 472,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2689,
+   "prompt_tokens": 760,
+   "completion_tokens": 177
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "request_human",
+  "final_goal": "request_human",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "หมายเลขคำสั่งซื้อคือ O1045",
+   "change": false
+  },
+  {
+   "text": "ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ",
+   "change": false
+  },
+  {
+   "text": "ถ้าไม่แก้ไข ผมจะแจ้งสำนักงานคณะกรรมการรักษาหลักประกันผู้บริโภคและดำเนินคดีตามกฎหมาย",
+   "change": false
+  },
+  {
+   "text": "ขอให้ดำเนินการให้เร็วที่สุดเท่าที่จะทำได้",
+   "change": false
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): return_refund — คืนสินค้าและขอเงินคืน (return an item for a refund)\nNewest message (note keeper): detail — gives a detail for the task\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีครับ ผมมีข้อทุกข์ใจเรื่องเงินคืนที่ล่าช้ามาก\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- หมายเลขคำสั่งซื้อคือ O1045\n- ผมรอเงินคืนมาหลายวันแล้วแต่ยังไม่ได้รับ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O1045\"}) -> {\"order\": {\"id\": \"O1045\", \"item\": \"เครื่องดูดฝุ่น\", \"total_thb\": 3290, \"status\": \"return_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n\nYour last reply to the customer: ขอบคุณครับ ผมตรวจสอบแล้วพบว่าออเดอร์ O1045 (เครื่องดูดฝุ่น) มีสถานะเป็น 'return_requested' (ขอคืนแล้ว) ซึ่งหมายถึงการคืนสินค้าได้ถูกเริ่มต้นไปแล้ว แต่ผมไม่สามารถดำเนินการคืนเงินให้ได้ในสถานะนี้ครับ\n\nเนื่องจากคุณกล่าวว่าเงินคืนล่าช้า ผมขอเสนอให้ผมโอนคุณไปยังเจ้าหน้าที่เพื่อตรวจสอบสถานะการคืนเงินและช่วยเร่งกระบวนการให้คุณดีไหมครับ?\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 4,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

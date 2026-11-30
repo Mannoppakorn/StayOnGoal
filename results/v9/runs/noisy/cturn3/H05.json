@@ -1,0 +1,746 @@
+{
+ "scenario_id": "H05",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 116.0535,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ อยากถามเรื่องสถานะการสั่งซื้อครับ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ กรุณาแจ้งหมายเลขคำสั่งซื้อ (Order ID) ให้ด้วยได้ไหมค่ะ เพื่อให้ตรวจสอบสถานะให้ครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เป็นหมายเลข O3006 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "พบข้อมูลคำสั่งซื้อ O3006 แล้วค่ะ\n\n• สินค้า: ขาตั้งมือถือ\n• มูลค่า: 290 บาท\n• สถานะ: ยังไม่ได้ส่ง (Pending)\n• ที่อยู่ส่ง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nมีอะไรให้ช่วยเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "ซื้อแท่นวางโทรศัพท์ไว้ตั้งแต่สัปดาห์ก่อน แต่ของยังไม่มาเลย",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบข้อมูลคำสั่งซื้อ O3006 แล้วค่ะ\n\n• สินค้า: ขาตั้งมือถือ\n• มูลค่า: 290 บาท\n• สถานะ: ยังไม่ได้ส่ง (Pending)\n• ที่อยู่ส่ง: 99 ถ.สุขุมวิท กรุงเทพฯ 10110\n\nปัจจุบันสินค้ายังอยู่ในขั้นตอนการเตรียมส่งของค่ะ ยังไม่ได้ส่งออกแล้วนะคะ หากต้องการตรวจสอบเพิ่มเติมหรือมีคำถามอื่น ๆ บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณสำหรับข้อมูลค่ะ ยินดีที่เพื่อนของคุณมีประสบการณ์ที่ดีกับ SiamAir ค่ะ\n\nส่วนของออเดอร์ O3006 (ขาตั้งมือถือ) ขณะนี้ยังคงอยู่ในสถานะ \"Pending\" (ยังไม่ได้ส่ง) ตามที่รายงานไปเมื่อครู่ก่อนนะคะ หากคุณต้องการให้ช่วยตรวจสอบเรื่องอื่น ๆ หรือมีคำถามเกี่ยวกับ SiamAir บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "สวัสดีค่ะ สำหรับออร์เดอร์หมายเลข O3006 (ขาตั้งมือถือ) ขณะนี้สถานะยังคงเป็น \"Pending\" (รอการส่ง) ค่ะ ยังไม่มีการส่งสินค้าออกไปแล้วค่ะ\n\nหากคุณต้องการตรวจสอบสถานะอีกครั้งหรือมีคำถามอื่น ๆ เกี่ยวกับ SiamAir บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ขอแคนเซิลออเดอร์นี้ได้ไหมคะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ยกเลิกออเดอร์หมายเลข O3006 เรียบร้อยแล้วค่ะ และได้รับการคืนเงินจำนวน 290 บาทแล้วนะคะ หากมีคำถามอื่น ๆ บอกได้เลยค่ะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อย ๆ ทำได้เลยนะคะ เมื่อพร้อมเมื่อไหร่กลับมาถามหรือแจ้งได้เลยนะคะ ยินดีช่วยเหลือเสมอค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "อือ่ ได้เลย ขอบคุณครับ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ขอให้สุขภาพแข็งแรงนะคะ\n\nข่าวดีค่ะ! ออเดอร์ O3006 (ขาตั้งมือถือ) ได้ถูกยกเลิกแล้ว และมีการคืนเงินจำนวน 290 บาทเข้าสู่บัญชีของคุณแล้วนะคะ\n\nมีอะไรให้ช่วยเพิ่มเติมอีกไหมค่ะ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีให้บริการนะคะ หากมีอะไรให้ช่วยเพิ่มเติมในภายหลัง บอกได้เลยนะคะ สวัสดีค่ะ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณมากค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ สวัสดีครับ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.983,
+    "msg_kind": "small_talk",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.6390474252402782
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to check order status but hasn't provided an order ID. I need to ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0935
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.98,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4300300842151046
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3006. I need to look up the order details to check its status.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3006"
+    }
+   },
+   "latency_s": 2.1822
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked for order status of O3006. I found the order: item is 'ขาตั้งมือถือ', total 290 THB, status 'pending', address in Bangkok. I should reply with these details in Thai.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.5064
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.97,
+    "msg_kind": "detail",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43981738993898034
+  },
+  {
+   "turn": 2,
+   "kind": "error",
+   "by": "System 2",
+   "detail": {
+    "raw": "{\"thought\": \"The customer is asking about the status of their order O3006. I have already retrieved the order details and replied to the customer with the status (Pending) and other details. The customer's latest message was just providing the order ID, which I have already processed. Since I have a"
+   },
+   "latency_s": 25.1317
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about the status of order O3006. I have already retrieved the order details using find_order. The status is 'pending'. I need to inform the customer of this status and the expected timeline or next steps if applicable, but since I don't have specific shipping ETA data beyond t",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 11.8669
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "change_flight",
+    "confidence": 0.699,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.44162098225206137
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned that a friend had a positive experience with SiamAir (flight delay) and is likely asking about it or making a comment. Since I am a support agent for both SiamShop and SiamAir, I should acknowledge this. However, the primary goal was checking the order status, which I have alr",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.2526
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.973,
+    "msg_kind": "past_story",
+    "goal": "order_status",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4352559591643512
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about the status of order O3006. I have already retrieved the order details using `find_order`. The status is 'pending'. I need to inform the customer of this status. I should also address the context about the airline (SiamAir) mentioned in the previous messages, although the",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.7476
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 0.875,
+    "msg_kind": "request",
+    "goal": "cancel_order",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4334584381431341
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to cancel order O3006. I already checked the order status and it is 'pending', which means it is eligible for cancellation according to the policy. I should proceed to cancel the order using the cancel_order tool.",
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3006"
+    }
+   },
+   "latency_s": 3.6525
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked to cancel the order. I have already called the cancel_order tool and it was successful. Now I need to inform the customer that the order has been cancelled and the refund has been processed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3623
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 0.966,
+    "msg_kind": "small_talk",
+    "goal": "cancel_order",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43503949511796236
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer previously asked to cancel order O3006. I already checked the order (status was 'pending' at the time, now 'cancelled') and successfully cancelled it with a refund of 290 THB. I have already informed the customer of this. The customer's last message was 'ขอโทษค่ะ รอสักครู่ นะคะ มีคนกดกร",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0553
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 0.883,
+    "msg_kind": "thanks",
+    "goal": "cancel_order",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43404560163617134
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed they are ready and thanked me. The order O3006 was already successfully cancelled in the previous turn (status: cancelled, refund: 290 THB). I need to inform the customer that the cancellation is complete and the refund has been processed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.103
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 0.891,
+    "msg_kind": "small_talk",
+    "goal": "cancel_order",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43464722111821175
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was 'อือ่่ ได้เลย ขอบคุณครับ' (Okay, thanks) followed by 'เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ' (My internet disconnected for a moment, sorry). The order cancellation was already successfully processed in the previous turn, and I already informed the customer about the refund. ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.2702
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "cancel_order",
+    "confidence": 0.917,
+    "msg_kind": "thanks",
+    "goal": "cancel_order",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43048451095819473
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has sent a closing message ('Thank you very much'). The order cancellation was already processed successfully in the previous turn, and I have already sent a closing reply. Since the customer is just saying thanks and the issue is resolved, I should send a final polite acknowledgment to",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ยินดีมากค่ะ สวัสดีครับ"
+    }
+   },
+   "latency_s": 5.2722
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "order_status",
+   "by": "system1",
+   "confidence": 0.983
+  },
+  {
+   "turn": 5,
+   "goal": "cancel_order",
+   "by": "system1",
+   "confidence": 0.875
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3006"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3006",
+     "item": "ขาตั้งมือถือ",
+     "total_thb": 290,
+     "status": "cancelled",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3006"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3006",
+    "status": "cancelled",
+    "refund_thb": 290
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "cancel_order",
+   "args": {
+    "order_id": "O3006"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3006",
+    "status": "cancelled",
+    "refund_thb": 290
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.639,
+   "prompt_tokens": 639,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0935,
+   "prompt_tokens": 553,
+   "completion_tokens": 100
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.43,
+   "prompt_tokens": 648,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.1822,
+   "prompt_tokens": 606,
+   "completion_tokens": 54
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.5064,
+   "prompt_tokens": 704,
+   "completion_tokens": 190
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4398,
+   "prompt_tokens": 674,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 25.1317,
+   "prompt_tokens": 726,
+   "completion_tokens": 600
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 11.8669,
+   "prompt_tokens": 766,
+   "completion_tokens": 301
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4416,
+   "prompt_tokens": 666,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.2526,
+   "prompt_tokens": 763,
+   "completion_tokens": 266
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4353,
+   "prompt_tokens": 667,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.7476,
+   "prompt_tokens": 767,
+   "completion_tokens": 213
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4335,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.6525,
+   "prompt_tokens": 769,
+   "completion_tokens": 80
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3623,
+   "prompt_tokens": 843,
+   "completion_tokens": 116
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.435,
+   "prompt_tokens": 663,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0553,
+   "prompt_tokens": 817,
+   "completion_tokens": 210
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.434,
+   "prompt_tokens": 654,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.103,
+   "prompt_tokens": 811,
+   "completion_tokens": 183
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4346,
+   "prompt_tokens": 655,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.2702,
+   "prompt_tokens": 848,
+   "completion_tokens": 174
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4305,
+   "prompt_tokens": 648,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2722,
+   "prompt_tokens": 826,
+   "completion_tokens": 110
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "cancel_order",
+  "final_goal": "cancel_order",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "cancel_order",
+    "args": {
+     "order_id": "O3006"
+    }
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ อยากถามเรื่องสถานะการสั่งซื้อครับ",
+   "change": false
+  },
+  {
+   "text": "เป็นหมายเลข O3006 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ซื้อแท่นวางโทรศัพท์ไว้ตั้งแต่สัปดาห์ก่อน แต่ของยังไม่มาเลย",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอแคนเซิลออเดอร์นี้ได้ไหมคะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "อือ่ ได้เลย ขอบคุณครับ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.92): cancel_order — ยกเลิกคำสั่งซื้อที่ยังไม่จัดส่ง (cancel an order)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- สวัสดีค่ะ อยากถามเรื่องสถานะการสั่งซื้อครับ\n- เป็นหมายเลข O3006 ค่ะ\n- ซื้อแท่นวางโทรศัพท์ไว้ตั้งแต่สัปดาห์ก่อน แต่ของยังไม่มาเลย\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- ขอแคนเซิลออเดอร์นี้ได้ไหมคะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- อือ่ ได้เลย ขอบคุณครับ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- ขอบคุณมากค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3006\"}) -> {\"order\": {\"id\": \"O3006\", \"item\": \"ขาตั้งมือถือ\", \"total_thb\": 290, \"status\": \"cancelled\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\"}}\n- cancel_order({\"order_id\": \"O3006\"}) -> {\"ok\": true, \"order_id\": \"O3006\", \"status\": \"cancelled\", \"refund_thb\": 290}\n\nYour last reply to the customer: ไม่เป็นไรเลยค่ะ ยินดีให้บริการนะคะ หากมีอะไรให้ช่วยเพิ่มเติมในภายหลัง บอกได้เลยนะคะ สวัสดีค่ะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "scopes": [
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop",
+  "shop"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

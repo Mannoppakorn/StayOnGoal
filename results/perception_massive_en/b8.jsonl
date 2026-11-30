@@ -1,0 +1,600 @@
+{"utt": "please add this email to my contacts", "gold": "email", "pred": "email", "lat": 0.8219680786132812, "tokens": 434}
+{"utt": "health", "gold": "general", "pred": "general", "lat": 0.8195126056671143, "tokens": 428}
+{"utt": "radio channels", "gold": "play", "pred": "play", "lat": 0.8188650608062744, "tokens": 429}
+{"utt": "how much is the average house", "gold": "qa", "pred": "qa", "lat": 0.8200466632843018, "tokens": 433}
+{"utt": "i want to hear the last news from c. n. n.", "gold": "news", "pred": "news", "lat": 0.818706750869751, "tokens": 441}
+{"utt": "book me a taxi to leith in half an hour", "gold": "transport", "pred": "transport", "lat": 0.839111328125, "tokens": 438}
+{"utt": "the weather was bad today", "gold": "general", "pred": "weather", "lat": 0.8372795581817627, "tokens": 432}
+{"utt": "display list of recent emails", "gold": "email", "pred": "email", "lat": 0.8367009162902832, "tokens": 432}
+{"utt": "i occasionally pay attention", "gold": "weather", "pred": "general", "lat": 0.20537757873535156, "tokens": 431}
+{"utt": "is there any news about the presidency", "gold": "news", "pred": "news", "lat": 0.20574212074279785, "tokens": 434}
+{"utt": "olly turn the news on", "gold": "news", "pred": "news", "lat": 0.20313787460327148, "tokens": 432}
+{"utt": "open davinci code audiobook", "gold": "play", "pred": "play", "lat": 0.20310330390930176, "tokens": 433}
+{"utt": "what is the traffic like on my commute home at five", "gold": "transport", "pred": "transport", "lat": 0.2696104049682617, "tokens": 441}
+{"utt": "my day is going well add a memo", "gold": "general", "pred": "calendar", "lat": 0.19633889198303223, "tokens": 435}
+{"utt": "what can i substitute butter with", "gold": "cooking", "pred": "cooking", "lat": 0.22036409378051758, "tokens": 434}
+{"utt": "will there be a world war four", "gold": "general", "pred": "general", "lat": 0.2697103023529053, "tokens": 437}
+{"utt": "should i bring an umbrella today", "gold": "weather", "pred": "weather", "lat": 0.19911837577819824, "tokens": 433}
+{"utt": "tweet something for me", "gold": "social", "pred": "social", "lat": 0.20026540756225586, "tokens": 431}
+{"utt": "baseball scores", "gold": "general", "pred": "general", "lat": 0.198699951171875, "tokens": 430}
+{"utt": "do not speak today", "gold": "audio", "pred": "general", "lat": 0.19987702369689941, "tokens": 431}
+{"utt": "august fifteenth is what day of the week", "gold": "datetime", "pred": "datetime", "lat": 0.20760846138000488, "tokens": 437}
+{"utt": "remove the second row from the list", "gold": "lists", "pred": "lists", "lat": 0.2084813117980957, "tokens": 434}
+{"utt": "do i have anything planned", "gold": "calendar", "pred": "calendar", "lat": 0.21934175491333008, "tokens": 432}
+{"utt": "is my alarm set", "gold": "alarm", "pred": "alarm", "lat": 0.22164630889892578, "tokens": 431}
+{"utt": "how long do you cook a fifteen pound turkey", "gold": "cooking", "pred": "cooking", "lat": 0.24917173385620117, "tokens": 440}
+{"utt": "is there any rain in the forecast for the next week", "gold": "weather", "pred": "weather", "lat": 0.18399357795715332, "tokens": 438}
+{"utt": "set alarm at six thirty am", "gold": "alarm", "pred": "alarm", "lat": 0.1821892261505127, "tokens": 433}
+{"utt": "play best friends by yelawolf", "gold": "play", "pred": "play", "lat": 0.1831216812133789, "tokens": 435}
+{"utt": "alexa please send an email to mom", "gold": "email", "pred": "email", "lat": 0.17270374298095703, "tokens": 435}
+{"utt": "have i received any emails with tracking numbers", "gold": "email", "pred": "email", "lat": 0.17309165000915527, "tokens": 435}
+{"utt": "olly can we listen to reply all podcast", "gold": "play", "pred": "play", "lat": 0.14793157577514648, "tokens": 435}
+{"utt": "remove the latest alarm", "gold": "alarm", "pred": "alarm", "lat": 0.1383354663848877, "tokens": 431}
+{"utt": "what is the latest story from fox news", "gold": "news", "pred": "news", "lat": 0.13045454025268555, "tokens": 435}
+{"utt": "olly tell me the time in g. m. t. plus five", "gold": "datetime", "pred": "datetime", "lat": 0.13083767890930176, "tokens": 441}
+{"utt": "what's the date", "gold": "datetime", "pred": "datetime", "lat": 0.13059091567993164, "tokens": 431}
+{"utt": "please put all the lights", "gold": "iot", "pred": "iot", "lat": 0.130659818649292, "tokens": 432}
+{"utt": "display date", "gold": "datetime", "pred": "datetime", "lat": 0.12894558906555176, "tokens": 429}
+{"utt": "how is the weather where i am", "gold": "weather", "pred": "weather", "lat": 0.13028883934020996, "tokens": 434}
+{"utt": "what time is it in cleveland", "gold": "datetime", "pred": "datetime", "lat": 0.1435549259185791, "tokens": 434}
+{"utt": "please remind me about this tomorrow", "gold": "calendar", "pred": "calendar", "lat": 0.14329028129577637, "tokens": 433}
+{"utt": "what date is it", "gold": "calendar", "pred": "datetime", "lat": 0.2162795066833496, "tokens": 431}
+{"utt": "title of song", "gold": "music", "pred": "music", "lat": 0.2159590721130371, "tokens": 430}
+{"utt": "how much is the euro worth versus u. s. dollar", "gold": "qa", "pred": "qa", "lat": 0.29959535598754883, "tokens": 442}
+{"utt": "send a reply to mike with the answer four hundred and thirty from his email he sent this morning", "gold": "email", "pred": "email", "lat": 0.3110630512237549, "tokens": 449}
+{"utt": "set alarm six am", "gold": "alarm", "pred": "alarm", "lat": 0.23462867736816406, "tokens": 431}
+{"utt": "wake me up in thirty minutes", "gold": "alarm", "pred": "alarm", "lat": 0.24925541877746582, "tokens": 433}
+{"utt": "what kind of weather should i expect this week", "gold": "weather", "pred": "weather", "lat": 0.24495434761047363, "tokens": 436}
+{"utt": "what is the menu today add some boiled vegetables also to it", "gold": "cooking", "pred": "cooking", "lat": 0.3425161838531494, "tokens": 443}
+{"utt": "erase all the events in the calendar", "gold": "calendar", "pred": "calendar", "lat": 0.22060465812683105, "tokens": 434}
+{"utt": "what mistakes do you usually make", "gold": "general", "pred": "general", "lat": 0.22061896324157715, "tokens": 433}
+{"utt": "play nineties hip hop", "gold": "play", "pred": "play", "lat": 0.21047019958496094, "tokens": 432}
+{"utt": "remove cereal from my shopping list", "gold": "lists", "pred": "lists", "lat": 0.20470070838928223, "tokens": 433}
+{"utt": "has jane doe emailed me", "gold": "email", "pred": "email", "lat": 0.20470476150512695, "tokens": 432}
+{"utt": "play me last year's hits", "gold": "play", "pred": "music", "lat": 0.20129156112670898, "tokens": 433}
+{"utt": "set meeting with joanna on saturday four p. m.", "gold": "calendar", "pred": "calendar", "lat": 0.26956605911254883, "tokens": 443}
+{"utt": "turn off all lights", "gold": "iot", "pred": "iot", "lat": 0.19589853286743164, "tokens": 431}
+{"utt": "please set a reminder in my calendar for my meeting on march twenty five", "gold": "calendar", "pred": "calendar", "lat": 0.26468873023986816, "tokens": 444}
+{"utt": "give me an update on the election in one hour", "gold": "calendar", "pred": "news", "lat": 0.1978907585144043, "tokens": 437}
+{"utt": "give me petey's telephone number", "gold": "email", "pred": "general", "lat": 0.2026228904724121, "tokens": 434}
+{"utt": "please tweet on dell service for delay services", "gold": "social", "pred": "social", "lat": 0.19664955139160156, "tokens": 435}
+{"utt": "tell me today's date", "gold": "datetime", "pred": "datetime", "lat": 0.19591593742370605, "tokens": 432}
+{"utt": "who am i meeting today", "gold": "calendar", "pred": "calendar", "lat": 0.20139312744140625, "tokens": 432}
+{"utt": "delete it", "gold": "calendar", "pred": "general", "lat": 0.20880675315856934, "tokens": 429}
+{"utt": "turn off the alarm", "gold": "alarm", "pred": "alarm", "lat": 0.20072579383850098, "tokens": 431}
+{"utt": "what is the event agenda", "gold": "calendar", "pred": "calendar", "lat": 0.20775341987609863, "tokens": 432}
+{"utt": "tune to classic hits", "gold": "play", "pred": "music", "lat": 0.203902006149292, "tokens": 432}
+{"utt": "delete all events from my calendar", "gold": "calendar", "pred": "calendar", "lat": 0.2101280689239502, "tokens": 433}
+{"utt": "please book me a taxi uber", "gold": "transport", "pred": "transport", "lat": 0.2086184024810791, "tokens": 433}
+{"utt": "thirty minute reminder on meeting for tuesday", "gold": "calendar", "pred": "calendar", "lat": 0.207564115524292, "tokens": 436}
+{"utt": "turn off my first alarm", "gold": "alarm", "pred": "alarm", "lat": 0.2016124725341797, "tokens": 432}
+{"utt": "what time does the first metrolink arrive in the morning", "gold": "transport", "pred": "datetime", "lat": 0.2553081512451172, "tokens": 442}
+{"utt": "call me a taxi olly", "gold": "transport", "pred": "transport", "lat": 0.20201802253723145, "tokens": 433}
+{"utt": "i really enjoy this song", "gold": "music", "pred": "music", "lat": 0.19473624229431152, "tokens": 432}
+{"utt": "what's the weather for my location this week", "gold": "weather", "pred": "weather", "lat": 0.19303679466247559, "tokens": 436}
+{"utt": "what do you think about future", "gold": "general", "pred": "general", "lat": 0.25715208053588867, "tokens": 436}
+{"utt": "open songs from major lazer", "gold": "play", "pred": "play", "lat": 0.19241786003112793, "tokens": 433}
+{"utt": "play the radio please", "gold": "play", "pred": "play", "lat": 0.19151020050048828, "tokens": 431}
+{"utt": "may i have a list of five star hotels in paris", "gold": "qa", "pred": "lists", "lat": 0.19813203811645508, "tokens": 438}
+{"utt": "can you tell me a joke", "gold": "general", "pred": "general", "lat": 0.18338799476623535, "tokens": 433}
+{"utt": "can we go to sun", "gold": "general", "pred": "transport", "lat": 0.1808638572692871, "tokens": 432}
+{"utt": "olly what do i have planned next", "gold": "calendar", "pred": "calendar", "lat": 0.17757296562194824, "tokens": 434}
+{"utt": "play me this mornings show from one hundred and one point nine", "gold": "play", "pred": "play", "lat": 0.18051433563232422, "tokens": 439}
+{"utt": "read some more of the daisy goodwin book for me", "gold": "play", "pred": "general", "lat": 0.24156808853149414, "tokens": 442}
+{"utt": "please check the trending topics on twitter", "gold": "social", "pred": "social", "lat": 0.17544245719909668, "tokens": 434}
+{"utt": "delete the alarm i just set", "gold": "alarm", "pred": "alarm", "lat": 0.1798238754272461, "tokens": 433}
+{"utt": "what shops are round here", "gold": "recommendation", "pred": "recommendation", "lat": 0.20412182807922363, "tokens": 433}
+{"utt": "how is the weather likely to be this week", "gold": "weather", "pred": "weather", "lat": 0.1862499713897705, "tokens": 436}
+{"utt": "speaker volume increase", "gold": "audio", "pred": "audio", "lat": 0.19361615180969238, "tokens": 430}
+{"utt": "please send a mail to my friend divya how are you", "gold": "email", "pred": "email", "lat": 0.2036285400390625, "tokens": 439}
+{"utt": "could you please play the song of michael jackson", "gold": "play", "pred": "play", "lat": 0.20079660415649414, "tokens": 437}
+{"utt": "what day of the week does christmas fall on this year", "gold": "datetime", "pred": "datetime", "lat": 0.26613497734069824, "tokens": 441}
+{"utt": "what's happening in france today", "gold": "news", "pred": "news", "lat": 0.262500524520874, "tokens": 436}
+{"utt": "look up movies near me", "gold": "recommendation", "pred": "recommendation", "lat": 0.2241971492767334, "tokens": 433}
+{"utt": "remove from calendar my medical appointment for today", "gold": "calendar", "pred": "calendar", "lat": 0.19826745986938477, "tokens": 435}
+{"utt": "why is the earth round", "gold": "general", "pred": "qa", "lat": 0.27379775047302246, "tokens": 435}
+{"utt": "play an f. m.", "gold": "play", "pred": "play", "lat": 0.20561456680297852, "tokens": 433}
+{"utt": "when did elvis die", "gold": "qa", "pred": "qa", "lat": 0.20407581329345703, "tokens": 432}
+{"utt": "i was chased by a dog", "gold": "general", "pred": "general", "lat": 0.26960039138793945, "tokens": 436}
+{"utt": "tell me all events for today in my city", "gold": "recommendation", "pred": "calendar", "lat": 0.27671265602111816, "tokens": 439}
+{"utt": "turn office lights off", "gold": "iot", "pred": "iot", "lat": 0.20650863647460938, "tokens": 431}
+{"utt": "tweet mcdonald's down reseda has terrible service", "gold": "social", "pred": "social", "lat": 0.20571184158325195, "tokens": 438}
+{"utt": "radio please", "gold": "play", "pred": "play", "lat": 0.2060234546661377, "tokens": 429}
+{"utt": "hey send a meeting invite to mr. ross for this friday's meeting and block my calendar for friday afternoon", "gold": "calendar", "pred": "calendar", "lat": 0.25716137886047363, "tokens": 452}
+{"utt": "i want dimmer lights", "gold": "iot", "pred": "iot", "lat": 0.19146251678466797, "tokens": 432}
+{"utt": "next", "gold": "play", "pred": "datetime", "lat": 0.18728041648864746, "tokens": 428}
+{"utt": "siri today is what date", "gold": "datetime", "pred": "datetime", "lat": 0.18181610107421875, "tokens": 433}
+{"utt": "i need you to get me up at six am", "gold": "alarm", "pred": "alarm", "lat": 0.18599796295166016, "tokens": 437}
+{"utt": "please remove remainder", "gold": "calendar", "pred": "calendar", "lat": 0.1847681999206543, "tokens": 430}
+{"utt": "wanna netflix and chill", "gold": "general", "pred": "play", "lat": 0.18353009223937988, "tokens": 433}
+{"utt": "remember this email", "gold": "email", "pred": "email", "lat": 0.18698501586914062, "tokens": 430}
+{"utt": "play the last doctor who radio broadcast", "gold": "play", "pred": "play", "lat": 0.1954638957977295, "tokens": 434}
+{"utt": "what happened on the walking dead", "gold": "news", "pred": "news", "lat": 0.2698400020599365, "tokens": 436}
+{"utt": "delete all the events in my calendar", "gold": "calendar", "pred": "calendar", "lat": 0.20767498016357422, "tokens": 434}
+{"utt": "add my car payment on the twelfth in my calendar", "gold": "calendar", "pred": "calendar", "lat": 0.2744772434234619, "tokens": 441}
+{"utt": "give the stock price details of motorolla", "gold": "qa", "pred": "qa", "lat": 0.27298974990844727, "tokens": 438}
+{"utt": "alexa play a mi song of rap and rock one after the other", "gold": "play", "pred": "play", "lat": 0.27530860900878906, "tokens": 444}
+{"utt": "set a reminder for the thirteenth that i have a lunch with dale", "gold": "calendar", "pred": "calendar", "lat": 0.2731602191925049, "tokens": 446}
+{"utt": "set a reminder about todays faculty meeting at four", "gold": "calendar", "pred": "calendar", "lat": 0.1995842456817627, "tokens": 437}
+{"utt": "can you erase the haircut i have scheduled for friday", "gold": "calendar", "pred": "calendar", "lat": 0.20330357551574707, "tokens": 437}
+{"utt": "play me a song by van halen", "gold": "play", "pred": "music", "lat": 0.20092105865478516, "tokens": 435}
+{"utt": "set an alarm for tomorrow at six in the morning", "gold": "alarm", "pred": "alarm", "lat": 0.20552325248718262, "tokens": 437}
+{"utt": "get rid of my current alarms", "gold": "alarm", "pred": "alarm", "lat": 0.2052288055419922, "tokens": 433}
+{"utt": "do i have a sales meeting today", "gold": "calendar", "pred": "calendar", "lat": 0.20459198951721191, "tokens": 434}
+{"utt": "what does the traffic look like on my usual route to work", "gold": "transport", "pred": "transport", "lat": 0.2679555416107178, "tokens": 442}
+{"utt": "what's the current time in eastern standard", "gold": "datetime", "pred": "datetime", "lat": 0.20183157920837402, "tokens": 435}
+{"utt": "fast", "gold": "audio", "pred": "general", "lat": 0.20026254653930664, "tokens": 428}
+{"utt": "weather in paris", "gold": "weather", "pred": "weather", "lat": 0.2007589340209961, "tokens": 430}
+{"utt": "what new emails do i have", "gold": "email", "pred": "email", "lat": 0.19228744506835938, "tokens": 433}
+{"utt": "where jackie chan currently live", "gold": "qa", "pred": "general", "lat": 0.18973541259765625, "tokens": 433}
+{"utt": "how the to do list for today", "gold": "lists", "pred": "lists", "lat": 0.18222713470458984, "tokens": 434}
+{"utt": "play love songs", "gold": "play", "pred": "music", "lat": 0.18148565292358398, "tokens": 430}
+{"utt": "i had a bad day", "gold": "general", "pred": "general", "lat": 0.18871426582336426, "tokens": 432}
+{"utt": "olly tweet a message to a. t. & t. and tell them my service is bad", "gold": "social", "pred": "social", "lat": 0.24848604202270508, "tokens": 449}
+{"utt": "clear my calendar all events", "gold": "calendar", "pred": "calendar", "lat": 0.18734407424926758, "tokens": 432}
+{"utt": "can you please advise", "gold": "general", "pred": "general", "lat": 0.1886277198791504, "tokens": 431}
+{"utt": "are there any good pizza places around here", "gold": "recommendation", "pred": "recommendation", "lat": 0.20307397842407227, "tokens": 436}
+{"utt": "please add list of things to buy for party", "gold": "lists", "pred": "lists", "lat": 0.18768072128295898, "tokens": 436}
+{"utt": "jay's phone number", "gold": "email", "pred": "general", "lat": 0.20154118537902832, "tokens": 431}
+{"utt": "show me the available colors of lights", "gold": "iot", "pred": "iot", "lat": 0.20489048957824707, "tokens": 434}
+{"utt": "what is the current temperature outside", "gold": "weather", "pred": "weather", "lat": 0.19237565994262695, "tokens": 433}
+{"utt": "can you track my emotions based on the way i speak", "gold": "general", "pred": "general", "lat": 0.19237208366394043, "tokens": 438}
+{"utt": "is my schedule for july seventh completely open", "gold": "calendar", "pred": "calendar", "lat": 0.20305252075195312, "tokens": 436}
+{"utt": "what is the time in canada now", "gold": "datetime", "pred": "datetime", "lat": 0.20606756210327148, "tokens": 434}
+{"utt": "i want the light to be a little more red ish", "gold": "iot", "pred": "iot", "lat": 0.21248245239257812, "tokens": 439}
+{"utt": "how have megatel shares done last week", "gold": "qa", "pred": "qa", "lat": 0.2780125141143799, "tokens": 438}
+{"utt": "mute please", "gold": "audio", "pred": "audio", "lat": 0.20428872108459473, "tokens": 429}
+{"utt": "clear out the shopping list", "gold": "lists", "pred": "lists", "lat": 0.20183992385864258, "tokens": 432}
+{"utt": "what time is it in austin", "gold": "datetime", "pred": "datetime", "lat": 0.21079039573669434, "tokens": 434}
+{"utt": "start the coffee machine at three", "gold": "iot", "pred": "iot", "lat": 0.21079683303833008, "tokens": 433}
+{"utt": "play next episode of harry potter by j. k. rowling", "gold": "play", "pred": "play", "lat": 0.2107679843902588, "tokens": 442}
+{"utt": "hold", "gold": "play", "pred": "general", "lat": 0.2045886516571045, "tokens": 428}
+{"utt": "please power down", "gold": "iot", "pred": "iot", "lat": 0.19169902801513672, "tokens": 430}
+{"utt": "set notification from world news", "gold": "news", "pred": "news", "lat": 0.18852996826171875, "tokens": 432}
+{"utt": "new list", "gold": "lists", "pred": "lists", "lat": 0.18825387954711914, "tokens": 429}
+{"utt": "do i have anything planned for the twenty first", "gold": "calendar", "pred": "calendar", "lat": 0.18507671356201172, "tokens": 436}
+{"utt": "give me a weather report for las vegas", "gold": "weather", "pred": "weather", "lat": 0.18465495109558105, "tokens": 435}
+{"utt": "how is the new movie swat", "gold": "recommendation", "pred": "qa", "lat": 0.1846637725830078, "tokens": 434}
+{"utt": "is fongs dine in only", "gold": "takeaway", "pred": "takeaway", "lat": 0.20317816734313965, "tokens": 434}
+{"utt": "how much wood could a woodchuck chuck if a woodchuck could chuck wood", "gold": "general", "pred": "qa", "lat": 0.24747586250305176, "tokens": 447}
+{"utt": "olly what are new drama movies opening this weekend", "gold": "recommendation", "pred": "news", "lat": 0.19519543647766113, "tokens": 436}
+{"utt": "how do i get to the mall", "gold": "transport", "pred": "transport", "lat": 0.19999265670776367, "tokens": 434}
+{"utt": "yesterday at noontime in times square what was the protest about", "gold": "news", "pred": "news", "lat": 0.26944422721862793, "tokens": 444}
+{"utt": "travel book a train ticket", "gold": "transport", "pred": "transport", "lat": 0.20104360580444336, "tokens": 432}
+{"utt": "add tal meeting on twenty first at seven", "gold": "calendar", "pred": "calendar", "lat": 0.2081131935119629, "tokens": 435}
+{"utt": "plan for tomorrow", "gold": "calendar", "pred": "calendar", "lat": 0.2073073387145996, "tokens": 430}
+{"utt": "get me the local train timing to destination cstm", "gold": "transport", "pred": "transport", "lat": 0.2150592803955078, "tokens": 437}
+{"utt": "what is on my to do list", "gold": "lists", "pred": "lists", "lat": 0.21645069122314453, "tokens": 434}
+{"utt": "what is the temperature", "gold": "weather", "pred": "weather", "lat": 0.21430492401123047, "tokens": 431}
+{"utt": "make the lights off", "gold": "iot", "pred": "iot", "lat": 0.20059418678283691, "tokens": 431}
+{"utt": "please play the notebook audio", "gold": "play", "pred": "play", "lat": 0.20168590545654297, "tokens": 432}
+{"utt": "what is the us dollar and euro exchange rate", "gold": "qa", "pred": "qa", "lat": 0.256885290145874, "tokens": 439}
+{"utt": "do i need a jacket", "gold": "weather", "pred": "weather", "lat": 0.1867058277130127, "tokens": 432}
+{"utt": "remind me to move so there is no weight gain", "gold": "calendar", "pred": "calendar", "lat": 0.18992924690246582, "tokens": 438}
+{"utt": "information of recent events", "gold": "calendar", "pred": "news", "lat": 0.17874670028686523, "tokens": 431}
+{"utt": "change the lights to a different hue", "gold": "iot", "pred": "iot", "lat": 0.17778563499450684, "tokens": 434}
+{"utt": "please give me todays forecast for new york city", "gold": "weather", "pred": "weather", "lat": 0.18899130821228027, "tokens": 437}
+{"utt": "olly i need directions to madison street", "gold": "transport", "pred": "transport", "lat": 0.1902625560760498, "tokens": 435}
+{"utt": "new event", "gold": "calendar", "pred": "calendar", "lat": 0.19172120094299316, "tokens": 429}
+{"utt": "where do most celebrities hang out", "gold": "qa", "pred": "recommendation", "lat": 0.22435450553894043, "tokens": 434}
+{"utt": "directions to disney land", "gold": "transport", "pred": "transport", "lat": 0.20049691200256348, "tokens": 433}
+{"utt": "what was george eliot's first november el", "gold": "qa", "pred": "qa", "lat": 0.20638823509216309, "tokens": 437}
+{"utt": "hey reply a mail which i received", "gold": "email", "pred": "email", "lat": 0.20639705657958984, "tokens": 434}
+{"utt": "find some smooth jazz for me", "gold": "play", "pred": "music", "lat": 0.21587777137756348, "tokens": 433}
+{"utt": "play kiss f. m. for me", "gold": "play", "pred": "play", "lat": 0.2156813144683838, "tokens": 435}
+{"utt": "can you let delta know i'm never using them again", "gold": "social", "pred": "general", "lat": 0.2126457691192627, "tokens": 438}
+{"utt": "robot vacuum the living room now", "gold": "iot", "pred": "iot", "lat": 0.20827388763427734, "tokens": 433}
+{"utt": "send an alert before meeting", "gold": "calendar", "pred": "calendar", "lat": 0.1973576545715332, "tokens": 432}
+{"utt": "i want to hear the bob cesca show", "gold": "play", "pred": "play", "lat": 0.19737625122070312, "tokens": 436}
+{"utt": "how would you describe a ball", "gold": "qa", "pred": "general", "lat": 0.2538106441497803, "tokens": 436}
+{"utt": "what are the events next week", "gold": "calendar", "pred": "calendar", "lat": 0.19509506225585938, "tokens": 433}
+{"utt": "road traffic", "gold": "transport", "pred": "transport", "lat": 0.1825413703918457, "tokens": 429}
+{"utt": "remind me my mom's birthday a week before", "gold": "calendar", "pred": "calendar", "lat": 0.17499089241027832, "tokens": 437}
+{"utt": "will you mark that i have a meeting with tom at three tomorrow", "gold": "calendar", "pred": "calendar", "lat": 0.18771648406982422, "tokens": 440}
+{"utt": "make a call to", "gold": "email", "pred": "general", "lat": 0.1958754062652588, "tokens": 431}
+{"utt": "tell me the time in this time zone", "gold": "datetime", "pred": "datetime", "lat": 0.20252227783203125, "tokens": 435}
+{"utt": "open twitter send message", "gold": "social", "pred": "social", "lat": 0.20218205451965332, "tokens": 431}
+{"utt": "light up the lights in the kitchen", "gold": "iot", "pred": "iot", "lat": 0.20697021484375, "tokens": 434}
+{"utt": "check time of ten thousand eight hundred and eighty seven train from luni station on tuesday", "gold": "transport", "pred": "transport", "lat": 0.276989221572876, "tokens": 448}
+{"utt": "what was the first movie of morgan freeman", "gold": "qa", "pred": "qa", "lat": 0.28009867668151855, "tokens": 440}
+{"utt": "social media", "gold": "social", "pred": "social", "lat": 0.2148115634918213, "tokens": 429}
+{"utt": "remind me about", "gold": "calendar", "pred": "calendar", "lat": 0.21143436431884766, "tokens": 431}
+{"utt": "remind me to start getting ready by five p. m. please", "gold": "calendar", "pred": "calendar", "lat": 0.20673251152038574, "tokens": 441}
+{"utt": "olly please list the best clothing shops near me", "gold": "recommendation", "pred": "recommendation", "lat": 0.21864962577819824, "tokens": 437}
+{"utt": "do i have anything going on", "gold": "calendar", "pred": "calendar", "lat": 0.20121002197265625, "tokens": 433}
+{"utt": "tell me how are the results of assembly elections in delhi going to come out", "gold": "news", "pred": "general", "lat": 0.24335408210754395, "tokens": 446}
+{"utt": "please play radio station one right now", "gold": "play", "pred": "play", "lat": 0.1775517463684082, "tokens": 434}
+{"utt": "could you reschedule my meeting", "gold": "calendar", "pred": "calendar", "lat": 0.17786216735839844, "tokens": 433}
+{"utt": "what is the email address for tessa", "gold": "email", "pred": "email", "lat": 0.1778867244720459, "tokens": 435}
+{"utt": "alert me at the time of the event", "gold": "calendar", "pred": "calendar", "lat": 0.18304228782653809, "tokens": 435}
+{"utt": "search the item", "gold": "lists", "pred": "general", "lat": 0.18415188789367676, "tokens": 430}
+{"utt": "has my calendar been updated in the last ten minutes", "gold": "calendar", "pred": "calendar", "lat": 0.18731045722961426, "tokens": 437}
+{"utt": "which song is this one", "gold": "music", "pred": "music", "lat": 0.19597530364990234, "tokens": 432}
+{"utt": "what events are happening soon", "gold": "recommendation", "pred": "calendar", "lat": 0.21628594398498535, "tokens": 432}
+{"utt": "play radio with nonstop songs", "gold": "play", "pred": "play", "lat": 0.21629714965820312, "tokens": 433}
+{"utt": "am i free at four p. m.", "gold": "calendar", "pred": "datetime", "lat": 0.2151021957397461, "tokens": 436}
+{"utt": "what is the most current exchange rate in china", "gold": "qa", "pred": "qa", "lat": 0.2798960208892822, "tokens": 439}
+{"utt": "mute for fifteen minutes", "gold": "audio", "pred": "audio", "lat": 0.21548151969909668, "tokens": 431}
+{"utt": "dollar rate at present", "gold": "qa", "pred": "qa", "lat": 0.21469664573669434, "tokens": 432}
+{"utt": "give me some good sounds", "gold": "play", "pred": "audio", "lat": 0.2123556137084961, "tokens": 432}
+{"utt": "siri please turn the lights off in the bathroom", "gold": "iot", "pred": "iot", "lat": 0.20859980583190918, "tokens": 437}
+{"utt": "olly let's hear wgrr one hundred and three point five", "gold": "play", "pred": "music", "lat": 0.19060277938842773, "tokens": 439}
+{"utt": "how long will it take to get to the airport", "gold": "transport", "pred": "transport", "lat": 0.19025945663452148, "tokens": 437}
+{"utt": "block one hour from ten tomorrow morning", "gold": "calendar", "pred": "calendar", "lat": 0.19217395782470703, "tokens": 434}
+{"utt": "turn off my alarm", "gold": "alarm", "pred": "alarm", "lat": 0.19053411483764648, "tokens": 431}
+{"utt": "please show me the list that i have", "gold": "lists", "pred": "lists", "lat": 0.18116164207458496, "tokens": 435}
+{"utt": "start the dogwalking playlist", "gold": "play", "pred": "play", "lat": 0.1903550624847412, "tokens": 432}
+{"utt": "tweet that product sucks", "gold": "social", "pred": "social", "lat": 0.19005584716796875, "tokens": 431}
+{"utt": "what is arnold schwarzenegger's birthday", "gold": "qa", "pred": "datetime", "lat": 0.26601290702819824, "tokens": 441}
+{"utt": "olly anything else left on the list", "gold": "lists", "pred": "lists", "lat": 0.20469188690185547, "tokens": 434}
+{"utt": "new meeting add bill and malinda as attendees", "gold": "calendar", "pred": "calendar", "lat": 0.20433378219604492, "tokens": 436}
+{"utt": "currency exchange", "gold": "qa", "pred": "qa", "lat": 0.2060861587524414, "tokens": 429}
+{"utt": "can you remind my next meeting with my boss one hour before it will happen", "gold": "calendar", "pred": "calendar", "lat": 0.20697975158691406, "tokens": 442}
+{"utt": "current time in japan", "gold": "datetime", "pred": "datetime", "lat": 0.2202773094177246, "tokens": 431}
+{"utt": "olly turn the light off in the living room", "gold": "iot", "pred": "iot", "lat": 0.21436858177185059, "tokens": 436}
+{"utt": "is it afternoon yet", "gold": "datetime", "pred": "datetime", "lat": 0.215043306350708, "tokens": 431}
+{"utt": "i need you to tweet a complaint", "gold": "social", "pred": "social", "lat": 0.1872727870941162, "tokens": 434}
+{"utt": "start the gilmore guys", "gold": "play", "pred": "play", "lat": 0.19125080108642578, "tokens": 433}
+{"utt": "make the lights pink", "gold": "iot", "pred": "iot", "lat": 0.1909186840057373, "tokens": 431}
+{"utt": "how's the weather in the capital city", "gold": "weather", "pred": "weather", "lat": 0.18316984176635742, "tokens": 435}
+{"utt": "what is the time in another city", "gold": "datetime", "pred": "datetime", "lat": 0.18383097648620605, "tokens": 434}
+{"utt": "my desire is to listen to some country music", "gold": "play", "pred": "music", "lat": 0.17482638359069824, "tokens": 436}
+{"utt": "new york", "gold": "transport", "pred": "news", "lat": 0.1792888641357422, "tokens": 429}
+{"utt": "who is this on the radio", "gold": "music", "pred": "play", "lat": 0.1792736053466797, "tokens": 433}
+{"utt": "cease operating lights", "gold": "iot", "pred": "iot", "lat": 0.19360613822937012, "tokens": 431}
+{"utt": "set the alarm off", "gold": "alarm", "pred": "alarm", "lat": 0.1904604434967041, "tokens": 431}
+{"utt": "how about you", "gold": "general", "pred": "general", "lat": 0.190643310546875, "tokens": 430}
+{"utt": "tell me the temperature", "gold": "weather", "pred": "weather", "lat": 0.19763541221618652, "tokens": 431}
+{"utt": "save event for five p. m. to six p. m. on march eighteenth", "gold": "calendar", "pred": "calendar", "lat": 0.1963634490966797, "tokens": 445}
+{"utt": "how many hours distance is between my location and new york", "gold": "datetime", "pred": "transport", "lat": 0.28398966789245605, "tokens": 441}
+{"utt": "what time does the first train depart from chicago", "gold": "transport", "pred": "transport", "lat": 0.20994138717651367, "tokens": 436}
+{"utt": "olly cancel all soccer practice alarms", "gold": "alarm", "pred": "alarm", "lat": 0.2093217372894287, "tokens": 433}
+{"utt": "check unread emails from amy", "gold": "email", "pred": "email", "lat": 0.20673489570617676, "tokens": 432}
+{"utt": "set my alarm for seven am", "gold": "alarm", "pred": "alarm", "lat": 0.2055068016052246, "tokens": 433}
+{"utt": "do i have a grocery list ready", "gold": "lists", "pred": "lists", "lat": 0.20442652702331543, "tokens": 434}
+{"utt": "show me nearby musical events", "gold": "recommendation", "pred": "recommendation", "lat": 0.21871638298034668, "tokens": 433}
+{"utt": "play my radio station", "gold": "play", "pred": "play", "lat": 0.19625234603881836, "tokens": 431}
+{"utt": "give me a cooking tutorial", "gold": "cooking", "pred": "cooking", "lat": 0.20760154724121094, "tokens": 433}
+{"utt": "just add a new email in my contacts from michael", "gold": "email", "pred": "email", "lat": 0.19034862518310547, "tokens": 437}
+{"utt": "update to current time", "gold": "datetime", "pred": "datetime", "lat": 0.17820048332214355, "tokens": 431}
+{"utt": "i'm so happy today i got tickets for the concert", "gold": "general", "pred": "play", "lat": 0.19394397735595703, "tokens": 438}
+{"utt": "play the romantic songs", "gold": "play", "pred": "music", "lat": 0.20366764068603516, "tokens": 431}
+{"utt": "and the darkness has fallen", "gold": "iot", "pred": "general", "lat": 0.20307564735412598, "tokens": 432}
+{"utt": "please remove this event from my calendar", "gold": "calendar", "pred": "calendar", "lat": 0.21052289009094238, "tokens": 434}
+{"utt": "remove my car payment on my calendar", "gold": "lists", "pred": "calendar", "lat": 0.20962882041931152, "tokens": 434}
+{"utt": "remind this event in future", "gold": "calendar", "pred": "calendar", "lat": 0.21451115608215332, "tokens": 433}
+{"utt": "recite the schedules of the list", "gold": "lists", "pred": "lists", "lat": 0.22646307945251465, "tokens": 434}
+{"utt": "olly how many tornadoes have there been this month", "gold": "general", "pred": "qa", "lat": 0.278106689453125, "tokens": 440}
+{"utt": "does pink have a new baby", "gold": "qa", "pred": "general", "lat": 0.21454358100891113, "tokens": 433}
+{"utt": "tweet esurance and tell them they suck", "gold": "social", "pred": "social", "lat": 0.20263266563415527, "tokens": 435}
+{"utt": "turn my morning alarm on", "gold": "alarm", "pred": "alarm", "lat": 0.20159173011779785, "tokens": 432}
+{"utt": "please summarize the latest george r. r. martin ice and fire book", "gold": "qa", "pred": "general", "lat": 0.26291847229003906, "tokens": 445}
+{"utt": "what new email says", "gold": "email", "pred": "email", "lat": 0.19820165634155273, "tokens": 431}
+{"utt": "what's the latest news from c. n. n. please", "gold": "news", "pred": "news", "lat": 0.1832571029663086, "tokens": 440}
+{"utt": "hey cancel all my other meetings and calls for second march as it is jim's birthday tag it as an event in your calendar", "gold": "calendar", "pred": "calendar", "lat": 0.24573111534118652, "tokens": 455}
+{"utt": "describe the new football game rules", "gold": "general", "pred": "qa", "lat": 0.2526082992553711, "tokens": 436}
+{"utt": "do i have any incoming emails", "gold": "email", "pred": "email", "lat": 0.18861699104309082, "tokens": 433}
+{"utt": "what time is my appointment on april fourth", "gold": "calendar", "pred": "calendar", "lat": 0.18676972389221191, "tokens": 435}
+{"utt": "reply to dad write i will be late", "gold": "email", "pred": "general", "lat": 0.18682265281677246, "tokens": 435}
+{"utt": "add a reminder for april twenty as my bro's birthday", "gold": "calendar", "pred": "calendar", "lat": 0.19680261611938477, "tokens": 438}
+{"utt": "someone play the radio", "gold": "play", "pred": "play", "lat": 0.21775197982788086, "tokens": 431}
+{"utt": "play only my list", "gold": "play", "pred": "play", "lat": 0.22219491004943848, "tokens": 431}
+{"utt": "remove milk from my grocery list", "gold": "lists", "pred": "lists", "lat": 0.21723651885986328, "tokens": 433}
+{"utt": "add detergent to the list of things i need to buy", "gold": "lists", "pred": "lists", "lat": 0.22322559356689453, "tokens": 438}
+{"utt": "when's mark lanegan's next album out", "gold": "qa", "pred": "qa", "lat": 0.2757861614227295, "tokens": 439}
+{"utt": "how much is the us dollar worth in canada", "gold": "qa", "pred": "qa", "lat": 0.22229743003845215, "tokens": 436}
+{"utt": "resume harry potter from the place i have stopped listening to last time", "gold": "play", "pred": "general", "lat": 0.26709508895874023, "tokens": 445}
+{"utt": "book my train ticket from las vegas to los angeles", "gold": "transport", "pred": "transport", "lat": 0.21130156517028809, "tokens": 438}
+{"utt": "please rate current song as five stars", "gold": "music", "pred": "music", "lat": 0.18316078186035156, "tokens": 434}
+{"utt": "please archive my read messages", "gold": "email", "pred": "email", "lat": 0.17664051055908203, "tokens": 432}
+{"utt": "please search the internet and display the suitable youtube videos for cooking italian foods", "gold": "cooking", "pred": "cooking", "lat": 0.274402379989624, "tokens": 445}
+{"utt": "tell comcast i hate them", "gold": "social", "pred": "social", "lat": 0.18103265762329102, "tokens": 433}
+{"utt": "fastest route to turiellos", "gold": "transport", "pred": "transport", "lat": 0.18012022972106934, "tokens": 435}
+{"utt": "save this song to playlist", "gold": "music", "pred": "music", "lat": 0.18933367729187012, "tokens": 432}
+{"utt": "what is the weather in beijing", "gold": "weather", "pred": "weather", "lat": 0.2018575668334961, "tokens": 434}
+{"utt": "today is what date", "gold": "datetime", "pred": "datetime", "lat": 0.20173311233520508, "tokens": 431}
+{"utt": "send report to consumer service", "gold": "social", "pred": "social", "lat": 0.20569968223571777, "tokens": 432}
+{"utt": "it's dirty here make some noise", "gold": "iot", "pred": "general", "lat": 0.20422911643981934, "tokens": 434}
+{"utt": "what ingredient can be used instead of saffron", "gold": "cooking", "pred": "cooking", "lat": 0.233367919921875, "tokens": 438}
+{"utt": "i need an email to be sent to comcastcom about my service issues", "gold": "email", "pred": "email", "lat": 0.21880602836608887, "tokens": 442}
+{"utt": "remind me please", "gold": "calendar", "pred": "calendar", "lat": 0.20496082305908203, "tokens": 431}
+{"utt": "internet please", "gold": "general", "pred": "general", "lat": 0.19602274894714355, "tokens": 429}
+{"utt": "details on person", "gold": "qa", "pred": "general", "lat": 0.19604945182800293, "tokens": 430}
+{"utt": "i want the smart socket off now", "gold": "iot", "pred": "iot", "lat": 0.19582080841064453, "tokens": 434}
+{"utt": "will you remind me of the dentist appointment i have in two hours", "gold": "calendar", "pred": "calendar", "lat": 0.2544748783111572, "tokens": 443}
+{"utt": "did the price of walmart stock go up or down", "gold": "qa", "pred": "qa", "lat": 0.25392627716064453, "tokens": 440}
+{"utt": "my choice to play an audio from first", "gold": "play", "pred": "play", "lat": 0.17188119888305664, "tokens": 435}
+{"utt": "add business contacts to contact list", "gold": "lists", "pred": "lists", "lat": 0.17981243133544922, "tokens": 433}
+{"utt": "important house information", "gold": "lists", "pred": "general", "lat": 0.1846179962158203, "tokens": 430}
+{"utt": "what artist is this", "gold": "music", "pred": "music", "lat": 0.1859140396118164, "tokens": 431}
+{"utt": "send mom an email now", "gold": "email", "pred": "email", "lat": 0.18593263626098633, "tokens": 432}
+{"utt": "what is the plan today", "gold": "calendar", "pred": "calendar", "lat": 0.19706058502197266, "tokens": 432}
+{"utt": "lead the way to the place", "gold": "transport", "pred": "recommendation", "lat": 0.23757076263427734, "tokens": 434}
+{"utt": "what all goes into a red velvet cake", "gold": "cooking", "pred": "cooking", "lat": 0.2927110195159912, "tokens": 439}
+{"utt": "thanksgiving turkey cooking procedure in five sentences is what", "gold": "cooking", "pred": "cooking", "lat": 0.29289746284484863, "tokens": 441}
+{"utt": "i would like to hear some good funny jokes", "gold": "general", "pred": "general", "lat": 0.27118945121765137, "tokens": 439}
+{"utt": "friend updates", "gold": "general", "pred": "social", "lat": 0.2106800079345703, "tokens": 429}
+{"utt": "clear haircut today", "gold": "calendar", "pred": "general", "lat": 0.21120357513427734, "tokens": 430}
+{"utt": "drive the car and bring my friends over", "gold": "general", "pred": "transport", "lat": 0.2099165916442871, "tokens": 435}
+{"utt": "ask trivia questions", "gold": "general", "pred": "qa", "lat": 0.19881629943847656, "tokens": 430}
+{"utt": "tweet to google costumer service my new nexus phone stop working help please", "gold": "social", "pred": "social", "lat": 0.19219756126403809, "tokens": 441}
+{"utt": "open bad religion folder", "gold": "play", "pred": "general", "lat": 0.1921079158782959, "tokens": 431}
+{"utt": "remind me about this", "gold": "calendar", "pred": "calendar", "lat": 0.19817447662353516, "tokens": 432}
+{"utt": "what day does easter fall on", "gold": "datetime", "pred": "datetime", "lat": 0.1976175308227539, "tokens": 434}
+{"utt": "this new email should be added to my contact", "gold": "email", "pred": "email", "lat": 0.19727492332458496, "tokens": 436}
+{"utt": "give me the time of the events", "gold": "calendar", "pred": "calendar", "lat": 0.19420361518859863, "tokens": 434}
+{"utt": "mute the music", "gold": "audio", "pred": "audio", "lat": 0.19379115104675293, "tokens": 430}
+{"utt": "get me a person a. s. a. p.", "gold": "social", "pred": "general", "lat": 0.1937408447265625, "tokens": 439}
+{"utt": "do you know any jokes", "gold": "general", "pred": "general", "lat": 0.21694421768188477, "tokens": 432}
+{"utt": "i want to see the news", "gold": "news", "pred": "news", "lat": 0.2221677303314209, "tokens": 433}
+{"utt": "play my favorite podcast please", "gold": "play", "pred": "play", "lat": 0.21569347381591797, "tokens": 432}
+{"utt": "how to get somewhere", "gold": "transport", "pred": "transport", "lat": 0.21626615524291992, "tokens": 431}
+{"utt": "show me my latest social media activity", "gold": "social", "pred": "social", "lat": 0.21653461456298828, "tokens": 434}
+{"utt": "turn on the robot vacuum cleaner", "gold": "iot", "pred": "iot", "lat": 0.21727609634399414, "tokens": 433}
+{"utt": "i would like the like in the kitchen to be a different color", "gold": "iot", "pred": "iot", "lat": 0.21657419204711914, "tokens": 440}
+{"utt": "list of famous biryani recipes", "gold": "cooking", "pred": "cooking", "lat": 0.3007180690765381, "tokens": 438}
+{"utt": "disable my okug", "gold": "iot", "pred": "general", "lat": 0.18384933471679688, "tokens": 431}
+{"utt": "i need a ride home", "gold": "transport", "pred": "transport", "lat": 0.1871964931488037, "tokens": 432}
+{"utt": "what year did george clooney start acting", "gold": "qa", "pred": "qa", "lat": 0.1909170150756836, "tokens": 436}
+{"utt": "what is elvis favorite ride", "gold": "qa", "pred": "qa", "lat": 0.18941593170166016, "tokens": 433}
+{"utt": "do i have any new emails from kellogg", "gold": "email", "pred": "email", "lat": 0.19055652618408203, "tokens": 436}
+{"utt": "veganism", "gold": "general", "pred": "general", "lat": 0.19843077659606934, "tokens": 430}
+{"utt": "check my emails for something from name", "gold": "email", "pred": "email", "lat": 0.19809865951538086, "tokens": 434}
+{"utt": "what does the email say that was sent thirty minutes ago from mom", "gold": "email", "pred": "email", "lat": 0.2875940799713135, "tokens": 443}
+{"utt": "what sound does a dog make", "gold": "general", "pred": "qa", "lat": 0.284163236618042, "tokens": 436}
+{"utt": "what is the timing of bagmati express", "gold": "transport", "pred": "datetime", "lat": 0.2178657054901123, "tokens": 436}
+{"utt": "set a reminder up next month to get my oil changed", "gold": "calendar", "pred": "calendar", "lat": 0.2907235622406006, "tokens": 441}
+{"utt": "what alarms did i set today", "gold": "alarm", "pred": "alarm", "lat": 0.21722960472106934, "tokens": 433}
+{"utt": "remind me about the party tomorrow", "gold": "calendar", "pred": "calendar", "lat": 0.21650123596191406, "tokens": 434}
+{"utt": "wedding wishes", "gold": "social", "pred": "general", "lat": 0.21728181838989258, "tokens": 430}
+{"utt": "please define forensic", "gold": "qa", "pred": "qa", "lat": 0.21694254875183105, "tokens": 430}
+{"utt": "what's the best way to sheffield", "gold": "transport", "pred": "transport", "lat": 0.18085813522338867, "tokens": 435}
+{"utt": "check my new emails and tell me what are they about", "gold": "email", "pred": "email", "lat": 0.18051719665527344, "tokens": 438}
+{"utt": "set a new alarm for that time", "gold": "alarm", "pred": "alarm", "lat": 0.18296217918395996, "tokens": 434}
+{"utt": "what's sensational in time of india", "gold": "news", "pred": "news", "lat": 0.18196821212768555, "tokens": 434}
+{"utt": "new pop music", "gold": "play", "pred": "music", "lat": 0.18352556228637695, "tokens": 430}
+{"utt": "what time will the soccer match be tonight", "gold": "calendar", "pred": "datetime", "lat": 0.18413710594177246, "tokens": 435}
+{"utt": "remind me about my anniversary in one day advance", "gold": "calendar", "pred": "calendar", "lat": 0.1831514835357666, "tokens": 437}
+{"utt": "please send mom and dad an email asking how they are", "gold": "email", "pred": "email", "lat": 0.2062227725982666, "tokens": 438}
+{"utt": "do i have anything set for the fourth of july this year", "gold": "calendar", "pred": "calendar", "lat": 0.2789580821990967, "tokens": 443}
+{"utt": "remind me every monday to take out the trash", "gold": "calendar", "pred": "calendar", "lat": 0.20752954483032227, "tokens": 437}
+{"utt": "consequences to actions", "gold": "qa", "pred": "general", "lat": 0.27964043617248535, "tokens": 434}
+{"utt": "please play the radio gaga song", "gold": "play", "pred": "play", "lat": 0.21062254905700684, "tokens": 434}
+{"utt": "what's happening around town", "gold": "recommendation", "pred": "news", "lat": 0.20936918258666992, "tokens": 432}
+{"utt": "remind", "gold": "calendar", "pred": "calendar", "lat": 0.2110002040863037, "tokens": 429}
+{"utt": "play the song let it go", "gold": "play", "pred": "play", "lat": 0.21086335182189941, "tokens": 433}
+{"utt": "turn off sound", "gold": "audio", "pred": "audio", "lat": 0.1974940299987793, "tokens": 430}
+{"utt": "increase the brightness of the lights", "gold": "iot", "pred": "iot", "lat": 0.18641901016235352, "tokens": 433}
+{"utt": "i like senatra songs", "gold": "music", "pred": "music", "lat": 0.181196928024292, "tokens": 432}
+{"utt": "is soft cheese better than hard", "gold": "cooking", "pred": "qa", "lat": 0.24711346626281738, "tokens": 436}
+{"utt": "for how many years was abraham lincoln president of united states", "gold": "qa", "pred": "qa", "lat": 0.24793243408203125, "tokens": 443}
+{"utt": "text an email to donna hey what are you doing today", "gold": "email", "pred": "email", "lat": 0.1775069236755371, "tokens": 438}
+{"utt": "start the vacuum", "gold": "iot", "pred": "iot", "lat": 0.17973947525024414, "tokens": 430}
+{"utt": "describe about the computer hard disk", "gold": "qa", "pred": "general", "lat": 0.17998409271240234, "tokens": 433}
+{"utt": "what is the weather for this week", "gold": "weather", "pred": "weather", "lat": 0.18877315521240234, "tokens": 434}
+{"utt": "will it rain tomorrow", "gold": "weather", "pred": "weather", "lat": 0.2021186351776123, "tokens": 431}
+{"utt": "check recent to do list", "gold": "lists", "pred": "lists", "lat": 0.20662474632263184, "tokens": 432}
+{"utt": "get rid of tax list from nineteen ninety", "gold": "lists", "pred": "lists", "lat": 0.21049976348876953, "tokens": 435}
+{"utt": "schedule taxi pickup for monday at noon", "gold": "transport", "pred": "transport", "lat": 0.21286416053771973, "tokens": 434}
+{"utt": "tell me how to make a poor boy sandwich", "gold": "cooking", "pred": "cooking", "lat": 0.2836756706237793, "tokens": 440}
+{"utt": "find a taxi to book", "gold": "transport", "pred": "transport", "lat": 0.21159768104553223, "tokens": 432}
+{"utt": "show me the best recipe for spaghetti", "gold": "cooking", "pred": "cooking", "lat": 0.22233295440673828, "tokens": 435}
+{"utt": "locate the email to giant eagle and put it into my contact list", "gold": "email", "pred": "email", "lat": 0.2599372863769531, "tokens": 443}
+{"utt": "clear my calendar for saturday", "gold": "calendar", "pred": "calendar", "lat": 0.18395614624023438, "tokens": 433}
+{"utt": "refer local current events", "gold": "recommendation", "pred": "news", "lat": 0.18254756927490234, "tokens": 431}
+{"utt": "find naty from my contacts and send her an email", "gold": "email", "pred": "email", "lat": 0.24152684211730957, "tokens": 441}
+{"utt": "remove my appointment with my doctor on saturday please", "gold": "calendar", "pred": "calendar", "lat": 0.18282103538513184, "tokens": 437}
+{"utt": "email jerry regarding the meeting", "gold": "email", "pred": "email", "lat": 0.17812514305114746, "tokens": 433}
+{"utt": "olly play next recording", "gold": "play", "pred": "play", "lat": 0.18702101707458496, "tokens": 431}
+{"utt": "inform my group that the new meeting date is tomorrow", "gold": "calendar", "pred": "calendar", "lat": 0.1991441249847412, "tokens": 437}
+{"utt": "what is mr. taxi's phone number it is in my contacts", "gold": "email", "pred": "general", "lat": 0.19924592971801758, "tokens": 440}
+{"utt": "please add supervision to my calendar", "gold": "calendar", "pred": "calendar", "lat": 0.20312094688415527, "tokens": 433}
+{"utt": "turn down lights", "gold": "iot", "pred": "iot", "lat": 0.20547914505004883, "tokens": 430}
+{"utt": "what is the time in china", "gold": "datetime", "pred": "datetime", "lat": 0.2091224193572998, "tokens": 433}
+{"utt": "book train best deal", "gold": "transport", "pred": "transport", "lat": 0.21333718299865723, "tokens": 431}
+{"utt": "when was the bolshoi theater constructed", "gold": "qa", "pred": "qa", "lat": 0.2777106761932373, "tokens": 438}
+{"utt": "when is the birth date of taylor lautner", "gold": "qa", "pred": "qa", "lat": 0.26677751541137695, "tokens": 440}
+{"utt": "where is the kiss concert", "gold": "calendar", "pred": "recommendation", "lat": 0.21785664558410645, "tokens": 433}
+{"utt": "how far is canada from my current location", "gold": "qa", "pred": "datetime", "lat": 0.2551918029785156, "tokens": 438}
+{"utt": "where can i get a shot of tequila and some to go mexican food", "gold": "takeaway", "pred": "takeaway", "lat": 0.2832772731781006, "tokens": 447}
+{"utt": "say the list", "gold": "lists", "pred": "lists", "lat": 0.1854851245880127, "tokens": 430}
+{"utt": "what is leonardo dicaprio's networth", "gold": "qa", "pred": "qa", "lat": 0.25286126136779785, "tokens": 441}
+{"utt": "add new email to my contacts macs at gmail dot com", "gold": "email", "pred": "email", "lat": 0.18280911445617676, "tokens": 439}
+{"utt": "please make me coffee without sweetener", "gold": "iot", "pred": "cooking", "lat": 0.29388999938964844, "tokens": 438}
+{"utt": "don't speak for an hour", "gold": "audio", "pred": "general", "lat": 0.20593476295471191, "tokens": 433}
+{"utt": "remind me to pick up linda at five in the evening on seventh", "gold": "calendar", "pred": "calendar", "lat": 0.2778315544128418, "tokens": 445}
+{"utt": "add an alarm for tomorrow morning at six am", "gold": "alarm", "pred": "alarm", "lat": 0.21387004852294922, "tokens": 436}
+{"utt": "yes or no tomorrow's temperature is to be hot", "gold": "weather", "pred": "weather", "lat": 0.2105560302734375, "tokens": 437}
+{"utt": "what is new news for today", "gold": "news", "pred": "news", "lat": 0.21736526489257812, "tokens": 433}
+{"utt": "put my dinner at red lobster on the calendar for today at nine", "gold": "calendar", "pred": "calendar", "lat": 0.2809739112854004, "tokens": 443}
+{"utt": "please read my facebook feed", "gold": "social", "pred": "social", "lat": 0.21797800064086914, "tokens": 432}
+{"utt": "i want to eat some spicy thing", "gold": "takeaway", "pred": "cooking", "lat": 0.21299123764038086, "tokens": 435}
+{"utt": "delete from playlist my old english songs list", "gold": "lists", "pred": "music", "lat": 0.1916508674621582, "tokens": 435}
+{"utt": "can you tell me about the traffic", "gold": "transport", "pred": "transport", "lat": 0.19429636001586914, "tokens": 434}
+{"utt": "get todays climate forecast here", "gold": "weather", "pred": "weather", "lat": 0.1897733211517334, "tokens": 433}
+{"utt": "knock knock", "gold": "general", "pred": "general", "lat": 0.1894228458404541, "tokens": 430}
+{"utt": "report weather for thirty three thousand seven hundred and seventy four", "gold": "weather", "pred": "weather", "lat": 0.1848158836364746, "tokens": 438}
+{"utt": "submit a negative review about a company", "gold": "social", "pred": "social", "lat": 0.18920373916625977, "tokens": 434}
+{"utt": "change my light color to blue and please turn off the kitchen light", "gold": "iot", "pred": "iot", "lat": 0.25684213638305664, "tokens": 443}
+{"utt": "it is a sunny day today right", "gold": "weather", "pred": "datetime", "lat": 0.20596551895141602, "tokens": 434}
+{"utt": "what's was the upcoming event", "gold": "calendar", "pred": "calendar", "lat": 0.20642304420471191, "tokens": 433}
+{"utt": "move to the next episode of hipsterhood", "gold": "play", "pred": "play", "lat": 0.2058582305908203, "tokens": 436}
+{"utt": "play pandora nineties dance party", "gold": "play", "pred": "play", "lat": 0.2047433853149414, "tokens": 434}
+{"utt": "what time is it in a city", "gold": "datetime", "pred": "datetime", "lat": 0.2047438621520996, "tokens": 434}
+{"utt": "turn on an alarm for three thirty p. m. today", "gold": "alarm", "pred": "alarm", "lat": 0.28467583656311035, "tokens": 442}
+{"utt": "did i email tom on the subject of gun control", "gold": "email", "pred": "email", "lat": 0.21649599075317383, "tokens": 437}
+{"utt": "house lights blue", "gold": "iot", "pred": "iot", "lat": 0.20352745056152344, "tokens": 430}
+{"utt": "which teams are playing today in the premier league", "gold": "news", "pred": "news", "lat": 0.20289230346679688, "tokens": 436}
+{"utt": "can you change the volume at", "gold": "audio", "pred": "audio", "lat": 0.20348834991455078, "tokens": 433}
+{"utt": "i need some rap", "gold": "play", "pred": "music", "lat": 0.1960909366607666, "tokens": 431}
+{"utt": "please change the light colors to red", "gold": "iot", "pred": "iot", "lat": 0.19890689849853516, "tokens": 434}
+{"utt": "olly how long should i boil the egg", "gold": "cooking", "pred": "cooking", "lat": 0.2292943000793457, "tokens": 436}
+{"utt": "send an email to this contact", "gold": "email", "pred": "email", "lat": 0.1829981803894043, "tokens": 433}
+{"utt": "remind me the meeting with allen on fifteenth march", "gold": "calendar", "pred": "calendar", "lat": 0.1913447380065918, "tokens": 438}
+{"utt": "turn off the lamps", "gold": "iot", "pred": "iot", "lat": 0.20894336700439453, "tokens": 431}
+{"utt": "iphone seven description", "gold": "qa", "pred": "general", "lat": 0.20966792106628418, "tokens": 430}
+{"utt": "please open chess game i would like to play with you", "gold": "play", "pred": "play", "lat": 0.20943093299865723, "tokens": 438}
+{"utt": "what is the time in beijing", "gold": "datetime", "pred": "datetime", "lat": 0.21575450897216797, "tokens": 434}
+{"utt": "play music from my rock list", "gold": "play", "pred": "music", "lat": 0.21161317825317383, "tokens": 433}
+{"utt": "has anyone commented on my status", "gold": "social", "pred": "social", "lat": 0.21569108963012695, "tokens": 433}
+{"utt": "how do i set my coffee machine to make coffee", "gold": "iot", "pred": "iot", "lat": 0.2286837100982666, "tokens": 437}
+{"utt": "clear everything off my calendar for the rest of the year", "gold": "calendar", "pred": "calendar", "lat": 0.22080254554748535, "tokens": 438}
+{"utt": "please book train ticket from mumbai to sangli for tomorrow morning", "gold": "transport", "pred": "transport", "lat": 0.2035832405090332, "tokens": 440}
+{"utt": "show me direction to my home", "gold": "transport", "pred": "transport", "lat": 0.20287728309631348, "tokens": 433}
+{"utt": "open the radio app", "gold": "play", "pred": "play", "lat": 0.20258378982543945, "tokens": 431}
+{"utt": "resume born to run", "gold": "play", "pred": "general", "lat": 0.19254565238952637, "tokens": 431}
+{"utt": "please read new emails", "gold": "email", "pred": "email", "lat": 0.19623565673828125, "tokens": 431}
+{"utt": "i would like to hear aretha franklin's call me after this song", "gold": "play", "pred": "music", "lat": 0.26229023933410645, "tokens": 445}
+{"utt": "send an email to mom to tell her wyatt's birthday party is on sunday", "gold": "email", "pred": "email", "lat": 0.18174123764038086, "tokens": 443}
+{"utt": "what day is the fifth", "gold": "datetime", "pred": "datetime", "lat": 0.19536566734313965, "tokens": 432}
+{"utt": "i want it to be able to tell me statistics about things it's done for me like how often i've eaten out this month", "gold": "general", "pred": "calendar", "lat": 0.2766118049621582, "tokens": 456}
+{"utt": "remind me tonight to pick up my dry cleaning at eight p. m.", "gold": "calendar", "pred": "calendar", "lat": 0.2762794494628906, "tokens": 446}
+{"utt": "decrease twenty percent", "gold": "audio", "pred": "qa", "lat": 0.20776939392089844, "tokens": 431}
+{"utt": "set an event for friday", "gold": "calendar", "pred": "calendar", "lat": 0.2107982635498047, "tokens": 432}
+{"utt": "send an email to peter and ask him how is he now can i do something to help him", "gold": "email", "pred": "email", "lat": 0.2858109474182129, "tokens": 449}
+{"utt": "what's on your mind", "gold": "general", "pred": "general", "lat": 0.2119617462158203, "tokens": 432}
+{"utt": "love", "gold": "general", "pred": "general", "lat": 0.21509480476379395, "tokens": 428}
+{"utt": "schedule a one hour appointment for saturday", "gold": "calendar", "pred": "calendar", "lat": 0.2150745391845703, "tokens": 435}
+{"utt": "what are pounds worth right now", "gold": "qa", "pred": "qa", "lat": 0.2569236755371094, "tokens": 436}
+{"utt": "remind me after ten minutes", "gold": "calendar", "pred": "calendar", "lat": 0.2012791633605957, "tokens": 433}
+{"utt": "make it brighter in here", "gold": "iot", "pred": "general", "lat": 0.19085144996643066, "tokens": 432}
+{"utt": "resume harry potter book four", "gold": "play", "pred": "general", "lat": 0.19010281562805176, "tokens": 434}
+{"utt": "initiate polling for new email", "gold": "email", "pred": "email", "lat": 0.1880931854248047, "tokens": 433}
+{"utt": "do you know recipe for risotto", "gold": "cooking", "pred": "cooking", "lat": 0.21603846549987793, "tokens": 435}
+{"utt": "respond to my bosses email with the word that i will be in at four in the evening", "gold": "email", "pred": "email", "lat": 0.25484490394592285, "tokens": 448}
+{"utt": "play one more time", "gold": "play", "pred": "play", "lat": 0.18629169464111328, "tokens": 431}
+{"utt": "what are the breaking news", "gold": "news", "pred": "news", "lat": 0.20616698265075684, "tokens": 432}
+{"utt": "what are meeting scheduled for today", "gold": "calendar", "pred": "calendar", "lat": 0.21550726890563965, "tokens": 433}
+{"utt": "noodles one pack make it as takeaway", "gold": "takeaway", "pred": "takeaway", "lat": 0.2415759563446045, "tokens": 436}
+{"utt": "post to facebook i'm hungry", "gold": "social", "pred": "social", "lat": 0.21462488174438477, "tokens": 433}
+{"utt": "i just got an email from bill i need to answer it right now", "gold": "email", "pred": "email", "lat": 0.21685361862182617, "tokens": 441}
+{"utt": "are there any forecasts of rain or snow this week", "gold": "weather", "pred": "weather", "lat": 0.2186582088470459, "tokens": 437}
+{"utt": "what is the definition of timeliness", "gold": "qa", "pred": "qa", "lat": 0.21855568885803223, "tokens": 434}
+{"utt": "write an email to my family saying i love you all", "gold": "email", "pred": "email", "lat": 0.2635068893432617, "tokens": 441}
+{"utt": "if you had to kill someone to save three people would you do it and if so why", "gold": "general", "pred": "general", "lat": 0.25800395011901855, "tokens": 448}
+{"utt": "what is the difference between bake and broil", "gold": "cooking", "pred": "cooking", "lat": 0.28690147399902344, "tokens": 440}
+{"utt": "what's a movie in theaters that doesn't suck", "gold": "recommendation", "pred": "recommendation", "lat": 0.20798969268798828, "tokens": 438}
+{"utt": "define speaker", "gold": "qa", "pred": "general", "lat": 0.18228626251220703, "tokens": 429}
+{"utt": "i have a nine am meeting on wednesday send me a reminder", "gold": "calendar", "pred": "calendar", "lat": 0.2601444721221924, "tokens": 443}
+{"utt": "what is the exchange rate with in one british pound", "gold": "qa", "pred": "qa", "lat": 0.17714285850524902, "tokens": 437}
+{"utt": "what is dolly parton's birthday", "gold": "qa", "pred": "datetime", "lat": 0.17622661590576172, "tokens": 435}
+{"utt": "turn the lights off", "gold": "iot", "pred": "iot", "lat": 0.21166443824768066, "tokens": 431}
+{"utt": "i need a recipe that is from ingredients on my shopping list", "gold": "cooking", "pred": "cooking", "lat": 0.3061366081237793, "tokens": 443}
+{"utt": "when is easter in the year two thousand and eighteen", "gold": "datetime", "pred": "datetime", "lat": 0.29276204109191895, "tokens": 441}
+{"utt": "i would like to hear some rap music", "gold": "play", "pred": "music", "lat": 0.2155439853668213, "tokens": 435}
+{"utt": "give me the description of a smartphone circuit", "gold": "qa", "pred": "general", "lat": 0.22187256813049316, "tokens": 435}
+{"utt": "make a coffee please", "gold": "iot", "pred": "cooking", "lat": 0.24677109718322754, "tokens": 432}
+{"utt": "play music playlist", "gold": "play", "pred": "play", "lat": 0.21640634536743164, "tokens": 430}
+{"utt": "alexa turn the lights down to seven", "gold": "iot", "pred": "iot", "lat": 0.2068777084350586, "tokens": 435}
+{"utt": "what time does the train arrive in sacremento", "gold": "transport", "pred": "transport", "lat": 0.19269800186157227, "tokens": 437}
+{"utt": "i want reggae", "gold": "play", "pred": "music", "lat": 0.19052505493164062, "tokens": 431}
+{"utt": "olly if any new news comes out about the flood can you let me know right away", "gold": "news", "pred": "news", "lat": 0.1794567108154297, "tokens": 444}
+{"utt": "anything new on insta", "gold": "social", "pred": "social", "lat": 0.17663955688476562, "tokens": 432}
+{"utt": "play f. m.", "gold": "play", "pred": "play", "lat": 0.17574429512023926, "tokens": 432}
+{"utt": "should i wear a jacket", "gold": "weather", "pred": "weather", "lat": 0.17557692527770996, "tokens": 432}
+{"utt": "make a reminder of location a on calendar", "gold": "calendar", "pred": "calendar", "lat": 0.2611241340637207, "tokens": 438}
+{"utt": "do i have a meeting on saturday march twenty fifth", "gold": "calendar", "pred": "calendar", "lat": 0.18778300285339355, "tokens": 438}
+{"utt": "when does the super bowl officially start", "gold": "qa", "pred": "datetime", "lat": 0.2729299068450928, "tokens": 437}
+{"utt": "what's the recipe for fried chicken", "gold": "cooking", "pred": "cooking", "lat": 0.22792673110961914, "tokens": 435}
+{"utt": "keep playing war and peace", "gold": "play", "pred": "play", "lat": 0.21263766288757324, "tokens": 432}
+{"utt": "please retweet this post on twitter", "gold": "social", "pred": "social", "lat": 0.21252989768981934, "tokens": 434}
+{"utt": "listen to radio", "gold": "play", "pred": "play", "lat": 0.21085166931152344, "tokens": 430}
+{"utt": "i need to something every monday set a reminder for it", "gold": "calendar", "pred": "calendar", "lat": 0.21000909805297852, "tokens": 438}
+{"utt": "play a podcast from my library", "gold": "play", "pred": "play", "lat": 0.21124053001403809, "tokens": 433}
+{"utt": "please find the radio station currently playing howard stern", "gold": "play", "pred": "play", "lat": 0.20388412475585938, "tokens": 437}
+{"utt": "how many plays has patrick stewart been in", "gold": "qa", "pred": "qa", "lat": 0.2592747211456299, "tokens": 440}
+{"utt": "what's the weather like right now in new york", "gold": "weather", "pred": "weather", "lat": 0.190840482711792, "tokens": 437}
+{"utt": "play for me music by the beatles", "gold": "play", "pred": "music", "lat": 0.19084501266479492, "tokens": 435}
+{"utt": "tweet samsung and tell them to stop killing people with their products", "gold": "social", "pred": "social", "lat": 0.2608833312988281, "tokens": 442}
+{"utt": "play me a game of tic tac toe", "gold": "play", "pred": "play", "lat": 0.19027233123779297, "tokens": 435}
+{"utt": "my vacuum cleaner should start between ten to eleven am everyday", "gold": "iot", "pred": "iot", "lat": 0.18891525268554688, "tokens": 438}
+{"utt": "latest news from the area", "gold": "news", "pred": "news", "lat": 0.1884315013885498, "tokens": 432}
+{"utt": "can i get take-out from pf changs", "gold": "takeaway", "pred": "takeaway", "lat": 0.21394824981689453, "tokens": 437}
+{"utt": "play bob dylan playlist", "gold": "play", "pred": "play", "lat": 0.19645047187805176, "tokens": 432}
+{"utt": "would you love to see", "gold": "iot", "pred": "general", "lat": 0.19646883010864258, "tokens": 432}
+{"utt": "rock", "gold": "play", "pred": "music", "lat": 0.20150256156921387, "tokens": 428}
+{"utt": "is there anything new in my mailbox", "gold": "email", "pred": "email", "lat": 0.2011702060699463, "tokens": 434}
+{"utt": "i need a good cry can you play me sad rock songs", "gold": "play", "pred": "music", "lat": 0.2749812602996826, "tokens": 442}
+{"utt": "info on lisa ann please", "gold": "qa", "pred": "general", "lat": 0.2745966911315918, "tokens": 436}
+{"utt": "when does the f. train run today", "gold": "transport", "pred": "transport", "lat": 0.21297216415405273, "tokens": 435}
+{"utt": "at what time is the italian cafe closed between lunch and dinner", "gold": "calendar", "pred": "datetime", "lat": 0.2561914920806885, "tokens": 442}
+{"utt": "pink is all we need", "gold": "iot", "pred": "general", "lat": 0.19435930252075195, "tokens": 432}
+{"utt": "how many lists do i have", "gold": "lists", "pred": "lists", "lat": 0.19347310066223145, "tokens": 433}
+{"utt": "tell me about mary s.", "gold": "email", "pred": "general", "lat": 0.2607858180999756, "tokens": 436}
+{"utt": "olly tweet apple that the iphone doesn't work", "gold": "social", "pred": "social", "lat": 0.1848604679107666, "tokens": 436}
+{"utt": "remove the guest list i created last week", "gold": "lists", "pred": "lists", "lat": 0.17888784408569336, "tokens": 435}
+{"utt": "please tell me what is the definition of cylinder", "gold": "qa", "pred": "qa", "lat": 0.18619990348815918, "tokens": 436}
+{"utt": "kung fu panda three", "gold": "recommendation", "pred": "recommendation", "lat": 0.20938634872436523, "tokens": 433}
+{"utt": "where is a theater in my area", "gold": "recommendation", "pred": "recommendation", "lat": 0.23402094841003418, "tokens": 435}
+{"utt": "i want to hear purple haze", "gold": "play", "pred": "play", "lat": 0.21100926399230957, "tokens": 433}
+{"utt": "what's the weather now", "gold": "weather", "pred": "weather", "lat": 0.2104787826538086, "tokens": 432}
+{"utt": "which pole is colder south or north", "gold": "qa", "pred": "qa", "lat": 0.2963275909423828, "tokens": 437}
+{"utt": "post a new status on facebook saying that i am enjoying the nice weather", "gold": "social", "pred": "social", "lat": 0.22074246406555176, "tokens": 441}
+{"utt": "turn on vacuum cleaner", "gold": "iot", "pred": "iot", "lat": 0.22131848335266113, "tokens": 431}
+{"utt": "resume the song from the audiobook by the beatles", "gold": "play", "pred": "audio", "lat": 0.2196333408355713, "tokens": 438}
+{"utt": "how do i make pizza", "gold": "cooking", "pred": "cooking", "lat": 0.24318480491638184, "tokens": 433}
+{"utt": "when is the next train to glasgow from aberdeen", "gold": "transport", "pred": "transport", "lat": 0.19895243644714355, "tokens": 439}
+{"utt": "what is the weather going to be like today in tucson", "gold": "weather", "pred": "weather", "lat": 0.19859671592712402, "tokens": 439}
+{"utt": "plants", "gold": "general", "pred": "general", "lat": 0.20012593269348145, "tokens": 428}
+{"utt": "take out available louies", "gold": "takeaway", "pred": "general", "lat": 0.1856086254119873, "tokens": 432}
+{"utt": "set a reminder to notify me one hour before lunch meeting", "gold": "calendar", "pred": "calendar", "lat": 0.2519996166229248, "tokens": 441}
+{"utt": "new message to newmail at gmail dot com", "gold": "email", "pred": "email", "lat": 0.1855323314666748, "tokens": 436}
+{"utt": "do i have appointments today", "gold": "calendar", "pred": "calendar", "lat": 0.18130731582641602, "tokens": 432}
+{"utt": "hey olly i missed you", "gold": "general", "pred": "general", "lat": 0.1840212345123291, "tokens": 433}
+{"utt": "define flabbergasted", "gold": "qa", "pred": "qa", "lat": 0.20717954635620117, "tokens": 432}
+{"utt": "how much is a round trip train ticket to go to new york", "gold": "transport", "pred": "transport", "lat": 0.2842741012573242, "tokens": 443}
+{"utt": "mild or heavy weather", "gold": "weather", "pred": "weather", "lat": 0.21068954467773438, "tokens": 432}
+{"utt": "have any emails come in since four hundred today", "gold": "email", "pred": "email", "lat": 0.21916651725769043, "tokens": 436}
+{"utt": "resume my audio book from karl pilkington", "gold": "play", "pred": "audio", "lat": 0.21818828582763672, "tokens": 437}
+{"utt": "remove my next scheduled appointment please", "gold": "calendar", "pred": "calendar", "lat": 0.22364091873168945, "tokens": 433}
+{"utt": "can you tell me the latest news", "gold": "news", "pred": "news", "lat": 0.21626663208007812, "tokens": 434}
+{"utt": "who is the singer of song", "gold": "music", "pred": "music", "lat": 0.21532106399536133, "tokens": 433}
+{"utt": "are there any crafts fairs happening in this area", "gold": "recommendation", "pred": "general", "lat": 0.2095944881439209, "tokens": 437}
+{"utt": "is there a traffic jam on my route", "gold": "transport", "pred": "transport", "lat": 0.19179773330688477, "tokens": 435}
+{"utt": "please check the weather in kansas", "gold": "weather", "pred": "weather", "lat": 0.18776512145996094, "tokens": 434}
+{"utt": "stream poker face by lady gaga", "gold": "play", "pred": "music", "lat": 0.18976950645446777, "tokens": 434}
+{"utt": "tell my meetings for tomorrow morning", "gold": "calendar", "pred": "calendar", "lat": 0.18978333473205566, "tokens": 433}
+{"utt": "open contacts", "gold": "email", "pred": "general", "lat": 0.1814422607421875, "tokens": 429}
+{"utt": "cisco system", "gold": "recommendation", "pred": "general", "lat": 0.18928956985473633, "tokens": 430}
+{"utt": "hey olly i met one of my old classmates today", "gold": "general", "pred": "general", "lat": 0.18873000144958496, "tokens": 438}
+{"utt": "play song aces high", "gold": "play", "pred": "play", "lat": 0.19221067428588867, "tokens": 432}
+{"utt": "start the robot roomba", "gold": "iot", "pred": "iot", "lat": 0.20963311195373535, "tokens": 432}
+{"utt": "get me the popular news from b. b. c.", "gold": "news", "pred": "news", "lat": 0.21137094497680664, "tokens": 439}
+{"utt": "play all by playlist", "gold": "play", "pred": "play", "lat": 0.21071863174438477, "tokens": 431}
+{"utt": "how many minutes do i need to wait to pick up my food from china on the go", "gold": "takeaway", "pred": "takeaway", "lat": 0.293140172958374, "tokens": 449}
+{"utt": "check emails from john", "gold": "email", "pred": "email", "lat": 0.22106623649597168, "tokens": 431}
+{"utt": "open games", "gold": "play", "pred": "play", "lat": 0.21432852745056152, "tokens": 429}
+{"utt": "could you please play this program for me", "gold": "play", "pred": "play", "lat": 0.21432209014892578, "tokens": 435}
+{"utt": "schedule a meeting event in my calendar", "gold": "calendar", "pred": "calendar", "lat": 0.20344328880310059, "tokens": 434}
+{"utt": "temperature outside", "gold": "weather", "pred": "weather", "lat": 0.1917722225189209, "tokens": 429}
+{"utt": "call city cab to airport", "gold": "transport", "pred": "transport", "lat": 0.18838191032409668, "tokens": 432}
+{"utt": "turn on a country music station", "gold": "play", "pred": "music", "lat": 0.18351030349731445, "tokens": 433}
+{"utt": "i am unavailable from four to six in the evening tomorrow mark my calendar", "gold": "calendar", "pred": "calendar", "lat": 0.24372410774230957, "tokens": 444}
+{"utt": "will trump visit russia anytime soon", "gold": "news", "pred": "news", "lat": 0.24217653274536133, "tokens": 437}
+{"utt": "what is six divided by two", "gold": "qa", "pred": "qa", "lat": 0.1766214370727539, "tokens": 433}
+{"utt": "increase the brightness in this room", "gold": "iot", "pred": "iot", "lat": 0.18506717681884766, "tokens": 433}
+{"utt": "what's shakin bacon", "gold": "general", "pred": "general", "lat": 0.17939162254333496, "tokens": 432}
+{"utt": "the news from c. b. s. alexa", "gold": "news", "pred": "news", "lat": 0.18765640258789062, "tokens": 438}
+{"utt": "order pizza for delivery", "gold": "takeaway", "pred": "takeaway", "lat": 0.22346138954162598, "tokens": 432}
+{"utt": "what's the time in sydney now", "gold": "datetime", "pred": "datetime", "lat": 0.20488452911376953, "tokens": 435}
+{"utt": "open google keep", "gold": "lists", "pred": "general", "lat": 0.21791410446166992, "tokens": 430}
+{"utt": "how many phone numbers do i have for brenden", "gold": "email", "pred": "general", "lat": 0.21333885192871094, "tokens": 438}
+{"utt": "lower the lights", "gold": "iot", "pred": "iot", "lat": 0.21335363388061523, "tokens": 430}
+{"utt": "is there anything special going on nearby", "gold": "recommendation", "pred": "general", "lat": 0.27086782455444336, "tokens": 437}
+{"utt": "turn it up olly", "gold": "audio", "pred": "audio", "lat": 0.21639227867126465, "tokens": 432}
+{"utt": "swimming", "gold": "recommendation", "pred": "cooking", "lat": 0.22696757316589355, "tokens": 430}
+{"utt": "please remove the following list", "gold": "lists", "pred": "lists", "lat": 0.18449115753173828, "tokens": 432}
+{"utt": "will i need to shovel my driveway this morning", "gold": "weather", "pred": "weather", "lat": 0.18448948860168457, "tokens": 436}
+{"utt": "find today's wapo articles about trump", "gold": "news", "pred": "news", "lat": 0.2357039451599121, "tokens": 438}
+{"utt": "what are the b. b. c. poll predictions for the upcoming us elections", "gold": "news", "pred": "news", "lat": 0.23822236061096191, "tokens": 446}
+{"utt": "find john smith in contacts", "gold": "email", "pred": "general", "lat": 0.17870402336120605, "tokens": 432}
+{"utt": "please set the alarm for next friday at six thirty am", "gold": "alarm", "pred": "alarm", "lat": 0.17206478118896484, "tokens": 438}
+{"utt": "how far is california from georgia", "gold": "qa", "pred": "qa", "lat": 0.2580130100250244, "tokens": 437}
+{"utt": "i do not know how to answer this question you left a word or two out", "gold": "general", "pred": "qa", "lat": 0.18620514869689941, "tokens": 443}
+{"utt": "please reserve the next taxi a nine am", "gold": "transport", "pred": "transport", "lat": 0.19976353645324707, "tokens": 435}
+{"utt": "play classic rock", "gold": "play", "pred": "play", "lat": 0.1995258331298828, "tokens": 430}
+{"utt": "california", "gold": "transport", "pred": "general", "lat": 0.20323657989501953, "tokens": 429}
+{"utt": "remove the alarm for tomorrow", "gold": "alarm", "pred": "alarm", "lat": 0.21396613121032715, "tokens": 432}
+{"utt": "what region is miami located", "gold": "qa", "pred": "general", "lat": 0.21430253982543945, "tokens": 433}
+{"utt": "what do we have on new york time's front page", "gold": "news", "pred": "news", "lat": 0.20582103729248047, "tokens": 438}
+{"utt": "what is the factorial of ten", "gold": "qa", "pred": "qa", "lat": 0.19724774360656738, "tokens": 433}

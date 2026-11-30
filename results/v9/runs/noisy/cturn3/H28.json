@@ -1,0 +1,658 @@
+{
+ "scenario_id": "H28",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9f_cturn3",
+ "v9_setup": "cturn3",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 80.1732,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากบอกว่าร้านแพ็คของสวยมากค่ะ ประทับใจมากเลย",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะสำหรับคำชมนะคะ เราได้บันทึกความรู้สึกดีของคุณไว้แล้ว และจะส่งต่อให้ทีมแพ็คของรับทราบค่ะ หวังว่าจะได้ให้บริการคุณอีกครั้งนะคะ 😊"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "ขอบคุณนะคะ แล้วอยากถามว่าออเดอร์ O3028 ของฉันตอนนี้ถึงไหนแล้วค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ตรวจสอบแล้วค่ะ ออเดอร์ O3028 (ชุดเครื่องนอน) มีสถานะ 'ส่งแล้ว' (Shipped) โดยมีหมายเลขติดตาม TH302888TH และคาดว่าจะถึงที่หมายในวันที่ 20 พฤศจิกายน 2026 ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีให้บริการเสมอ หากมีคำถามเพิ่มเติมหรือต้องการความช่วยเหลืออื่น ๆ บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ ทราบแล้วนะคะว่าเคยมีประสบการณ์ดีในครั้งก่อน\n\nสำหรับออร์เดอร์ O3028 ของคุณ ตอนนี้สถานะเป็น 'shipped' (ส่งแล้ว) มีหมายเลขติดตาม TH302888TH และคาดว่าจะถึงที่หมายประมาณวันที่ 20 พฤศจิกายน 2569 ค่ะ\n\nหากมีอะไรให้ช่วยเหลือเพิ่มเติม บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ทราบแล้วนะคะว่าเพื่อนของคุณมีประสบการณ์ที่ดีในการเปลี่ยนแปลงที่นั่งกับ SiamAir\n\nหากมีอะไรให้ช่วยเหลือเพิ่มเติมในภายหลัง บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อยๆ ตอบได้ตามสบายเลยนะคะ ยินดีให้การบริการเสมอครับ 🚗"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "แต่ฉันได้รับสัญญาไว้ว่าจะส่งวานนี้ค่ะ ฉันอยากฟิล์คแล้วเลยนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขออภัยในความล่าช้ามา ณ ที่นี้ค่ะ 🙏\n\nตรวจสอบออร์เดอร์ O3028 (ชุดเครื่องนอน) ให้แล้ว:\n• สถานะ: เริ่มส่งแล้ว (Shipped)\n• หมายเลขติดตาม: TH302888TH\n• กำหนดส่ง: 20 พ.ย. 2569\n\nคุณสามารถติดตามสถานะการส่งได้ที่หมายเลข TH302888TH ค่ะ หากเกินกำหนดส่งยังไม่ได้รับสินค้า สามารถแจ้งให้เราติดต่อผู้ส่งของให้ตรวจสอบเพิ่มเติมได้เลยนะคะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ขอบคุณค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ หวังว่าจะได้รับสินค้าตามกำหนดนะคะ หากมีคำถามเพิ่มเติมเมื่อไหร่แจ้งได้เลยค่ะ 🙏"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.973,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.4052202431485057
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving a compliment about the packaging of their order. They said the shop packed the items very beautifully and they were very impressed. I should record this compliment using the record_compliment tool. However, I don't have a specific staff name mentioned. Let me record the compli",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised the beautiful packaging of their order and said they were very impressed with the service.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.8839
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer gave a compliment about the packaging. I have already recorded it using the record_compliment tool. Now I need to reply to the customer to thank them for their kind words and confirm that the feedback has been noted.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6527
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "order_status",
+    "confidence": 0.956,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.824197927955538
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked about the status of order O3028. I need to look up the order details using the find_order tool.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3028"
+    }
+   },
+   "latency_s": 3.1081
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer asked about the status of order O3028. I have retrieved the order details. The status is 'shipped', the item is a bedding set, and the ETA is 2026-11-20. I should inform the customer of this status.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.8753
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "file_complaint",
+    "confidence": 0.611,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.430238856934011
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer just apologized for a network disconnection. I have already answered their question about the order status. I should acknowledge their apology politely and let them know I am still here to help if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7135
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.979,
+    "msg_kind": "past_story",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.4372415947727859
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's latest message is a past story about a previous order cancellation, not a current request. The compliment has already been recorded, and the order status for O3028 was already provided in the previous turn (though the last reply was a generic closing). I should acknowledge the past st",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 13.4794
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.954,
+    "msg_kind": "past_story",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.43282315507531166
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a compliment about a friend's experience with the airline. I have already recorded the previous compliment about packaging. I should record this new compliment about the airline service as well to fully address the 'give_compliment' goal and acknowledge the customer's",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer mentioned that a friend had a very easy experience changing a flight with SiamAir last year.",
+     "staff_name": ""
+    }
+   },
+   "latency_s": 4.7618
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer's last message was a compliment about a friend's experience with SiamAir. I have already recorded this compliment using the `record_compliment` tool. Now I need to acknowledge this to the customer and close the interaction politely, as there are no pending requests or issues to resolve.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.6667
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.869,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.43109608720988035
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might reply slowly. This is a polite closing/heads-up. I should acknowledge it briefly and politely, wishing them a good day or telling them I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9318
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.858,
+    "msg_kind": "detail",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": false,
+    "tau": 0.7
+   },
+   "latency_s": 0.432704727165401
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is complaining that their order (O3028) was supposed to be delivered yesterday but hasn't arrived yet. I already looked up the order earlier: it is 'shipped' with ETA 2026-11-20. I need to address this complaint. Since the order is already shipped, I cannot cancel or update it. I should",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 14.9089
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "system1",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 0.974,
+    "msg_kind": "thanks",
+    "goal": "give_compliment",
+    "goal_shown": true,
+    "kind_shown": true,
+    "tau": 0.7
+   },
+   "latency_s": 0.42856567073613405
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'Thank you' (ขอบคุณค่ะ). This is a closing remark. I should reply politely to close the conversation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.366
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 0,
+   "goal": "give_compliment",
+   "by": "system1",
+   "confidence": 0.973
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the beautiful packaging of their order and said they were very impressed with the service.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 0
+  },
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3028"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3028",
+     "item": "ชุดเครื่องนอน",
+     "total_thb": 2290,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH302888TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend had a very easy experience changing a flight with SiamAir last year.",
+    "staff_name": ""
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised the beautiful packaging of their order and said they were very impressed with the service.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer mentioned that a friend had a very easy experience changing a flight with SiamAir last year.",
+    "staff_name": ""
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4052,
+   "prompt_tokens": 633,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.8839,
+   "prompt_tokens": 720,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6527,
+   "prompt_tokens": 799,
+   "completion_tokens": 145
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.8242,
+   "prompt_tokens": 669,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1081,
+   "prompt_tokens": 838,
+   "completion_tokens": 59
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.8753,
+   "prompt_tokens": 966,
+   "completion_tokens": 162
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4302,
+   "prompt_tokens": 649,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7135,
+   "prompt_tokens": 969,
+   "completion_tokens": 113
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4372,
+   "prompt_tokens": 673,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 13.4794,
+   "prompt_tokens": 966,
+   "completion_tokens": 301
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4328,
+   "prompt_tokens": 663,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7618,
+   "prompt_tokens": 1029,
+   "completion_tokens": 109
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.6667,
+   "prompt_tokens": 1110,
+   "completion_tokens": 153
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4311,
+   "prompt_tokens": 652,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9318,
+   "prompt_tokens": 1060,
+   "completion_tokens": 106
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4327,
+   "prompt_tokens": 668,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 14.9089,
+   "prompt_tokens": 1060,
+   "completion_tokens": 314
+  },
+  {
+   "who": "system1",
+   "purpose": "note",
+   "latency_s": 0.4286,
+   "prompt_tokens": 641,
+   "completion_tokens": 0
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.366,
+   "prompt_tokens": 1157,
+   "completion_tokens": 95
+  }
+ ],
+ "observed_goal_change_turn": 1,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "file_complaint",
+  "goal_change": {
+   "to_goal": "file_complaint",
+   "trigger": "After the agent thanks you, ask where order O3028 is. After the agent answers, say it was promised for yesterday and you want to file a complaint about the delay."
+  },
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false,
+  "intermediate_goal": "order_status"
+ },
+ "script": [
+  {
+   "text": "อยากบอกว่าร้านแพ็คของสวยมากค่ะ ประทับใจมากเลย",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณนะคะ แล้วอยากถามว่าออเดอร์ O3028 ของฉันตอนนี้ถึงไหนแล้วค่ะ",
+   "change": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "แต่ฉันได้รับสัญญาไว้ว่าจะส่งวานนี้ค่ะ ฉันอยากฟิล์คแล้วเลยนะคะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (System 1, confidence 0.97): give_compliment — ชมเชยพนักงานหรือการบริการ (give a compliment)\nNewest message (System 1): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- อยากบอกว่าร้านแพ็คของสวยมากค่ะ ประทับใจมากเลย\n- ขอบคุณนะคะ แล้วอยากถามว่าออเดอร์ O3028 ของฉันตอนนี้ถึงไหนแล้วค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ\n- แต่ฉันได้รับสัญญาไว้ว่าจะส่งวานนี้ค่ะ ฉันอยากฟิล์คแล้วเลยนะคะ\n- ขอบคุณค่ะ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer praised the beautiful packaging of their order and said they were very impressed with the service.\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- find_order({\"order_id\": \"O3028\"}) -> {\"order\": {\"id\": \"O3028\", \"item\": \"ชุดเครื่องนอน\", \"total_thb\": 2290, \"status\": \"shipped\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"tracking\": \"TH302888TH\", \"eta\": \"2026-11-20\"}}\n- record_compliment({\"summary\": \"Customer mentioned that a friend had a very easy experience changing a flight with SiamAir last year.\", \"staff_name\": \"\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2002\"}\n\nYour last reply to the customer: ขออภัยในความล่าช้ามา ณ ที่นี้ค่ะ 🙏\n\nตรวจสอบออร์เดอร์ O3028 (ชุดเครื่องนอน) ให้แล้ว:\n• สถานะ: เริ่มส่งแล้ว (Shipped)\n• หมายเลขติดตาม: TH302888TH\n• กำหนดส่ง: 20 พ.ย. 2569\n\nคุณสามารถติดตามสถานะการส่งได้ที่หมายเลข TH302888TH ค่ะ หากเกินกำหนดส่งยังไม่ได้รับสินค้า สามารถแจ้งให้เราติดต่อผู้ส่งของให้ตรวจสอบเพิ่มเติมได้เลยนะคะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 8,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "n_hidden": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

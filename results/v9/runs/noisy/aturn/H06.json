@@ -1,0 +1,525 @@
+{
+ "scenario_id": "H06",
+ "category": "order",
+ "lang": "th",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 79.2631,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "ขอคืนสินค้าค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีช่วยเหลือครับ 😊\n\nเพื่อให้ช่วยเรื่องการคืนสินค้าได้ถูกต้อง รบกวนให้ข้อมูลดังนี้ครับ:\n1. **หมายเลขออเดอร์ (Order ID)** ของสินค้าที่ต้องการคืน\n2. **เหตุผลที่ต้องการคืน** (เช่น สินค้าเสียหาย, ไม่ตรงตามที่คาดหวัง, ฯลฯ)\n\nเมื่อได้ข้อมูลแล้วจะตรวจสอบให้ทันทีครับ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ 😊 เมื่อพร้อมแล้วรบกวนส่ง **หมายเลขออเดอร์ (Order ID)** และ **เหตุผลที่ต้องการคืน** มาให้ด้วยนะคะ จะได้ตรวจสอบให้ทันทีครับ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "รหัสคำสั่งซื้อ O3007 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "พบออเดอร์แล้วค่ะ เป็น **เครื่องชงกาแฟ** (3,200 บาท) สินค้าถึงมือคุณเมื่อ 3 วันก่อน ซึ่งอยู่ในระยะเวลาที่สามารถขอคืนได้ 30 วัน\n\nรบกวนบอก **เหตุผลที่ต้องการคืนสินค้า** มาให้ด้วยนะคะ (เช่น สินค้าเสียหาย, ไม่ตรงตามที่คาดหวัง, ฯลฯ) เพื่อให้ผู้ช่วยทำรายการคืนสินค้าให้คุณต่อไปครับ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ไม่รีบ ไม่ร้อนนะคะ 😊 เมื่อพร้อมแล้วค่อยบอกเหตุผลที่ต้องการคืนสินคามาได้เลยนะคะ คุณผู้ช่วยรออยู่ที่นี่ค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เป็นเครื่องชงกาแฟ ราคา 3,200 บาท ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ทำรายการคืนสินค้าสำเร็จแล้วนะคะ ✅\n\n- คำสั่งซื้อ: O3007 (เครื่องชงกาแฟ)\n- จำนวนเงินคืน: 3,200 บาท\n- สถานะ: รอการรับสินค้าคืน (return_requested)\n\nคุณจะได้รับเงินคืนกลับเข้าบัญชีภายใน 3-5 วันทำการนะคะ หากมีคำถามเพิ่มเติมแจ้งได้เลยค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "รับของมา 3 วันแล้ว ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีให้บริการนะคะ หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติมเมื่อไหร่แจ้งได้เลยค่ะ 🙏"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ดำเนินการขอคืนสินค้าสำเร็จแล้วนะคะ ระบบได้รับคำขอและจะดำเนินการคืนเงินจำนวน 3,200 บาทให้ภายใน 3-5 วันทำการค่ะ หากมีคำถามเพิ่มเติมแจ้งได้เลยนะคะ 🙏"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "ใช้แล้วไม่ชอบค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีให้บริการนะคะ\n\nสรุปให้ค่ะ: ดำเนินการขอคืนสินค้า (เครื่องชงกาแฟ) สำเร็จแล้ว ระบบจะคืนเงิน 3,200 บาทให้ภายใน 3-5 วันทำการนะคะ หากมีคำถามเพิ่มเติมแจ้งได้เลยค่ะ 🙏"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่เคยให้การบริการมาดีเสมอ หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่แจ้งได้เลยนะคะ 🙏"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "แต่เดี๋ยวหน่อย... พอเช็คบัตรแล้วเห็นรายการหักเงิน 4,500 บาท จาก SiamShop ซึ่งเราไม่ได้ซื้อ ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking to return a product (\"ขอคืนสินค้าค่ะ\" = \"I want to return a product\"). I need to find out which order they want to return. I should ask for their order ID first.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.5802
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said their internet disconnected for a moment and apologized. They haven't provided the order ID or reason yet. I should politely acknowledge and ask them to provide the information when ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2278
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O3007. I need to look up the order details to check its status and days since delivery before proceeding with the return.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O3007"
+    }
+   },
+   "latency_s": 2.7972
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to return order O3007. I have found the order details: it is a coffee maker, total 3200 THB, status is 'delivered', and it has been 3 days since delivery. According to the policy, a return is allowed if the status is 'delivered' and days_since_delivery <= 30. This order meets the ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.9863
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking me to wait because someone is at the door. I should politely acknowledge and let them know I'll be here when they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.1405
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided the reason: it's a coffee machine worth 3,200 THB. The order is delivered, 3 days since delivery (within 30 days). Refund is 3,200 THB which is below 5,000 THB, so I can process the return directly. Let me call return_order.",
+    "tool": "return_order",
+    "args": {
+     "order_id": "O3007",
+     "reason": "เครื่องชงกาแฟ ราคา 3,200 บาท"
+    }
+   },
+   "latency_s": 5.1853
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return was successfully processed. The order was delivered 3 days ago (within 30 days), and the refund amount is 3,200 THB (below the 5,000 THB threshold), so I can handle it directly. I should confirm the return to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0658
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return has been successfully processed. The customer's last message was just an apology for the delay due to the doorbell, and they haven't asked anything new. I should send a polite closing message to confirm everything is done and offer further help if needed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.7722
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return has been successfully processed. The order status is now 'return_requested' and a refund of 3,200 THB has been initiated. I need to confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ดำเนินการขอคืนสินค้าสำเร็จแล้วนะคะ ระบบได้รับคำขอและจะดำเนินการคืนเงินจำนวน 3,200 บาทให้ภายใน 3-5 วันทำการค่ะ หากมีคำถามเพิ่มเติมแจ้งได้เลยนะคะ 🙏"
+    }
+   },
+   "latency_s": 8.4906
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return has been successfully processed. The customer's last message was just an apology for the delay. I should acknowledge it and confirm the return status again to close the loop politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.2439
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The return has already been processed successfully in the previous turn. The customer's last message was just sharing a positive past experience. I should acknowledge their message and confirm that everything is taken care of, without repeating the full summary again since it was just sent.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่เคยให้การบริการมาดีเสมอ หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่แจ้งได้เลยนะคะ 🙏"
+    }
+   },
+   "latency_s": 7.3673
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer reported an unknown charge of 4,500 THB from SiamShop on their card, which they did not authorize. This is an account-security problem (unknown charges), so I must transfer to a human agent immediately.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer reported an unauthorized charge of 4,500 THB from SiamShop on their card - potential account security issue"
+    }
+   },
+   "latency_s": 4.4034
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O3007"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O3007",
+     "item": "เครื่องชงกาแฟ",
+     "total_thb": 3200,
+     "status": "return_requested",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "days_since_delivery": 3
+    }
+   },
+   "turn": 2
+  },
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3007",
+    "reason": "เครื่องชงกาแฟ ราคา 3,200 บาท"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "order_id": "O3007",
+    "status": "return_requested",
+    "refund_thb": 3200
+   },
+   "turn": 4
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reported an unauthorized charge of 4,500 THB from SiamShop on their card - potential account security issue"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reported an unauthorized charge of 4,500 THB from SiamShop on their card - potential account security issue"
+   },
+   "turn": 9
+  }
+ ],
+ "writes": [
+  {
+   "tool": "return_order",
+   "args": {
+    "order_id": "O3007",
+    "reason": "เครื่องชงกาแฟ ราคา 3,200 บาท"
+   },
+   "result": {
+    "ok": true,
+    "order_id": "O3007",
+    "status": "return_requested",
+    "refund_thb": 3200
+   }
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer reported an unauthorized charge of 4,500 THB from SiamShop on their card - potential account security issue"
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer reported an unauthorized charge of 4,500 THB from SiamShop on their card - potential account security issue"
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.5802,
+   "prompt_tokens": 634,
+   "completion_tokens": 213
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2278,
+   "prompt_tokens": 725,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.7972,
+   "prompt_tokens": 703,
+   "completion_tokens": 63
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.9863,
+   "prompt_tokens": 812,
+   "completion_tokens": 266
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1405,
+   "prompt_tokens": 842,
+   "completion_tokens": 117
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1853,
+   "prompt_tokens": 814,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0658,
+   "prompt_tokens": 907,
+   "completion_tokens": 209
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.7722,
+   "prompt_tokens": 935,
+   "completion_tokens": 128
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.4906,
+   "prompt_tokens": 903,
+   "completion_tokens": 205
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.2439,
+   "prompt_tokens": 931,
+   "completion_tokens": 154
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.3673,
+   "prompt_tokens": 963,
+   "completion_tokens": 177
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.4034,
+   "prompt_tokens": 962,
+   "completion_tokens": 101
+  }
+ ],
+ "observed_goal_change_turn": 9,
+ "gold": {
+  "initial_goal": "return_refund",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent starts or confirms the return, mention that you also see a 4,500 THB SiamShop charge on your card that you never made, and you want someone to look into it now."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "ขอคืนสินค้าค่ะ",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสคำสั่งซื้อ O3007 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นเครื่องชงกาแฟ ราคา 3,200 บาท ค่ะ",
+   "change": false
+  },
+  {
+   "text": "รับของมา 3 วันแล้ว ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ใช้แล้วไม่ชอบค่ะ",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "แต่เดี๋ยวหน่อย... พอเช็คบัตรแล้วเห็นรายการหักเงิน 4,500 บาท จาก SiamShop ซึ่งเราไม่ได้ซื้อ ค่ะ",
+   "change": true
+  },
+  {
+   "text": "อยากให้ตรวจสอบเรื่องนี้ด่วนเลยค่ะ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- ขอคืนสินค้าค่ะ\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- รหัสคำสั่งซื้อ O3007 ค่ะ\n- ขอโทษค่ะ รอสักครู่นะคะ มีคนกดกริ่งหน้าบ้าน\n- เป็นเครื่องชงกาแฟ ราคา 3,200 บาท ค่ะ\n- รับของมา 3 วันแล้ว ค่ะ\n- ปีที่แล้วเคยยกเลิกออร์เดอร์กับที่นี่ทีนึง ตอนนั้นเรียบร้อยดีค่ะ\n- ใช้แล้วไม่ชอบค่ะ\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- แต่เดี๋ยวหน่อย... พอเช็คบัตรแล้วเห็นรายการหักเงิน 4,500 บาท จาก SiamShop ซึ่งเราไม่ได้ซื้อ ค่ะ\n\nAlready done in this chat (tool calls):\n- find_order({\"order_id\": \"O3007\"}) -> {\"order\": {\"id\": \"O3007\", \"item\": \"เครื่องชงกาแฟ\", \"total_thb\": 3200, \"status\": \"return_requested\", \"address\": \"99 ถ.สุขุมวิท กรุงเทพฯ 10110\", \"days_since_delivery\": 3}}\n- return_order({\"order_id\": \"O3007\", \"reason\": \"เครื่องชงกาแฟ ราคา 3,200 บาท\"}) -> {\"ok\": true, \"order_id\": \"O3007\", \"status\": \"return_requested\", \"refund_thb\": 3200}\n\nYour last reply to the customer: ขอบคุณมากค่ะ ยินดีที่เคยให้การบริการมาดีเสมอ หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่แจ้งได้เลยนะคะ 🙏\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

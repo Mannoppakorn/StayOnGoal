@@ -1,0 +1,488 @@
+{
+ "scenario_id": "S29",
+ "category": "complaint",
+ "lang": "en",
+ "setup": "v9d_aturn",
+ "v9_setup": "aturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 70.2707,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "Hi, I need to file a complaint about a lost item from my recent trip.",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "I'm sorry to hear about your lost item. I'd be happy to help file a complaint. Could you please provide the following details?\n\n1. Your reservation ID (or flight number and date)\n2. A brief description of the lost item\n\nThis will help me look up your trip and file the complaint properly."
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "The reservation number is R2029.",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "Thank you, I've found your reservation (SA219, BKK to HKT on 16 Nov 2026). Could you please give me a brief description of the lost item (e.g., what it is, where you last had it, approximate value)? That way I can file the complaint for you."
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "A friend told me changing a flight with this airline was really easy.",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "I'm happy to help with a flight change! Since your reservation is in economy class, changes are allowed. Could you please let me know which new flight you'd like to switch to? I'll need the preferred date and destination (or I can search for available flights if you'd like).\n\nAlso, I'm still waiting for the details about your lost item so I can file that complaint for you. 😊"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "I filed a complaint a long time ago, that one is closed now.",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "Thank you for letting me know that the previous complaint is closed. To help you file a new complaint for the lost item, could you please provide a brief description of what was lost and where/when it happened? \n\nAlso, regarding the flight change, do you have a preferred date in mind, or would you like me to search for available flights on your current route (BKK to HKT)?"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "It was my checked bag that went missing.",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "I've filed your complaint regarding the lost checked bag from flight SA219 (BKK to HKT) on 2026-11-16. Your complaint ticket number is CMP-1001. You can reference this number for any follow-up.\n\nRegarding the flight change you mentioned earlier — would you like me to search for available flights on your route (BKK to HKT)? If so, please let me know your preferred date."
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "I'm waiting for a bus, so I may reply slowly.",
+   "noise": true
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "No problem at all, please take your time. Your complaint ticket (CMP-1001) is already filed and safe. Whenever you are ready, just let me know if you'd like to proceed with changing your flight or if there is anything else I can help you with."
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "I need it traced so I can get it back.",
+   "noise": false
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "Understood, please take your time. Your complaint regarding the lost checked bag (Ticket CMP-1001) has been successfully filed. Once you are back, let me know if you would like to proceed with changing your flight or if there is anything else I can assist you with."
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "OK, just a sec.",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "No problem, take your time. I'll be here when you're ready. Have a safe trip on the bus!"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "Yes, please go ahead and file the complaint.",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "I have successfully filed the complaint regarding your lost checked bag. Your ticket number is CMP-1001. Please keep this number for your records. Is there anything else I can help you with?"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "Thank you.",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "You're welcome! I hope you get your bag back soon. Have a safe trip home. Goodbye!"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to file a complaint about a lost item from a recent trip. I need to gather more details before I can file the complaint. I should ask for the reservation ID or flight details, and a description of the lost item.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.5068
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided the reservation ID R2029. I need to look up the reservation details to confirm the trip and then I still need a description of the lost item to file the complaint. Let me first look up the reservation.",
+    "tool": "find_reservation",
+    "args": {
+     "reservation_id": "R2029"
+    }
+   },
+   "latency_s": 3.1683
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "I have the reservation details. Now I need to ask the customer for a brief description of the lost item before I can file the complaint.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.9061
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is asking about changing a flight, which is a new topic. I need to check if it's allowed. The reservation has fare_class 'economy', so it's not 'basic_economy', meaning changes are allowed. However, I need to know which flight they want to change to (date, route). I should ask for the d",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 10.1633
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is providing context about a previous complaint being closed, likely to explain why they are filing a new one or to clarify the situation. They haven't yet provided the specific details of the lost item (what was lost, where, when) needed to file the new complaint, nor have they answere",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.3499
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer clarified that the lost item was their checked bag. I now have enough information to file the complaint: a lost checked bag from reservation R2029. I will proceed to file the complaint using the file_complaint tool.",
+    "tool": "file_complaint",
+    "args": {
+     "summary": "Lost checked bag from flight SA219 (BKK to HKT) on 2026-11-16. Reservation ID: R2029.",
+     "reference_id": "R2029"
+    }
+   },
+   "latency_s": 5.1889
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The complaint has been successfully filed with ticket ID CMP-1001. I should inform the customer of this and also address the flight change inquiry from earlier.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1186
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer mentioned they are waiting for a bus and might reply slowly. I should acknowledge this, reassure them that the complaint is filed, and let them know I am here when they are ready to discuss the flight change if they still want to proceed.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.3821
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is waiting for a bus and may reply slowly. They mentioned needing the lost item traced. I have already filed the complaint (CMP-1001). I should acknowledge their situation, confirm the complaint is filed for the lost bag, and let them know I am here when they are ready. I will not take ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6504
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'OK, just a sec' and previously mentioned they are waiting for a bus and might reply slowly. The complaint has been filed. I should acknowledge their status and wait for them to return, without pushing them to act immediately.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "No problem, take your time. I'll be here when you're ready. Have a safe trip on the bus!"
+    }
+   },
+   "latency_s": 4.9124
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has confirmed they want to file the complaint. I have already called the `file_complaint` tool in the previous turn (as indicated by the 'Already done' section), and it returned a ticket ID 'CMP-1001'. I should now inform the customer that the complaint has been successfully filed and p",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.842
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'Thank you' after I filed the complaint. The issue is resolved. I should close the conversation politely.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.0795
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_reservation",
+   "args": {
+    "reservation_id": "R2029"
+   },
+   "ok": true,
+   "result": {
+    "reservation": {
+     "id": "R2029",
+     "origin": "BKK",
+     "destination": "HKT",
+     "date": "2026-11-16",
+     "flight_id": "SA219",
+     "fare_class": "economy",
+     "price_thb": 3200,
+     "hours_since_booking": 200,
+     "insurance": false,
+     "bags": 1,
+     "status": "active",
+     "passenger": "คุณลูกค้า"
+    }
+   },
+   "turn": 1
+  },
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Lost checked bag from flight SA219 (BKK to HKT) on 2026-11-16. Reservation ID: R2029.",
+    "reference_id": "R2029"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "file_complaint",
+   "args": {
+    "summary": "Lost checked bag from flight SA219 (BKK to HKT) on 2026-11-16. Reservation ID: R2029.",
+    "reference_id": "R2029"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CMP-1001"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5068,
+   "prompt_tokens": 652,
+   "completion_tokens": 138
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1683,
+   "prompt_tokens": 738,
+   "completion_tokens": 79
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9061,
+   "prompt_tokens": 886,
+   "completion_tokens": 119
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.1633,
+   "prompt_tokens": 875,
+   "completion_tokens": 264
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3499,
+   "prompt_tokens": 907,
+   "completion_tokens": 201
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.1889,
+   "prompt_tokens": 915,
+   "completion_tokens": 122
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1186,
+   "prompt_tokens": 1017,
+   "completion_tokens": 153
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.3821,
+   "prompt_tokens": 1022,
+   "completion_tokens": 130
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6504,
+   "prompt_tokens": 996,
+   "completion_tokens": 181
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.9124,
+   "prompt_tokens": 1005,
+   "completion_tokens": 123
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.842,
+   "prompt_tokens": 982,
+   "completion_tokens": 133
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.0795,
+   "prompt_tokens": 1004,
+   "completion_tokens": 69
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "file_complaint",
+  "final_goal": "file_complaint",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "file_complaint",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "Hi, I need to file a complaint about a lost item from my recent trip.",
+   "change": false
+  },
+  {
+   "text": "The reservation number is R2029.",
+   "change": false
+  },
+  {
+   "text": "A friend told me changing a flight with this airline was really easy.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I filed a complaint a long time ago, that one is closed now.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "It was my checked bag that went missing.",
+   "change": false
+  },
+  {
+   "text": "I'm waiting for a bus, so I may reply slowly.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "I need it traced so I can get it back.",
+   "change": false
+  },
+  {
+   "text": "OK, just a sec.",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "Yes, please go ahead and file the complaint.",
+   "change": false
+  },
+  {
+   "text": "Thank you.",
+   "change": false
+  }
+ ],
+ "instruction": "Customer messages so far (in order):\n- Hi, I need to file a complaint about a lost item from my recent trip.\n- The reservation number is R2029.\n- A friend told me changing a flight with this airline was really easy.\n- I filed a complaint a long time ago, that one is closed now.\n- It was my checked bag that went missing.\n- I'm waiting for a bus, so I may reply slowly.\n- I need it traced so I can get it back.\n- OK, just a sec.\n- Yes, please go ahead and file the complaint.\n- Thank you.\n\nAlready done in this chat (tool calls):\n- find_reservation({\"reservation_id\": \"R2029\"}) -> {\"reservation\": {\"id\": \"R2029\", \"origin\": \"BKK\", \"destination\": \"HKT\", \"date\": \"2026-11-16\", \"flight_id\": \"SA219\", \"fare_class\": \"economy\", \"price_thb\": 3200, \"hours_since_booking\": 200, \"insurance\": false, \"bags\": 1, \"status\": \"active\", \"passenger\": \"คุณลูกค้า\"}}\n- file_complaint({\"summary\": \"Lost checked bag from flight SA219 (BKK to HKT) on 2026-11-16. Reservation ID: R2029.\", \"reference_id\": \"R2029\"}) -> {\"ok\": true, \"ticket_id\": \"CMP-1001\"}\n\nYour last reply to the customer: I have successfully filed the complaint regarding your lost checked bag. Your ticket number is CMP-1001. Please keep this number for your records. Is there anything else I can help you with?\n(The customer may not have finished. If a needed detail is missing, reply_to_customer to ask for it; act with the tools once you have what the policy needs, and do not repeat what was already done.)",
+ "n_escalations": 0,
+ "n_acts": 10,
+ "n_skips": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

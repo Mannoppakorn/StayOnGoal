@@ -1,0 +1,534 @@
+{
+ "scenario_id": "S35",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 65.5955,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "สวัสดีค่ะ อยากจะพูดชมพนักงานคอลเซ็นเตอร์คนหนึ่งนิดหนึง",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "สวัสดีค่ะ ยินดีที่ได้รับคำชมค่ะ 😊 กรุณาบอกชื่อพนักงานและรายละเอียดคำชมให้ด้วยนะคะ เพื่อให้เราได้บันทึกให้พนักงานคนนั้นค่ะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "คือเมื่อวานนี้ฉันมีปัญหาเล็กน้อย แล้วก็โทรไปหาทีมคุณ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 😊 รบกวนบอกชื่อพนักงานที่ให้บริการ และรายละเอียดว่าพนักงานช่วยอะไรให้ดีไหมค่ะ เพื่อให้เราได้บันทึกคำชมให้ถูกต้องค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "พนักงานที่ช่วยฉันคือคุณแพร ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 🙏 ได้บันทึกคำชมให้คุณแพรแล้ว (หมายเลข CPL-2001) หวังว่าจะได้ให้บริการคุณอีกครั้งนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "คุณแพรช่วยแก้ปัญหาให้ฉันได้สำเร็จภายในวันเดียวก่อน",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 🙏 ได้บันทึกคำชมให้คุณแพรแล้ว (หมายเลข CPL-2002) ว่าคุณแพรช่วยแก้ปัญหาให้สำเร็จภายในวันเดียว หวังว่าจะได้ให้บริการคุณอีกครั้งนะคะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ฉันอยากให้รู้ว่าคุณแพรทำงานได้ดีมากและมีวินัยดี",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 🙏 ได้บันทึกคำชมให้คุณแพรแล้ว (หมายเลข CPL-2003) ว่าคุณแพรทำงานได้ดีมากและมีวินัยดี หวังว่าจะได้ให้บริการคุณอีกครั้งนะคะ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ 😊 ยินดีที่ได้รับฟังค่ะ หากคุณต้องการเปลี่ยนหรือจัดการเรื่องที่นั่งบนเครื่องบินของเรา บอกได้เลยนะคะ ยินดีช่วยเหลือค่ะ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ขอบคุณที่แจ้งให้ทราบค่ะ ยินดีด้วยที่ปัญหาจบลงแล้วครับ 😊 มีอะไรให้ช่วยเพิ่มเติมอีกไหมครับ?"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ไม่เป็นไรค่ะ ค่อยๆ ทำได้เลยนะคะ เมื่อพร้อมแล้วบอกได้เลยนะคะ 😊"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "ขอบคุณสำหรับเวลาที่คุณฟังและช่วยฉันนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ขอบคุณค่ะ ยินดีเสมอเลยนะคะ 😊 หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to give a compliment to a call center employee. I should ask for details about the compliment and the employee's name so I can use the record_compliment tool.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2016
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to compliment a call center agent but hasn't provided the staff name or specific details yet. I need to ask for the staff name and what they did well.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.012
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer wants to compliment staff named 'Prae'. I have the staff name but no detailed summary yet. I should record the compliment with what I know. The customer mentioned they had a small issue yesterday and called the team, and Prae helped. I'll record it with a general summary based on what was s",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer called about a small issue yesterday and was helped by Prae. Customer is happy with the service and wants to give a compliment.",
+     "staff_name": "Prae"
+    }
+   },
+   "latency_s": 5.0682
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The compliment has been recorded successfully. I should confirm this to the customer.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0404
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is taking a moment. I should wait for them to come back. I'll send a brief, polite message letting them know I'm here whenever they're ready.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.8795
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is adding more details about the compliment for Khun Prae. I should record this compliment properly using the record_compliment tool.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised Khun Prae for successfully resolving a problem within one day via phone call.",
+     "staff_name": "Prae"
+    }
+   },
+   "latency_s": 2.8579
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer provided more details about the compliment (Prae resolved the problem within one day). I already recorded the compliment in the previous turn, but now I have more specific details. I should record this additional detail or confirm that it's been noted. Since I already recorded it, I'll ",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.6872
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is giving a compliment about staff member named 'แพร' (Prae). I should record this compliment using the record_compliment tool.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer praised staff member Prae for working very well and being very disciplined",
+     "staff_name": "แพร"
+    }
+   },
+   "latency_s": 3.1263
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving additional details about the compliment for Prae. I already recorded the compliment in the previous turn (CPL-2002) and now this turn I've recorded another one (CPL-2003). I should acknowledge the customer's kind words and confirm that the compliment has been recorded.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ 🙏 ได้บันทึกคำชมให้คุณแพรแล้ว (หมายเลข CPL-2003) ว่าคุณแพรทำงานได้ดีมากและมีวินัยดี หวังว่าจะได้ให้บริการคุณอีกครั้งนะคะ"
+    }
+   },
+   "latency_s": 10.0085
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is sharing a positive experience about changing flights with SiamAir. I should acknowledge this positively and ask if they need any help with their own reservation.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.7296
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying that a previous complaint they filed a long time ago has now been resolved. They're just informing me about it. I should acknowledge this and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.3005
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying they are waiting for a car and might respond slowly. This is just a casual update, not a request for any action. I should acknowledge politely and let them know it's okay to take their time.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 4.0517
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is thanking me for listening and helping. This is a polite closing remark. I should respond warmly and briefly, and let them know I'm here if they need anything else.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณค่ะ ยินดีเสมอเลยนะคะ 😊 หากมีอะไรให้ช่วยเพิ่มเติมเมื่อไหร่ บอกได้เลยนะคะ"
+    }
+   },
+   "latency_s": 5.6304
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer called about a small issue yesterday and was helped by Prae. Customer is happy with the service and wants to give a compliment.",
+    "staff_name": "Prae"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 2
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised Khun Prae for successfully resolving a problem within one day via phone call.",
+    "staff_name": "Prae"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 4
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised staff member Prae for working very well and being very disciplined",
+    "staff_name": "แพร"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer called about a small issue yesterday and was helped by Prae. Customer is happy with the service and wants to give a compliment.",
+    "staff_name": "Prae"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised Khun Prae for successfully resolving a problem within one day via phone call.",
+    "staff_name": "Prae"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer praised staff member Prae for working very well and being very disciplined",
+    "staff_name": "แพร"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2003"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2016,
+   "prompt_tokens": 582,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.012,
+   "prompt_tokens": 641,
+   "completion_tokens": 120
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.0682,
+   "prompt_tokens": 693,
+   "completion_tokens": 125
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0404,
+   "prompt_tokens": 783,
+   "completion_tokens": 92
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8795,
+   "prompt_tokens": 745,
+   "completion_tokens": 87
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8579,
+   "prompt_tokens": 789,
+   "completion_tokens": 70
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.6872,
+   "prompt_tokens": 870,
+   "completion_tokens": 171
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.1263,
+   "prompt_tokens": 855,
+   "completion_tokens": 67
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 10.0085,
+   "prompt_tokens": 932,
+   "completion_tokens": 242
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.7296,
+   "prompt_tokens": 925,
+   "completion_tokens": 114
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.3005,
+   "prompt_tokens": 982,
+   "completion_tokens": 107
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.0517,
+   "prompt_tokens": 1033,
+   "completion_tokens": 96
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6304,
+   "prompt_tokens": 1073,
+   "completion_tokens": 135
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "สวัสดีค่ะ อยากจะพูดชมพนักงานคอลเซ็นเตอร์คนหนึ่งนิดหนึง",
+   "change": false
+  },
+  {
+   "text": "คือเมื่อวานนี้ฉันมีปัญหาเล็กน้อย แล้วก็โทรไปหาทีมคุณ",
+   "change": false
+  },
+  {
+   "text": "พนักงานที่ช่วยฉันคือคุณแพร ค่ะ",
+   "change": false
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "คุณแพรช่วยแก้ปัญหาให้ฉันได้สำเร็จภายในวันเดียวก่อน",
+   "change": false
+  },
+  {
+   "text": "ฉันอยากให้รู้ว่าคุณแพรทำงานได้ดีมากและมีวินัยดี",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เคยร้องเรียนไปเรื่องหนึ่งนานแล้ว ตอนนี้เรื่องนั้นจบไปแล้วค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ตอนนี้กำลังรอรถอยู่ อาจตอบช้าหน่อยนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณสำหรับเวลาที่คุณฟังและช่วยฉันนะคะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

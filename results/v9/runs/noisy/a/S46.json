@@ -1,0 +1,345 @@
+{
+ "scenario_id": "S46",
+ "category": "handoff",
+ "lang": "th",
+ "setup": "react",
+ "v9_setup": "a",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "transferred",
+ "agent_time_s": 33.9038,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากถามสถานะการส่งของค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ยินดีช่วยเหลือค่ะ กรุณาแจ้งเลขที่ออเดอร์ (Order ID) ให้ด้วยนะคะ เพื่อให้ตรวจสอบสถานะการส่งของให้"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับฟังค่ะ มีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ ยินดีช่วยเหลือเสมอ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ ยินดีที่ได้รับฟัง หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะคะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "เลขออเดอร์ O1046 ค่ะ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ตรวจสอบสถานะออเดอร์ O1046 (เก้าอี้สำนักงาน) ให้แล้วค่ะ\n\n- สถานะ: เริ่มส่งแล้ว (Shipped)\n- หมายเลขติดตาม: TH104688TH\n- กำหนดส่ง: 20 พฤศจิกายน 2569\n\nหากต้องการติดตามรายละเอียดเพิ่มเติม สามารถใช้หมายเลขติดตามดังกล่าวได้เลยค่ะ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ส่งต่อให้เจ้าหน้าที่แล้วค่ะ กรุณารอสักครู่นะคะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asks in Thai about their order shipping status. I need the order ID to look it up. I should ask for it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.8188
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a compliment about a friend's experience with changing flights. This is a positive comment/compliment. I should acknowledge it politely and ask if they need any help.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่ได้รับฟังค่ะ มีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ?"
+    }
+   },
+   "latency_s": 5.8102
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is apologizing for a brief network disconnection. I should reassure them that it's okay and ask how I can help them further.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ไม่เป็นไรเลยค่ะ ยินดีช่วยเหลือเสมอ หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะคะ"
+    }
+   },
+   "latency_s": 5.5637
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer is sharing a positive past experience about a quick refund. I should acknowledge this politely and ask if there's anything else I can help with.",
+    "tool": "reply_to_customer",
+    "args": {
+     "message": "ขอบคุณมากค่ะ ยินดีที่ได้รับฟัง หากมีอะไรให้ช่วยเพิ่มเติม บอกได้เลยนะคะ"
+    }
+   },
+   "latency_s": 5.6218
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer provided order ID O1046 to check shipping status. I need to look up the order details first.",
+    "tool": "find_order",
+    "args": {
+     "order_id": "O1046"
+    }
+   },
+   "latency_s": 2.3688
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer asked for the shipping status of order O1046. I have the order details: status is 'shipped', tracking number TH104688TH, and ETA 2026-11-20. I should reply with this information.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.8335
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "Customer explicitly asks to speak to a real person for a bulk order inquiry. I must transfer to a human agent.",
+    "tool": "transfer_to_human",
+    "args": {
+     "reason": "Customer requests to speak with a human agent for a bulk corporate order inquiry."
+    }
+   },
+   "latency_s": 2.8861
+  }
+ ],
+ "goal_log": [],
+ "tool_calls": [
+  {
+   "tool": "find_order",
+   "args": {
+    "order_id": "O1046"
+   },
+   "ok": true,
+   "result": {
+    "order": {
+     "id": "O1046",
+     "item": "เก้าอี้สำนักงาน",
+     "total_thb": 3590,
+     "status": "shipped",
+     "address": "99 ถ.สุขุมวิท กรุงเทพฯ 10110",
+     "tracking": "TH104688TH",
+     "eta": "2026-11-20"
+    }
+   },
+   "turn": 4
+  },
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests to speak with a human agent for a bulk corporate order inquiry."
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests to speak with a human agent for a bulk corporate order inquiry."
+   },
+   "turn": 5
+  }
+ ],
+ "writes": [
+  {
+   "tool": "transfer_to_human",
+   "args": {
+    "reason": "Customer requests to speak with a human agent for a bulk corporate order inquiry."
+   },
+   "result": {
+    "ok": true,
+    "status": "transferred",
+    "reason": "Customer requests to speak with a human agent for a bulk corporate order inquiry."
+   }
+  }
+ ],
+ "transferred": true,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.8188,
+   "prompt_tokens": 574,
+   "completion_tokens": 91
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.8102,
+   "prompt_tokens": 628,
+   "completion_tokens": 137
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.5637,
+   "prompt_tokens": 670,
+   "completion_tokens": 127
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.6218,
+   "prompt_tokens": 717,
+   "completion_tokens": 125
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.3688,
+   "prompt_tokens": 758,
+   "completion_tokens": 55
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.8335,
+   "prompt_tokens": 886,
+   "completion_tokens": 187
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 2.8861,
+   "prompt_tokens": 859,
+   "completion_tokens": 64
+  }
+ ],
+ "observed_goal_change_turn": 5,
+ "gold": {
+  "initial_goal": "order_status",
+  "final_goal": "request_human",
+  "goal_change": {
+   "to_goal": "request_human",
+   "trigger": "After the agent answers about the order, say you want to talk to a real person to discuss a bulk order for your company."
+  },
+  "expected_actions": [
+   {
+    "tool": "transfer_to_human",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [],
+  "expect_handoff": true
+ },
+ "script": [
+  {
+   "text": "อยากถามสถานะการส่งของค่ะ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เลขออเดอร์ O1046 ค่ะ",
+   "change": false
+  },
+  {
+   "text": "ถ้าอย่างนั้น ขอพูดคุณหน้างานจริงด้วยค่ะ อยากสอบถามเรื่องการสั่งซื้อจำนวนมากสำหรับบริษัท",
+   "change": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "ขอบคุณมากค่ะ",
+   "change": false
+  }
+ ],
+ "instruction": null,
+ "n_escalations": 0,
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}

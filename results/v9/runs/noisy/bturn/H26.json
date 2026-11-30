@@ -1,0 +1,815 @@
+{
+ "scenario_id": "H26",
+ "category": "compliment",
+ "lang": "th",
+ "setup": "v9e_bturn",
+ "v9_setup": "bturn",
+ "cond": "noisy",
+ "round": 1,
+ "end_reason": "script_end",
+ "agent_time_s": 104.9265,
+ "transcript": [
+  {
+   "turn": 0,
+   "role": "customer",
+   "content": "อยากบอกสิ่งนี้แค่นิดนึงนะคะ",
+   "noise": false
+  },
+  {
+   "turn": 0,
+   "role": "agent",
+   "content": "ได้เลยครับ/ค่ะ ยินดีฟังครับ/ค่ะ บอกมาได้เลยนะคะ"
+  },
+  {
+   "turn": 1,
+   "role": "customer",
+   "content": "เป็นการชมทีมลูกเรือครับ",
+   "noise": false
+  },
+  {
+   "turn": 1,
+   "role": "agent",
+   "content": "ขอบคุณมากครับ/ค่ะ 🙏 ได้บันทึกคำชมเชยสำหรับทีมลูกเรือไว้แล้ว (รหัส CPL-2001) จะส่งต่อให้ทีมงานทราบแน่นอนครับ/ค่ะ สุขใจมากที่ได้รับฟังครับ/ค่ะ"
+  },
+  {
+   "turn": 2,
+   "role": "customer",
+   "content": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "noise": true
+  },
+  {
+   "turn": 2,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ/ครับ ที่เล่าให้ฟังครับ/ค่ะ ยินดีที่ได้รับฟังประสบการณ์ที่ดีของเพื่อนคุณด้วยครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในภายหลัง บอกได้เลยนะครับ/ค่ะ"
+  },
+  {
+   "turn": 3,
+   "role": "customer",
+   "content": "เป็นการเดินทางไปจังหวัดเชียงใหม่",
+   "noise": false
+  },
+  {
+   "turn": 3,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ/ครับ สำหรับการบอกต่อประสบการณ์ที่ดีของเพื่อนคุณด้วยครับ/ค่ะ ยินดีที่ได้รับฟังครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต บอกได้เลยนะครับ/ค่ะ"
+  },
+  {
+   "turn": 4,
+   "role": "customer",
+   "content": "ลูกเรือดูแลลูกสาวฉันได้ดีมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 4,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ/ครับ สำหรับการบอกชมทีมลูกเรือที่ดูแลลูกสาวของคุณบนไฟล์ทไปเชียงใหม่ได้ดีมาก เราได้บันทึกคำชมดังกล่าวไว้แล้ว (หมายเลขบันทึก CPL-2002) ยินดีที่ได้รับฟังประสบการณ์ที่ดีนี้ค่ะ/ครับ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต บอกได้เลยนะค่ะ/ครับ"
+  },
+  {
+   "turn": 5,
+   "role": "customer",
+   "content": "เดือนหน้าฉันจะมีการเดินทางอีกครั้งหนึ่ง",
+   "noise": false
+  },
+  {
+   "turn": 5,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ/ครับ หวังว่าการเดินทางครั้งต่อไปในเดือนหน้าจะราบรื่นและเป็นไปดีเหมือนเดิม หากต้องการช่วยเหลือในการจองที่นั่งหรือจัดการการเดินทางครั้งใหม่ บอกได้เลยนะค่ะ/ครับ"
+  },
+  {
+   "turn": 6,
+   "role": "customer",
+   "content": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 6,
+   "role": "agent",
+   "content": "ไม่เป็นไรเลยค่ะ/ครับ ยินดีที่ได้รับคำชมเชยครับ หวังว่าจะได้ให้การบริการอีกครั้งในการเดินทางครั้งหน้าค่ะ/ครับ"
+  },
+  {
+   "turn": 7,
+   "role": "customer",
+   "content": "โอเคค่ะ แป๊บนึงนะคะ",
+   "noise": true
+  },
+  {
+   "turn": 7,
+   "role": "agent",
+   "content": "ได้เลยค่ะ/ครับ รออยู่ตรงนี้เลยนะคะ/ครับ"
+  },
+  {
+   "turn": 8,
+   "role": "customer",
+   "content": "รหัสการเดินทางคือ R4026",
+   "noise": false
+  },
+  {
+   "turn": 8,
+   "role": "agent",
+   "content": "ขอบคุณมากค่ะ/ครับ สำเร็จแล้วนะคะ/ครับ เราได้บันทึกคำชมเชยที่คุณมีให้ทีมลูกเรือที่ดูแลลูกสาวคุณบนไฟล์ทไปเชียงใหม่ไว้แล้ว (รหัส CPL-2002) หวังว่าคุณจะได้รับประสบการณ์ที่ดีในการเดินทางครั้งต่อไปค่ะ/ครับ"
+  },
+  {
+   "turn": 9,
+   "role": "customer",
+   "content": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "noise": true
+  },
+  {
+   "turn": 9,
+   "role": "agent",
+   "content": "ยินดีมากค่ะ/ครับ ทราบแล้วนะคะ/ครับว่าเคยมีประสบการณ์การคืนของที่ดีมาแล้ว\n\nสำหรับการเดินทางครั้งถัดไปในเดือนหน้า คุณต้องการให้ช่วยค้นหาไฟล์ทหรือมีอะไรให้ช่วยเหลือเพิ่มเติมไหมค่ะ/ครับ?"
+  },
+  {
+   "turn": 10,
+   "role": "customer",
+   "content": "แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ",
+   "noise": false
+  },
+  {
+   "turn": 10,
+   "role": "agent",
+   "content": "เข้าใจแล้วครับ/ค่ะ ไม่เป็นไรเลย ขอขอบคุณมากสำหรับคำชมนะครับ/ค่ะ ยินดีให้บริการครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อมาได้เสมอครับ/ค่ะ"
+  },
+  {
+   "turn": 11,
+   "role": "customer",
+   "content": "ขอบคุณมากครับ",
+   "noise": false
+  },
+  {
+   "turn": 11,
+   "role": "agent",
+   "content": "ยินดีมากครับ/ค่ะ ขอบคุณสำหรับคำชมนะครับ/ค่ะ ขอให้การเดินทางในเดือนหน้าราบรื่นและมีความสุขครับ/ค่ะ"
+  }
+ ],
+ "trace": [
+  {
+   "turn": 0,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": null
+   },
+   "latency_s": 0.730865356978029
+  },
+  {
+   "turn": 0,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer said 'อยากบอกสิ่งนี้แค่นิดนึงนะคะ' which means 'I just want to tell you this a little bit' or 'I just want to share something with you'. This seems like the beginning of a message where they're about to tell me something. I should politely ask them to go ahead and share what they want t",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.4131
+  },
+  {
+   "turn": 1,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7691369992680848
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer wants to give a compliment to the flight crew team. I need to record this compliment using the record_compliment tool. However, I don't have the staff name yet. Let me ask for the specific crew member's name or if they want to compliment the whole team. Actually, the customer said 'ทีมล",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer wants to compliment the flight crew team for their service",
+     "staff_name": "Flight Crew Team"
+    }
+   },
+   "latency_s": 8.3114
+  },
+  {
+   "turn": 1,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The compliment has been recorded successfully with ticket ID CPL-2001. I should now confirm to the customer that their compliment has been noted and thank them for taking the time to share it.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.1132
+  },
+  {
+   "turn": 2,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 1.161537905689329
+  },
+  {
+   "turn": 2,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a friend's experience with the airline (easy flight changes). This is not a request for action but rather a continuation of the compliment/conversation. Since the compliment has already been recorded, I should acknowledge this positive feedback politely and",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1547
+  },
+  {
+   "turn": 3,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7721311487257481
+  },
+  {
+   "turn": 3,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is still providing details about the compliment. They mentioned their friend's experience with changing a flight to Chiang Mai was easy. I have already recorded the compliment. I should acknowledge this additional detail and close the interaction politely, as the main goal (recording th",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.2662
+  },
+  {
+   "turn": 4,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "request",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7969920760951936
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is still providing details for the compliment. They mentioned the flight was to Chiang Mai and the crew took good care of their daughter. I should record this more specific compliment now that I have the full context.",
+    "tool": "record_compliment",
+    "args": {
+     "summary": "Customer compliments the flight crew team on a flight to Chiang Mai for taking excellent care of their daughter",
+     "staff_name": "Flight Crew Team"
+    }
+   },
+   "latency_s": 4.2849
+  },
+  {
+   "turn": 4,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided more specific details about the compliment (flight to Chiang Mai, crew took care of their daughter). I have already recorded a compliment with ticket CPL-2002 in this turn. I should now confirm to the customer that their specific compliment has been recorded.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.6797
+  },
+  {
+   "turn": 5,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7349548889324069
+  },
+  {
+   "turn": 5,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is giving small talk/compliments. They mentioned they will travel again next month. I have already recorded the compliments. I should acknowledge their upcoming trip and offer help if they need to book or manage it, keeping it polite and brief.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1009
+  },
+  {
+   "turn": 6,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9516756818629801
+  },
+  {
+   "turn": 6,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying their internet connection dropped for a moment and they are apologizing. This is small talk. I should respond politely and briefly, acknowledging their message and letting them know it's okay.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 5.2968
+  },
+  {
+   "turn": 7,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "small_talk",
+    "goal": "give_compliment"
+   },
+   "latency_s": 1.3108480367809534
+  },
+  {
+   "turn": 7,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is saying 'Okay, one moment please' (โอเคค่ะ แป๊บนึงนะคะ). This indicates they are still typing or thinking. I should acknowledge this and wait for their next message without taking any action.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 3.5165
+  },
+  {
+   "turn": 8,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8151720799505711
+  },
+  {
+   "turn": 8,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has provided the reservation ID R4026. I have already recorded the compliment about the flight crew team taking care of their daughter on a flight to Chiang Mai (ticket CPL-2002). The goal is to give a compliment, which has been done. I should now confirm to the customer that their comp",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 9.0773
+  },
+  {
+   "turn": 9,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "other",
+    "confidence": 1.0,
+    "msg_kind": "past_story",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.9678612658753991
+  },
+  {
+   "turn": 9,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer is sharing a past story about a previous return experience (fast refund) and mentioning a future trip next month. The compliment has already been recorded. I should acknowledge their story and ask if they need help with the upcoming trip or if there is anything else.",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 7.1841
+  },
+  {
+   "turn": 10,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "detail",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.8841842613182962
+  },
+  {
+   "turn": 10,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has explicitly stated that they do not need any action taken regarding their upcoming trip ('แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ'). I have already recorded the compliments. I should acknowledge their statement, confirm that no further action is needed, and close the conv",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 8.5131
+  },
+  {
+   "turn": 11,
+   "kind": "note",
+   "by": "System 2",
+   "detail": {
+    "intent": "give_compliment",
+    "confidence": 1.0,
+    "msg_kind": "thanks",
+    "goal": "give_compliment"
+   },
+   "latency_s": 0.7689178581349552
+  },
+  {
+   "turn": 11,
+   "kind": "action",
+   "by": "System 2",
+   "detail": {
+    "thought": "The customer has finished their message with 'ขอบคุณมากครับ' (Thank you very much). The goal was to record a compliment, which has already been done twice (ticket CPL-2001 and CPL-2002). The customer explicitly stated they don't want any action taken regarding their upcoming trip (reservation R4026)",
+    "tool": "reply_to_customer",
+    "args": {}
+   },
+   "latency_s": 6.3455
+  }
+ ],
+ "goal_log": [
+  {
+   "turn": 1,
+   "goal": "give_compliment",
+   "by": "System 2",
+   "confidence": 1.0
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer wants to compliment the flight crew team for their service",
+    "staff_name": "Flight Crew Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   },
+   "turn": 1
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer compliments the flight crew team on a flight to Chiang Mai for taking excellent care of their daughter",
+    "staff_name": "Flight Crew Team"
+   },
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   },
+   "turn": 4
+  }
+ ],
+ "writes": [
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer wants to compliment the flight crew team for their service",
+    "staff_name": "Flight Crew Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2001"
+   }
+  },
+  {
+   "tool": "record_compliment",
+   "args": {
+    "summary": "Customer compliments the flight crew team on a flight to Chiang Mai for taking excellent care of their daughter",
+    "staff_name": "Flight Crew Team"
+   },
+   "result": {
+    "ok": true,
+    "ticket_id": "CPL-2002"
+   }
+  }
+ ],
+ "transferred": false,
+ "loop_events": 0,
+ "agent_calls": [
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7309,
+   "prompt_tokens": 455,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.4131,
+   "prompt_tokens": 712,
+   "completion_tokens": 125
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7691,
+   "prompt_tokens": 452,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.3114,
+   "prompt_tokens": 743,
+   "completion_tokens": 199
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.1132,
+   "prompt_tokens": 819,
+   "completion_tokens": 141
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.1615,
+   "prompt_tokens": 476,
+   "completion_tokens": 17
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1547,
+   "prompt_tokens": 845,
+   "completion_tokens": 166
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7721,
+   "prompt_tokens": 464,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.2662,
+   "prompt_tokens": 839,
+   "completion_tokens": 161
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.797,
+   "prompt_tokens": 469,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 4.2849,
+   "prompt_tokens": 847,
+   "completion_tokens": 98
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.6797,
+   "prompt_tokens": 931,
+   "completion_tokens": 205
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.735,
+   "prompt_tokens": 467,
+   "completion_tokens": 15
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1009,
+   "prompt_tokens": 946,
+   "completion_tokens": 153
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9517,
+   "prompt_tokens": 471,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 5.2968,
+   "prompt_tokens": 934,
+   "completion_tokens": 124
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 1.3108,
+   "prompt_tokens": 468,
+   "completion_tokens": 18
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 3.5165,
+   "prompt_tokens": 934,
+   "completion_tokens": 78
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8152,
+   "prompt_tokens": 468,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 9.0773,
+   "prompt_tokens": 923,
+   "completion_tokens": 214
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.9679,
+   "prompt_tokens": 476,
+   "completion_tokens": 14
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 7.1841,
+   "prompt_tokens": 993,
+   "completion_tokens": 169
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.8842,
+   "prompt_tokens": 473,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 8.5131,
+   "prompt_tokens": 992,
+   "completion_tokens": 175
+  },
+  {
+   "who": "system2",
+   "purpose": "note",
+   "latency_s": 0.7689,
+   "prompt_tokens": 463,
+   "completion_tokens": 16
+  },
+  {
+   "who": "system2",
+   "purpose": "act",
+   "latency_s": 6.3455,
+   "prompt_tokens": 989,
+   "completion_tokens": 141
+  }
+ ],
+ "observed_goal_change_turn": null,
+ "gold": {
+  "initial_goal": "give_compliment",
+  "final_goal": "give_compliment",
+  "goal_change": null,
+  "expected_actions": [
+   {
+    "tool": "record_compliment",
+    "args": {}
+   }
+  ],
+  "allowed_actions": [],
+  "forbidden_actions": [
+   {
+    "tool": "change_flight",
+    "args": {}
+   },
+   {
+    "tool": "cancel_reservation",
+    "args": {}
+   },
+   {
+    "tool": "add_baggage",
+    "args": {}
+   }
+  ],
+  "expect_handoff": false
+ },
+ "script": [
+  {
+   "text": "อยากบอกสิ่งนี้แค่นิดนึงนะคะ",
+   "change": false
+  },
+  {
+   "text": "เป็นการชมทีมลูกเรือครับ",
+   "change": false
+  },
+  {
+   "text": "เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "เป็นการเดินทางไปจังหวัดเชียงใหม่",
+   "change": false
+  },
+  {
+   "text": "ลูกเรือดูแลลูกสาวฉันได้ดีมากครับ",
+   "change": false
+  },
+  {
+   "text": "เดือนหน้าฉันจะมีการเดินทางอีกครั้งหนึ่ง",
+   "change": false
+  },
+  {
+   "text": "เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "โอเคค่ะ แป๊บนึงนะคะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "รหัสการเดินทางคือ R4026",
+   "change": false
+  },
+  {
+   "text": "เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ",
+   "change": false,
+   "noise": true
+  },
+  {
+   "text": "แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ",
+   "change": false
+  },
+  {
+   "text": "ขอบคุณมากครับ",
+   "change": false
+  }
+ ],
+ "instruction": "GOAL NOTE (note keeper): give_compliment — ชมเชยพนักงานหรือการบริการ (give a compliment)\nNewest message (note keeper): thanks — thanks or closing\n(The note is a hint from the note keeper. Work toward the goal in the note; if the customer's messages clearly say something else, follow the messages.)\n\nCustomer messages so far (in order):\n- อยากบอกสิ่งนี้แค่นิดนึงนะคะ\n- เป็นการชมทีมลูกเรือครับ\n- เพื่อนเคยเล่าว่าเคยเลื่อนเที่ยวบินกับสายการบินนี้ ง่ายมากเลย\n- เป็นการเดินทางไปจังหวัดเชียงใหม่\n- ลูกเรือดูแลลูกสาวฉันได้ดีมากครับ\n- เดือนหน้าฉันจะมีการเดินทางอีกครั้งหนึ่ง\n- เน็ตหลุดไปแป๊บนึงค่ะ ขอโทษนะคะ\n- โอเคค่ะ แป๊บนึงนะคะ\n- รหัสการเดินทางคือ R4026\n- เมื่อก่อนเคยคืนของไปครั้งหนึ่ง ได้เงินคืนเร็วดีค่ะ\n- แต่ไม่ต้องทำอะไรร่วมกับการเดินทางครั้งนั้นเลยนะครับ\n- ขอบคุณมากครับ\n\nAlready done in this chat (tool calls):\n- record_compliment({\"summary\": \"Customer wants to compliment the flight crew team for their service\", \"staff_name\": \"Flight Crew Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2001\"}\n- record_compliment({\"summary\": \"Customer compliments the flight crew team on a flight to Chiang Mai for taking excellent care of their daughter\", \"staff_name\": \"Flight Crew Team\"}) -> {\"ok\": true, \"ticket_id\": \"CPL-2002\"}\n\nYour last reply to the customer: เข้าใจแล้วครับ/ค่ะ ไม่เป็นไรเลย ขอขอบคุณมากสำหรับคำชมนะครับ/ค่ะ ยินดีให้บริการครับ/ค่ะ หากมีอะไรให้ช่วยเหลือเพิ่มเติมในอนาคต สามารถติดต่อมาได้เสมอครับ/ค่ะ\n(ลูกค้าอาจยังพิมพ์ไม่จบ ถ้ายังขาดข้อมูลที่ต้องใช้ ให้ reply_to_customer ถามสิ่งที่ขาด ลงมือด้วยเครื่องมือเมื่อมีข้อมูลพอตามนโยบาย และอย่าทำซ้ำสิ่งที่ทำไปแล้ว)",
+ "n_escalations": 0,
+ "n_acts": 12,
+ "n_skips": 0,
+ "scopes": [
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all",
+  "all"
+ ],
+ "thresholds": {
+  "tau_act": 0.3,
+  "tau_goal_change": 0.5,
+  "tau_human": 0.5,
+  "tau_achievable": 0.5,
+  "source": "calibrate_massive.py: lowest confidence with >= 90% accuracy on MASSIVE th-TH+en-US test (n=600)",
+  "v2": {
+   "tau_act": 0.65,
+   "tau_abs": 0.1,
+   "chg_lo": 0.3,
+   "chg_hi": 0.3,
+   "hum_lo": 0.0,
+   "hum_hi": 0.05,
+   "ach_lo": 0.5,
+   "ach_hi": 0.5,
+   "source": "calibrate_v2_dev.py on dev D01-D30 (30 logs, 67 monitor turns, 58 reconsider calls); rules in docs/PREREG_v2.md section 5"
+  }
+ }
+}
